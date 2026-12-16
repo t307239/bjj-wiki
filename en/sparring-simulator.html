@@ -220,6 +220,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a class="btn-share" id="final-share" href="#" target="_blank" rel="noopener noreferrer">Share Result 𝕏</a>
       <a class="btn-next" href="skill-tree.html" style="text-decoration:none;display:inline-block">🌳 Skill Tree</a>
     </div>
+    <div class="sim-unlock" style="margin-top:1.5rem;padding:1.25rem;border:2px solid #eab308;border-radius:14px;background:#1a1606;text-align:center">
+      <div style="font-weight:700;color:#fde68a;font-size:1.05rem;margin-bottom:.35rem">🔒 3 more scenarios: back control, mount escape, takedowns</div>
+      <div style="font-size:.9rem;color:#fef3c7;margin-bottom:1rem">Unlock every scenario with BJJ App Pro.</div>
+      <a href="https://bjj-app.net/simulator?ref=wiki_sim" style="display:inline-block;background:#eab308;color:#111;padding:12px 26px;border-radius:10px;text-decoration:none;font-weight:700" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'sim_unlock',lang:'en'})">Unlock all scenarios →</a>
+    </div>
 
     
   </div>
@@ -385,111 +390,7 @@ const SCENARIOS = [
       }
     ]
   },
-  {
-    id: "back_control",
-    emoji: "🦈",
-    situation: "You have back control — both hooks in, seatbelt grip locked. 90 seconds left.",
-    detail: "This is the most dominant position in BJJ. The opponent is defending hard with a two-on-one grip on your choking arm.",
-    options: [
-      {
-        icon: "😴",
-        text: "Switch to the rear naked choke — break their grip with a figure-4",
-        result: "win",
-        techSlug: "rear-naked-choke",
-        techName: "Rear Naked Choke",
-        explanation: "Textbook! You used the figure-4 to break their grip, shim the blade of your arm under the chin — tap at 40 seconds. The most finished submission in BJJ.",
-        emoji: "✅"
-      },
-      {
-        icon: "🏹",
-        text: "Reach for the bow and arrow choke — more powerful leverage",
-        result: "win",
-        techSlug: "bow-and-arrow-choke",
-        techName: "Bow and Arrow Choke",
-        explanation: "Savage choice! You secured the collar, kicked the bottom leg out — absolutely no defense once it's set. Finish in 20 seconds.",
-        emoji: "🎯"
-      },
-      {
-        icon: "🤼",
-        text: "Try to roll them to turtle, switch to north-south",
-        result: "lose",
-        techSlug: "back-mount",
-        techName: "Back Control",
-        explanation: "Risky move — they escaped as you transitioned. You lost back control and ended in a scramble. Never abandon dominant position without a direct submission attempt.",
-        emoji: "⚠️"
-      }
-    ]
-  },
-  {
-    id: "mount_escape",
-    emoji: "😰",
-    situation: "Opponent has full mount on you. They're high-mount, controlling your arms. 2 minutes left.",
-    detail: "You're down 4 points. Escape mount for 2 points or get a submission to win.",
-    options: [
-      {
-        icon: "🌉",
-        text: "Bridge and roll — classic upa escape when they reach for your collar",
-        result: "win",
-        techSlug: "mount-escape",
-        techName: "Mount Escape — Upa",
-        explanation: "Perfect timing! They posted to grab your collar — you trapped the arm, bridged explosively and rolled. 2-point reversal now in guard. You escaped!",
-        emoji: "🎉"
-      },
-      {
-        icon: "🦵",
-        text: "Elbow-knee escape — shrimp out and recover guard",
-        result: "win",
-        techSlug: "mount-escape",
-        techName: "Mount Escape — Elbow-Knee",
-        explanation: "Patient and effective. Three shrimps to the side, elbow to knee, you captured half guard then recovered full guard. Solid defensive BJJ.",
-        emoji: "💪"
-      },
-      {
-        icon: "🦾",
-        text: "Reach up for their collar — try to armbar from bottom mount",
-        result: "lose",
-        techSlug: "armbar",
-        techName: "Armbar",
-        explanation: "Dangerous gamble! They posture-escaped the attempted armbar and now have higher mount with your arms exposed. Some situations call for escape first, attack second.",
-        emoji: "❌"
-      }
-    ]
-  },
-  {
-    id: "standing_takedown",
-    emoji: "🤼",
-    situation: "You're standing. Opponent has a collar-and-elbow grip. Competition starts in 3 seconds.",
-    detail: "First takedown scores 2 points and sets the tone. You need a reliable, low-risk shot.",
-    options: [
-      {
-        icon: "🏃",
-        text: "Level change — blast double leg takedown",
-        result: "win",
-        techSlug: "double-leg-takedown",
-        techName: "Double Leg Takedown",
-        explanation: "Explosive entry! You penetration stepped before they could sprawl — drove through for 2 points. Aggression and commitment paid off.",
-        emoji: "💥"
-      },
-      {
-        icon: "🦵",
-        text: "Ankle pick — hand fights, then snap and pick the ankle",
-        result: "win",
-        techSlug: "ankle-pick",
-        techName: "Ankle Pick",
-        explanation: "Crafty! You faked the collar tie, broke their posture forward and grabbed the ankle. Clean sweep takedown. High percentage and low risk — great choice.",
-        emoji: "🎭"
-      },
-      {
-        icon: "🤸",
-        text: "Pull guard immediately — let them come to you",
-        result: "draw",
-        techSlug: "closed-guard",
-        techName: "Guard Pulling",
-        explanation: "Tactical but passive. Guard pull gives your opponent 2 points. You'll have to sweep or submit to win. In competition, pulling guard without a plan often leads to a loss on points.",
-        emoji: "📊"
-      }
-    ]
-  }
+  // 残りの問題は BJJ App の Pro で解ける（https://bjj-app.net/simulator）。1月の有料版の検証。
 ];
 
 // ── State ─────────────────────────────────────────────────────
