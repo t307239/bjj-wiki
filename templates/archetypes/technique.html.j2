@@ -151,7 +151,23 @@
     <span class="page-meta-item" id="reading-time" style="display:none">📖 <span class="reading-time-value">—</span></span>
   </div>
 
+  {#- Simulator Pro の判断（2027-02-01）まで、英語の局面ページだけ上のボタンを /simulator へ向ける。
+      Why: 上のボタンは登録の主な入口なので、シミュレーターの5局面に近いページに限る。
+      対象の語は scripts/route_cta_to_simulator.py の SIM_SLUG_RE と同じ。ref は bjj-app 側の ^[a-z][a-z0-9_]*$ / 50字に合わせる。 -#}
+  {%- set _sim = namespace(match=false) %}
+  {%- for _kw in ['closed-guard','half-guard','back-control','back-take','back-attack','rear-naked','seatbelt','mount','takedown','double-leg','single-leg-takedown','wrestling','guard-pull','sparring','rolling','live-training'] %}{% if _kw in page.slug %}{% set _sim.match = true %}{% endif %}{% endfor %}
+  {%- set _sim_slug = page.slug | replace('-', '_') %}
+
   {#- Wave QQ: Inline CTA after intro (high-conversion placement) -#}
+  {%- if lang == 'en' and _sim.match %}
+  <div class="inline-cta">
+    <div class="inline-cta-text">
+      <p class="inline-cta-title">{{ t.cta_sim.inline_title }}</p>
+      <p class="inline-cta-body">{{ t.cta_sim.inline_body }}</p>
+    </div>
+    <a class="inline-cta-btn" href="{{ t.site.app_url }}/simulator?ref={{ ('wiki_in_' ~ _sim_slug)[:50] }}" target="_blank" rel="noopener noreferrer" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'inline_sim',lang:'en'})">{{ t.cta_sim.cta_text }}</a>
+  </div>
+  {%- else %}
   <div class="inline-cta">
     <div class="inline-cta-text">
       <p class="inline-cta-title">{{ t.cta_dynamic.heading | replace('{tech}', page.h1_simple if page.h1_simple is defined else page.h1) }}</p>
@@ -159,6 +175,7 @@
     </div>
     <a class="inline-cta-btn" href="{{ t.site.app_url }}/login?ref=wiki&page={{ page.slug }}-inline" target="_blank" rel="noopener noreferrer" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'inline',lang:'{{ lang }}'})">{{ t.cta_dynamic.cta_text }}</a>
   </div>
+  {%- endif %}
 
   <div id="toc" class="toc">
     <div class="toc-title">{{ t.toc.title }}</div>
@@ -261,6 +278,17 @@
   <div style="background:var(--card,#18181b);border:1px solid var(--border,rgba(255,255,255,0.10));border-radius:12px;padding:20px 24px;margin:28px 0"><h3 style="font-size:.9rem;font-weight:700;color:var(--accent,#7c3aed);margin-bottom:6px">{{ t.dig_deeper.heading }}</h3><p style="font-size:.8rem;color:var(--muted,#64748b);margin-bottom:14px">{{ t.dig_deeper.subtitle.replace('{tech}', page.h1_simple) }}</p><div style="display:flex;flex-wrap:wrap;gap:8px">{% for rc in page.related_concepts %}<a href="../{{ lang }}/{{ rc.slug }}.html" style="display:inline-block;background:var(--card,#18181b);border:1px solid var(--border,rgba(255,255,255,0.10));border-radius:8px;padding:8px 14px;color:var(--accent,#7c3aed);text-decoration:none;font-size:.85rem;font-weight:600">{{ rc.name }} →</a>{% endfor %}</div></div>
 {%- endif %}
 
+{%- if lang == 'en' %}
+  {#- 下の帯は登録の実績が0件なので、英語は全ページ /simulator へ向ける（route_cta_to_simulator.py と同じ）。 -#}
+  <!-- Dynamic Contextual CTA Banner (simulator) -->
+  <div style="background:var(--card,#18181b);border:1px solid rgba(233,69,96,0.3);border-radius:12px;padding:20px 24px;margin:32px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <div>
+      <p style="margin:0 0 4px;font-size:.95rem;font-weight:700;color:#e2e2ee">{{ t.cta_sim.dynamic_heading }}</p>
+      <p style="margin:0;font-size:.82rem;color:#7a7a9a">{{ t.cta_sim.dynamic_body }}</p>
+    </div>
+    <a href="{{ t.site.app_url }}/simulator?ref={{ ('wiki_dy_' ~ _sim_slug)[:50] }}" target="_blank" rel="noopener noreferrer" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'dynamic_sim',lang:'en'})" style="flex-shrink:0;background:var(--accent2,#e94560);color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-size:.85rem;font-weight:700;white-space:nowrap">{{ t.cta_sim.cta_text }}</a>
+  </div>
+{%- else %}
   <!-- Dynamic Contextual CTA Banner -->
   <div style="background:var(--card,#18181b);border:1px solid rgba(233,69,96,0.3);border-radius:12px;padding:20px 24px;margin:32px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
     <div>
@@ -269,6 +297,7 @@
     </div>
     <a href="{{ t.site.app_url }}/login?ref=wiki&page={{ page.slug }}-dynamic" target="_blank" rel="noopener noreferrer" onclick="gtag&&gtag('event','app_cta_click',{page:location.pathname,lang:'{{ lang }}',tech:'{{ page.slug }}'})" style="flex-shrink:0;background:var(--accent2,#e94560);color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-size:.85rem;font-weight:700;white-space:nowrap">{{ t.cta_dynamic.cta_text }}</a>
   </div>
+{%- endif %}
 
   <!-- Share Bar -->
 
