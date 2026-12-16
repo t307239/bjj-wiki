@@ -112,6 +112,15 @@ cta_dynamic:
   body: "Track submissions, sessions & streaks — free forever."
   cta_text: "Try Free →"
 
+# Simulator Pro の判断（2027-02-01）まで、英語ページの一部のボタンを /simulator へ向ける。
+# scripts/route_cta_to_simulator.py と同じ文言。
+cta_sim:
+  inline_title: "🧠 Could you pick the right move in live sparring?"
+  inline_body: "Try the Sparring Simulator: 2 real positions free, no signup."
+  dynamic_heading: "🧠 They react. What's your next move?"
+  dynamic_body: "Play real sparring situations and pick your move. 2 free, no signup."
+  cta_text: "Try the Simulator →"
+
 # z243-bottom-cta marker block content (per WIKI_TEMPLATES.md Marker Contract)
 cta_bottom:
   heading: "📱 See your training as a heatmap"
