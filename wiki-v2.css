@@ -50,6 +50,10 @@ header p{color:var(--muted);font-size:.95rem}
 .lang-nav{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .lang-nav a{color:var(--muted);text-decoration:none;font-size:.85rem;padding:6px 14px;border-radius:4px;border:1px solid var(--border);transition:all .2s}
 .lang-nav a.active,.lang-nav a:hover{color:var(--text);border-color:var(--accent)}
+/* 共通メニュー（normalize_layout.py / technique.html.j2 が出力。旧 nav.nav を置き換え） */
+.site-menu{display:flex;gap:6px 16px;flex-wrap:wrap;margin:-12px 0 24px;padding-bottom:12px;border-bottom:1px solid var(--border);font-size:.85rem}
+.site-menu a{color:var(--muted);text-decoration:none;padding:4px 0}
+.site-menu a:hover{color:var(--text)}
 .breadcrumb{font-size:.8rem;color:var(--muted);margin-bottom:12px}
 .breadcrumb a{color:var(--muted);text-decoration:none}
 .breadcrumb a:hover{color:var(--text)}

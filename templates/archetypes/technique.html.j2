@@ -131,6 +131,7 @@
     <a href="../{{ lang }}/index.html" class="logo">{{ t.nav.home }}</a>
     <nav class="lang-nav"><a href="../en/{{ page.slug }}.html"{% if lang == 'en' %} class="active" aria-current="page"{% endif %}>{{ t.nav.flag.en }}</a><a href="../ja/{{ page.slug }}.html"{% if lang == 'ja' %} class="active" aria-current="page"{% endif %}>{{ t.nav.flag.ja }}</a><a href="../pt/{{ page.slug }}.html"{% if lang == 'pt' %} class="active" aria-current="page"{% endif %}>{{ t.nav.flag.pt }}</a></nav>
   </header>
+  <nav class="site-menu" aria-label="{{ t.nav.menu.aria }}">{% for item in t.nav.menu['items'] %}<a href="{{ item.href }}">{{ item.label }}</a>{% endfor %}</nav>
 
   <main id="main">
   <span class="badge">{{ t.category_label[page.category] if (t.category_label is defined and page.category in t.category_label) else page.category }}</span><br>
@@ -143,8 +144,9 @@
   {%- set bg = t.belt_guide_box[page.guide_belt | lower] %}
   <div class="belt-guide-box" style="border:2px solid {{ bg.color }};border-radius:10px;padding:16px;margin:24px 0;background:#0f1420"><span style="background:{{ bg.color }};color:#fff;padding:4px 12px;border-radius:20px;font-size:.85em;font-weight:700">{{ bg.badge_text }}</span><br><a href="../{{ lang }}/{{ bg.cta_href }}" style="color:#e2b714;font-weight:600;text-decoration:none;margin-top:8px;display:inline-block">{{ bg.cta_text }}</a></div>
   {%- endif %}
-  <p>{% for para in page.intro_paragraphs %}<p style="color:#c2c2d9;margin-bottom:10px">{{ para | safe }}</p>
-{% endfor %}</p>
+  {#- 導入文。以前は <p> の中に <p> を入れていた（ブラウザが空の <p> を作り余白が崩れる） -#}
+  {% for para in page.intro_paragraphs %}<p style="color:#c2c2d9;margin-bottom:10px">{{ para | safe }}</p>
+{% endfor %}
 
   {#- Wave QQ: Page meta (reading time auto-computed by JS) -#}
   <div class="page-meta">
@@ -205,7 +207,10 @@
 
 {% endfor %}
 {%- endif %}
+  {#- 埋め込み動画があるときは下の yt-wrap が「関連動画」の見出しを持つので、ここでは重ねない -#}
+  {%- if page.video_embed_id is not defined %}
   <h2>{{ t.related_video.heading }}</h2>
+  {%- endif %}
   <div class="card" style="background:#0a0a1a;border-color:#3a3a6a">
     <p style="color:#9ca3af;font-size:.9rem;margin-bottom:12px">{{ t.related_video.intro }}</p>
     <a class="yt-search-btn" href="https://www.youtube.com/results?search_query={{ page.h1_simple | urlencode }}+BJJ+tutorial" target="_blank" rel="noopener noreferrer">
