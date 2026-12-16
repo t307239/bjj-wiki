@@ -44,6 +44,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import html as htmllib
 import re
 import sys
 from html.parser import HTMLParser
@@ -108,6 +109,93 @@ FOOTER = {
 
 # 末尾ブロックの並び（本文のあと）。シミュレーター等の案内は「読み終えた直後」に置く
 TAIL_ORDER = ["video", "cta", "faq", "related", "crosslinks", "share", "newsletter", "bottom"]
+
+# ─── 題名の下の要約の箱 ───
+# Why: 読者が最初の数行で「このページで何がわかるか」をつかめるように（競合 BJJ More と同じ作り）。
+#      文章は各ページの meta description（検索結果に出る説明文）をそのまま使う。新しく文を作らない。
+SUMMARY_LABEL = {"en": "In short", "ja": "要点", "pt": "Em resumo"}
+SUMMARY_MIN_CHARS = 50       # これより短い説明文は要約として弱いので箱を出さない
+SUMMARY_DUP_PROBE = 50       # 説明文の先頭がこの文字数ぶん本文にすでにあれば、同じ文を2回見せない
+# 検索向けの決まり文句だけの説明文（「〜の完全ガイド。BJJ Wiki で解説」「レベル243向け」等）は
+# 要約にならないので箱を出さない。途中で切れた説明文（… で終わる）も出さない。
+SUMMARY_BOILERPLATE_RE = re.compile(r"BJJ Wiki|\b(level|nível)\s*\d+|レベル\s*\d+|すべての側面", re.I)
+JA_CHAR_RE = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]")
+
+# ─── フッターの Instagram ───
+INSTAGRAM_URL = "https://www.instagram.com/bjj_app/"
+INSTAGRAM_LINK = (f'<p style="margin-top:8px"><a href="{INSTAGRAM_URL}" target="_blank" '
+                  f'rel="noopener noreferrer" style="color:var(--muted)">Instagram @bjj_app</a></p>')
+
+# ─── 英語の局面ページ（PR #5 でシミュレーターへの案内を入れたページ）───
+# Why: 本文の下にアプリの宣伝が5つ（動画カード内の登録リンク・案内の帯・下の帯・追従ボタン…）
+#      並んでいた。読み終えた人に出す案内をシミュレーター1つにそろえる。題名の下のボタン
+#      （wiki_in_）と、すでにある本文下のボタン（wiki_dy_）の行き先は変えない。
+SIM_PAGE_PROBE = "/simulator?ref=wiki_in_"
+SIM_OPTOUT_MARKER = "<!-- z243-sim-optout -->"   # patch_funnel_cta / check_locale_parity が読む目印
+APP_REF_RE = re.compile(r"[^a-z0-9_]")
+
+
+def sim_dynamic_cta(slug: str) -> str:
+    """本文下のシミュレーター案内。templates/archetypes/technique.html.j2 と同じ HTML。"""
+    ref = ("wiki_dy_" + APP_REF_RE.sub("_", slug.lower().replace("-", "_")))[:50]
+    return (
+        "<!-- Dynamic Contextual CTA Banner (simulator) -->\n"
+        '<div style="background:var(--card,#18181b);border:1px solid rgba(233,69,96,0.3);border-radius:12px;'
+        'padding:20px 24px;margin:32px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;'
+        'flex-wrap:wrap">\n'
+        "    <div>\n"
+        '      <p style="margin:0 0 4px;font-size:.95rem;font-weight:700;color:#e2e2ee">'
+        "🧠 They react. What's your next move?</p>\n"
+        '      <p style="margin:0;font-size:.82rem;color:#7a7a9a">'
+        "Play real sparring situations and pick your move. 2 free, no signup.</p>\n"
+        "    </div>\n"
+        f'    <a href="https://bjj-app.net/simulator?ref={ref}" target="_blank" rel="noopener noreferrer" '
+        "onclick=\"window.gtag&&gtag('event','wiki_cta_click',{position:'dynamic_sim',lang:'en'})\" "
+        'style="flex-shrink:0;background:var(--accent2,#e94560);color:#fff;padding:10px 20px;border-radius:8px;'
+        'text-decoration:none;font-size:.85rem;font-weight:700;white-space:nowrap">Try the Simulator →</a>\n'
+        "  </div>"
+    )
+
+
+def page_description(head: str) -> str:
+    m = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', head, re.I)
+    return htmllib.unescape(m.group(1)).strip() if m else ""
+
+
+def summary_box(lang: str, desc: str, body_text: str) -> str | None:
+    """要約の箱の HTML。作れないページ（説明文が無い・短い・本文と同じ・言語違い）は None。"""
+    desc = re.sub(r"\s+", " ", desc)
+    if len(desc) < SUMMARY_MIN_CHARS:
+        return None
+    if (lang == "ja") != bool(JA_CHAR_RE.search(desc)):
+        return None  # 日本語ページに英語の説明文が入っている等。違う言語の要約は出さない
+    if SUMMARY_BOILERPLATE_RE.search(desc) or desc.endswith(("...", "…")):
+        return None
+    probe = desc[:SUMMARY_DUP_PROBE].lower()
+    if probe in body_text.lower():
+        return None
+    return (f'<div class="page-summary"><p class="page-summary-label">{SUMMARY_LABEL[lang]}</p>'
+            f"<p>{htmllib.escape(desc, quote=False)}</p></div>")
+
+
+def ugc_box_ranges(raw: str, n: Node) -> list[tuple[int, int]]:
+    """動画カードの中の「先生の動画 URL を BJJ App に保存」の小さな箱の位置（局面ページだけ消す）。"""
+    out = []
+    for d in n.iter():
+        if d.kind != "el" or d.tag != "a" or not re.search(r"page=[\w-]+-ugc\b", d.attrs.get("href") or ""):
+            continue
+        box = d.parent
+        while box is not None and box is not n and box.tag != "div":
+            box = box.parent
+        if box is None or box is n or not box.closed or len(visible_text(raw[box.start:box.end])) > 200:
+            continue
+        a = box.start
+        while a > n.start and raw[a - 1] in " \t":
+            a -= 1
+        if a > n.start and raw[a - 1] == "\n":
+            a -= 1
+        out.append((a, box.end))
+    return out
 
 VIDEO_HEADINGS = ("related video", "関連動画", "vídeo relacionado", "video relacionado", "video tutorials")
 FAQ_HEADINGS = ("faq", "frequently asked", "more questions", "common bjj problems", "よくある質問",
@@ -378,8 +466,8 @@ def iframe_srcs(n: Node) -> tuple:
 class Unit:
     """並べ替えの単位。前に付くコメント（マーカー）と要素を一緒に動かす。"""
 
-    def __init__(self, kind: str, nodes: list[Node]):
-        self.kind, self.nodes = kind, nodes
+    def __init__(self, kind: str, nodes: list[Node], html: str | None = None):
+        self.kind, self.nodes, self.html = kind, nodes, html
 
     @property
     def main(self) -> Node:
@@ -466,6 +554,15 @@ def demote_card_headings(raw: str, n: Node) -> list[tuple[int, int, str]]:
     return edits
 
 
+def _ancestors(n: Node, stop: Node):
+    x = n.parent
+    while x is not None:
+        yield x
+        if x is stop:
+            return
+        x = x.parent
+
+
 def build_header(lang: str, slug: str) -> str:
     links_html = []
     for lc in LANGS:
@@ -538,12 +635,16 @@ def normalize_once(html: str, lang: str, slug: str) -> tuple[str, dict]:
         stats["drop_log"].append((label, c))
         stats["dropped_chars"] += c
     seen_content = False
+    is_sim = lang == "en" and SIM_PAGE_PROBE in raw
 
     for n in flat:
         if n.kind == "comment":
             txt = n.text.strip()
+            if txt == "z243-sim-optout":
+                continue  # 毎回 </main> の直前に置き直す
             if "z243-float-cta" in txt:
-                floats.append(n)
+                if not is_sim:
+                    floats.append(n)
             elif not seen_content and "Google Tag Manager" in txt:
                 pre.append(n)
             else:
@@ -576,9 +677,17 @@ def normalize_once(html: str, lang: str, slug: str) -> tuple[str, dict]:
             back_top.append(n)
             continue
         if n.tag == "div" and n.attrs.get("id") == "z243-float":
-            floats.append(n)
+            if is_sim:
+                drop("float_sim", [n])
+            else:
+                floats.append(n)
             continue
         kind = classify(raw, n, slug)
+        if kind == "asset" and is_sim and n.tag in ("script", "style"):
+            seg = raw[n.start:n.end]
+            if "z243_float_dismissed" in seg or ("@keyframes slideUp" in seg and len(seg) < 200):
+                drop("float_sim", [n])  # 追従ボタン専用の script/style
+                continue
         if kind == "asset":
             assets.extend(pending_comments + [n]) if n.tag in ("script", "style", "link", "template") else assets.append(n)
             if n.tag in ("script", "style", "link", "template"):
@@ -638,6 +747,13 @@ def normalize_once(html: str, lang: str, slug: str) -> tuple[str, dict]:
                 u = Unit("video", [x for x in u.nodes if x.tag not in ("h2", "h3")])
             else:
                 u = Unit("video", u.nodes)
+        elif k == "cta" and is_sim:
+            seg = raw[u.main.start:u.main.end]
+            if cta_kept or "/simulator?ref=wiki_dy_" not in seg:
+                drop("cta_sim", u.nodes); continue
+            cta_kept = True
+        elif k == "bottom" and is_sim:
+            drop("bottom_sim", u.nodes); continue
         elif k == "cta":
             if cta_kept or cta_rank(raw, u.main) != best_cta:
                 drop("cta_dup", u.nodes); continue
@@ -661,6 +777,10 @@ def normalize_once(html: str, lang: str, slug: str) -> tuple[str, dict]:
                 drop("related_dup", u.nodes); continue
             related_sets.append(hs)
         kept.append(u)
+    if is_sim and not cta_kept:
+        block = sim_dynamic_cta(slug)
+        stats["added_chars"] += chars(block)
+        kept.append(Unit("cta", [], html=block))
     # 埋め込みより前に検索カードがあった場合も、埋め込みを先にする
     kept.sort(key=lambda u: (0 if u.kind != "video" else (0 if iframe_srcs(u.main) else 1)) if u.kind == "video" else 0)
 
@@ -673,15 +793,47 @@ def normalize_once(html: str, lang: str, slug: str) -> tuple[str, dict]:
     tail_units = video_units + [u for u in tail_units if u.kind != "video"]
 
     def emit(u: Unit) -> str:
+        if u.html is not None:
+            return u.html
         parts = []
         for n in u.nodes:
             s = slice_of(raw, n)
             if n.kind == "el":
-                edits = demote_card_headings(raw, n)
+                cuts = ugc_box_ranges(raw, n) if is_sim else []
+                edits = [e for e in demote_card_headings(raw, n)
+                         if not any(a <= e[0] < b for a, b in cuts)]
+                for a, b in cuts:
+                    drop("ugc_sim", [])
+                    stats["dropped_chars"] += chars(raw[a:b])
+                    stats["drop_log"][-1] = ("ugc_sim", chars(raw[a:b]))
+                    edits.append((a, b, ""))
                 for a, b, rep in sorted(edits, reverse=True):
                     s = s[: a - n.start] + rep + s[b - n.start:]
             parts.append(s)
         return "\n".join(parts)
+
+    # 題名の下の要約の箱（h1 の直後。h1 が飾りの箱 .hero の中にあるときは箱の直後）
+    summary_html = None
+    if 'class="page-summary"' not in raw:
+        summary_html = summary_box(lang, page_description(prefix), visible_text(raw))
+    body_parts = []
+    placed = summary_html is None
+    for u in body_units:
+        s = emit(u)
+        if not placed and u.html is None:
+            h1 = next((d for n in u.nodes if n.kind == "el"
+                       for d in ([n] + list(n.iter())) if d.kind == "el" and d.tag == "h1"), None)
+            if h1 is not None:
+                inside_hero = h1 is not u.main and any(
+                    "hero" in a.classes for a in _ancestors(h1, u.main))
+                close = s.find("</h1>")
+                if inside_hero or close == -1:
+                    s = s + "\n" + summary_html
+                else:
+                    s = s[: close + 5] + "\n" + summary_html + s[close + 5:]
+                stats["added_chars"] += chars(summary_html)
+                placed = True
+        body_parts.append(s)
 
     lang_ = lang
     out = ["\n"]
@@ -701,16 +853,26 @@ def normalize_once(html: str, lang: str, slug: str) -> tuple[str, dict]:
     stats["added_chars"] += chars(hdr)
     out.append(hdr + "\n")
     out.append('<main id="main">\n')
-    out.append("\n".join(emit(u) for u in body_units))
+    out.append("\n".join(body_parts))
     out.append("\n")
     out.append("\n".join(emit(u) for u in tail_units))
+    if is_sim:
+        out.append("\n" + SIM_OPTOUT_MARKER)
     out.append("\n</main>\n")
     if footers:
-        out.append(slice_of(raw, footers[0]))
+        ftr = slice_of(raw, footers[0])
     else:
         ftr = build_footer(lang_)
         stats["added_chars"] += chars(ftr)
-        out.append(ftr)
+    if "instagram.com/bjj_app" not in ftr:
+        at = ftr.rfind("</footer>")
+        line = ftr.rfind("\n", 0, at) + 1
+        if ftr[line:at].strip():
+            ftr = ftr[:at] + "\n    " + INSTAGRAM_LINK + "\n" + ftr[at:]  # </footer> が行の途中にある
+        else:
+            ftr = ftr[:line] + "    " + INSTAGRAM_LINK + "\n" + ftr[line:]
+        stats["added_chars"] += chars(INSTAGRAM_LINK)
+    out.append(ftr)
     out.append("\n</div>\n")
     # 枠の外に置くもの（トップへ戻る・追従ボタン・script/style）は元の順番のまま。
     # Why: 追従ボタンの直後にはそれ専用の style/script があり、check_locale_parity は

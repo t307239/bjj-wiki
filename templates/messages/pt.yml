@@ -186,3 +186,7 @@ site:
   twitter_handle: "@bjj_wiki"
   ga_id: "G-7LM8L3TRZM"
   adsense_client: "ca-pub-5529701443220352"
+
+# 題名の下の要約の箱（normalize_layout.py の SUMMARY_LABEL と同じ）
+summary:
+  label: "Em resumo"

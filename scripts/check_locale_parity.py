@@ -52,7 +52,11 @@ PER_PAGE_GENERATED_MARKERS = {
 # 3 locale 均等を要求すると false positive になる marker を登録する。
 LOCALE_EXEMPT_MARKERS = {
     "z262-redirect",  # fix_index_404_redirects.py: EN 向け redirect stub のみ (ja/pt は不要)
+    "z243-sim-optout",  # normalize_layout.py: EN の局面ページだけ帯・追従ボタンを外した目印
 }
+# z243-sim-optout があるページは、帯（bottom）と追従ボタン（float）を意図して外している。
+# 数の比較では「あるもの」として数え、目印も帯も無いページ（入れ忘れ）だけを差として出す。
+SIM_OPTOUT_COVERS = ("z243-bottom-cta", "z243-float-cta")
 
 
 def count_markers_per_lang() -> dict[str, dict[str, int]]:
@@ -69,8 +73,13 @@ def count_markers_per_lang() -> dict[str, dict[str, int]]:
                 c = fp.read_text(encoding="utf-8")
             except Exception:
                 continue
+            found = {m.group(1) for m in MARKER_RE.finditer(c)}
             for m in MARKER_RE.finditer(c):
                 out[lang][m.group(1)] += 1
+            if "z243-sim-optout" in found:
+                for mk in SIM_OPTOUT_COVERS:
+                    if mk not in found:
+                        out[lang][mk] += 1
     return out
 
 

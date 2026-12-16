@@ -123,7 +123,14 @@
       </iframe>
     </div>
   </div>
-<div class="cta-banner"><a href="https://bjj-app.net/login?ref=wiki&page=bjj-back-control-system">🥋 Track your BJJ training for free — Try BJJ App →</a></div>
+<!-- Dynamic Contextual CTA Banner (simulator) -->
+<div style="background:var(--card,#18181b);border:1px solid rgba(233,69,96,0.3);border-radius:12px;padding:20px 24px;margin:32px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <div>
+      <p style="margin:0 0 4px;font-size:.95rem;font-weight:700;color:#e2e2ee">🧠 They react. What's your next move?</p>
+      <p style="margin:0;font-size:.82rem;color:#7a7a9a">Play real sparring situations and pick your move. 2 free, no signup.</p>
+    </div>
+    <a href="https://bjj-app.net/simulator?ref=wiki_dy_bjj_back_control_system" target="_blank" rel="noopener noreferrer" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'dynamic_sim',lang:'en'})" style="flex-shrink:0;background:var(--accent2,#e94560);color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-size:.85rem;font-weight:700;white-space:nowrap">Try the Simulator →</a>
+  </div>
 <div class="faq">
   <h2>Frequently Asked Questions</h2>
   <div class="faq-item"><div class="faq-q">What are hooks in BJJ back control?</div><div class="faq-a">Hooks are your feet inserted inside the opponent's thighs when you have their back. They prevent the opponent from escaping to the side. They should be active and creating inward pressure, not passive.</div></div><div class="faq-item"><div class="faq-q">Body triangle vs. hooks: which is better?</div><div class="faq-a">Body triangle (locking legs around the torso) is harder to escape but prevents some submission setups. Standard hooks are more versatile. Use body triangle against opponents who escape hooks frequently.</div></div><div class="faq-item"><div class="faq-q">How do I take the back from guard?</div><div class="faq-a">Most common entries: arm drag, leg lasso sweep continuation, mounted triangle roll, turtle position spin. The arm drag from butterfly guard is the most fundamental entry to learn first.</div></div>
@@ -164,12 +171,12 @@
   <p class="wc-muted-mb16">Weekly techniques, tips and updates</p>
   
 </div>
-<!-- z243-bottom-cta -->
-<div class="z243-bottom-cta" style="margin:2rem 0;padding:24px 24px;background:linear-gradient(135deg,#0d2010 0%,#0a1a0d 100%);border:2px solid #2e7d32;border-radius:14px;text-align:center"><div style="font-weight:700;color:#a5d6a7;font-size:1.1rem;margin-bottom:6px">📱 See your training as a heatmap</div><div style="font-size:.9rem;color:#c8e6c9;margin-bottom:16px">Map weak positions. Track technique mastery. Free forever.</div><a href="https://bjj-app.net/login?ref=wiki&page=bottom" style="display:inline-block;background:#10B981;color:#fff;padding:12px 28px;border-radius:10px;text-decoration:none;font-weight:700;font-size:1rem" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'bottom',lang:'en'})">Open BJJ App — Free →</a></div>
+<!-- z243-sim-optout -->
 </main>
 <footer>
     <p>BJJ Wiki — The free BJJ technique encyclopedia</p>
     <p style="margin-top:8px"><a href="../privacy.html" style="color:var(--muted)">Privacy Policy</a></p>
+    <p style="margin-top:8px"><a href="https://www.instagram.com/bjj_app/" target="_blank" rel="noopener noreferrer" style="color:var(--muted)">Instagram @bjj_app</a></p>
   </footer>
 </div>
 <script>
@@ -266,23 +273,5 @@
     }
   })();
   </script>
-<!-- z243-float-cta --><div id="z243-float" style="position:fixed;bottom:20px;right:20px;max-width:280px;background:#0d2010;border:1px solid #2e7d32;border-radius:14px;padding:16px 18px;box-shadow:0 4px 20px rgba(0,200,83,.15);z-index:999;display:none;animation:slideUp .3s ease">
-<button type="button" onclick="document.getElementById('z243-float').style.display='none';try{localStorage.setItem('z243_float_dismissed',Date.now())}catch(e){}" style="position:absolute;top:8px;right:12px;background:none;border:none;color:#546e7a;font-size:1rem;cursor:pointer;line-height:1" aria-label="Close">✕</button>
-<div style="font-weight:700;color:#a5d6a7;margin-bottom:6px;font-size:.9rem">📱 Track your roll</div>
-<p style="font-size:.8rem;color:#c8e6c9;margin:0 0 12px">Heatmap, skill map, streaks. Free.</p>
-<a href="https://bjj-app.net/login?ref=wiki&page=float" style="display:block;background:#10B981;color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.85rem;text-align:center" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'float',lang:'en'})">Open Free →</a>
-</div>
-<style>@keyframes slideUp{from{transform:translateY(20px);opacity:0}to{transform:translateY(0);opacity:1}}</style>
-<script>(function(){
-try{
-  var d=localStorage.getItem('z243_float_dismissed');
-  if(d && (Date.now()-parseInt(d,10))<7*86400000) return;
-}catch(e){}
-var el=document.getElementById('z243-float');
-if(!el) return;
-var shown=false;
-function check(){if(shown) return; var sp=(window.scrollY/(document.documentElement.scrollHeight-window.innerHeight))*100; if(sp>=30){el.style.display='block';shown=true;window.removeEventListener('scroll',check);}}
-window.addEventListener('scroll',check,{passive:true});
-})();</script>
 </body>
 </html>
