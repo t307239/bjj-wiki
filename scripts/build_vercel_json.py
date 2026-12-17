@@ -61,7 +61,9 @@ def main() -> int:
     text = build()
     if a.apply:
         OUT.write_text(text, encoding="utf-8")
-        print(f"vercel.json: {text.count('\"source\"')} redirects")
+        # Python 3.11 の f-string は式の中にバックスラッシュを書けないため、先に数える
+        rule_count = len(json.loads(text)["redirects"])
+        print(f"vercel.json: {rule_count} redirects")
         return 0
     if not OUT.exists() or OUT.read_text(encoding="utf-8") != text:
         print("vercel.json が data/redirects.csv とずれています: python3 scripts/build_vercel_json.py --apply")
