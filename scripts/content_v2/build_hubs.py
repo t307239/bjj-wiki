@@ -35,6 +35,9 @@ KIND_HEADINGS = {
     "pt": {"position": "Posições e guardas", "pass": "Passagens de guarda", "sweep": "Raspagens",
            "submission": "Finalizações", "escape": "Saídas", "takedown": "Quedas",
            "idea": "Treino e conceitos", "more": "Mais"},
+    "es": {"position": "Posiciones y guardias", "pass": "Pases de guardia", "sweep": "Barridos",
+           "submission": "Finalizaciones", "escape": "Escapes", "takedown": "Derribos",
+           "idea": "Entrenamiento y conceptos", "more": "Más"},
 }
 MORE_LINKS = {
     "en": [("techniques-az", "All pages A to Z"), ("athletes", "Athletes"),
@@ -43,18 +46,23 @@ MORE_LINKS = {
            ("skill-tree", "スキルツリー"), ("sparring-simulator", "スパーリングシミュレーター")],
     "pt": [("techniques-az", "Todas as páginas de A a Z"), ("athletes", "Atletas"),
            ("skill-tree", "Árvore de habilidades"), ("sparring-simulator", "Simulador de sparring")],
+    "es": [("techniques-az", "Todas las páginas de la A a la Z"), ("athletes", "Atletas"),
+           ("skill-tree", "Árbol de habilidades"), ("sparring-simulator", "Simulador de sparring")],
 }
 
 INDEX_TEXT = {
     "en": {"h1": "BJJ Wiki",
            "title": "BJJ Wiki: Free Guides to {n} BJJ Techniques",
-           "lede": "Short, free guides to {n} Brazilian Jiu-Jitsu techniques and training ideas, in English, Japanese and Portuguese. Each page explains one thing in a few steps."},
+           "lede": "Short, free guides to {n} Brazilian Jiu-Jitsu techniques and training ideas, in English, Japanese, Portuguese and Spanish. Each page explains one thing in a few steps."},
     "ja": {"h1": "BJJ Wiki",
            "title": "BJJ Wiki：柔術の技と考え方{n}ページの無料ガイド",
-           "lede": "ブラジリアン柔術の技と練習の考え方{n}ページを、無料で短く解説します。英語・日本語・ポルトガル語で読めます。1ページに1つのことを、少ない手順でまとめました。"},
+           "lede": "ブラジリアン柔術の技と練習の考え方{n}ページを、無料で短く解説します。英語・日本語・ポルトガル語・スペイン語で読めます。1ページに1つのことを、少ない手順でまとめました。"},
     "pt": {"h1": "BJJ Wiki",
            "title": "BJJ Wiki: guias grátis de {n} técnicas de BJJ",
-           "lede": "Guias curtos e grátis de {n} técnicas e ideias de treino de Jiu-Jitsu Brasileiro, em inglês, japonês e português. Cada página explica uma coisa em poucos passos."},
+           "lede": "Guias curtos e grátis de {n} técnicas e ideias de treino de Jiu-Jitsu Brasileiro, em inglês, japonês, português e espanhol. Cada página explica uma coisa em poucos passos."},
+    "es": {"h1": "BJJ Wiki",
+           "title": "BJJ Wiki: guías gratis de {n} técnicas de BJJ",
+           "lede": "Guías breves y gratuitas de {n} técnicas e ideas de entrenamiento de jiu-jitsu brasileño, en inglés, japonés, portugués y español. Cada página explica una sola cosa en pocos pasos."},
 }
 AZ_TEXT = {
     "en": {"h1": "All pages A to Z",
@@ -69,16 +77,22 @@ AZ_TEXT = {
            "title": "Técnicas de BJJ de A a Z: todas as {n} páginas",
            "lede": "Todas as páginas do BJJ Wiki em ordem alfabética: {n} técnicas e ideias de treino.",
            "crumb": "A a Z"},
+    "es": {"h1": "Todas las páginas de la A a la Z",
+           "title": "Técnicas de BJJ de la A a la Z: las {n} páginas",
+           "lede": "Todas las páginas de BJJ Wiki en orden alfabético: {n} técnicas e ideas de entrenamiento.",
+           "crumb": "De la A a la Z"},
 }
 DESC = {
-    "en": "Short, free guides to {n} Brazilian Jiu-Jitsu techniques and training ideas, in English, Japanese and Portuguese.",
-    "ja": "ブラジリアン柔術の技と練習の考え方{n}ページを、無料で短く解説します。英語・日本語・ポルトガル語で読めます。",
-    "pt": "Guias curtos e grátis de {n} técnicas e ideias de treino de Jiu-Jitsu Brasileiro, em inglês, japonês e português.",
+    "en": "Short, free guides to {n} Brazilian Jiu-Jitsu techniques and training ideas, in English, Japanese, Portuguese and Spanish.",
+    "ja": "ブラジリアン柔術の技と練習の考え方{n}ページを、無料で短く解説します。英語・日本語・ポルトガル語・スペイン語で読めます。",
+    "pt": "Guias curtos e grátis de {n} técnicas e ideias de treino de Jiu-Jitsu Brasileiro, em inglês, japonês, português e espanhol.",
+    "es": "Guías breves y gratuitas de {n} técnicas e ideas de entrenamiento de jiu-jitsu brasileño, en inglés, japonés, portugués y español.",
 }
 AZ_DESC = {
     "en": "Every page on BJJ Wiki in alphabetical order: {n} techniques and training ideas.",
     "ja": "BJJ Wiki の全{n}ページを、英語の名前のアルファベット順に並べました。",
     "pt": "Todas as páginas do BJJ Wiki em ordem alfabética: {n} técnicas e ideias de treino.",
+    "es": "Todas las páginas de BJJ Wiki en orden alfabético: {n} técnicas e ideas de entrenamiento.",
 }
 
 
@@ -212,15 +226,35 @@ def build_head(head: str, lang: str, slug: str, title: str, desc: str, h1: str, 
                     obj[k] = title
             if "description" in obj:
                 obj["description"] = desc
+        elif typ == "WebSite":
+            obj["description"] = desc
         elif typ == "BreadcrumbList":
             items = obj.get("itemListElement", [])
             if items and slug != "index":
                 items[-1]["name"] = h1
+        elif typ in ("FAQPage", "HowTo", "VideoObject"):
+            # Why: 索引に残っていた、画面にない質問・手順と関係のない動画の構造化データ
+            return ""
         else:
             return m.group(0)
         return m.group(1) + json.dumps(obj, ensure_ascii=False) + m.group(3)
 
-    return re.sub(r'(<script type="application/ld\+json">\s*)([\s\S]*?)(\s*</script>)', fix_ld, head)
+    head = re.sub(r'(<script type="application/ld\+json">\s*)([\s\S]*?)(\s*</script>)', fix_ld, head)
+    head = re.sub(r'<meta property="og:video[^"]*" content="[^"]*">\n?', "", head)
+    head = re.sub(r"<!-- z255jjjj-videoobject -->\n?", "", head)
+    return re.sub(r"\n\s*\n+", "\n", head)
+
+
+def drop_tail(html: str) -> str:
+    """本文（main）とフッターのあいだを空にする。
+
+    Why: 索引の本文のあとに、書き直す前の飾り（2つ目のアプリの案内・関係のない動画・共有ボタン・
+    ニュースレターの登録・自動で作った質問）が残っていた。トップと同じく、本文のすぐあとをフッターにする。"""
+    me = html.find("</main>") + len("</main>")
+    fo = html.find("<footer", me)
+    if me < len("</main>") or fo < 0:
+        return html
+    return html[:me] + "\n" + html[fo:]
 
 
 def build(lang: str, slug: str, rows: list[dict]) -> tuple[Path, str, str]:
@@ -242,7 +276,7 @@ def build(lang: str, slug: str, rows: list[dict]) -> tuple[Path, str, str]:
     if len(title) > 60 or len(desc) > 155:
         raise SystemExit(f"{fp}: title {len(title)} / description {len(desc)} too long")
     new = html[:hi] + build_head(html[hi:he], lang, slug, title, desc, h1, rows) + html[he:mi] + main + html[me:]
-    return fp, html, new
+    return fp, html, drop_tail(new)
 
 
 def main() -> int:

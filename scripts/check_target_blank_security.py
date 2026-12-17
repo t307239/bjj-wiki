@@ -19,8 +19,10 @@ import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-LANGS = ["en", "ja", "pt"]
-
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from locales import LANGS as _LANGS  # noqa: E402  言語の一覧は data/locales.json
+LANGS = list(_LANGS)
 A_TAG_RE = re.compile(r"<a\s+([^>]*?)>", re.IGNORECASE)
 TARGET_BLANK_RE = re.compile(r'\btarget\s*=\s*["\']_blank["\']', re.IGNORECASE)
 REL_RE = re.compile(r'\brel\s*=\s*["\']([^"\']*)["\']', re.IGNORECASE)

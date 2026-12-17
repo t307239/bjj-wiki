@@ -28,7 +28,10 @@ import subprocess
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS_DIR = REPO_ROOT / "scripts"
-LANGS = ("en", "ja", "pt")
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from locales import LANGS as _LANGS  # noqa: E402  言語の一覧は data/locales.json
+LANGS = list(_LANGS)
 SITE = "https://wiki.bjj-app.net"
 
 # ─── Shared ───────────────────────────────────────────────────────────────────
@@ -98,6 +101,10 @@ EN_CTA_PATTERNS: dict[str, list[re.Pattern]] = {
         re.compile(r">\s*Start Free →\s*<"),
         re.compile(r">Start Tracking Free →<"),
     ],
+    "es": [
+        re.compile(r">\s*Start Free →\s*<"),
+        re.compile(r">Start Tracking Free →<"),
+    ],
 }
 
 # ─── check_analytics_id_drift ────────────────────────────────────────────────
@@ -117,7 +124,7 @@ DUP_PREFIX_RE = re.compile(r"(【BJJ】\s*){2,}")
 
 # ─── check_duplicate_faq_heading ─────────────────────────────────────────────
 FAQ_H2_RE = re.compile(
-    r"<h2[^>]*>\s*(?:Frequently Asked Questions|よくある質問|Perguntas Frequentes)\s*</h2>",
+    r"<h2[^>]*>\s*(?:Frequently Asked Questions|よくある質問|Perguntas Frequentes|Preguntas frecuentes)\s*</h2>",
     re.IGNORECASE,
 )
 
@@ -137,6 +144,11 @@ REL_TECH_PATTERNS: dict[str, list[re.Pattern]] = {
         re.compile(r"<h2[^>]*>\s*Técnicas Relacionadas\s*</h2>", re.IGNORECASE),
         re.compile(r"<h2[^>]*>\s*Guias Relacionados\s*</h2>", re.IGNORECASE),
         re.compile(r"<h2[^>]*>\s*Artigos Relacionados\s*</h2>", re.IGNORECASE),
+    ],
+    "es": [
+        re.compile(r"<h2[^>]*>\s*Técnicas relacionadas\s*</h2>", re.IGNORECASE),
+        re.compile(r"<h2[^>]*>\s*Páginas relacionadas\s*</h2>", re.IGNORECASE),
+        re.compile(r"<h2[^>]*>\s*Artículos relacionados\s*</h2>", re.IGNORECASE),
     ],
 }
 

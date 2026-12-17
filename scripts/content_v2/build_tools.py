@@ -80,6 +80,19 @@ TEXT = {
         "belts": {"white": "Faixa branca", "blue": "Faixa azul", "purple": "Faixa roxa",
                   "brown": "Faixa marrom", "black": "Faixa preta"},
     },
+    "es": {
+        "title": "Árbol de habilidades de BJJ: {n} técnicas por cinturón",
+        "desc": "Marca las técnicas que ya dominas, del cinturón blanco al negro. "
+                "Tu progreso queda solo en este navegador. Gratis y sin registro.",
+        "h1": "Árbol de habilidades de BJJ",
+        "lede": "Marca las técnicas que ya sabes hacer. Tu progreso queda solo en este navegador y no se envía a ningún sitio.",
+        "count": '<span id="st-count">0</span> de {n} completadas',
+        "reset": "Desmarcar todo",
+        "confirm": "¿Desmarcar todas las técnicas?",
+        "check": "Marcar {name} como completada",
+        "belts": {"white": "Cinturón blanco", "blue": "Cinturón azul", "purple": "Cinturón morado",
+                  "brown": "Cinturón marrón", "black": "Cinturón negro"},
+    },
 }
 
 # チェックの記録。前と同じキーと形（{slug: true}）なので、これまでのチェックはそのまま残る
@@ -224,6 +237,8 @@ def main() -> int:
     changed = []
     for lang in LANGS:
         for build in (build_skill, build_sim):
+            if build is build_sim and not (REPO / lang / "sparring-simulator.html").exists():
+                continue  # シミュレーターは有料版の入口で案内が英語だけ。新しい言語では作らない
             fp, old, new = build(lang)
             if old != new:
                 changed.append(fp.relative_to(REPO))
