@@ -10,6 +10,9 @@ build_vercel_json.py — data/redirects.csv から vercel.json の転送（308�
 - 3言語で slug が同じなので、言語部分を変数にして 1 slug = 1 行にする。
   vercel.json の redirects は上限 2,048 行のため、3言語を別々に書くと収まらない。
 - GitHub Pages は vercel.json を読まないので、切り替え前の本番には影響しない。
+- GitHub Pages は「.html なし」の URL（/en/armbar）も同じページを返すが、Vercel は 404 になる。
+  642 ページの JSON-LD などに .html なしの URL が残っているので、.html 付きへ 308 で送って同じ動きにする。
+  cleanUrls は正規 URL（.html 付き）そのものを変えてしまうので使わない。
 """
 from __future__ import annotations
 
@@ -24,6 +27,8 @@ REDIRECTS_CSV = ROOT / "data" / "redirects.csv"
 OUT = ROOT / "vercel.json"
 MAX_REDIRECTS = 2048  # Vercel の vercel.json の上限
 LANG_PATTERN = ":lang(en|ja|pt)"
+# 直下の .html のうち、.html なしで開く必要がないもの（トップ・404・Search Console の確認用）
+ROOT_PAGES_EXCLUDED = {"index", "404", "google9ef7b9e441cc36f8"}
 
 
 def build() -> str:
@@ -37,6 +42,27 @@ def build() -> str:
         }
         for r in rows
     ]
+    # .html なしの URL を .html 付きへ（GitHub Pages と同じ動きにする）。
+    # 言語フォルダの下にサブフォルダはないので、ドットとスラッシュを含まない名前だけを対象にする。
+    redirects.append(
+        {
+            "source": f"/{LANG_PATTERN}/:slug([^./]+)",
+            "destination": "/:lang/:slug.html",
+            "permanent": True,
+        }
+    )
+    # 直下のページ（about.html など）も同じ。言語フォルダの /en などと混ざらないよう、実在するページ名だけを並べる。
+    root_pages = sorted(
+        p.stem for p in ROOT.glob("*.html") if p.stem not in ROOT_PAGES_EXCLUDED
+    )
+    if root_pages:
+        redirects.append(
+            {
+                "source": f"/:page({'|'.join(root_pages)})",
+                "destination": "/:page.html",
+                "permanent": True,
+            }
+        )
     if len(redirects) > MAX_REDIRECTS:
         sys.exit(f"redirects {len(redirects)} > {MAX_REDIRECTS}（Vercel の上限）")
     config = {
