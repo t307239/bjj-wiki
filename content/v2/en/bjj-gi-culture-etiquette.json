@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Etiquette: Gym Culture, Gi Care and Mat Manners",
+  "description": "BJJ etiquette is a short list of habits that keep training safe, clean and friendly. Hygiene, bowing, asking to roll and tapping.",
+  "h1": "BJJ Etiquette and Gym Culture",
+  "lede": "BJJ etiquette is a short list of habits that keep training safe, clean and friendly. Most of it comes down to respect for your partners, your coach and the mat. Gyms differ, so watch what others do and ask when you are unsure.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Wash your gi or rash guard after every session, and trim your nails before class.",
+        "No shoes on the mat, and wear sandals when you step off it.",
+        "Bow or nod when you step on and off the mat, if your gym does this.",
+        "Ask to roll, and accept a \"no\" without fuss.",
+        "When your partner taps, let go right away."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Before class, shower if you are sweaty, cut your fingernails and toenails, and cover any cuts. Arrive a few minutes early. If you are late, wait at the edge of the mat until the coach waves you in.",
+        "During class, listen while the coach shows the technique, then drill what was shown. Slap hands or bump fists before and after each roll. Match your partner's pace: go lighter with beginners and smaller partners, and do not coach them in the middle of a round.",
+        "If you have a skin rash or feel sick, stay home. Skin infections such as ringworm spread easily on shared mats. When you visit another gym, introduce yourself to the instructor first and roll with control."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Wearing the same gi twice without washing it.",
+        "Going hard in every roll, especially with new students. It drives partners away and causes injuries.",
+        "Holding a submission after the tap, or cranking it fast. Release on the first tap, and release slowly."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I have to bow in BJJ?",
+      "a": "It depends on the gym. Many gyms bow when stepping on and off the mat, while others only shake hands. Follow what your gym does."
+    },
+    {
+      "q": "Is it rude to turn down a roll?",
+      "a": "No. It is fine to say no when you are tired, hurt or want to rest. Say it politely, and accept the same answer from others."
+    }
+  ],
+  "related": [
+    "bjj-beginners-guide",
+    "best-bjj-gi-guide",
+    "bjj-open-mat",
+    "bjj-belt-system"
+  ]
+}

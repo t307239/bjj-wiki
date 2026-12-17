@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Leg Locks: The Main Attacks and How to Train Them",
+  "description": "Leg locks attack the ankle or knee instead of the arm or neck. The main ones, how they differ, and how to train them safely.",
+  "h1": "Leg Locks in BJJ",
+  "lede": "Leg locks attack the ankle or knee instead of the arm or neck. The main ones are the straight ankle lock, toe hold, knee bar and heel hook, and which of them you may use depends on your belt and the rules of the event.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "[Straight ankle lock](ankle-lock): your forearm levers into the Achilles and bends the foot. Most people learn it first.",
+        "[Toe hold](toe-hold): a figure-four grip on the foot that twists the ankle and can also strain the knee.",
+        "[Knee bar](knee-bar): the leg is straightened across your hips, like an armbar on the knee.",
+        "[Heel hook](heel-hook): turning the heel twists the knee. It is the strongest and most dangerous of the group.",
+        "Less common attacks such as the [calf slicer](calf-slicer) and the [Estima lock](estima-lock) come from other positions."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Control comes before the finish. Most leg locks start from a [leg entanglement](bjj-leg-entanglement-fundamentals), where your legs wrap one of theirs and keep their hips from turning away. If their knee and hips are free, they can roll or pull out, and a rushed finish in that moment is where injuries happen.",
+        "Which leg locks are allowed depends on belt level, gi or no-gi, and the event, and rulebooks are updated over time. Read the current rules of each event before you compete, and agree with your coach and partners on what is allowed in class.",
+        "Tap early and release slowly. A heel hook can injure the knee before you feel real pain, so do not wait for pain as your signal. Tap as soon as the heel is trapped and starts to turn. When you attack, turn slowly and let go the moment they tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Spinning or rolling to escape once the heel is already trapped. The twist can tear the knee. Tap instead.",
+        "Cranking a leg lock fast in training. Your partner needs time to feel it and tap.",
+        "Starting with heel hooks before you know the ankle lock, the basic entanglements and how to escape them."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which belts can use heel hooks?",
+      "a": "It depends on the ruleset, the division and the event, and the rules change from time to time. Check the current rulebook of the event you enter instead of relying on what others tell you."
+    },
+    {
+      "q": "Why are heel hooks more dangerous than ankle locks?",
+      "a": "The ankle lock strains the ankle, which usually hurts before it is damaged. The heel hook twists the knee, and the ligaments there can be injured before you feel much pain."
+    }
+  ],
+  "related": [
+    "ankle-lock",
+    "toe-hold",
+    "knee-bar",
+    "heel-hook"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Active Recovery for BJJ: Easy Movement Between Sessions",
+  "description": "Active recovery means light, easy movement after hard training or on rest days. It helps you stay loose and ready for the next class without adding strain.",
+  "h1": "Active Recovery",
+  "lede": "Active recovery means light, easy movement after hard training or on rest days. It helps you stay loose and ready for the next class without adding strain. Good sleep and regular meals do most of the work; easy movement supports them.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Keep it easy. You should be able to breathe through your nose and hold a conversation.",
+        "Walking, easy cycling, swimming, light flow rolling and gentle mobility work all count.",
+        "Sleep and regular meals matter more than any recovery tool.",
+        "Pain, swelling or a fresh injury is not something to move through. Rest it and see a doctor."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "After class, take a few minutes to cool down. Walk around the mat, do some slow [hip escapes](hip-escape), then hold easy stretches for the hips, hamstrings and shoulders. Breathe slowly and let your heart rate settle.",
+        "On a rest day, pick one easy activity, such as a walk, a light bike ride or a swim, for about half an hour. If you want to roll, keep it to a slow [flow roll](bjj-flow-rolling-advanced) with a partner you trust and no hard finishes.",
+        "Watch for signs that you need full rest instead: tiredness that does not go away, poor sleep, soreness that lasts for days, or not wanting to train. When these show up, take a few days off and come back lighter."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Turning a recovery day into a hard workout. If you finish tired, it was not recovery.",
+        "Rolling on a sore joint or a small injury. Small problems get bigger when you keep loading them.",
+        "Spending on ice baths, massage or gadgets while sleeping too little. Sleep comes first."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is active recovery better than full rest?",
+      "a": "Not always. Light movement suits days when you feel stiff but healthy. When you are injured, sick or very worn out, full rest is the better choice."
+    },
+    {
+      "q": "Should I stretch after BJJ?",
+      "a": "Yes, after class is a good time for it because your muscles are warm. Hold each stretch gently and never force a joint."
+    }
+  ],
+  "related": [
+    "bjj-warm-up-routine",
+    "bjj-flow-rolling-advanced",
+    "bjj-injury-prevention",
+    "bjj-diet-nutrition"
+  ]
+}

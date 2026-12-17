@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "BJJ Grip Fighting: Gi and No-Gi Grips and Grip Breaks",
+  "description": "Grip fighting is the fight for hand control that happens before most techniques. The main gi and no-gi grips, and how to break them.",
+  "h1": "Grip fighting",
+  "lede": "Grip fighting is the fight for hand control that happens before most techniques. The person with better grips usually decides where the exchange goes. This page covers the main gi and no-gi grips and how to break the ones you don't want.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "In the gi, a collar grip controls posture and a sleeve grip controls the arm. Collar and sleeve together is a simple, reliable combination.",
+        "In no-gi, wrist control takes the place of the sleeve grip, and the [underhook](underhook) is the strongest upper-body control.",
+        "Break a grip toward the thumb, where the fingers open most easily. Don't pull straight against the whole hand.",
+        "Grip with a purpose. Each grip should lead to a pass, sweep, takedown or submission."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Have a plan before you touch hands. Decide which grip you want first, for example collar then sleeve, and what it sets up. Keep your back straight while you fight for it, because a bent-over posture gives them easy grips.",
+        "To break a grip, use two hands against one. Turn their wrist toward their thumb and pull sharply, or push their hand away while you turn your body. Move to your own grip right after the break, or they will simply grip again.",
+        "On top, strip the guard player's grips before you try to pass. On the bottom, keep at least one good grip on a sleeve, collar or pant leg so they can't move freely. A two-on-one, both your hands on one of their arms, controls an arm in both gi and no-gi."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Squeezing as hard as you can all the time. Your forearms tire, and later in the round you can't hold anything.",
+        "Pulling straight back against a strong grip. Turn their wrist toward the thumb instead.",
+        "Letting them grip first and only reacting. Fight for your own grip while you defend theirs."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the most important grip in BJJ?",
+      "a": "In the gi, many coaches start with the collar grip because it controls posture. In no-gi, the underhook does a similar job by controlling the upper body."
+    },
+    {
+      "q": "How do I keep my forearms from getting tired?",
+      "a": "Grip hard only when it matters and relax your hand between actions. Breaking grips with both hands and good angles also saves your forearms."
+    }
+  ],
+  "related": [
+    "underhook",
+    "bjj-collar-and-elbow-control",
+    "guard-pass",
+    "bjj-grip-strength-bjj"
+  ]
+}

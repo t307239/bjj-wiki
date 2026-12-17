@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Pressão no Jiu-Jitsu: como ficar pesado por cima",
+  "description": "Pressão é fazer o seu peso parecer maior por cima, colocando-o no lugar certo. O básico para imobilizações e para a passagem com pressão.",
+  "h1": "Fundamentos da pressão",
+  "lede": "Pressão é fazer o seu peso parecer maior por cima, colocando-o no lugar certo. É menos sobre apertar e mais sobre tirar o espaço de quem está por baixo. Ela serve para passar a guarda e para segurar imobilizações como os 100 quilos e a montada.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Baixe o quadril, não só o peito. O peso apoiado nos joelhos ou nas mãos não chega até ele.",
+        "Tire os [frames](frame) dele. A imobilização segura quando os antebraços e os joelhos dele não entram entre vocês.",
+        "Controle a cabeça e o quadril. Para onde a cabeça vira, o corpo vai atrás, e o seu quadril impede o dele de virar para você.",
+        "Mantenha o equilíbrio. A pressão que depende de se apoiar nele desmonta assim que ele se mexe."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Nos [100 quilos](side-control), fique peito com peito e deixe o peso assentar no lado mais próximo dele. Use o cross-face: o ombro ou o antebraço no lado do rosto dele, virando a cabeça dele para longe de você. Com a cabeça virada, fica difícil para ele fazer a ponte e virar para você.",
+        "Na [montada](mount), mantenha os joelhos colados no corpo dele e o peso no quadril, não nas mãos. A montada baixa, sobre o quadril, é a mais estável. Subir em direção às axilas prende os braços, mas é mais fácil perder a posição se o equilíbrio falhar.",
+        "Na passagem, a pressão prende as pernas e o quadril dele para que ele não reponha a guarda, como na [passagem de pressão](pressure-pass) ou no [smash pass](smash-pass). Mantenha a cabeça baixa e o quadril pesado, e passe quando o espaço dele acabar. Se ele fizer uma ponte forte, não brigue na força; deixe ele se mexer e pegue a próxima posição, como a montada ou as costas."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Se sustentar nas mãos e nos joelhos. Você fica leve e ele ganha espaço para fazer frames.",
+        "Apertar com os braços o tempo todo. Você cansa rápido, e força bruta não é pressão.",
+        "Esfregar o cross-face no rosto ou no pescoço para machucar. Controle a cabeça com o ombro e mantenha o parceiro seguro."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Pressão é só o peso do corpo?",
+      "a": "O peso ajuda, mas a posição importa mais. Uma pessoa mais leve, com o quadril baixo e sem espaços, pode parecer mais pesada que uma maior que se sustenta nas mãos."
+    },
+    {
+      "q": "Devo usar pressão ou movimento?",
+      "a": "Os dois. Fique pesado para deixar quem está por baixo mais lento e mude para uma posição melhor quando ele reagir. Só pressão pode travar a luta, e só movimento pode deixar espaço."
+    }
+  ],
+  "related": [
+    "side-control",
+    "mount",
+    "pressure-pass",
+    "smash-pass"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Etiqueta no Jiu-Jitsu: cultura da academia, kimono e tatame",
+  "description": "A etiqueta no Jiu-Jitsu é uma lista curta de hábitos que mantém o treino seguro, limpo e agradável. Higiene, cumprimento, rolas e bater.",
+  "h1": "Etiqueta e cultura da academia",
+  "lede": "A etiqueta no Jiu-Jitsu é uma lista curta de hábitos que mantém o treino seguro, limpo e agradável. Quase tudo se resume a respeito pelos parceiros, pelo professor e pelo tatame. Cada academia tem seu jeito, então observe os outros e pergunte quando tiver dúvida.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Lave o kimono ou a rash guard depois de cada treino e corte as unhas antes da aula.",
+        "Nada de calçado no tatame, e use chinelo quando sair dele.",
+        "Cumprimente ao entrar e sair do tatame, se a sua academia tiver esse costume.",
+        "Convide para rolar e aceite um \"não\" sem problema.",
+        "Quando o parceiro bater, solte na hora."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Antes da aula, tome banho se estiver suado, corte as unhas das mãos e dos pés e cubra qualquer corte. Chegue alguns minutos antes. Se chegar atrasado, espere na beira do tatame até o professor chamar você.",
+        "Durante a aula, preste atenção enquanto o professor mostra a técnica e depois treine o que foi mostrado. Bata a mão ou encoste o punho antes e depois de cada rola. Acompanhe o ritmo do parceiro: vá mais leve com iniciantes e parceiros menores, e não fique dando instruções no meio do rola.",
+        "Se estiver com alguma mancha na pele ou doente, fique em casa. Infecções de pele como a micose se espalham fácil em tatame compartilhado. Ao visitar outra academia, apresente-se primeiro ao professor e role com controle."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Usar o mesmo kimono duas vezes sem lavar.",
+        "Ir com tudo em todo rola, principalmente com alunos novos. Isso afasta os parceiros e causa lesões.",
+        "Segurar a finalização depois que o parceiro bate, ou apertar de forma brusca. Solte na primeira batida, e devagar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Preciso fazer reverência no Jiu-Jitsu?",
+      "a": "Depende da academia. Muitas fazem a reverência ao entrar e sair do tatame, outras só apertam a mão. Siga o costume da sua academia."
+    },
+    {
+      "q": "É falta de educação recusar um rola?",
+      "a": "Não. Tudo bem dizer não quando estiver cansado, machucado ou quiser descansar. Recuse com educação e aceite a mesma resposta dos outros."
+    }
+  ],
+  "related": [
+    "bjj-beginners-guide",
+    "best-bjj-gi-guide",
+    "bjj-open-mat",
+    "bjj-belt-system"
+  ]
+}

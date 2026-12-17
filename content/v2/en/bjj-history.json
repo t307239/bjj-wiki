@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "History of Brazilian Jiu-Jitsu: From Judo to the UFC",
+  "description": "Brazilian jiu-jitsu grew out of Japanese judo, brought to Brazil by Mitsuyo Maeda and developed by the Gracie family. How it began and spread.",
+  "h1": "The History of BJJ",
+  "lede": "Brazilian jiu-jitsu grew out of Japanese judo, brought to Brazil by Mitsuyo Maeda and developed by the Gracie family. The first UFC in 1993 made it known around the world.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Judo was founded in Japan by Jigoro Kano, with a focus on technique over strength.",
+        "Mitsuyo Maeda, a judo expert, traveled the world and settled in Brazil, where he taught Carlos Gracie.",
+        "Carlos and his brothers, above all Helio, reworked the art around leverage and groundwork so a smaller person could handle a bigger one.",
+        "The Gracies tested their art in challenge matches against fighters from other styles.",
+        "Royce Gracie won the first UFC in 1993, and BJJ spread around the world."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Judo, founded by Jigoro Kano, included both throws and groundwork. Mitsuyo Maeda, one of its experts, toured many countries taking on challengers and later settled in Brazil. There he taught Carlos Gracie. In Brazil the art was often called jiu-jitsu, and the name stuck.",
+        "Carlos passed the art on to his brothers. Helio Gracie, who was small and light, adjusted the techniques to work through leverage and timing instead of strength. The family taught it and took challenge matches, often called vale tudo, to show that it worked.",
+        "In 1993 Royce Gracie won the first UFC, beating boxers, wrestlers and other fighters with chokes and joint locks. After that, schools opened around the world and sport competition grew, with rule sets such as the [IBJJF rules](ibjjf-rules)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Thinking BJJ is the same as old Japanese jujutsu. Its direct root is the judo Maeda taught; the Gracies then put far more weight on the ground.",
+        "Thinking the Gracies were Maeda's only students. Others, such as Luiz França, also learned from him and passed the art on."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who founded Brazilian jiu-jitsu?",
+      "a": "It is usually credited to Carlos and Helio Gracie, who built it on the judo Carlos learned from Mitsuyo Maeda."
+    },
+    {
+      "q": "What is the difference between judo and BJJ?",
+      "a": "They share the same roots. Judo puts more weight on throws, while BJJ focuses on fighting on the ground and finishing with submissions."
+    },
+    {
+      "q": "When did BJJ become popular outside Brazil?",
+      "a": "Mainly after Royce Gracie won the first UFC in 1993."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "bjj-belt-system",
+    "athletes",
+    "bjj-beginners-guide"
+  ]
+}
