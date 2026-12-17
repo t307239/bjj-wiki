@@ -617,6 +617,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-bicep-cutter-guard.html",
+      "destination": "/:lang/bicep-slicer.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-biomechanics-guide.html",
       "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
@@ -5068,7 +5073,12 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-sit-up-sweep-details.html",
-      "destination": "/:lang/bjj-sit-up-sweep-guide.html",
+      "destination": "/:lang/hip-bump-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sit-up-sweep-guide.html",
+      "destination": "/:lang/hip-bump-sweep.html",
       "permanent": true
     },
     {
@@ -5844,6 +5854,11 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-transition-game-advanced.html",
       "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-trap-and-roll-escape.html",
+      "destination": "/:lang/bridge-and-roll.html",
       "permanent": true
     },
     {

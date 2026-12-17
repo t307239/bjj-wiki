@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Power Sweep in BJJ: Sweeping with Hip Drive",
+  "description": "A power sweep is a sweep from guard where you lift or drive your opponent over with your hips and legs, not with small angles.",
+  "h1": "Power Sweep",
+  "lede": "A power sweep is a sweep from guard where you lift or drive your opponent over with your hips and legs, not with small angles. The name is used loosely for several sweeps, and the [hip bump sweep](hip-bump-sweep) from closed guard is a common example.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Power sweeps work when their weight is coming toward you or their base is narrow, for example when they lean forward in your [closed guard](closed-guard) or sit up tall with their hands on your hips. Get a strong grip first, on the sleeve, belt or pants, so they cannot post a hand when you drive."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Take your grips and break their posture so their weight is over you.",
+        "Turn onto your side or sit up to make an angle, keeping your hips close to them.",
+        "Plant your feet or one hand on the mat so you have something to push from.",
+        "Drive your hips forward and up into them, all at once. The power comes from your hips and legs, not your arms.",
+        "Keep the grip that stops them from posting, and follow them over into [mount](mount) or [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Holding back. A half-committed hip drive gives them time to rebuild their base.",
+        "Driving straight back instead of forward and up. You end up flat and they can stack you.",
+        "Using arm strength alone. The arms hold the grips; the hips move the weight."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they post a hand to stop the roll, the [hip bump sweep](hip-bump-sweep) turns into a [kimura](kimura) on that arm. If they keep their weight back and do not come onto you, open your guard and use leg sweeps instead, such as the [scissor sweep](scissor-sweep) or the lifts from [butterfly guard](butterfly-guard)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the power sweep one specific technique?",
+      "a": "No. Different gyms use the name for different sweeps. What they share is a strong hip drive and full commitment, rather than a slow off-balance."
+    },
+    {
+      "q": "How do I avoid being stacked during a power sweep?",
+      "a": "Keep your hips low and close to them, drive forward and up rather than back, and use your grips to keep their posture down."
+    }
+  ],
+  "related": [
+    "hip-bump-sweep",
+    "closed-guard",
+    "scissor-sweep",
+    "butterfly-guard"
+  ]
+}

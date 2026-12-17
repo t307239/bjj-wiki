@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Von Flue Choke: Counter the Arm-In Guillotine",
+  "description": "The Von Flue choke is a counter to the arm-in guillotine. You pass to side control and drive your shoulder into their neck while they still hold on.",
+  "h1": "Von Flue Choke",
+  "lede": "The Von Flue choke is a counter to the arm-in guillotine. You pass to side control and drive your shoulder into their neck while they still hold the guillotine. Their own arm around your head keeps them stuck in the choke.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "It starts when they catch an arm-in [guillotine](guillotine-choke) as you pass their guard: your head and one arm are inside their grip. With your arm inside, the guillotine is hard for them to finish, which gives you time to work.",
+        "If the choke is already tight, tap. The counter is for a guillotine you can breathe through."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Keep your head and trapped arm tight together and do not pull your head out.",
+        "Pass their legs and settle into [side control](side-control), with your head still inside their grip.",
+        "Walk your legs away from their head and flatten your hips to the mat.",
+        "Drive your shoulder down into the side of their neck. Post your free hand on the mat for balance.",
+        "Add weight slowly until they tap. If they let go of the guillotine first, you are in side control."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Trying it against a guillotine with no arm inside. That version can finish you, so defend it first.",
+        "Staying in their guard. The counter only works once you are past their legs and to the side.",
+        "Keeping your hips high. Without your weight sprawled down, there is no pressure on the neck."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they release the guillotine to escape, you are already past the guard. Settle your side control and attack from there, for example with the [arm-triangle choke](arm-triangle-choke). If they keep you in their guard, focus on defending the guillotine and [passing the guard](guard-pass) before you try the counter."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why is it called the Von Flue choke?",
+      "a": "It is named after Jason Von Flue, who finished an opponent with it in the UFC after being caught in a guillotine."
+    },
+    {
+      "q": "Does the Von Flue choke work against every guillotine?",
+      "a": "No. It works against the arm-in guillotine, where one of your arms is inside their grip. Against a guillotine with no arm inside, defend the choke first."
+    }
+  ],
+  "related": [
+    "guillotine-choke",
+    "side-control",
+    "guard-pass",
+    "arm-triangle-choke"
+  ]
+}

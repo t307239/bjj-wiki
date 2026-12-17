@@ -1,0 +1,56 @@
+{
+  "kind": "escape",
+  "title": "Escaping the Stack in BJJ: Recover Your Guard",
+  "description": "When a passer stacks you, they fold your legs toward your face and put their weight on your shoulders and neck. How to turn out and recover guard.",
+  "h1": "Escaping the Stack",
+  "lede": "When a passer stacks you, they fold your legs toward your face and put their weight on your shoulders and neck. Get the weight off your neck first, then turn to one side and bring your knees back in front. This works from closed guard, open guard and half guard.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Tuck your chin and turn your head and hips a little to one side, so the weight lands on one shoulder and not straight on your neck. Put your hands or forearms on their hips to hold some of the weight. If your neck is bent hard and you cannot turn, tap."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Tuck your chin and turn onto one shoulder so you are not straight under their weight.",
+        "[Frame](frame) on their hips with your hands or forearms to stop them coming further forward.",
+        "[Hip escape](hip-escape) to make an angle, so their weight slides past you instead of onto you.",
+        "As space opens, bring your knees back between you and them.",
+        "Put your feet on their hips or a shin across their body and rebuild your guard."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pushing straight up against their weight. They are strongest in that line; turn to the side instead.",
+        "Keeping your head straight under them. All the weight then goes onto your neck.",
+        "Letting your arms go wide. They pin them and walk around your legs to [side control](side-control)."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they keep driving and you cannot square up, roll back over one shoulder, never over your head, and come up to [turtle](turtle-position) or your knees. The [granby roll](granby-roll) uses the same shoulder roll.",
+        "If they stack you while you attack a [triangle](triangle-choke) from closed guard, angle out rather than hold the position under heavy pressure. Knowing the [stack pass](stack-pass) from the top helps you see their next step."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does my neck hurt when I get stacked?",
+      "a": "With your head straight, both your weight and theirs land on your neck. Tuck your chin and turn to one shoulder early. Tap if it hurts, and see a doctor if neck pain lasts after training."
+    },
+    {
+      "q": "How do I stop getting stacked?",
+      "a": "Keep your feet on their hips or your knees in front of their chest, so they cannot get under your legs and lift your hips. Good [guard retention](guard-retention) stops the stack before it starts."
+    }
+  ],
+  "related": [
+    "stack-pass",
+    "guard-retention",
+    "granby-roll",
+    "hip-escape"
+  ]
+}

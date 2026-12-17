@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Gogoplata da rubber guard: passo a passo no Jiu-Jitsu",
+  "description": "A gogoplata é um estrangulamento da guarda em que você pressiona a própria canela contra a frente da garganta do adversário. Como montar e finalizar.",
+  "h1": "Gogoplata",
+  "lede": "A gogoplata é um estrangulamento da guarda em que você pressiona a própria canela contra a frente da garganta do adversário. Você monta a posição da guarda fechada ou da rubber guard, com uma perna alta por cima do ombro dele.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Comece na [guarda fechada](closed-guard) e quebre a postura dele para a cabeça descer. Suba a perna esquerda bem alto por cima do ombro direito dele, mantendo o braço direito dele por dentro das suas pernas. Essa perna alta é a base da [rubber guard](rubber-guard).",
+        "Mantenha a cabeça dele baixa com os braços o tempo todo. A técnica exige quadril e joelhos flexíveis, então aqueça antes e nunca force a perna."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Segure a perna esquerda alta nas costas dele e mantenha a cabeça dele baixa para ele não recuperar a postura.",
+        "Mude um pouco o ângulo do quadril para abrir espaço e passe o pé esquerdo na frente do rosto dele, até a canela ficar embaixo do queixo, atravessada na garganta.",
+        "Confira se o braço direito dele continua preso entre a sua perna esquerda e o seu corpo.",
+        "Leve as duas mãos atrás da cabeça dele, uma sobre a outra, sem tirar a canela de baixo do queixo.",
+        "Puxe a cabeça dele devagar contra a sua canela até ele bater. A pressão chega de repente, então no treino vá bem devagar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Passar o pé antes de quebrar a postura. Ele levanta e a perna escorrega.",
+        "Deixar o braço preso escapar. Com ele livre, ele empurra o seu pé para fora do rosto.",
+        "Puxar a cabeça com força e rápido. O parceiro pode não ter tempo de bater, e você pode forçar o próprio joelho."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele levantar a postura e tirar a cabeça, mantenha a perna por cima do ombro e gire na direção das pernas dele para a [omoplata](omoplata) no mesmo braço. Se ele baixar a sua perna e soltar o braço, volte para a [guarda fechada](closed-guard), quebre a postura de novo e procure o [triângulo](triangle-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Precisa ser flexível para fazer a gogoplata?",
+      "a": "Ajuda. A canela precisa subir até a frente do rosto dele, o que é difícil com quadril ou joelhos duros. Primeiro se acostume a segurar a guarda alta e vá só até onde o corpo permite."
+    },
+    {
+      "q": "Quando a gogoplata é uma boa opção?",
+      "a": "Quando ele está na sua guarda com a postura quebrada e a cabeça baixa, principalmente se você já tem a guarda alta ou a rubber guard. Ela combina bem com a omoplata, porque as duas começam da mesma posição de perna."
+    }
+  ],
+  "related": [
+    "rubber-guard",
+    "omoplata",
+    "triangle-choke",
+    "closed-guard"
+  ]
+}

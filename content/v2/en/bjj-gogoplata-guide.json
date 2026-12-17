@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Gogoplata from Rubber Guard: Step-by-Step BJJ Guide",
+  "description": "The gogoplata is a choke from the guard where you press your own shin into the front of your opponent's throat. How to set it up and finish it.",
+  "h1": "Gogoplata",
+  "lede": "The gogoplata is a choke from the guard where you press your own shin into the front of your opponent's throat. You set it up from closed guard or rubber guard, with one leg high over their shoulder.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Start in [closed guard](closed-guard) and break their posture so their head comes down. Climb your left leg high over their right shoulder, keeping their right arm inside your legs. This high leg position is the base of [rubber guard](rubber-guard).",
+        "Keep their head low with your arms the whole time. The move needs flexible hips and knees, so warm up first and never force your leg into place."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Hold your left leg high on their back and keep their head down so they cannot posture up.",
+        "Angle your hips a little to make room, then slide your left foot past their face so your shin lies under their chin, across the throat.",
+        "Check that their right arm stays trapped between your left leg and your body.",
+        "Reach behind their head with both hands, one over the other, keeping your shin under their chin.",
+        "Pull their head down onto your shin slowly until they tap. The pressure comes on sharply, so go especially slowly in training."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Bringing the foot over before their posture is broken. They sit up and the leg slides off.",
+        "Letting their trapped arm come free. They can then push your foot off their face.",
+        "Pulling the head down hard and fast. Your partner may not have time to tap, and you can strain your own knee."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they posture up and pull their head out, keep your leg over their shoulder and turn toward their legs for the [omoplata](omoplata) on the same arm. If they push your leg down and free the arm, go back to [closed guard](closed-guard), break their posture again and look for the [triangle choke](triangle-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do you need to be flexible to do the gogoplata?",
+      "a": "It helps. Your shin has to come up in front of their face, which is hard with tight hips or knees. Get comfortable holding a high guard first and only go as far as your body allows."
+    },
+    {
+      "q": "When is the gogoplata a good choice?",
+      "a": "When they are in your guard with their posture broken and their head low, especially if you already hold a high guard or rubber guard. It pairs well with the omoplata, since both start from the same leg position."
+    }
+  ],
+  "related": [
+    "rubber-guard",
+    "omoplata",
+    "triangle-choke",
+    "closed-guard"
+  ]
+}

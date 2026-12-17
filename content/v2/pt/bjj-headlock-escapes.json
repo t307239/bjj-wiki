@@ -1,0 +1,61 @@
+{
+  "kind": "escape",
+  "title": "Como sair do kesa-gatame (headlock lateral) no BJJ",
+  "description": "Para sair do headlock lateral no chão, vire para o adversário, faça um frame no pescoço dele e abra espaço com o quadril. Depois solte a cabeça.",
+  "h1": "Saída do headlock lateral",
+  "lede": "Para sair do headlock lateral no chão, vire para o adversário, faça um frame no pescoço dele e abra espaço com o quadril. Aqui o foco é o kesa-gatame: ele senta ao seu lado, abraça a sua cabeça com um braço e prende o seu braço de perto debaixo da axila.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Vire de lado de frente para ele e mantenha o queixo baixo, para que o braço em volta da sua cabeça não aperte o pescoço e a mandíbula. Não fique de costas puxando o braço dele; isso gasta força e mantém você preso. Deixe a mão livre na frente do pescoço dele para montar o frame."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Vire de lado na direção dele, com os joelhos dobrados e os pés no chão.",
+        "Coloque o antebraço do braço livre na frente do pescoço dele ou embaixo da mandíbula, como um [frame](frame).",
+        "Empurre o frame e faça a [fuga de quadril](shrimp-escape) para abrir espaço entre o seu quadril e o dele.",
+        "Coloque o joelho de perto nesse espaço e passe a perna por cima da cabeça dele.",
+        "Use essa perna para empurrar a cabeça e o corpo dele até soltar a sua cabeça.",
+        "Sente ou fique de joelhos e pegue a posição de cima, ou reponha a guarda."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Ficar de costas puxando o braço em volta da cabeça. O aperto aumenta e você cansa rápido.",
+        "Empurrar a cabeça dele com o braço esticado. Ele pode pegar esse braço e finalizar.",
+        "Demorar para reagir. Vire e faça o frame assim que o headlock entrar, antes que ele acomode o peso."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele ficar colado e pesado e você não conseguir o frame, troque para o rolamento. Coloque o quadril embaixo do dele, abrace a cintura dele com o braço livre, faça a ponte alta na direção dele e role ele por cima do seu corpo para o outro lado. É a mesma ideia do [upa](bridge-and-roll) da montada.",
+        "Se ele abrir bem as pernas para segurar o rolamento, volte para o frame e a fuga de quadril. Uma saída ajuda a outra."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Headlock lateral e kesa-gatame são a mesma coisa?",
+      "a": "O kesa-gatame é a versão clássica: ele senta ao seu lado, segura a sua cabeça e prende o seu braço de perto. Outros headlocks laterais funcionam do mesmo jeito, então as mesmas saídas valem."
+    },
+    {
+      "q": "Isso funciona contra a guilhotina?",
+      "a": "Não. A guilhotina é um estrangulamento pela frente, com defesa própria. Abaixe o queixo, proteja o pescoço e aprenda essa defesa separadamente."
+    },
+    {
+      "q": "E se o headlock machucar o meu pescoço?",
+      "a": "Abaixe o queixo e vire para ele cedo. Se a pressão no pescoço ou na mandíbula ficar forte, bata, e procure um médico se a dor continuar depois do treino."
+    }
+  ],
+  "related": [
+    "frame",
+    "shrimp-escape",
+    "bridge-and-roll",
+    "guillotine-choke"
+  ]
+}

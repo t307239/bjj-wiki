@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Estrangulamento Brabo do 100 quilos: passo a passo",
+  "description": "O brabo prende a cabeça e um braço do adversário: você passa o seu braço por baixo da axila dele e pela frente do pescoço.",
+  "h1": "Estrangulamento Brabo",
+  "lede": "O brabo prende a cabeça e um braço do adversário: você passa o seu braço por baixo da axila dele e pela frente do pescoço. É o mesmo estrangulamento de cabeça e braço que muitos no sem kimono chamam de [D'Arce](darce-choke); esta página mostra a versão do 100 quilos.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Segure um [100 quilos](side-control) pesado. A chance aparece quando ele vira para você e levanta o braço de perto para fazer frame ou buscar o underhook. Nessa hora a cabeça e esse braço ficam juntos, com um espaço embaixo da axila.",
+        "Mantenha o quadril baixo e o peito em cima dele enquanto procura a entrada, para ele não virar de quatro nem repor a guarda."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Passe o seu braço por baixo do braço de perto dele, pela frente do pescoço e para fora do outro lado, com a palma para cima e o mais fundo possível.",
+        "Segure o seu outro bíceps com a mão que passou.",
+        "Coloque a mão livre atrás da cabeça dele ou nas costas dele.",
+        "Baixe o quadril no chão, apoie o peito no ombro dele e feche os cotovelos.",
+        "Se ainda não apertou, ande com o quadril em direção à cabeça dele e continue fechando. No treino, aplique devagar para o parceiro ter tempo de bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Passar o braço só até a metade. A sua mão precisa sair do outro lado do pescoço dele.",
+        "Deixar espaço entre o seu peito e o ombro dele. Ele tira a cabeça.",
+        "Levantar o quadril durante a montagem. Ele faz a ponte ou vira de quatro e escapa."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele esticar o braço e tirá-lo, você ainda controla a cabeça e o ombro de perto: troque para o [katagatame](arm-triangle-choke) ou volte para o 100 quilos. Se ele virar de quatro, a [anaconda](anaconda-choke) usa a mesma posição do braço."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O brabo é o mesmo que o D'Arce?",
+      "a": "São nomes do mesmo estrangulamento de cabeça e braço, com o braço passando pela axila. No kimono muita gente fala brabo, e no sem kimono, D'Arce."
+    },
+    {
+      "q": "O brabo precisa de kimono?",
+      "a": "Não. A versão básica usa só os seus braços. No kimono também existem versões com a gola, em que a lapela dele ajuda a fechar o estrangulamento."
+    }
+  ],
+  "related": [
+    "darce-choke",
+    "side-control",
+    "arm-triangle-choke",
+    "anaconda-choke"
+  ]
+}

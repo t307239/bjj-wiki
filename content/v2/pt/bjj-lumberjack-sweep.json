@@ -1,0 +1,60 @@
+{
+  "kind": "sweep",
+  "title": "Raspagem lenhador: como raspar o adversário em pé",
+  "description": "A raspagem lenhador é uma raspagem contra um adversário em pé: você senta, segura atrás dos dois calcanhares e empurra para a frente.",
+  "h1": "Raspagem lenhador (lumberjack)",
+  "lede": "A raspagem lenhador é uma raspagem contra um adversário em pé: você senta, segura atrás dos dois calcanhares e empurra para a frente para ele cair para trás. Com os dois pés presos, ele não consegue dar um passo atrás para se equilibrar.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use da [guarda sentada](sitting-guard) ou da [guarda aberta](open-guard) quando ele fica em pé na sua frente, por exemplo depois de levantar para abrir sua guarda fechada. Os pés dele precisam estar juntos e ao seu alcance, e você precisa estar sentado, não deitado de costas."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Sente de frente para ele com o peso para a frente e aproxime o quadril dos pés dele.",
+        "Passe as duas mãos por trás dos tornozelos dele e segure os calcanhares. Mantenha os cotovelos perto do corpo.",
+        "Encoste o ombro no quadril ou nas coxas dele, com a cabeça para um lado do corpo dele.",
+        "Puxe os dois calcanhares na sua direção e empurre para a frente e para cima com as pernas. Ele não consegue recuar e cai sentado no tatame.",
+        "Acompanhe a queda. Solte um calcanhar, suba de joelhos ou em pé entre as pernas dele e assuma a posição por cima para passar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pegar de longe demais. Se você precisa se esticar para alcançar os calcanhares, ele recua ou empurra sua cabeça para baixo.",
+        "Puxar os calcanhares sem empurrar para a frente. Sem o ombro empurrando, ele só se debruça sobre você.",
+        "Continuar sentado depois que ele cai. Suba na hora, ou ele recompõe a guarda."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele empurrar sua cabeça para baixo e se debruçar sobre você, entre num [single leg](single-leg-takedown) ou levante com a [levantada técnica](technical-standup). Se você não consegue chegar perto o bastante para pegar os dois calcanhares, deite, coloque os pés no quadril e nas pernas dele e vá para a [raspagem tripé](tripod-sweep).",
+        "Se ele cair de joelhos para segurar a queda, continue sentado e vá para a [raspagem de quadril](hip-bump-sweep)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A raspagem lenhador é segura para treinar?",
+      "a": "Sim, se o parceiro sabe cair. Ele cai sentado e de costas, então treine devagar no começo e deixe ele encaixar o queixo e amortecer a queda."
+    },
+    {
+      "q": "A raspagem lenhador funciona no sem kimono?",
+      "a": "Sim. A pegada é nos calcanhares, não no kimono, então funciona igual com ou sem ele."
+    },
+    {
+      "q": "Quantos pontos vale uma raspagem?",
+      "a": "Nas regras da IBJJF, a raspagem vale 2 pontos quando você começa na guarda, termina por cima e mantém a posição por três segundos."
+    }
+  ],
+  "related": [
+    "sitting-guard",
+    "tripod-sweep",
+    "open-guard",
+    "hip-bump-sweep"
+  ]
+}

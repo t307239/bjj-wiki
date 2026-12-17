@@ -1,0 +1,56 @@
+{
+  "kind": "escape",
+  "title": "Como sair quando empilham a sua guarda no BJJ",
+  "description": "Quando o passador empilha você, ele dobra as suas pernas em direção ao rosto e põe o peso nos seus ombros e pescoço. Como virar e repor a guarda.",
+  "h1": "Saída quando empilham a sua guarda",
+  "lede": "Quando o passador empilha você, ele dobra as suas pernas em direção ao rosto e põe o peso nos seus ombros e pescoço. Primeiro tire o peso do pescoço, depois vire para um lado e traga os joelhos de volta para a frente. Funciona na guarda fechada, na guarda aberta e na meia-guarda.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Abaixe o queixo e vire a cabeça e o quadril um pouco para um lado, para que o peso caia em um ombro e não direto no pescoço. Coloque as mãos ou os antebraços no quadril dele para segurar parte do peso. Se o pescoço estiver muito dobrado e você não conseguir virar, bata."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Abaixe o queixo e vire sobre um ombro, para não ficar bem embaixo do peso dele.",
+        "Faça um [frame](frame) no quadril dele com as mãos ou os antebraços para ele não avançar mais.",
+        "Faça a [fuga de quadril](hip-escape) para criar um ângulo, para que o peso dele escorregue para o lado e não caia em cima de você.",
+        "Quando abrir espaço, traga os joelhos de volta entre você e ele.",
+        "Coloque os pés no quadril dele ou a canela na frente do corpo dele e remonte a guarda."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empurrar reto contra o peso dele. Nessa linha ele é mais forte; vire para o lado.",
+        "Deixar a cabeça reta embaixo dele. Todo o peso vai para o pescoço.",
+        "Abrir os braços. Ele prende os braços e contorna as suas pernas até o [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele continuar empurrando e você não conseguir voltar de frente, role para trás por cima de um ombro, nunca por cima da cabeça, e suba para a [tartaruga](turtle-position) ou de joelhos. O [granby roll](granby-roll) usa o mesmo rolamento de ombro.",
+        "Se ele empilhar você enquanto você ataca um [triângulo](triangle-choke) da guarda fechada, crie ângulo e saia em vez de segurar a posição sob muita pressão. Conhecer a [passagem empilhando](stack-pass) por cima ajuda a prever o próximo passo dele."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Por que o meu pescoço dói quando me empilham?",
+      "a": "Com a cabeça reta, o seu peso e o dele caem no pescoço. Abaixe o queixo e vire sobre um ombro cedo. Bata se doer, e procure um médico se a dor no pescoço continuar depois do treino."
+    },
+    {
+      "q": "Como evitar ser empilhado?",
+      "a": "Mantenha os pés no quadril dele ou os joelhos na frente do peito dele, para ele não entrar embaixo das suas pernas e levantar o seu quadril. Uma boa [retenção de guarda](guard-retention) para o empilhamento antes de começar."
+    }
+  ],
+  "related": [
+    "stack-pass",
+    "guard-retention",
+    "granby-roll",
+    "hip-escape"
+  ]
+}

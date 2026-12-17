@@ -1,0 +1,57 @@
+{
+  "kind": "submission",
+  "title": "Bicep Slicer: How to Do the BJJ Compression Lock",
+  "description": "The bicep slicer wedges your forearm or shin into the inside of a bent elbow and folds the arm closed over it.",
+  "h1": "Bicep Slicer",
+  "lede": "The bicep slicer wedges your forearm or shin into the inside of a bent elbow and folds the arm closed over it. It is a compression lock: the wedge crushes the bicep and pries the elbow joint, so it can hurt a training partner fast.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "You need three things: their arm bent, your wedge deep in the elbow crease, and control of their wrist. It often shows up from top positions when they keep the arm bent to stop an [armbar](armbar), or when an arm gets trapped during a scramble.",
+        "Compression locks are restricted for some belts and age groups. Check your ruleset before using it in competition."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Isolate one of their arms while it is bent, and keep it away from their body.",
+        "Slide your forearm deep into the inside of their elbow, with the bony edge of the forearm against the bicep.",
+        "Hold their wrist with your other hand. If you can, lock your hands together so the wedge cannot slip out.",
+        "Fold their forearm slowly toward their shoulder, closing the elbow over your wedge.",
+        "Stop the moment they tap. In training, add pressure slowly so your partner has time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "A shallow wedge near the forearm. The lock loses its pressure and they straighten the arm.",
+        "Losing the wrist. They can pull the arm free or turn toward you.",
+        "Cranking fast. The bicep and elbow can be injured before your partner can tap."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they straighten the arm to escape the crush, the elbow is open for an [armbar](armbar). If they pull the arm back toward their body, keep the wrist and switch to a [kimura](kimura) grip.",
+        "The same idea works on the leg as the [calf slicer](calf-slicer)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the bicep slicer legal in competition?",
+      "a": "It depends on the ruleset, belt and age group. Compression locks are restricted in some divisions, so check the rules of your event before using it."
+    },
+    {
+      "q": "Is it a joint lock or a muscle lock?",
+      "a": "Both. The wedge presses into the bicep, and folding the arm also pries the elbow joint open. That is why it can be dangerous and should be applied slowly."
+    }
+  ],
+  "related": [
+    "armbar",
+    "kimura",
+    "calf-slicer",
+    "wrist-lock"
+  ]
+}
