@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Raspagens no Jiu-Jitsu: como desequilibrar e virar da guarda",
+  "description": "A raspagem leva você de baixo, na guarda, para cima. Toda raspagem tira o equilíbrio dele, bloqueia o lado em que ele apoiaria e usa o tempo certo.",
+  "h1": "Raspagens",
+  "lede": "A raspagem leva você de baixo, na guarda, para cima. Toda raspagem tira o equilíbrio dele, bloqueia o lado em que ele apoiaria e usa o tempo certo. A força ajuda menos do que parece.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Desequilibre primeiro. Puxe, empurre ou levante até o peso dele sair de cima dos joelhos ou dos pés.",
+        "Bloqueie o apoio. Controle o braço ou a perna do lado para onde vai raspar, para ele não conseguir se apoiar.",
+        "Raspe quando ele se mexer. Ao buscar uma pegada, levantar ou dar um passo para passar, ele fica menos estável por um momento.",
+        "Nas regras da IBJJF, a raspagem vale 2 pontos quando você sai da guarda, termina por cima e segura por 3 segundos.",
+        "Misture raspagens e finalizações. A ameaça de finalização faz ele reagir, e a reação muitas vezes abre a raspagem."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Comece pela guarda fechada. A [raspagem de tesoura](scissor-sweep), a [raspagem de quadril](hip-bump-sweep) e a [raspagem flor](flower-sweep) ensinam o básico: quebrar a postura, bloquear o apoio e mexer o quadril.",
+        "Depois, acrescente duas ou três raspagens da guarda que você mais usa, como a [guarda borboleta](butterfly-guard), a [meia-guarda](half-guard), a [De La Riva](de-la-riva-guard) ou a [guarda X](x-guard-sweep). Poucas raspagens que funcionam contra resistência valem mais do que muitas que você só conhece na teoria.",
+        "Ligue cada raspagem a um ataque. Se ele apoiar a mão para segurar a raspagem de quadril, esse braço está ali para a [kimura](kimura). Se ele recuar para fugir da kimura, a raspagem de quadril abre de novo. Treine esses pares primeiro com pouca resistência e depois em treino de posição."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Forçar a raspagem com a base dele firme. Espere ele se mexer, ou faça ele se mexer com uma pegada ou uma ameaça.",
+        "Esquecer de bloquear o apoio. Com o braço ou a perna livre, ele se apoia e fica por cima.",
+        "Parar no meio. Suba logo e estabilize a posição, senão ele refaz a base ou repõe a guarda."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual é a melhor primeira raspagem para aprender?",
+      "a": "A raspagem de tesoura ou a raspagem de quadril da guarda fechada. As duas ensinam a desequilibrar e a bloquear o apoio, o que você vai usar em todas as outras raspagens."
+    },
+    {
+      "q": "Por que minhas raspagens falham contra parceiros maiores?",
+      "a": "Normalmente porque você tenta levantar o parceiro com a base dele firme. Raspe quando ele se mexer, tire o apoio daquele lado e use ângulos em vez de força."
+    }
+  ],
+  "related": [
+    "scissor-sweep",
+    "hip-bump-sweep",
+    "flower-sweep",
+    "bjj-guard-types-guide"
+  ]
+}

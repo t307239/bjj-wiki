@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Black Belt: What It Means and What It Takes",
+  "description": "A black belt in BJJ usually takes many years of steady training. What instructors tend to look for, and what changes once you earn it.",
+  "h1": "BJJ Black Belt Guide",
+  "lede": "A black belt in BJJ usually takes many years of steady training. It is given by your instructor, and what they look for differs from academy to academy. Most look for deep understanding, a complete game, good character and the ability to teach.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "A complete game: attacks, defense and transitions from every main position, standing included.",
+        "Efficiency: reaching good positions with little wasted energy.",
+        "Principles over moves: knowing why a technique works, so you can adapt it to new situations.",
+        "Teaching: explaining techniques clearly and helping others improve.",
+        "Character and consistency over many years."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "The road to black belt is mostly the same work done for a long time: regular training, drilling, rolling and studying your mistakes. Brown belt is often spent refining rather than adding, tying the techniques you already have into a connected system.",
+        "Feel matters more at the higher belts. With time you learn to sense weight shifts and changes in pressure and react before your partner finishes a move. Teaching helps here too, because explaining a technique shows where your understanding has gaps.",
+        "Many black belts say the belt felt like a new start. The learning continues, and the role often grows to include teaching and looking after training partners."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Measuring progress only in years. Time on the mat matters, but your instructor looks at skill and understanding.",
+        "Avoiding weak areas, such as takedowns or certain guards, for the whole journey.",
+        "Training through injuries. Rest and see a doctor, so you can keep training for the long term."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long does it take to get a BJJ black belt?",
+      "a": "Usually many years of regular training. There is no fixed time: it depends on how often you train, your background and your academy's standards."
+    },
+    {
+      "q": "Is black belt the end of learning?",
+      "a": "No. It marks a deep foundation, not an end point. There are degrees within the black belt, and most black belts keep training and learning for as long as they practice."
+    }
+  ],
+  "related": [
+    "bjj-purple-belt-requirements",
+    "bjj-black-belt-mindset",
+    "bjj-belt-promotion-tips",
+    "bjj-belt-system"
+  ]
+}

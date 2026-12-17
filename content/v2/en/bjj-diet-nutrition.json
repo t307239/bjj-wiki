@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Diet and Nutrition: Simple Eating for Training",
+  "description": "Eating well for BJJ is mostly simple: regular meals of whole foods, enough water, and food that sits well before class.",
+  "h1": "Diet and Nutrition",
+  "lede": "Eating well for BJJ is mostly simple: regular meals of whole foods, enough water, and food that sits well before class. No special diet is needed. Small, steady habits do more than any supplement.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Eat regular meals with protein, carbohydrates, and vegetables or fruit.",
+        "Have a meal a few hours before training, or a light snack if class comes sooner.",
+        "After training, eat a normal meal that includes protein and carbohydrates.",
+        "Drink water through the day, not only during class.",
+        "Food comes first. Supplements cannot make up for poor meals or poor sleep."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Build most meals from foods that agree with you: rice, potatoes, oats or bread; fish, meat, eggs, beans or tofu; and plenty of vegetables and fruit. Eating at regular times keeps your energy steady and helps your body repair after hard rounds.",
+        "Before class, a familiar meal a few hours ahead works well. If you only have a short time, keep it light and easy to digest, like a banana or yogurt. Heavy, greasy food right before rolling can upset your stomach when you are upside down or under pressure.",
+        "Drink water regularly, and a little more on hot days or after sweaty sessions. Pale urine is a simple sign that you are drinking enough. On competition day, eat what you already eat in training and keep small snacks and water ready between matches."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Training on an empty stomach and fading halfway through class.",
+        "Trying new foods or supplements on competition day.",
+        "Cutting food sharply to lose weight while training hard. Energy, recovery and mood all suffer."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need supplements for BJJ?",
+      "a": "Most people do not. Regular meals, water and sleep cover the basics. If you want to try one, ask a doctor or registered dietitian first, especially if you take medicine or have a health condition."
+    },
+    {
+      "q": "Can I train while fasting?",
+      "a": "Some people feel fine at a light technique class, but hard sparring on an empty stomach often goes badly. If you fast, plan your meals so you eat a few hours before training."
+    }
+  ],
+  "related": [
+    "bjj-weight-cutting",
+    "bjj-active-recovery-bjj",
+    "bjj-competition-guide",
+    "bjj-injury-prevention"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Sweeps: How to Off-Balance and Reverse From Guard",
+  "description": "A sweep takes you from the bottom in guard to the top. Every sweep breaks their balance, blocks the side they would post on, and uses good timing.",
+  "h1": "Sweeps in BJJ",
+  "lede": "A sweep takes you from the bottom in guard to the top. Every sweep breaks their balance, blocks the side they would post on, and uses good timing. Strength helps less than you think.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Off-balance first. Pull, push or lift until their weight is no longer centered over their knees or feet.",
+        "Block the post. Control the arm or leg on the side you are sweeping toward, so they cannot catch themselves.",
+        "Sweep when they move. Reaching for a grip, standing up or stepping to pass all leave them less stable for a moment.",
+        "Under IBJJF rules a sweep scores 2 points when you start from guard, end on top, and hold it for 3 seconds.",
+        "Mix sweeps with submissions. A submission threat makes them react, and the reaction often opens the sweep."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Start with closed guard. The [scissor sweep](scissor-sweep), the [hip bump sweep](hip-bump-sweep) and the [flower sweep](flower-sweep) teach the basics of breaking posture, blocking a post and moving your hips.",
+        "Then add two or three sweeps from the guard you use most, such as [butterfly guard](butterfly-guard), [half guard](half-guard), [De La Riva](de-la-riva-guard) or [X-guard](x-guard-sweep). A few sweeps you can hit on resisting partners are worth more than many you only know on paper.",
+        "Link each sweep to an attack. If they post a hand to stop the hip bump, that arm is there for the [kimura](kimura). If they sit back to stop the kimura, the hip bump is open again. Drill these pairs with light resistance first, then in positional sparring."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Forcing a sweep when their base is set. Wait for them to move, or make them move with a grip or a threat.",
+        "Forgetting to block the post. With the arm or leg free, they catch themselves and stay on top.",
+        "Stopping halfway. Come up on top right away and settle your position, or they will rebuild their base or recover guard."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the best first sweep to learn?",
+      "a": "The scissor sweep or the hip bump sweep from closed guard. Both teach off-balancing and blocking a post, which you will use in every other sweep."
+    },
+    {
+      "q": "Why do my sweeps fail against bigger partners?",
+      "a": "Usually because you are trying to lift them while their base is set. Sweep when they move, take away the post on that side, and use angles instead of strength."
+    }
+  ],
+  "related": [
+    "scissor-sweep",
+    "hip-bump-sweep",
+    "flower-sweep",
+    "bjj-guard-types-guide"
+  ]
+}

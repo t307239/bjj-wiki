@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Blue Belt BJJ: Building Your Own Game",
+  "description": "Blue belt is where you start building your own game. How to choose a guard and a passing style, go deep on a few techniques and get past plateaus.",
+  "h1": "Building Your Blue Belt Game",
+  "lede": "Blue belt is where you start building your own game. You know the basics well enough to plan ahead instead of only surviving, and you begin to find the positions that suit your body and style.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Depth beats breadth. One guard with a few sweeps and submissions you trust is worth more than many guards you half know.",
+        "Pick one guard to develop, such as [closed guard](closed-guard), [half guard](half-guard) or [butterfly guard](butterfly-guard).",
+        "Pick one passing style: pressure passing such as the knee slice, or faster passing such as the [torreando pass](torreando-pass).",
+        "Connect your techniques, so that when one is defended you know the next step.",
+        "Plateaus are normal. Most people go through stretches where progress feels slow."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Choose your guard and your pass, then spend several weeks on each. Learn a few entries, the common defenses and your answer to each. Positional sparring from that guard gives you many tries in a short time.",
+        "Keep your submissions simple: the armbar, triangle, kimura and the chokes from mount and the back. Learn the setups and how to keep control while you finish.",
+        "When you hit a plateau, pick one weakness and drill it for a few weeks before adding anything new. Rolling with new partners or entering a competition also shows gaps that daily training hides."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Chasing every new technique you see instead of deepening what already works.",
+        "Only rolling and never drilling your main moves.",
+        "Forgetting defense. Your escapes still need regular work."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I choose my guard?",
+      "a": "Try a few in rolls and notice which one feels natural for your body and keeps you safe. Then stay with it for months, not weeks. Your instructor can also suggest one that fits you."
+    },
+    {
+      "q": "Should blue belts compete?",
+      "a": "It is optional, but it can help. A match shows how your game holds up against someone who does not know you, and it reveals gaps that are easy to miss in class."
+    }
+  ],
+  "related": [
+    "bjj-belt-promotion-tips",
+    "bjj-purple-belt-requirements",
+    "bjj-guard-types-guide",
+    "bjj-submission-chain-guide"
+  ]
+}

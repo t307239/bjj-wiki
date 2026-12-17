@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "BJJ Home Training: Space, Mats and Solo Drills",
+  "description": "A small home setup lets you drill BJJ movements between classes. What space and mats you need, which solo drills to do, and how to keep it safe.",
+  "h1": "BJJ Home Training Setup",
+  "lede": "A small home setup lets you drill BJJ movements between classes. You do not need much: a clear floor, a few foam mats and a short routine you repeat. Home training adds reps, but it does not replace class with a partner.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Clear a space a few metres on each side, away from furniture and sharp corners.",
+        "Interlocking foam puzzle mats are the usual choice. Get thicker mats if you plan to roll or fall on them.",
+        "Short, regular sessions beat long, rare ones. Fifteen to twenty minutes a few times a week is enough.",
+        "A phone on a stand lets you film your drills and check your form.",
+        "A grappling dummy is optional. Most solo drills need only your body."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Warm up for a few minutes, then pick three to five movements. Good basics are the [hip escape](hip-escape), the bridge, the [technical stand-up](technical-standup), forward and backward rolls, and the [granby roll](granby-roll). Do each one slowly on both sides before you add speed.",
+        "Once the basics feel smooth, link them into short flows, like a bridge into a hip escape and then back to guard. You can also walk through a technique from class on your own, step by step, so it stays fresh for the next session.",
+        "If a training partner comes over, keep the pace light and the area clear. Without a coach or a full mat, go slow, tap early and release slowly."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Drilling on a hard floor. Knees, elbows and the back of the head take the impact.",
+        "Doing every drill fast and sloppy. Slow, clean reps build better habits.",
+        "Using home training instead of class. Timing and reactions only come from working with a partner."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I learn BJJ at home without a gym?",
+      "a": "Not fully. Solo drills improve movement and fitness, but you need partners and a coach to learn timing, pressure and safe technique."
+    }
+  ],
+  "related": [
+    "hip-escape",
+    "technical-standup",
+    "granby-roll",
+    "bjj-drilling-vs-rolling"
+  ]
+}

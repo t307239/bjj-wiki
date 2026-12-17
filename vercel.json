@@ -4738,22 +4738,22 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-scramble-concepts.html",
-      "destination": "/:lang/bjj-411-position-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-scramble-survival-guide.html",
-      "destination": "/:lang/bjj-411-position-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-scramble-systems.html",
-      "destination": "/:lang/bjj-411-position-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-scrambles.html",
-      "destination": "/:lang/bjj-411-position-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {

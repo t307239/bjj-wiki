@@ -1,0 +1,55 @@
+{
+  "kind": "idea",
+  "title": "Faixa roxa no Jiu-Jitsu: o que costuma ser exigido",
+  "description": "A faixa roxa é a faixa do meio no Jiu-Jitsu adulto, depois da azul e antes da marrom. O que os professores costumam esperar e como chegar lá.",
+  "h1": "Requisitos da faixa roxa no Jiu-Jitsu",
+  "lede": "A faixa roxa é a faixa do meio no Jiu-Jitsu adulto, depois da azul e antes da marrom. Não existe uma lista única de requisitos: cada academia e cada professor define os seus critérios. A maioria espera que o faixa roxa tenha um jogo com pontos fortes claros e entenda por que suas técnicas funcionam.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Um jogo principal confiável: uma guarda, uma ou duas passagens e algumas finalizações que funcionam contra quem resiste.",
+        "Encadear técnicas em vez de tentar golpes soltos.",
+        "Defesa e saídas firmes da montada, do cem-quilos e das costas.",
+        "Entender por que as técnicas funcionam, a ponto de conseguir explicar.",
+        "Ajudar as faixas mais novas no treino."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Olhe para o seu jogo com honestidade e encontre o maior buraco. Muita gente chega na azul com uma boa guarda mas pouca pressão por cima, ou bom ataque e defesa fraca. Trabalhe esse buraco algumas semanas de cada vez e peça a um professor para ver você rolar.",
+        "Faça suas técnicas se ligarem: se ele defender a raspagem, pegue as costas; se ele bloquear a passagem, troque de lado. Comece a treinar áreas que você deixou de lado, como quedas ou o básico das chaves de pé, como a [chave de calcanhar](heel-hook), devagar e com orientação.",
+        "Ensinar é um bom treino. Explicar uma técnica para quem está começando mostra quais partes você realmente entende. Competir normalmente não é obrigatório, mas é um bom teste."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Correr atrás de técnicas complicadas em vez de dominar algumas.",
+        "Deixar pontos fracos, como quedas ou saídas por baixo, sem treino por anos.",
+        "Tratar chaves de pé com descuido. Aplique devagar e bata cedo quando estiver preso em uma."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quanto tempo leva para chegar à faixa roxa?",
+      "a": "Varia muito de pessoa para pessoa e de academia para academia. A frequência de treino, a experiência anterior e os critérios do professor contam, então não existe um número fixo de anos."
+    },
+    {
+      "q": "Preciso competir para pegar a faixa roxa?",
+      "a": "Na maioria das academias, não. Competir é uma boa forma de testar o seu jogo, mas a graduação costuma depender do que o professor vê nos treinos."
+    },
+    {
+      "q": "Qual a diferença entre a faixa azul e a roxa?",
+      "a": "O faixa azul está montando o seu jogo. Do faixa roxa se espera que já tenha um, encadeie técnicas, defenda bem e se adapte a parceiros diferentes."
+    }
+  ],
+  "related": [
+    "bjj-blue-belt-game",
+    "bjj-belt-promotion-tips",
+    "bjj-black-belt-guide",
+    "bjj-submission-chain-guide"
+  ]
+}

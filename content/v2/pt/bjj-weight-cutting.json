@@ -1,0 +1,55 @@
+{
+  "kind": "idea",
+  "title": "Corte de peso no Jiu-Jitsu: escolha uma categoria segura",
+  "description": "Cortar peso é perder peso para lutar numa categoria mais leve. O mais seguro é escolher uma categoria perto do seu peso normal e chegar nela aos poucos.",
+  "h1": "Corte de peso",
+  "lede": "Cortar peso é perder peso para lutar numa categoria mais leve. O mais seguro é escolher uma categoria perto do seu peso normal e chegar nela aos poucos. Cortes rápidos podem fazer mal à saúde e quase sempre deixam você mais fraco na luta.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Escolha uma categoria que você consiga bater com segurança, comendo e bebendo normalmente.",
+        "Se precisar perder um pouco de peso, comece semanas ou meses antes e perca aos poucos.",
+        "Em muitos campeonatos de Jiu-Jitsu a pesagem é pouco antes da primeira luta, então quase não há tempo para se recuperar de um corte forte.",
+        "Em muitos campeonatos de kimono você se pesa de kimono, então confira seu peso com ele.",
+        "Fale com um médico ou nutricionista antes de perder peso para um campeonato."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Comece descobrindo seu peso normal. Suba na balança pela manhã em vários dias e leia as categorias e as regras de pesagem do campeonato que você quer lutar. Escolha a categoria que você alcança sem passar fome nem se desidratar.",
+        "Se escolher uma categoria um pouco mais leve, dê bastante tempo a si mesmo. Coma menos doces, beliscos e bebidas com açúcar, mantenha as refeições regulares e continue treinando como sempre. Perder peso devagar deixa você manter a força e se recuperar dos treinos.",
+        "Fuja de soluções rápidas, como pular refeições ou cortar água. Elas podem causar tontura, cãibras e problemas sérios de saúde, e deixam você cansado quando a luta começa. Se sentir tontura, confusão ou o coração disparado, pare e procure atendimento médico."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Escolher uma categoria muito abaixo do seu peso normal para pegar adversários menores.",
+        "Deixar a perda de peso para a última semana antes do campeonato.",
+        "Bater o peso, mas chegar fraco e sem energia. Passar na balança não ganha a luta."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Devo cortar peso no meu primeiro campeonato?",
+      "a": "Normalmente não. Lute perto do seu peso normal, foque no seu jogo e aprenda como o campeonato funciona."
+    },
+    {
+      "q": "O que acontece se eu não bater o peso?",
+      "a": "Depende do campeonato. Em muitos, incluindo os da IBJJF, quem não bate o peso não pode lutar naquela categoria. Confira as regras com antecedência."
+    },
+    {
+      "q": "Adolescentes devem cortar peso?",
+      "a": "Não. Atletas jovens ainda estão crescendo e não devem fazer dieta pesada para bater uma categoria. Devem lutar no peso natural e falar com um médico sobre qualquer preocupação com o peso."
+    }
+  ],
+  "related": [
+    "bjj-diet-nutrition",
+    "bjj-competition-guide",
+    "bjj-competition-mindset",
+    "bjj-rules-for-beginners"
+  ]
+}

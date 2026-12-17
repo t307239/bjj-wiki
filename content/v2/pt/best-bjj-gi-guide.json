@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Como escolher um kimono de jiu-jitsu: caimento e tecido",
+  "description": "Um bom kimono veste bem, aguenta pegadas fortes e dura muitas lavagens. O que olhar no tamanho, no tecido e na cor, e como cuidar dele.",
+  "h1": "Como escolher um kimono de jiu-jitsu",
+  "lede": "Um bom kimono veste bem, aguenta pegadas fortes e dura muitas lavagens. Ele não precisa ser caro. Precisa ter o tamanho certo, um tecido adequado e receber um pouco de cuidado.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "O caimento vem primeiro. As mangas devem chegar perto do punho e a calça perto do tornozelo, sem pano sobrando.",
+        "Os tamanhos mudam de um fabricante para outro. Confira a tabela de cada marca pela sua altura e peso.",
+        "O kimono de algodão encolhe um pouco na lavagem, principalmente com água quente ou secadora. Um kimono pré-encolhido mantém melhor o tamanho.",
+        "Nos campeonatos da IBJJF, o kimono deve ser branco, azul royal ou preto, com casaco e calça da mesma cor.",
+        "Com dois kimonos, você treina com um enquanto o outro seca."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Comece pelo trançado. O trançado simples é leve e fresco, bom para academias quentes. O trançado duplo é mais pesado e resistente, mas demora a secar. O trançado pérola fica no meio e é uma escolha comum para o treino do dia a dia. Procure uma gola grossa e firme e costuras fortes nas axilas, nos punhos e no gancho da calça, onde o kimono rasga primeiro.",
+        "Se você pretende competir, leia as regras de uniforme do campeonato antes de comprar. Nos campeonatos da IBJJF são conferidos a cor, o comprimento das mangas e da calça e o lugar dos patches. Se o kimono for reprovado na checagem, você não pode lutar com ele.",
+        "Lave o kimono depois de cada treino, do avesso, em água fria ou morna. Pendure para secar longe de calor forte e só guarde quando estiver totalmente seco. Não deixe o kimono molhado na mochila e evite alvejante, que enfraquece o tecido."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Comprar um tamanho maior \"por garantia\". Mangas longas e folgadas dão pegadas fáceis ao parceiro.",
+        "Secar o kimono de algodão na secadora em temperatura alta. Ele pode encolher um tamanho inteiro.",
+        "Usar o mesmo kimono duas vezes sem lavar. Ele fica com cheiro, e kimono sujo espalha infecções de pele."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual tecido de kimono é melhor para iniciantes?",
+      "a": "O trançado pérola ou o simples são um bom começo. Os dois são leves, confortáveis e secam rápido. Um trançado duplo pesado não é necessário no primeiro kimono."
+    },
+    {
+      "q": "O que usar nas aulas de no-gi?",
+      "a": "Uma rash guard justa e bermuda de grappling ou legging. Evite bolsos, zíperes e camisetas largas, que podem prender dedos das mãos e dos pés."
+    }
+  ],
+  "related": [
+    "bjj-gi-culture-etiquette",
+    "ibjjf-rules",
+    "bjj-belt-system",
+    "bjj-beginners-guide"
+  ]
+}

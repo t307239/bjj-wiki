@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "How to Choose a BJJ Gi: Fit, Weave and Care",
+  "description": "A good BJJ gi fits well, holds up to hard grips and lasts through many washes. What to look for in size, weave and colour, and how to care for it.",
+  "h1": "How to Choose a BJJ Gi",
+  "lede": "A good BJJ gi fits well, holds up to hard grips and lasts through many washes. You do not need an expensive one. You need the right size, a sensible weave and a little care.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Fit comes first. The sleeves should reach close to your wrists and the pants close to your ankles, without extra loose cloth.",
+        "Sizes are not the same across makers. Check each maker's size chart for your height and weight.",
+        "A cotton gi shrinks a little when washed, especially in hot water or a dryer. A preshrunk gi keeps its size better.",
+        "For IBJJF events the gi must be white, royal blue or black, with jacket and pants in the same colour.",
+        "Two gis let you train while the other one dries."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Start with the weave. A single weave is light and cool, good for hot gyms. A double weave is heavier and tougher but slow to dry. A pearl weave sits in between and is a common choice for daily training. Look for a thick, firm collar and strong stitching at the armpits, cuffs and crotch, where gis tear first.",
+        "If you plan to compete, read the event's gi rules before you buy. IBJJF events check the colour, the sleeve and pant length, and where patches are sewn. A gi that fails the check means you cannot compete in it.",
+        "Wash your gi after every session in cold or warm water, and turn it inside out. Hang it to dry away from strong heat, and make sure it is fully dry before you pack it. Do not leave a wet gi in your bag, and skip bleach, which weakens the cloth."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Buying a size up \"to be safe\". Long, loose sleeves give your partner easy grips.",
+        "Drying a cotton gi on high heat. It can shrink a full size.",
+        "Wearing the same gi twice without washing it. It smells, and dirty gis spread skin infections."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which gi weave is best for beginners?",
+      "a": "A pearl or single weave is a good start. Both are light, comfortable and dry fast. A heavy double weave is not needed for your first gi."
+    },
+    {
+      "q": "What do I need for no-gi classes?",
+      "a": "A fitted rash guard and grappling shorts or spats. Avoid pockets, zips and loose shirts, which can catch fingers and toes."
+    }
+  ],
+  "related": [
+    "bjj-gi-culture-etiquette",
+    "ibjjf-rules",
+    "bjj-belt-system",
+    "bjj-beginners-guide"
+  ]
+}

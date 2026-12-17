@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Faixa azul no Jiu-Jitsu: como montar o seu jogo",
+  "description": "A faixa azul é quando você começa a montar o seu próprio jogo. Como escolher uma guarda e uma passagem, aprofundar poucas técnicas e sair do platô.",
+  "h1": "Como montar o seu jogo na faixa azul",
+  "lede": "A faixa azul é quando você começa a montar o seu próprio jogo. Você já conhece o básico o suficiente para pensar à frente em vez de só sobreviver, e começa a achar as posições que combinam com o seu corpo e o seu estilo.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Profundidade vale mais que variedade. Uma guarda com algumas raspagens e finalizações confiáveis vale mais que várias guardas pela metade.",
+        "Escolha uma guarda para desenvolver, como a [guarda fechada](closed-guard), a [meia-guarda](half-guard) ou a [guarda borboleta](butterfly-guard).",
+        "Escolha um estilo de passagem: passagem de pressão, como a passagem de joelho (knee slice), ou passagem mais rápida, como o [toreando](torreando-pass).",
+        "Ligue suas técnicas, para saber o próximo passo quando uma for defendida.",
+        "O platô é normal. Quase todo mundo passa por fases em que o progresso parece lento."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Escolha sua guarda e sua passagem e dedique algumas semanas a cada uma. Aprenda algumas entradas, as defesas mais comuns e a sua resposta para cada uma. O treino de posição a partir dessa guarda te dá muitas tentativas em pouco tempo.",
+        "Mantenha as finalizações simples: armlock, triângulo, kimura e os estrangulamentos da montada e das costas. Aprenda as preparações e como manter o controle enquanto finaliza.",
+        "Quando chegar ao platô, escolha um ponto fraco e treine ele por algumas semanas antes de acrescentar algo novo. Rolar com parceiros novos ou competir também mostra buracos que o treino do dia a dia esconde."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Correr atrás de toda técnica nova que aparece em vez de aprofundar o que já funciona.",
+        "Só rolar e nunca repetir as suas técnicas principais.",
+        "Esquecer a defesa. Suas saídas ainda precisam de treino regular."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como escolher a minha guarda?",
+      "a": "Teste algumas no rola e veja qual parece natural para o seu corpo e te mantém seguro. Depois fique com ela por meses, não semanas. O professor também pode sugerir uma que combine com você."
+    },
+    {
+      "q": "Faixa azul deve competir?",
+      "a": "É opcional, mas pode ajudar. Uma luta mostra como o seu jogo se sai contra alguém que não te conhece e revela buracos fáceis de passar despercebidos na academia."
+    }
+  ],
+  "related": [
+    "bjj-belt-promotion-tips",
+    "bjj-purple-belt-requirements",
+    "bjj-guard-types-guide",
+    "bjj-submission-chain-guide"
+  ]
+}
