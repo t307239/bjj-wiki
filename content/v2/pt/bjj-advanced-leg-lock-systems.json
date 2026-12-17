@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Sistemas de chave de perna: posições, entradas e defesa",
+  "description": "Um sistema de chaves de perna liga algumas posições de perna para que, quando um ataque é defendido, você passe para o próximo.",
+  "h1": "Sistemas avançados de chave de perna",
+  "lede": "Um sistema de chaves de perna liga algumas posições de perna para que, quando um ataque é defendido, você passe para o próximo. Ele reúne posições, entradas, finalizações e defesa, e só funciona sobre uma base de treino seguro.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Posições principais: single leg X (ashi garami), outside ashi garami, a saddle (inside sankaku) e a [50/50](50-50-guard). Cada uma controla o quadril e o joelho de um jeito.",
+        "Controlar o quadril importa mais que a pegada no pé. Se o quadril dele gira para fora, a perna escapa.",
+        "Entradas comuns: da guarda sentada, no knee cut do passador e passando por baixo das pernas dele a partir da guarda.",
+        "Quando um ataque é bloqueado, outra articulação costuma ficar aberta. Se ele esconde o calcanhar, a [chave de joelho](knee-bar) ou a chave de pé reta podem aparecer.",
+        "A defesa é metade do sistema. Aprenda a saída de cada posição de onde você ataca."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Comece por uma posição e aprenda a mantê-la antes de finalizar dela. Deixe o joelho dele preso entre as suas pernas e o quadril dele virado para que ele não fique de frente para você. Depois aprenda uma ou duas finalizações que funcionam melhor dali.",
+        "Em seguida, crie as ligações. Aprenda a passar da single leg X para a outside ashi e para a saddle, e o que cada defesa deixa aberto. Treine essas passagens devagar com um parceiro que conhece as saídas antes de usá-las no rola.",
+        "Defenda em ordem: tire o joelho do meio das pernas dele, esconda o calcanhar e só então solte a perna. Se o calcanhar já está preso e girando, bata. As regras sobre heel hook e reaping mudam conforme a faixa, a divisão e o evento, então confira o livro de regras antes de competir."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Ir para a finalização com o quadril dele solto. Ele gira para fora e a perna escapa.",
+        "Girar para sair com o calcanhar preso. O joelho pode se lesionar antes de você sentir dor, então bata.",
+        "Aprender só ataques. Sem saber sair, cada troca de chaves de perna é um risco para os seus joelhos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Por onde começar nas chaves de perna?",
+      "a": "Pela chave de pé reta, pelos entrelaçamentos básicos e pelas saídas deles. Acrescente o heel hook depois, com um professor e parceiros que batem cedo e soltam devagar."
+    },
+    {
+      "q": "O que é a linha do joelho?",
+      "a": "É a linha que passa pela articulação do joelho. Se as pernas de quem ataca estão acima do seu joelho, ele controla a perna e pode girar o calcanhar. Tirar o joelho para fora das pernas dele é o primeiro objetivo da maioria das saídas."
+    }
+  ],
+  "related": [
+    "bjj-leg-entanglement-fundamentals",
+    "50-50-guard",
+    "inside-heel-hook",
+    "best-bjj-leg-locks"
+  ]
+}

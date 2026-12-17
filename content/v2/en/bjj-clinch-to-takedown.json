@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Clinch to Takedown in BJJ: Underhooks, Posture, Finish",
+  "description": "The clinch is the close standing tie-up where you both hold each other's head, arms or body. How to go from there to a takedown.",
+  "h1": "Clinch to takedown",
+  "lede": "The clinch is the close standing tie-up where you both hold each other's head, arms or body. In BJJ it is a common starting point for takedowns. The goal is to win the inside position, break their posture, and finish before they can square up again.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Fight for the [underhook](underhook). Pummeling, swimming your arm inside theirs, is how you win it.",
+        "Keep your hips lower than theirs and your head up. Low hips give you the power to drive forward.",
+        "Use your forehead on their shoulder or chest to move their posture, with your chin tucked to protect your neck.",
+        "Make them react first. A push, a pull or a level change puts their weight on a leg you can attack."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Start by pummeling for an underhook. Once you have it, lift their arm a little and step your hips in close. From there you can lock your hands around the body, drop to a [single leg](single-leg-takedown), or circle behind them toward the back.",
+        "If you hold a collar tie, pull their head down so they push back up. As they stand up into you, change levels and shoot a [double leg](double-leg-takedown). A two-on-one on one arm, or an [arm drag](arm-drag), can also take you to their side or back.",
+        "When they land, stay heavy and start passing right away. In training, take your partner down with control so they can breakfall, and don't throw harder than the drill calls for."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Standing tall with straight legs. They can lift you or get under your hips.",
+        "Pulling with your arms only. Drive with your legs and bring your hips close.",
+        "Shooting from too far or with your head down. They can sprawl on you or catch a [front headlock](front-headlock)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many points is a takedown worth in BJJ?",
+      "a": "Under IBJJF rules a takedown scores 2 points when you land on top and hold the position for 3 seconds."
+    },
+    {
+      "q": "Do I need wrestling experience for this?",
+      "a": "No. A few basic takedowns and a good sprawl are enough to start, and they let you choose whether to fight standing or on the ground."
+    }
+  ],
+  "related": [
+    "underhook",
+    "double-leg-takedown",
+    "single-leg-takedown",
+    "sprawl"
+  ]
+}

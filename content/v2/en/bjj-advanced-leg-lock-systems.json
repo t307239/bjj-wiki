@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Leg Lock Systems in BJJ: Positions, Entries and Defense",
+  "description": "A leg lock system links a few leg positions so that when one attack is defended, you move to the next. Positions, entries and defense.",
+  "h1": "Advanced Leg Lock Systems",
+  "lede": "A leg lock system links a few leg positions so that when one attack is defended, you move to the next. It covers positions, entries, finishes and defense, and it only works on a base of safe training.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Main positions: single leg X (ashi garami), outside ashi garami, the saddle (inside sankaku) and [50/50](50-50-guard). Each controls the hips and knee in a different way.",
+        "Hip control matters more than the grip on the foot. If their hips can turn away, the leg comes free.",
+        "Common entries are from seated guard, from a passer's knee cut, and from going under their legs from guard.",
+        "When one attack is blocked, another joint is often open. A hidden heel can leave the [knee bar](knee-bar) or ankle lock.",
+        "Defense is half the system. Learn the escapes for every position you attack from."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Start with one position and learn to hold it before you finish from it. Keep their knee trapped between your legs and their hips turned so they cannot face you. Then learn the one or two finishes that work best there.",
+        "Next, add the links. Learn to move from single leg X to outside ashi and to the saddle, and what each defense leaves open. Drill these moves slowly with a partner who knows the escapes before you use them in live rolling.",
+        "Defend in order: get your knee out from between their legs, hide your heel, then free the leg. If the heel is already trapped and turning, tap. Rules on heel hooks and knee reaping differ by belt, division and event, so check the rulebook before you compete."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Going for the finish with loose hip control. They turn out and the leg slips free.",
+        "Spinning out of a trapped heel. The knee can be injured before you feel pain, so tap.",
+        "Learning only attacks. Without escapes, every leg lock exchange is a risk to your knees."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where should I start with leg locks?",
+      "a": "With the straight ankle lock, the basic entanglements and their escapes. Add heel hooks later, with a coach and partners who tap early and release slowly."
+    },
+    {
+      "q": "What is the knee line?",
+      "a": "It is the line across the knee joint. If the attacker's legs are above your knee, they control the leg and can turn the heel. Getting your knee past their legs is the first goal of most escapes."
+    }
+  ],
+  "related": [
+    "bjj-leg-entanglement-fundamentals",
+    "50-50-guard",
+    "inside-heel-hook",
+    "best-bjj-leg-locks"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Submission Injuries in BJJ: Tapping and Prevention",
+  "description": "Most submission injuries happen when someone taps too late or a hold is applied too fast. How to tap, defend and train to avoid them.",
+  "h1": "Injuries From Submissions",
+  "lede": "Most submission injuries happen when someone taps too late or a hold is applied too fast. The shoulders, elbows and knees are hurt most often, and much of the risk depends on how both partners train.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Tap early. If you are not sure you can escape, tap and try again next round.",
+        "Tap clearly. Slap your partner or the mat several times, or say \"tap\" if your hands are trapped.",
+        "As the attacker, finish slowly and let go the moment they tap.",
+        "Some locks hurt late. Twisting attacks on the knee, like the [heel hook](heel-hook), can cause damage before you feel much pain."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Defend early, while the lock is still forming. Once the arm is straight or the heel is turning, there is little room left to escape. Keep your elbows near your ribs, protect your neck, and do not leave a leg hanging between theirs.",
+        "When you attack, give your partner time to feel the pressure and tap. Do not jerk a hold or crank it through a scramble. A slow finish still works, and it keeps your training partners healthy.",
+        "If a joint pops, swells, feels loose or keeps hurting, stop training and see a doctor. Do not roll through it. Coming back too early often turns a small injury into a long one."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Refusing to tap to win a round in class. A torn ligament can keep you off the mat for a long time.",
+        "Spinning or yanking a limb out of a lock that is already on. Twisting under load can make the injury worse.",
+        "Finishing fast because the partner is resisting. Slow down and let them tap."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is it okay to tap even if I think I can escape?",
+      "a": "Yes. A tap costs one round. An injury can cost weeks or more. Reset and work on escaping earlier next time."
+    },
+    {
+      "q": "What should I do if I tapped too late and something hurts?",
+      "a": "Stop training for the day, rest the joint and see a doctor, especially if it swells, clicks or feels unstable."
+    }
+  ],
+  "related": [
+    "bjj-injury-prevention",
+    "bjj-knee-injury-prevention",
+    "best-bjj-leg-locks",
+    "armbar"
+  ]
+}

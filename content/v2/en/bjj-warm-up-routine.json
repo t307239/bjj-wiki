@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "BJJ Warm-Up Routine: A Simple Plan Before Class",
+  "description": "A good warm-up raises your body temperature, loosens your joints and gets you moving the way you will move on the mat. A simple plan in three parts.",
+  "h1": "BJJ Warm-Up Routine",
+  "lede": "A good warm-up raises your body temperature, loosens your joints and gets you moving the way you will move on the mat. For most classes, about 10 to 15 minutes of easy, BJJ-style movement is enough.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Start gently and build up. A warm-up should leave you warm, not tired.",
+        "Use the moves you need on the mat: hip escapes, bridges, rolls and stand-ups.",
+        "Keep stretches moving before training. Save long, held stretches for after class.",
+        "Give extra care to the neck, wrists and fingers."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Begin with two or three minutes of light movement. Jog in place or around the mat, then circle your arms, hips and ankles in both directions.",
+        "Next, spend about five minutes on BJJ movements: [hip escapes](hip-escape) up and down the mat, bridges, forward and backward rolls, [granby rolls](granby-roll), [technical stand-ups](technical-standup) and sit-outs. Move with good form rather than speed.",
+        "Finish with a few minutes of moving stretches: leg swings, lunges with a twist, slow neck turns, and wrist and finger circles. With a partner, add light pummeling or grip fighting before drilling."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Skipping the warm-up when you arrive late and going straight into rolling.",
+        "Going so hard that you are tired before class starts.",
+        "Rolling over the top of your head. Tuck your chin and roll over your shoulder to protect your neck."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long should a BJJ warm-up be?",
+      "a": "About 10 to 15 minutes for most classes. Before a competition, many people warm up longer and add some light drilling."
+    },
+    {
+      "q": "Should I stretch before BJJ?",
+      "a": "Yes, but keep the stretches moving, like leg swings and arm circles. Long, held stretches fit better after training."
+    },
+    {
+      "q": "What if I only have a few minutes?",
+      "a": "A short warm-up is still much better than none. A few minutes of joint circles, hip escapes and bridges will help."
+    }
+  ],
+  "related": [
+    "hip-escape",
+    "granby-roll",
+    "bjj-injury-prevention",
+    "bjj-active-recovery-bjj"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "idea",
+  "title": "BJJ Open Mat: Etiquette and How to Use the Time",
+  "description": "Open mat is free training time with no class: the mats are open, and you choose your partners and what to work on. Etiquette and how to plan it.",
+  "h1": "BJJ Open Mat",
+  "lede": "Open mat is free training time with no class: the mats are open, and you choose your partners and what to work on. It is a good place to test new techniques, and it works best when you come with a plan.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Come with one goal, such as passing guard or escaping side control.",
+        "Ask partners to roll, and accept a \"no\" politely.",
+        "Match your partner's intensity and tap early.",
+        "Rest between rounds. A few focused rounds teach more than many tired ones.",
+        "Stop when time is called."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Pick one area before you arrive: a weak position, a technique from recent classes, or escapes. You can ask a partner for positional rounds, where you start in one position and reset when someone passes, sweeps or escapes. On tired days, light flow rolls are another option.",
+        "Mix your partners. Higher belts show you where your gaps are, so watch how they reach their positions, not only how they finish. With partners at your level, test things under real pressure. With newer students, roll lighter and try your new moves.",
+        "If you visit another gym's open mat, introduce yourself to the instructor, bring clean gear and roll with control. You are a guest, and getting tapped by the locals is normal."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rolling round after round with no goal until you are too tired to learn.",
+        "Treating every roll as a fight to win. Open mat is for practice, not a scoreboard.",
+        "Coaching your partner in the middle of a round. Save tips for after, and only if they ask."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can white belts go to open mat?",
+      "a": "Yes. Tell your partners you are new, and most will adjust their pace."
+    },
+    {
+      "q": "What should I bring to open mat?",
+      "a": "A clean gi or rash guard, water, sandals for off the mat, and a small towel."
+    },
+    {
+      "q": "Is open mat good for competition prep?",
+      "a": "Yes. Choose partners close to your size and level, and start rounds from positions you expect in a match."
+    }
+  ],
+  "related": [
+    "bjj-drilling-vs-rolling",
+    "bjj-flow-rolling-advanced",
+    "bjj-gi-culture-etiquette",
+    "bjj-training-tips"
+  ]
+}

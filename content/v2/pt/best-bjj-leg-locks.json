@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Chaves de perna no Jiu-Jitsu: as principais e como treinar",
+  "description": "As chaves de perna atacam o tornozelo ou o joelho, e não o braço ou o pescoço. As principais, como se diferenciam e como treinar com segurança.",
+  "h1": "Chaves de perna no Jiu-Jitsu",
+  "lede": "As chaves de perna atacam o tornozelo ou o joelho, e não o braço ou o pescoço. As principais são a chave de pé reta, o toe hold, a chave de joelho e o heel hook, e quais você pode usar depende da sua faixa e das regras do evento.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "[Chave de pé reta](ankle-lock): o antebraço faz alavanca no tendão de Aquiles e estica o pé. É a primeira chave de perna que a maioria aprende.",
+        "[Toe hold](toe-hold): uma pegada em figura de quatro no pé que torce o tornozelo e também pode forçar o joelho.",
+        "[Chave de joelho](knee-bar): a perna é esticada sobre o seu quadril, como um armlock no joelho.",
+        "[Heel hook](heel-hook): girar o calcanhar torce o joelho. É a mais forte e a mais perigosa do grupo.",
+        "Ataques menos comuns, como o [calf slicer](calf-slicer) e o [Estima lock](estima-lock), saem de outras posições."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "O controle vem antes da finalização. A maioria das chaves de perna começa de um [entrelaçamento de pernas](bjj-leg-entanglement-fundamentals), em que as suas pernas prendem uma perna dele e impedem que o quadril gire para fora. Se o joelho e o quadril dele estão livres, ele rola ou puxa a perna, e é na finalização apressada nesse momento que acontecem as lesões.",
+        "Quais chaves de perna são permitidas depende da faixa, de ser com ou sem kimono e do evento, e os livros de regras mudam com o tempo. Leia as regras atuais de cada evento antes de competir e combine com o professor e os parceiros o que vale no treino.",
+        "Bata cedo e solte devagar. O heel hook pode lesionar o joelho antes de você sentir dor forte, então não espere a dor como sinal. Bata assim que o calcanhar estiver preso e começar a girar. Quando for você atacando, gire devagar e solte no momento em que ele bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Girar ou rolar para escapar com o calcanhar já preso. A torção pode romper o joelho. Bata.",
+        "Finalizar uma chave de perna de forma brusca no treino. O parceiro precisa de tempo para sentir e bater.",
+        "Começar pelo heel hook antes de conhecer a chave de pé reta, os entrelaçamentos básicos e como sair deles."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A partir de qual faixa pode usar heel hook?",
+      "a": "Depende das regras, da divisão e do evento, e as regras mudam de tempos em tempos. Confira o livro de regras atual do evento em que você vai lutar, em vez de confiar no que os outros dizem."
+    },
+    {
+      "q": "Por que o heel hook é mais perigoso que a chave de pé reta?",
+      "a": "A chave de pé reta força o tornozelo, que costuma doer antes de se machucar. O heel hook torce o joelho, e os ligamentos ali podem se lesionar antes de você sentir muita dor."
+    }
+  ],
+  "related": [
+    "ankle-lock",
+    "toe-hold",
+    "knee-bar",
+    "heel-hook"
+  ]
+}

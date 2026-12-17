@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Briga de pegada no Jiu-Jitsu: pegadas com e sem kimono",
+  "description": "A briga de pegada é a disputa pelo controle das mãos que acontece antes da maioria das técnicas. As principais pegadas e como quebrá-las.",
+  "h1": "Briga de pegada",
+  "lede": "A briga de pegada é a disputa pelo controle das mãos que acontece antes da maioria das técnicas. Quem tem as melhores pegadas costuma decidir para onde vai a troca. Esta página mostra as principais pegadas com e sem kimono e como quebrar as que você não quer.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Com kimono, a pegada na gola controla a postura e a pegada na manga controla o braço. Gola e manga juntas é uma combinação simples e confiável.",
+        "Sem kimono, o controle do punho substitui a pegada na manga, e o [underhook](underhook) é o controle mais forte da parte de cima do corpo.",
+        "Quebre a pegada para o lado do polegar, onde os dedos abrem com mais facilidade. Não puxe reto contra a mão inteira.",
+        "Pegue com um objetivo. Cada pegada deve levar a uma passagem, raspagem, queda ou finalização."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Tenha um plano antes de encostar as mãos. Decida qual pegada quer primeiro, por exemplo gola e depois manga, e o que ela prepara. Mantenha as costas retas enquanto briga por ela, porque a postura curvada dá pegadas fáceis para ele.",
+        "Para quebrar uma pegada, use as duas mãos contra uma. Gire o punho dele para o lado do polegar e puxe rápido, ou empurre a mão dele para longe enquanto gira o corpo. Logo depois da quebra, pegue a sua, senão ele simplesmente pega de novo.",
+        "Por cima, quebre as pegadas do guardeiro antes de tentar passar. Por baixo, mantenha pelo menos uma boa pegada na manga, na gola ou na calça para ele não se mexer à vontade. O dois-contra-um, as suas duas mãos em um braço dele, controla o braço com e sem kimono."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Apertar com toda a força o tempo todo. O antebraço cansa e, no fim do rola, você não consegue segurar nada.",
+        "Puxar reto para trás contra uma pegada forte. Gire o punho dele para o lado do polegar.",
+        "Deixar ele pegar primeiro e só reagir. Brigue pela sua pegada enquanto defende a dele."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual é a pegada mais importante no Jiu-Jitsu?",
+      "a": "Com kimono, muitos professores começam pela pegada na gola, porque ela controla a postura. Sem kimono, o underhook faz um papel parecido, controlando a parte de cima do corpo."
+    },
+    {
+      "q": "Como evitar que o antebraço canse?",
+      "a": "Aperte forte só quando importa e relaxe a mão entre as ações. Quebrar pegadas com as duas mãos e bons ângulos também poupa o antebraço."
+    }
+  ],
+  "related": [
+    "underhook",
+    "bjj-collar-and-elbow-control",
+    "guard-pass",
+    "bjj-grip-strength-bjj"
+  ]
+}

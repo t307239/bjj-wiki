@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Do clinche à queda no Jiu-Jitsu: underhook e postura",
+  "description": "O clinche é a pegada de perto, em pé, em que os dois seguram a cabeça, os braços ou o corpo um do outro. Como sair dele para uma queda.",
+  "h1": "Do clinche à queda",
+  "lede": "O clinche é a pegada de perto, em pé, em que os dois seguram a cabeça, os braços ou o corpo um do outro. No Jiu-Jitsu, ele é um ponto de partida comum para as quedas. O objetivo é ganhar a posição por dentro, quebrar a postura dele e finalizar a queda antes que ele se arrume de novo.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Brigue pelo [underhook](underhook). O pummeling, passar o braço por dentro do braço dele, é como você ganha essa posição.",
+        "Mantenha o quadril mais baixo que o dele e a cabeça erguida. Quadril baixo dá força para empurrar para a frente.",
+        "Use a testa no ombro ou no peito dele para mexer na postura dele, com o queixo para dentro para proteger o pescoço.",
+        "Faça ele reagir primeiro. Um empurrão, um puxão ou uma troca de nível coloca o peso dele numa perna que você pode atacar."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Comece com pummeling para pegar o underhook. Com ele, levante um pouco o braço dele e aproxime o quadril. Daí você pode trancar as mãos em volta do corpo, descer para uma [single leg](single-leg-takedown) ou girar por trás dele em direção às costas.",
+        "Se você tem a pegada na nuca, puxe a cabeça dele para baixo para que ele empurre de volta para cima. Quando ele subir contra você, troque de nível e entre numa [baiana](double-leg-takedown). Um dois-contra-um em um braço, ou um [arm drag](arm-drag), também leva você para o lado ou para as costas dele.",
+        "Quando ele cair, fique pesado e comece a passar na hora. No treino, derrube o parceiro com controle para ele conseguir amortecer a queda, e não arremesse mais forte do que o drill pede."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Ficar em pé reto, com as pernas esticadas. Ele consegue levantar você ou entrar por baixo do seu quadril.",
+        "Puxar só com os braços. Empurre com as pernas e aproxime o quadril.",
+        "Entrar de muito longe ou com a cabeça baixa. Ele pode dar sprawl em cima de você ou pegar um [front headlock](front-headlock)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quantos pontos vale uma queda no Jiu-Jitsu?",
+      "a": "Nas regras da IBJJF, a queda vale 2 pontos quando você cai por cima e mantém a posição por 3 segundos."
+    },
+    {
+      "q": "Preciso ter experiência de wrestling?",
+      "a": "Não. Algumas quedas básicas e um bom sprawl já bastam para começar, e permitem escolher se você luta em pé ou no chão."
+    }
+  ],
+  "related": [
+    "underhook",
+    "double-leg-takedown",
+    "single-leg-takedown",
+    "sprawl"
+  ]
+}

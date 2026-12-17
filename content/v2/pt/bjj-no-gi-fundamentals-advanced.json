@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "No-gi avançado: posição interna e controle de cabeça e punho",
+  "description": "Sem quimono para pegar, o controle vem da cabeça, dos punhos, dos underhooks e do quadril. No no-gi avançado, você vence essas disputas e encadeia ataques.",
+  "h1": "Fundamentos avançados de no-gi",
+  "lede": "Sem quimono para pegar, o controle vem da cabeça, dos punhos, dos underhooks e do quadril. No no-gi avançado, você vence essas disputas e encadeia ataques. Front headlock, costas e entradas de perna são as três áreas que mais valem a pena transformar em sistemas.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "A posição interna vence as trocas: o [underhook](underhook) vence o overhook, e a mão por dentro vence a mão por fora.",
+        "Controle os punhos para tirar os frames e as pegadas do oponente e para montar arm drag e controle dois contra um.",
+        "Controle a cabeça. O [front headlock](front-headlock) leva a estrangulamentos e pegadas de costas.",
+        "Na passagem, controle o quadril com body lock, knee cut ou leg drag."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Em cada pegada, brigue para colocar os braços por dentro dos dele. Faça pummeling pelo underhook e, quando conseguir, use-o para levantar o braço dele, girar o corpo ou ganhar ângulo. Se perder a posição interna, reorganize antes de atacar.",
+        "Depois de puxar a cabeça para baixo ou de ter a queda defendida, vá para o front headlock. Dali você pode finalizar com a [guilhotina](guillotine-choke) ou o [D'Arce](darce-choke), ou circular para pegar as costas.",
+        "As entradas de perna, da guarda ou na passagem, abrem o [heel hook](heel-hook) e outras chaves de perna. Treine as entradas e as defesas juntas, com um professor. Movimento de quadril, posições e mecânica das finalizações passam do kimono para o no-gi, mas as pegadas no pano não, então treine no-gi separadamente também."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Procurar pegadas que não existem. Sem pano, a mão escorrega no braço; controle o punho, a cabeça ou o corpo.",
+        "Atacar de uma posição solta. Suor e espaço facilitam a fuga no no-gi, então garanta a posição primeiro.",
+        "Torcer com força ou resistir ao heel hook. O joelho pode se lesionar antes de você sentir muita dor, então solte devagar e bata cedo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O treino de kimono ajuda no no-gi?",
+      "a": "Em parte. Movimentação, posições e a mecânica das finalizações passam bem. A briga de pegada no pano não passa, e o ritmo costuma ser mais rápido, então treine os dois."
+    },
+    {
+      "q": "O heel hook é permitido em competições de no-gi?",
+      "a": "Depende do evento e da categoria. Alguns só permitem para atletas avançados ou adultos, e outros não permitem. Confira as regras antes de competir."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "underhook",
+    "heel-hook",
+    "bjj-body-lock-pass-guide"
+  ]
+}

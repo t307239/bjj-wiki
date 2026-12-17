@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Recuperação ativa no BJJ: movimento leve entre os treinos",
+  "description": "Recuperação ativa é fazer movimentos leves depois de um treino pesado ou nos dias de descanso. Ajuda a soltar o corpo para a próxima aula sem forçar.",
+  "h1": "Recuperação ativa",
+  "lede": "Recuperação ativa é fazer movimentos leves depois de um treino pesado ou nos dias de descanso. Ajuda a soltar o corpo para a próxima aula sem forçar. O sono e as refeições regulares fazem a maior parte do trabalho; o movimento leve só ajuda.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Mantenha leve. Você deve conseguir respirar pelo nariz e conversar.",
+        "Caminhada, bicicleta leve, natação, rola leve (flow) e exercícios suaves de mobilidade servem.",
+        "Sono e refeições regulares importam mais do que qualquer aparelho de recuperação.",
+        "Dor, inchaço ou uma lesão recente não se resolvem com movimento. Descanse e procure um médico."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Depois da aula, tire alguns minutos para desaquecer. Caminhe pelo tatame, faça [fugas de quadril](hip-escape) devagar e depois alongue com calma quadril, posterior da coxa e ombros. Respire devagar e deixe o coração desacelerar.",
+        "No dia de descanso, escolha uma atividade leve, como caminhada, bicicleta ou natação, por cerca de meia hora. Se quiser rolar, faça só um [rola leve](bjj-flow-rolling-advanced) e devagar, com um parceiro de confiança e sem finalizar com força.",
+        "Fique atento aos sinais de que você precisa de descanso total: cansaço que não passa, sono ruim, dor muscular que dura dias ou falta de vontade de treinar. Quando aparecerem, tire alguns dias de folga e volte mais leve."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Transformar o dia de recuperação em um treino pesado. Se você termina cansado, não foi recuperação.",
+        "Rolar com uma articulação dolorida ou uma lesão pequena. Problemas pequenos crescem quando você continua forçando.",
+        "Gastar com banho de gelo, massagem ou aparelhos enquanto dorme pouco. O sono vem primeiro."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Recuperação ativa é melhor do que descanso total?",
+      "a": "Nem sempre. O movimento leve combina com dias em que você está travado, mas bem. Se estiver lesionado, doente ou muito esgotado, o descanso total é a melhor escolha."
+    },
+    {
+      "q": "Devo alongar depois do BJJ?",
+      "a": "Sim. Depois da aula os músculos estão aquecidos, então é um bom momento. Alongue com calma e nunca force uma articulação."
+    }
+  ],
+  "related": [
+    "bjj-warm-up-routine",
+    "bjj-flow-rolling-advanced",
+    "bjj-injury-prevention",
+    "bjj-diet-nutrition"
+  ]
+}

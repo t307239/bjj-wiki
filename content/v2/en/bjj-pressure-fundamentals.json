@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "BJJ Pressure Fundamentals: How to Feel Heavy on Top",
+  "description": "Pressure is how you make your weight feel heavier on top by putting it in the right place. The basics for pins and pressure passing.",
+  "h1": "Pressure fundamentals",
+  "lede": "Pressure is how you make your weight feel heavier on top by putting it in the right place. It is less about squeezing and more about taking away the bottom person's space. You use it to pass the guard and to hold pins like side control and mount.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Drop your hips, not just your chest. Weight that rests on your knees or hands never reaches them.",
+        "Take away their [frames](frame). A pin holds when their forearms and knees can't get between you.",
+        "Control the head and the hips. Where the head turns, the body follows, and your hips block theirs from turning in.",
+        "Stay balanced. Pressure that depends on leaning on them falls apart as soon as they move."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "In [side control](side-control), stay chest to chest and let your weight settle into their near side. Use a crossface: your shoulder or forearm across the side of their face, turning their head away from you. With the head turned away, it is hard for them to bridge and turn into you.",
+        "In [mount](mount), keep your knees tight to their body and your weight on your hips, not your hands. Low mount on the hips is the steadiest. Climbing higher toward the armpits traps the arms but is easier to lose if your balance slips.",
+        "When passing, pressure pins their legs and hips so they can't bring their guard back, as in the [pressure pass](pressure-pass) or the [smash pass](smash-pass). Keep your head low and your hips heavy, and pass once they run out of space. If they bridge hard, don't fight it with strength; let them move and take the next position, such as mount or the back."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Holding yourself up on your hands and knees. You feel light, and they get room to frame.",
+        "Squeezing with your arms the whole time. You tire quickly, and muscling is not the same as pressure.",
+        "Grinding the crossface into the face or neck to cause pain. Control the head with your shoulder and keep it safe for your partner."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is pressure just bodyweight?",
+      "a": "Bodyweight helps, but placement matters more. A lighter person with low hips and no gaps can feel heavier than a bigger person who holds themselves up."
+    },
+    {
+      "q": "Should I use pressure or movement?",
+      "a": "Both. Stay heavy to slow the bottom person down, then move to a better position when they react. Pressure alone can stall, and movement alone can leave space."
+    }
+  ],
+  "related": [
+    "side-control",
+    "mount",
+    "pressure-pass",
+    "smash-pass"
+  ]
+}

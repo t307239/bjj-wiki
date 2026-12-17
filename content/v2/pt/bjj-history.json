@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "História do Jiu-Jitsu brasileiro: do judô ao UFC",
+  "description": "O Jiu-Jitsu brasileiro nasceu do judô japonês, trazido ao Brasil por Mitsuyo Maeda e desenvolvido pela família Gracie. Como começou e se espalhou.",
+  "h1": "História do Jiu-Jitsu brasileiro",
+  "lede": "O Jiu-Jitsu brasileiro nasceu do judô japonês, trazido ao Brasil por Mitsuyo Maeda e desenvolvido pela família Gracie. O primeiro UFC, em 1993, o tornou conhecido no mundo todo.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "O judô foi criado no Japão por Jigoro Kano, com foco na técnica acima da força.",
+        "Mitsuyo Maeda, mestre de judô, viajou pelo mundo e se fixou no Brasil, onde ensinou Carlos Gracie.",
+        "Carlos e os irmãos, principalmente Helio, adaptaram a arte para a alavanca e a luta no chão, para que alguém menor pudesse enfrentar alguém maior.",
+        "Os Gracie testaram a arte em desafios contra lutadores de outros estilos.",
+        "Royce Gracie venceu o primeiro UFC, em 1993, e o Jiu-Jitsu se espalhou pelo mundo."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "O judô, criado por Jigoro Kano, tinha quedas e luta no chão. Mitsuyo Maeda, um dos seus mestres, rodou vários países enfrentando desafiantes e depois se fixou no Brasil. Lá ensinou Carlos Gracie. No Brasil a arte era muitas vezes chamada de jiu-jitsu, e o nome ficou.",
+        "Carlos passou a arte para os irmãos. Helio Gracie, pequeno e leve, ajustou as técnicas para funcionarem com alavanca e tempo, e não com força. A família ensinava e aceitava desafios, chamados de vale-tudo, para mostrar que a arte funcionava.",
+        "Em 1993, Royce Gracie venceu o primeiro UFC, derrotando boxeadores, lutadores de wrestling e outros com estrangulamentos e chaves. Depois disso, academias abriram no mundo todo e as competições cresceram, com regras como as da [IBJJF](ibjjf-rules)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Achar que o Jiu-Jitsu brasileiro é igual ao antigo jujutsu japonês. A raiz direta é o judô que Maeda ensinou; os Gracie depois deram muito mais peso à luta no chão.",
+        "Achar que os Gracie foram os únicos alunos de Maeda. Outros, como Luiz França, também aprenderam com ele e passaram a arte adiante."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quem fundou o Jiu-Jitsu brasileiro?",
+      "a": "Em geral, o crédito vai para Carlos e Helio Gracie, que construíram a arte sobre o judô que Carlos aprendeu com Mitsuyo Maeda."
+    },
+    {
+      "q": "Qual a diferença entre judô e Jiu-Jitsu?",
+      "a": "Os dois têm a mesma raiz. O judô dá mais peso às quedas, enquanto o Jiu-Jitsu foca na luta no chão e nas finalizações."
+    },
+    {
+      "q": "Quando o Jiu-Jitsu ficou conhecido fora do Brasil?",
+      "a": "Principalmente depois que Royce Gracie venceu o primeiro UFC, em 1993."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "bjj-belt-system",
+    "athletes",
+    "bjj-beginners-guide"
+  ]
+}

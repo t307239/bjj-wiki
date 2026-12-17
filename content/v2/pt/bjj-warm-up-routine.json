@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Aquecimento para BJJ: um plano simples antes da aula",
+  "description": "Um bom aquecimento aumenta a temperatura do corpo, solta as articulações e prepara você para se mover como no tatame. Um plano simples em três partes.",
+  "h1": "Aquecimento para BJJ",
+  "lede": "Um bom aquecimento aumenta a temperatura do corpo, solta as articulações e prepara você para se mover como no tatame. Na maioria das aulas, de 10 a 15 minutos de movimentos leves do próprio BJJ bastam.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Comece devagar e aumente aos poucos. O aquecimento deve deixar você aquecido, não cansado.",
+        "Use os movimentos do tatame: fuga de quadril, ponte, rolamentos e levantada técnica.",
+        "Antes do treino, alongue em movimento. Deixe os alongamentos parados para depois da aula.",
+        "Cuide com atenção extra do pescoço, dos punhos e dos dedos."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Comece com dois ou três minutos de movimento leve. Corra no lugar ou em volta do tatame e depois gire braços, quadril e tornozelos nos dois sentidos.",
+        "Em seguida, faça cerca de cinco minutos de movimentos de BJJ: [fuga de quadril](hip-escape) de um lado ao outro do tatame, ponte, rolamentos para frente e para trás, [granby roll](granby-roll), [levantada técnica](technical-standup) e sit-out. Priorize a forma certa, não a velocidade.",
+        "Termine com alguns minutos de alongamento em movimento: balanço de pernas, avanço com rotação do tronco, giros lentos do pescoço e giros de punhos e dedos. Com um parceiro, acrescente pummeling leve ou briga de pegada antes dos drills."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pular o aquecimento quando chega atrasado e já entrar no rola.",
+        "Fazer tão forte que você já está cansado antes da aula começar.",
+        "Rolar por cima do topo da cabeça. Encolha o queixo e role pelo ombro para proteger o pescoço."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quanto tempo deve durar o aquecimento?",
+      "a": "Cerca de 10 a 15 minutos na maioria das aulas. Antes de um campeonato, muita gente aquece por mais tempo e inclui drills leves."
+    },
+    {
+      "q": "Devo alongar antes do BJJ?",
+      "a": "Sim, mas com alongamentos em movimento, como balanço de pernas e giros de braço. Os alongamentos parados funcionam melhor depois do treino."
+    },
+    {
+      "q": "E se eu só tiver alguns minutos?",
+      "a": "Um aquecimento curto ainda é muito melhor do que nenhum. Alguns minutos de giros das articulações, fuga de quadril e ponte já ajudam."
+    }
+  ],
+  "related": [
+    "hip-escape",
+    "granby-roll",
+    "bjj-injury-prevention",
+    "bjj-active-recovery-bjj"
+  ]
+}

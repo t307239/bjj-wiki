@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Advanced No-Gi BJJ: Inside Position, Head and Wrist Control",
+  "description": "Without a gi to grab, control comes from the head, the wrists, underhooks and the hips. Advanced no-gi is about winning these battles and linking attacks.",
+  "h1": "Advanced No-Gi Fundamentals",
+  "lede": "Without a gi to grab, control comes from the head, the wrists, underhooks and the hips. Advanced no-gi is about winning these battles and linking attacks. The front headlock, the back and leg entanglements are the three areas most worth building into systems.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Inside position wins exchanges: [underhooks](underhook) beat overhooks, and inside hands beat outside hands.",
+        "Control the wrists to stop frames and grips, and to set up arm drags and two-on-one control.",
+        "Control the head. The [front headlock](front-headlock) leads to chokes and back takes.",
+        "When passing, control the hips with a body lock, knee cut or leg drag."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "On every tie-up, fight to get your arms inside theirs. Pummel for underhooks, and when you win one, use it to lift their arm, turn their body or take an angle. If you lose inside position, reset before you attack.",
+        "From a snap-down or a stuffed shot, go to the front headlock. From there you can finish with the [guillotine](guillotine-choke) or the [D'arce](darce-choke), or circle behind to take the back.",
+        "Leg entanglements from guard and from passing open [heel hooks](heel-hook) and other leg locks. Drill the entries and the escapes together, and learn them with a coach. Hip movement, positions and submission mechanics carry over from the gi, but cloth grips do not, so train no-gi on its own as well."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Reaching for grips that are not there. Without cloth, hands slip off the arm; control the wrist, the head or the body instead.",
+        "Attacking from a loose position. Sweat and space make escapes easy in no-gi, so secure the position first.",
+        "Cranking or fighting heel hooks. The knee can be hurt before you feel much pain, so release slowly and tap early."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does gi training transfer to no-gi?",
+      "a": "Partly. Movement, positions and how submissions work carry over well. Grip fighting with cloth does not, and the pace is usually faster, so practice both."
+    },
+    {
+      "q": "Are heel hooks allowed in no-gi competition?",
+      "a": "It depends on the event and the division. Some allow them only for advanced or adult competitors, and others not at all. Check the rules before you compete."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "underhook",
+    "heel-hook",
+    "bjj-body-lock-pass-guide"
+  ]
+}

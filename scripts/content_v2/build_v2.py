@@ -146,10 +146,28 @@ def validate(d: dict, lang: str, slug: str, gone: set[str]) -> list[str]:
     return errs
 
 
+H1_RE = re.compile(r"<h1[^>]*>(.*?)</h1>", re.S)
+
+
+def page_h1(slug: str, lang: str) -> str:
+    fp = REPO / lang / f"{slug}.html"
+    if not fp.exists():
+        return ""
+    m = H1_RE.search(fp.read_text(encoding="utf-8", errors="ignore"))
+    if not m:
+        return ""
+    return htmllib.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+
+
 def related_label(slug: str, lang: str, gloss: dict) -> str:
     g = gloss.get(slug)
     if g and g.get(lang):
         return g[lang]
+    # Why: 用語集に無いページは slug を英語風に整形していたため、日本語・ポルトガル語のページに
+    # 「Bjj Grip Fighting」のような英語が出ていた。行き先ページの h1（その言語）を使う
+    h1 = page_h1(slug, lang)
+    if h1:
+        return h1
     if g and g.get("en"):
         return g["en"]
     return slug.replace("-", " ").title()

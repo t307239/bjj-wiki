@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Lesões por finalização no Jiu-Jitsu: bater e prevenir",
+  "description": "A maioria das lesões por finalização acontece quando alguém bate tarde demais ou a posição é aplicada rápido demais. Como bater, defender e treinar.",
+  "h1": "Lesões por finalização",
+  "lede": "A maioria das lesões por finalização acontece quando alguém bate tarde demais ou a posição é aplicada rápido demais. Ombros, cotovelos e joelhos são os mais atingidos, e boa parte do risco depende de como os dois parceiros treinam.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Bata cedo. Se não tem certeza de que consegue sair, bata e tente de novo no próximo rola.",
+        "Bata de forma clara. Bata no parceiro ou no tatame várias vezes, ou diga \"bati\" se as mãos estiverem presas.",
+        "Quem ataca finaliza devagar e solta no momento em que o parceiro bate.",
+        "Algumas chaves doem tarde. Ataques que torcem o joelho, como o [heel hook](heel-hook), podem lesionar antes de você sentir muita dor."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Defenda cedo, enquanto a finalização ainda está se formando. Com o braço esticado ou o calcanhar girando, sobra pouco espaço para sair. Mantenha os cotovelos perto das costelas, proteja o pescoço e não deixe uma perna solta entre as pernas dele.",
+        "Quando for você atacando, dê tempo para o parceiro sentir a pressão e bater. Não dê tranco na posição nem force a finalização no meio de uma disputa. Uma finalização lenta também funciona e mantém seus parceiros de treino saudáveis.",
+        "Se a articulação estalar, inchar, ficar frouxa ou continuar doendo, pare de treinar e procure um médico. Não continue rolando assim. Voltar cedo demais muitas vezes transforma uma lesão pequena em uma longa."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Não bater para ganhar um rola no treino. Um ligamento rompido pode tirar você do tatame por muito tempo.",
+        "Girar ou puxar o braço ou a perna de uma chave que já está encaixada. Torcer sob pressão pode piorar a lesão.",
+        "Finalizar rápido porque o parceiro está resistindo. Vá devagar e deixe ele bater."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Posso bater mesmo achando que consigo sair?",
+      "a": "Sim. Bater custa um rola. Uma lesão pode custar semanas ou mais. Recomece e treine a saída mais cedo na próxima vez."
+    },
+    {
+      "q": "O que fazer se bati tarde e algo dói?",
+      "a": "Pare de treinar naquele dia, deixe a articulação descansar e procure um médico, principalmente se inchar, estalar ou parecer instável."
+    }
+  ],
+  "related": [
+    "bjj-injury-prevention",
+    "bjj-knee-injury-prevention",
+    "best-bjj-leg-locks",
+    "armbar"
+  ]
+}
