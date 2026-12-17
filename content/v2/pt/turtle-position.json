@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Tartaruga no Jiu-Jitsu: ataques e como sair",
+  "description": "A tartaruga é a posição em que uma pessoa fica sobre os joelhos e os cotovelos, encolhida e de costas para o adversário. Como atacar e como sair.",
+  "h1": "Tartaruga",
+  "lede": "A tartaruga é a posição em que uma pessoa fica sobre os joelhos e os cotovelos, encolhida e de costas para o adversário. Ela aparece muito em trocas de posição e fugas, e quem está por cima tem boas chances de pegar as costas.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quem está na tartaruga mantém joelhos e cotovelos juntos, queixo para baixo e cotovelos colados aos joelhos para nada entrar. Quem está por cima costuma ficar atrás ou ao lado, com o peito nas costas dele.",
+        "A tartaruga é uma parada curta, não um lugar para ficar. É mais segura do que ficar deitado embaixo dos 100 quilos, mas as costas ficam expostas."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Fique pesado nas costas dele e mantenha o quadril atrás do dele. Pegue a [pegada de cinto](seat-belt-control) e coloque um gancho do lado mais próximo para pegar as costas.",
+        "De kimono, o [estrangulamento relógio](clock-choke) funciona bem quando ele fica parado. Pela frente, o [front headlock](front-headlock) controla a cabeça e prepara estrangulamentos."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Mantenha os cotovelos colados aos joelhos e as mãos protegendo o pescoço. Não deixe espaço para um gancho entrar.",
+        "Depois se mova. Você pode sentar e repor a guarda, rolar com o [granby roll](granby-roll) para ficar de costas no tatame de frente para ele, ou levantar. Se ele estiver ao seu lado, busque uma perna e vire para ele."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele colocar os ganchos e deitar você, a posição vira pegada nas costas. Se você estiver por cima e ele rolar, acompanhe para os 100 quilos ou pegue as costas."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Ficar na tartaruga dá pontos ao adversário?",
+      "a": "Nas regras da IBJJF, estar na tartaruga não dá pontos por si só. Se quem está por cima pegar as costas com os dois ganchos e mantiver por três segundos, marca 4 pontos."
+    },
+    {
+      "q": "A tartaruga é uma boa posição para iniciantes?",
+      "a": "Ela ajuda a evitar uma passagem, mas só se você sair dela rápido. Ficar parado na tartaruga entrega as costas."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "clock-choke",
+    "granby-roll",
+    "back-mount"
+  ]
+}

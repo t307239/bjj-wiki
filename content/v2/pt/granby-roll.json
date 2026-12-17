@@ -1,0 +1,58 @@
+{
+  "kind": "escape",
+  "title": "Granby roll no Jiu-Jitsu: rolamento para repor a guarda",
+  "description": "O granby roll é um rolamento sobre o ombro que vira você para ficar de frente para o adversário de novo. Como fazer com segurança.",
+  "h1": "Granby roll (rolamento de ombro)",
+  "lede": "O granby roll é um rolamento sobre o ombro que vira você para ficar de frente para o adversário de novo, com as pernas entre vocês. É usado principalmente para repor a guarda a partir da tartaruga ou quando alguém está quase passando.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Antes de rolar, proteja o pescoço. Queixo encostado no peito e cotovelos perto dos joelhos, para que ele não alcance um estrangulamento ou um braço enquanto você se move.",
+        "O rolamento passa pelo ombro e pela parte de cima das costas, nunca por cima do topo da cabeça."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Da tartaruga ou de lado, traga os pés para perto das mãos para que o quadril fique alto.",
+        "Encoste o queixo no peito e apoie a parte de cima de um ombro no tatame, olhando por baixo do seu próprio corpo.",
+        "Empurre com os pés e role na diagonal sobre esse ombro, com os joelhos junto ao peito.",
+        "Quando chegar de costas, gire as pernas na direção do adversário e coloque os pés ou os joelhos no quadril dele.",
+        "Faça frames com as mãos e volte para a guarda."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rolar por cima da cabeça. Isso força o pescoço; role sobre o ombro e treine devagar antes de usar no treino livre.",
+        "Abrir os joelhos e os cotovelos durante o rolamento, o que dá espaço para ele pegar as costas.",
+        "Rolar tarde demais, quando o peito dele já está em cima de você. Role enquanto ele ainda está se movendo ao seu redor."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele acompanhar o rolamento e continuar por cima, mantenha os frames e use a [fuga de quadril](hip-escape) para refazer a guarda, ou volte para a [tartaruga](turtle-position) e proteja o pescoço.",
+        "Se ele recuar e der espaço, levante com a [levantada técnica](technical-standup). O rolamento é uma parte da [retenção de guarda](guard-retention), não ela inteira."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O granby roll é seguro para o pescoço?",
+      "a": "É, quando você rola sobre o ombro e mantém o queixo encostado no peito. Rolar por cima da cabeça coloca peso no pescoço. Aprenda sozinho antes de usar contra um parceiro."
+    },
+    {
+      "q": "Quando usar o granby roll?",
+      "a": "Quando você está na tartaruga ou de lado e o adversário está se movendo ao seu redor para passar ou pegar as costas. Funciona melhor cedo, antes de o peso dele assentar em você."
+    }
+  ],
+  "related": [
+    "turtle-position",
+    "guard-retention",
+    "hip-escape",
+    "technical-standup"
+  ],
+  "video": "exkwjkM0P7U"
+}

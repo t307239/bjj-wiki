@@ -1,0 +1,59 @@
+{
+  "kind": "takedown",
+  "title": "Ippon Seoi Nage: One-Arm Shoulder Throw for BJJ",
+  "description": "Ippon seoi nage is a judo throw where you trap one of your opponent's arms in your elbow and throw them over your shoulder. How it works in BJJ.",
+  "h1": "Ippon Seoi Nage",
+  "lede": "Ippon seoi nage is a judo throw where you trap one of your opponent's arms in your elbow and throw them over your shoulder. It works well when they push into you or step forward, but a failed attempt can give up your back.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Grip their sleeve with one hand. Your other hand stays free or holds the lapel lightly, ready to shoot under their arm.",
+        "The best moment is when they step toward you or push. Their weight is already moving forward, so you only need to add to it."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Pull the sleeve forward and up to bring their weight onto their toes.",
+        "Step in and pivot so your back is against their chest, with your feet inside their feet.",
+        "Drive your free arm under the armpit of the arm you are pulling and clamp their upper arm in the crook of your elbow.",
+        "Bend your knees so your hips sit lower than theirs and stay tight against them.",
+        "Straighten your legs, bend forward and keep pulling the sleeve so they roll over your shoulder.",
+        "Keep hold of the arm as they land and come down on top in side control."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Turning in with your hips higher than theirs. You cannot lift them, and they fall onto your back.",
+        "Loose arm control. If their upper arm slips out of your elbow, they can step around and the throw stops.",
+        "Staying on your knees after a failed throw. They can sink hooks and take your back."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they sit their hips back to block, switch direction and attack their legs from behind with [osoto gari](osoto-gari). If they keep both arms bent and close, use [morote seoi nage](morote-seoi-nage) with a lapel grip instead.",
+        "If the throw fails, stand up and turn to face them right away. If you go down to your knees, keep your elbows tight so they cannot get to your [back](back-mount)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between ippon seoi nage and morote seoi nage?",
+      "a": "In ippon seoi nage you hook your arm under their armpit and clamp their upper arm. In morote seoi nage you keep both hands on the gi, one on the sleeve and one on the lapel, and drive that elbow under their armpit."
+    },
+    {
+      "q": "Is ippon seoi nage risky in BJJ?",
+      "a": "It can be. You turn your back to them, so if the throw does not finish, they may take your back. Drill it with a partner first and finish on top, not on your knees."
+    }
+  ],
+  "related": [
+    "morote-seoi-nage",
+    "harai-goshi",
+    "hip-throw",
+    "osoto-gari"
+  ],
+  "video": "ey3VCTdxBYU"
+}

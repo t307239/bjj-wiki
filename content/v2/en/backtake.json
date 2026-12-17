@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Back Take in BJJ: From Turtle to Back Control",
+  "description": "A back take is any move that gets you behind your opponent with control of their upper body. How to take the back from turtle.",
+  "h1": "Back Take",
+  "lede": "A back take is any move that gets you behind your opponent with control of their upper body and your hooks in. This page covers the most common version, taking the back from turtle with a seat belt grip.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "You are beside or behind your opponent while they are in [turtle](turtle-position), on their hands and knees. They are trying to stand up, roll back to guard, or stay tight and wait.",
+        "Put your chest on their back before you think about hooks. Upper-body control comes first."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Lock a [seat belt](seat-belt-control): one arm over their shoulder, the other under their far armpit, hands clasped on their chest.",
+        "Keep your chest glued to their back and follow them as they move, instead of reaching.",
+        "Slide one foot inside their thigh as your first hook, with your knee pointing down.",
+        "Fall to your side, taking them with you, and bring your second foot in as the other hook.",
+        "Once both hooks are in, settle into [back control](back-mount) before you attack the [rear naked choke](rear-naked-choke)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Reaching for hooks before the seat belt is tight. Without upper-body control, they roll you off or turn into you.",
+        "Crossing your feet in front of them. They can trap your ankles and squeeze, or use the opening to escape.",
+        "Leaving space between your chest and their back, which lets them slide out to the side."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they sit through or turn into you and end up facing you, let go of the back and start passing their guard instead of chasing. If they come up to their feet, keep your chest on their back, lock your hands around their waist and bring them back down."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many points is a back take worth?",
+      "a": "Under IBJJF rules, back control with both hooks in is worth 4 points once you hold it for three seconds."
+    },
+    {
+      "q": "What is the difference between a back take and back control?",
+      "a": "The back take is the move that gets you behind them. Back control, or back mount, is the position you hold once your chest is on their back and both hooks are in."
+    }
+  ],
+  "related": [
+    "back-mount",
+    "seat-belt-control",
+    "turtle-position",
+    "rear-naked-choke"
+  ]
+}

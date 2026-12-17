@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Half Guard in BJJ: How to Play It and How to Pass It",
+  "description": "Half guard is the position where you are on the bottom and trap one of your opponent's legs between your legs.",
+  "h1": "Half Guard",
+  "lede": "Half guard is the position where you are on the bottom and trap one of your opponent's legs between your legs. It is often the last line of defense before a pass, and with the right frames and underhook it is also a strong place to sweep from.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "The guard player's legs are wrapped around one of the top player's legs, usually with the feet crossed or hooked. The top player's other leg is free.",
+        "The fight is about the upper body. If the bottom player is flat on their back, the top player is winning. If the bottom player is on their side with an underhook, the bottom player is winning."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "For the person passing, flatten them first. Use a crossface to turn their head away, block or win the underhook, and keep your chest heavy on theirs.",
+        "Then free the trapped leg. You can slide your knee across their thigh with the [knee slice pass](knee-slice-pass), or keep them flat and work the foot out with a [smash pass](smash-pass) before stepping to side control or mount."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "For the guard player, do not stay flat. Frame on their neck or shoulder with your top arm, turn onto your side facing them and fight for the [underhook](underhook).",
+        "With the underhook, come up onto your elbow and drive into them. From there you can take the back, go to a single leg or sweep them over the trapped leg. If they crush your upper body, use a knee shield between you to make space, or go under them to [deep half guard](deep-half-guard)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they post their free leg wide, recover full guard by bringing your knee back inside. If they win the crossface and underhook, keep the knee shield and work to recover. If you sweep them, come up into top half guard and pass from there."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is half guard a good or bad position?",
+      "a": "It depends on the upper body. Lying flat with the top player crossfacing you is a bad half guard. On your side with an underhook, it is one of the best sweeping positions in BJJ."
+    },
+    {
+      "q": "What is the difference between half guard and deep half guard?",
+      "a": "In half guard you face your opponent and fight for the upper body. In deep half guard you go under them and wrap their trapped leg with your arms and legs, so their weight sits on top of you."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "deep-half-guard",
+    "lockdown",
+    "knee-slice-pass"
+  ]
+}

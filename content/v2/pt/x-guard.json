@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guarda X no Jiu-Jitsu: como funciona, raspagens e passagem",
+  "description": "A guarda X é uma guarda aberta em que você fica por baixo do adversário e cruza as pernas em X numa das pernas dele. Como manter, raspar e passar.",
+  "h1": "Guarda X",
+  "lede": "A guarda X é uma guarda aberta em que você fica por baixo do adversário e cruza as pernas em X numa das pernas dele. Ela tira a base dele, por isso é uma das melhores posições para raspar um adversário em pé.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Você fica de costas no chão, embaixo dele. Um braço abraça a perna que está perto da sua cabeça, e as suas duas pernas trabalham na outra perna dele: um pé engancha atrás do joelho e o outro empurra a frente do quadril.",
+        "As suas canelas se cruzam em X nessa perna. Ao esticar as pernas, você levanta essa perna e abre a base dele."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quem está por cima quer baixar o quadril e não deixar as pernas serem esticadas. Dobre os joelhos, tire o gancho de trás do joelho e recue a perna abraçada.",
+        "Se conseguir colocar o peso no quadril ou no peito do guardeiro, você passa para o lado. Ficar alto em uma perna só é exatamente o que a guarda X castiga."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Estique as duas pernas para abrir a base dele. Se ele cair para trás, continue abraçando a perna e suba por cima com a [levantada técnica](technical-standup). Se ele cair para a frente ou para o lado, acompanhe e suba por cima; veja a [raspagem da guarda X](x-guard-sweep) para os detalhes.",
+        "Para manter a guarda, fique perto dos pés dele, com os ombros por baixo, e mantenha a perna de perto bem abraçada. Se ele soltar essa perna, volte para a guarda borboleta."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Da guarda X você pode trocar para o single-leg X, pegar as costas se ele virar, ou levantar para um single leg. Se ele ajoelhar, volte para a [guarda borboleta](butterfly-guard) e recomece."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre a guarda X e o single-leg X?",
+      "a": "Na guarda X as suas pernas controlam uma perna dele e o seu braço segura a outra. No single-leg X braços e pernas trabalham todos na mesma perna."
+    },
+    {
+      "q": "Como chegar à guarda X?",
+      "a": "Na maioria das vezes, da guarda borboleta. Quando ele levanta ou inclina para a frente, deslize o quadril por baixo dele, abrace uma perna e transforme os ganchos em X na outra."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "x-guard-sweep",
+    "de-la-riva-guard",
+    "open-guard"
+  ]
+}

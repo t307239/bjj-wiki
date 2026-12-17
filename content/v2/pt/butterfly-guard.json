@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guarda borboleta no Jiu-Jitsu: ganchos, raspagens e passagem",
+  "description": "A guarda borboleta é uma guarda aberta sentada em que você encaixa os dois pés por dentro das coxas do adversário. Como jogar, raspar e passar.",
+  "h1": "Guarda borboleta",
+  "lede": "A guarda borboleta é uma guarda aberta sentada em que você encaixa os dois pés por dentro das coxas do adversário como ganchos. É uma das melhores guardas para raspar, porque os ganchos tiram o quadril dele do chão.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Você senta de frente para ele, com os joelhos dobrados e o peito dos pés enganchado por dentro das coxas dele. O peito fica perto e a cabeça fica na altura da dele ou acima.",
+        "Os braços buscam um underhook, o controle de um braço ou, com kimono, pegadas na manga e na gola. Sem pegada na parte de cima, os ganchos perdem quase toda a força."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quem passa quer deitar o guardeiro. Empurre a cabeça ou os ombros dele para o chão, mantenha o quadril baixo e para trás para os ganchos não levantarem você e feche os cotovelos.",
+        "Com ele deitado, a [passagem knee slice](knee-slice-pass), o toreando e as passagens que juntam os dois joelhos funcionam bem. Não fique com o tronco alto e o peso para a frente, porque é disso que as raspagens precisam."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "O ataque principal é a raspagem de gancho. Pegue um underhook de um lado e controle o outro braço dele, caia para o lado do braço controlado e levante com o gancho do lado do underhook para virá-lo.",
+        "Para manter a guarda, continue sentado e com os ganchos ativos. Se ele deitar você, faça enquadramento nos ombros ou no quadril, abra espaço com a fuga de quadril e sente de novo."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele inclinar para a frente ou levantar, entre por baixo para a [guarda X](x-guard). Se ele recuar, vá atrás da perna ou de um [single leg](single-leg-takedown). Se ele abaixar a cabeça, a guilhotina e o arm drag para as costas são ataques comuns."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A guarda borboleta funciona no sem kimono?",
+      "a": "Sim. Ela não depende de pegadas no kimono, então é uma das principais guardas abertas no sem kimono."
+    },
+    {
+      "q": "Por que minhas raspagens de borboleta não saem?",
+      "a": "Normalmente a parte de cima do corpo não está conectada. Sem underhook ou controle do braço, cair de lado só afasta você dele. Primeiro faça as pegadas, depois levante com o gancho."
+    }
+  ],
+  "related": [
+    "x-guard",
+    "open-guard",
+    "half-guard",
+    "knee-slice-pass"
+  ]
+}

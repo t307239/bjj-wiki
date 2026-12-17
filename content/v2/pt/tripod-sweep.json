@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Raspagem tripé da guarda aberta: passo a passo",
+  "description": "A raspagem tripé é uma raspagem da guarda aberta contra um adversário em pé: você segura os calcanhares dele e empurra o quadril.",
+  "h1": "Raspagem tripé",
+  "lede": "A raspagem tripé é uma raspagem da guarda aberta contra um adversário em pé: você segura os calcanhares dele, engancha um pé atrás de um tornozelo e empurra o quadril com o outro pé, e ele cai para trás. Costuma ser ensinada junto com a raspagem foice.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use da [guarda aberta](open-guard) quando ele fica em pé na sua frente, por exemplo depois de levantar para abrir a sua guarda fechada. Os pés dele precisam estar perto o bastante para você alcançar os dois calcanhares."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Fique de costas no chão com os pés na frente das pernas dele e segure atrás dos dois calcanhares.",
+        "Coloque um pé no quadril dele. Engache o outro pé atrás do calcanhar da outra perna dele, de modo que suas pernas cruzem o corpo dele na diagonal.",
+        "Puxe os dois calcanhares para você, para ele não conseguir dar um passo para trás.",
+        "Empurre o quadril esticando a perna, enquanto o gancho segura o calcanhar no lugar. Com os dois pés presos, ele cai para trás.",
+        "Continue segurando uma perna, sente quando ele cair e suba para ficar por cima."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empurrar sem segurar os calcanhares. Ele só dá um passo para trás e mantém o equilíbrio.",
+        "Colocar o pé na coxa ou no joelho em vez do quadril. O empurrão perde alavanca e força o joelho dele.",
+        "Ficar de costas depois que ele cai. Suba na hora, senão ele volta a ficar em pé."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele jogar o peso para a frente em cima do pé no quadril, troque para a [raspagem foice](sickle-sweep): mantenha um calcanhar e corte a outra perna por trás. Se ele recuar para longe, monte a guarda de novo e espere ele se aproximar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre a raspagem tripé e a raspagem foice?",
+      "a": "As duas começam com as mesmas pegadas nos calcanhares. Na tripé você empurra o quadril e trava o outro tornozelo com um gancho. Na foice você corta a perna livre dele por trás com a sua perna."
+    },
+    {
+      "q": "Quantos pontos vale uma raspagem?",
+      "a": "Nas regras da IBJJF, a raspagem vale 2 pontos quando você sai da guarda, termina por cima e mantém a posição por três segundos."
+    }
+  ],
+  "related": [
+    "sickle-sweep",
+    "open-guard",
+    "balloon-sweep",
+    "de-la-riva-guard"
+  ]
+}

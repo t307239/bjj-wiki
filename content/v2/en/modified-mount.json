@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Modified Mount in BJJ: Staying on Top When They Turn",
+  "description": "Modified mount is a mount variation used when your opponent turns onto their side. How to hold it, what to attack, and how to escape it.",
+  "h1": "Modified Mount",
+  "lede": "Modified mount is a mount variation used when your opponent turns onto their side: one knee stays tight to their back and the other foot posts by their head. It keeps you on top during their escape and opens the armbar and the back.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Your weight shifts toward their back. The knee on that side stays on the mat, pressed against their back so they cannot roll you. The other leg comes up, with the foot posted on the mat near their head and the knee high.",
+        "One arm often goes under their head or around their top arm. Many coaches call this shape technical mount; the name varies between schools."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "The goal is to keep them on their side without getting rolled. Stay heavy on their top shoulder and keep the posted foot wide for base.",
+        "Their top arm is often exposed here, which sets up the [armbar](armbar), and in the gi a collar choke. Follow their movement rather than forcing them flat."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Turning to your side is part of the [elbow-knee escape](elbow-knee-escape), so it is not a mistake by itself. The danger is exposing your top arm or your back. Keep the top elbow tight to your body and your hand near your neck.",
+        "From your side, frame on their knee, hip escape, and slide your knee inside to recover half guard. Do this before they settle their weight."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they turn further away, slide the hooks in and take the [back](back-mount). If they turn back flat, return to full [mount](mount) or S-mount. If you lose your base, drop to side control rather than getting rolled."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is modified mount the same as technical mount?",
+      "a": "The names overlap. Many coaches use technical mount for this shape with one foot posted near the head, and some schools call it modified mount."
+    },
+    {
+      "q": "When should I switch to modified mount?",
+      "a": "When your opponent turns onto their side to escape. Staying in a square mount while they turn makes it easier for them to slide a knee in or roll you."
+    }
+  ],
+  "related": [
+    "mount",
+    "s-mount",
+    "back-mount",
+    "armbar"
+  ]
+}

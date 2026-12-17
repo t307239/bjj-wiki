@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guarda 50/50 no Jiu-Jitsu: chaves de pé, raspagens e saída",
+  "description": "A guarda 50/50 é um enganche de pernas em que os dois enrolam uma perna na perna correspondente do outro, na mesma forma. Como funciona e como sair.",
+  "h1": "Guarda 50/50",
+  "lede": "A guarda 50/50 é um enganche de pernas em que os dois enrolam uma perna na perna correspondente do outro, na mesma forma. Como a posição é igual para os dois, qualquer um pode raspar ou atacar as pernas.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "A sua perna de dentro passa entre as pernas dele e a de fora envolve o quadril dele, prendendo a perna dele entre as suas. As pernas dele prendem a sua perna desse lado como num espelho.",
+        "Os pés presos ficam ao lado do quadril um do outro. Quem controla o pé do adversário e esconde o próprio pé leva vantagem."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Muitas vezes um está de joelhos ou tentando levantar enquanto o outro está sentado. Quem quer passar ou sair deve primeiro esconder o calcanhar: estique a ponta do pé, mantenha o pé colado no quadril do outro e não deixe ele abraçar.",
+        "Dali, solte o joelho preso girando o quadril e tirando a perna, ou use a posição para subir por cima."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "O guardeiro abraça o pé e ataca com a [chave de pé reta](ankle-lock) ou com o [heel hook por dentro](inside-heel-hook), onde as regras permitem. Ele também pode subir por cima como raspagem ou girar por baixo até as costas com o [berimbolo](berimbolo).",
+        "Para manter a posição, feche os joelhos e mantenha a perna de fora sobre o quadril dele para ele não tirar a perna. No treino, aplique o heel hook devagar; o joelho pode se machucar antes de doer."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele tirar a perna, emende um leg drag ou suba por cima. Se ele tentar levantar, troque para o single-leg X. Se ele atacar o seu pé primeiro, proteja primeiro o calcanhar e solte o joelho antes de atacar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Pode dar heel hook da 50/50 em campeonato?",
+      "a": "Depende das regras. Nas regras da IBJJF o heel hook é proibido com kimono e, no sem kimono, só é permitido para faixas marrom e preta. Outros eventos têm regras próprias, então confira antes de competir."
+    },
+    {
+      "q": "Por que se chama 50/50?",
+      "a": "Porque os dois fazem a mesma forma. Cada um tem as mesmas chances de atacar, raspar ou ser atacado."
+    }
+  ],
+  "related": [
+    "inside-heel-hook",
+    "ankle-lock",
+    "bjj-leg-entanglement-fundamentals",
+    "berimbolo"
+  ]
+}

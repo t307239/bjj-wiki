@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Como pegar as costas no Jiu-Jitsu: da tartaruga às costas",
+  "description": "Pegar as costas é qualquer movimento que coloca você atrás do adversário com controle da parte de cima do corpo dele. Da tartaruga.",
+  "h1": "Pegar as costas",
+  "lede": "Pegar as costas é qualquer movimento que coloca você atrás do adversário com controle da parte de cima do corpo dele e os ganchos colocados. Esta página mostra a versão mais comum: pegar as costas a partir da tartaruga com a pegada de cinto.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Você está ao lado ou atrás do adversário enquanto ele está na [tartaruga](turtle-position), apoiado nas mãos e nos joelhos. Ele está tentando levantar, rolar para repor a guarda ou ficar fechado esperando.",
+        "Coloque o peito nas costas dele antes de pensar nos ganchos. O controle da parte de cima vem primeiro."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Feche a [pegada de cinto](seat-belt-control): um braço por cima do ombro dele, o outro por baixo da axila do lado de lá, mãos juntas no peito dele.",
+        "Mantenha o peito colado nas costas dele e acompanhe o movimento dele, em vez de esticar os braços.",
+        "Coloque um pé por dentro da coxa dele como primeiro gancho, com o joelho apontando para baixo.",
+        "Caia de lado levando-o junto e coloque o outro pé como segundo gancho.",
+        "Com os dois ganchos colocados, estabilize a [pegada nas costas](back-mount) antes de atacar o [mata-leão](rear-naked-choke)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Buscar os ganchos antes de a pegada de cinto estar firme. Sem controle da parte de cima, ele derruba você ou vira de frente.",
+        "Cruzar os pés na frente dele. Ele pode prender e apertar seus tornozelos, ou usar a abertura para escapar.",
+        "Deixar espaço entre o seu peito e as costas dele, o que permite que ele escorregue para o lado."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele sentar ou girar para dentro e ficar de frente para você, solte as costas e comece a passar a guarda em vez de correr atrás. Se ele ficar de pé, mantenha o peito nas costas dele, feche as mãos na cintura e traga-o de volta para o chão."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quantos pontos vale pegar as costas?",
+      "a": "Nas regras da IBJJF, o controle das costas com os dois ganchos vale 4 pontos depois de mantido por três segundos."
+    },
+    {
+      "q": "Qual a diferença entre pegar as costas e o controle das costas?",
+      "a": "Pegar as costas é o movimento que coloca você atrás dele. O controle das costas é a posição que você mantém quando o peito está nas costas dele e os dois ganchos estão colocados."
+    }
+  ],
+  "related": [
+    "back-mount",
+    "seat-belt-control",
+    "turtle-position",
+    "rear-naked-choke"
+  ]
+}

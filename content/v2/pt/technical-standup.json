@@ -1,0 +1,58 @@
+{
+  "kind": "escape",
+  "title": "Levantada técnica no Jiu-Jitsu: como levantar com segurança",
+  "description": "A levantada técnica é um jeito de levantar a partir de sentado sem se expor. Passo a passo, erros comuns e quando usar.",
+  "h1": "Levantada técnica",
+  "lede": "A levantada técnica é um jeito de levantar a partir de sentado sem se expor, com uma mão e um pé no tatame e o outro braço na frente para bloquear. Ela mantém sua cabeça longe do adversário e deixa você numa base equilibrada.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Só levante quando houver distância entre vocês. Se ele estiver perto o bastante para cair em cima de você, fique sentado e use os pés.",
+        "Sente sobre um lado do quadril, mantenha o antebraço livre na frente do rosto e olhe o quadril dele, não as mãos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Sente sobre um lado do quadril, apoie a mão desse lado no tatame atrás de você e plante o pé do lado oposto perto do quadril.",
+        "Levante o antebraço livre na frente do rosto, ou coloque essa mão na perna dele para manter a distância.",
+        "Empurre com a mão apoiada e com o pé plantado para tirar o quadril do tatame.",
+        "Passe a perna livre para trás por baixo do corpo, entre a mão apoiada e o pé plantado, e apoie-a atrás de você.",
+        "Fique em pé numa base com um pé à frente e as mãos altas, e então recue para ganhar distância ou avance para pegar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Levantar reto com as duas mãos fora do tatame. Sua cabeça vai para frente, perto das mãos e dos joelhos dele.",
+        "Passar a perna pela frente em vez de para trás por baixo do corpo. Você fica perto dele e sem equilíbrio.",
+        "Levantar quando ele já está perto. Fique na guarda até ter espaço."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele avançar enquanto você levanta, sente de volta na [guarda sentada](sitting-guard) e coloque os pés no quadril dele. Se ele pegar sua perna, mantenha o quadril para trás, ou volte ao tatame e use a [fuga de quadril](hip-escape) para criar espaço.",
+        "O mesmo movimento é ensinado na defesa pessoal como [levantar em base](stand-in-base)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A levantada técnica é o mesmo que levantar em base?",
+      "a": "Sim. É o mesmo movimento com outro nome, e é uma das primeiras coisas ensinadas em muitos programas de defesa pessoal."
+    },
+    {
+      "q": "Quando usar a levantada técnica no Jiu-Jitsu?",
+      "a": "Quando você está sentado, o adversário está em pé a certa distância e você quer voltar a ficar de pé em vez de jogar guarda. Não use quando ele estiver perto o bastante para cair em cima de você."
+    }
+  ],
+  "related": [
+    "stand-in-base",
+    "sitting-guard",
+    "granby-roll",
+    "hip-escape"
+  ],
+  "video": "WVmPijtk9sw"
+}

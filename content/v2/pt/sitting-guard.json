@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guarda sentada no Jiu-Jitsu: como jogar e como passar",
+  "description": "A guarda sentada é uma guarda aberta em que você senta de frente para o adversário, com uma mão apoiada atrás. Como jogar, atacar e passar.",
+  "h1": "Guarda sentada",
+  "lede": "A guarda sentada é uma guarda aberta em que você senta de frente para o adversário, com uma mão apoiada atrás e os pés ativos nas pernas dele. Ela deixa você móvel e permite atacar com raspagens, arm drags e levantadas em vez de esperar de costas no tatame.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Você senta sobre o quadril de frente para o adversário, com uma mão apoiada no tatame atrás e a outra livre para pegadas. Os pés tocam o quadril, os joelhos ou os tornozelos dele, e a cabeça fica alta, sobre o quadril, para você poder ir para frente ou para trás.",
+        "Ela é muito usada contra um adversário em pé ou de joelhos. Muitos atletas a usam como ligação entre a guarda fechada, a guarda borboleta e a volta para a posição em pé."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quem está passando quer deitar o adversário de costas. Pressão na cabeça ou nos ombros, um empurrão no braço de apoio ou um passo rápido por fora das pernas tiram a postura de que essa guarda precisa.",
+        "Fique fora do alcance da mão livre e mantenha o quadril para trás para ele não pegar uma perna. Controle os joelhos ou os tornozelos, jogue as pernas para um lado e passe enquanto as costas dele estão no tatame."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Na guarda sentada você ataca indo para frente. Pegue um punho e puxe para o outro lado num [arm drag](arm-drag) para as costas, enganche uma perna com a canela para desequilibrar, ou suba num [single leg](single-leg-takedown).",
+        "Para manter a guarda, deixe os pés conectados ao quadril ou às pernas dele e a mão de apoio pronta para se mover. Se ele passar por fora das pernas, deite e use os pés e o quadril para repor a guarda, ou faça a [levantada técnica](technical-standup) e recomece em pé."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele colocar peso para frente, coloque os pés por dentro das coxas dele para a [guarda borboleta](butterfly-guard) e eleve. Se ele recuar, siga com uma levantada ou um single leg. Se ele deitar você, recupere a guarda fechada ou a meia-guarda antes que ele se firme nos 100 quilos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A guarda sentada é boa para iniciantes?",
+      "a": "Sim. Ela ensina a manter a cabeça alta e a ficar ativo em vez de deitar. Comece com metas simples: uma mão apoiada, os pés no quadril dele e levantar com segurança."
+    },
+    {
+      "q": "Qual a diferença entre guarda sentada e guarda borboleta?",
+      "a": "Na guarda borboleta os dois pés ficam enganchados por dentro das coxas e você costuma estar perto do adversário. A guarda sentada é uma posição sentada mais solta, em que os pés podem estar em qualquer parte das pernas e muitas vezes você mantém mais distância."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "arm-drag",
+    "technical-standup",
+    "open-guard"
+  ]
+}

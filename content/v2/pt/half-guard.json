@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Meia-guarda no Jiu-Jitsu: como jogar e como passar",
+  "description": "A meia-guarda é a posição em que você está por baixo e prende uma das pernas do adversário entre as suas pernas.",
+  "h1": "Meia-guarda",
+  "lede": "A meia-guarda é a posição em que você está por baixo e prende uma das pernas do adversário entre as suas pernas. Muitas vezes é a última defesa antes da passagem, e com as molduras certas e o underhook também é um ótimo lugar para raspar.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "As pernas de quem faz a guarda envolvem uma das pernas de quem está por cima, normalmente com os pés cruzados ou enganchados. A outra perna de quem está por cima fica livre.",
+        "A briga é na parte de cima do corpo. Se quem está por baixo está chapado de costas, quem está por cima está ganhando. Se quem está por baixo está de lado com o underhook, quem está por baixo está ganhando."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quem vai passar, primeiro deixe-o chapado. Use o cross-face para virar a cabeça dele para o outro lado, bloqueie ou ganhe o underhook e mantenha o peito pesado sobre o dele.",
+        "Depois solte a perna presa. Você pode deslizar o joelho por cima da coxa dele com a [passagem knee slice](knee-slice-pass), ou mantê-lo chapado e tirar o pé com a [passagem smash](smash-pass) antes de ir para os 100 quilos ou a montada."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quem faz a guarda, não fique chapado. Faça uma moldura no pescoço ou no ombro dele com o braço de cima, vire de lado de frente para ele e brigue pelo [underhook](underhook).",
+        "Com o underhook, suba no cotovelo e empurre o corpo contra ele. Daí você pode pegar as costas, entrar num single leg ou raspar por cima da perna presa. Se ele esmagar a parte de cima do seu corpo, use o joelho como escudo entre vocês para criar espaço, ou entre por baixo dele na [meia-guarda profunda](deep-half-guard)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele abrir muito a perna livre como base, recupere a guarda fechada trazendo o joelho de volta para dentro. Se ele ganhar o cross-face e o underhook, mantenha o joelho como escudo e trabalhe para repor. Se você raspar, suba na meia-guarda por cima e passe dali."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A meia-guarda é uma posição boa ou ruim?",
+      "a": "Depende da parte de cima do corpo. Chapado de costas com cross-face é uma meia-guarda ruim. De lado com o underhook, é uma das melhores posições para raspar no Jiu-Jitsu."
+    },
+    {
+      "q": "Qual a diferença entre meia-guarda e meia-guarda profunda?",
+      "a": "Na meia-guarda você fica de frente para ele e briga pela parte de cima do corpo. Na meia-guarda profunda você entra por baixo e envolve a perna presa com os braços e as pernas, e o peso dele fica em cima de você."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "deep-half-guard",
+    "lockdown",
+    "knee-slice-pass"
+  ]
+}

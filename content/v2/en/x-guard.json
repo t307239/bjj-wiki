@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "X-Guard in BJJ: How It Works, Sweeps and How to Pass",
+  "description": "X-guard is an open guard where you lie under your opponent and cross your legs in an X on one of their legs. How to hold it, sweep, and pass it.",
+  "h1": "X-Guard",
+  "lede": "X-guard is an open guard where you lie under your opponent and cross your legs in an X on one of their legs. It takes away their base, so it is one of the strongest positions for sweeping a standing opponent.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "You lie on your back underneath them. One arm hugs the leg near your head, while both of your legs work on their other leg: one foot hooks behind their knee and the other foot pushes on the front of their hip.",
+        "Your shins cross in an X on that leg. By stretching your legs you can lift that leg and spread their stance."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "The person on top wants to lower their hips and stop being stretched. Bend your knees, push the hook off the back of your knee, and step the hugged leg back out.",
+        "If you can bring your weight down onto the guard player's hips or chest, you can pass to the side. Standing tall on one leg is exactly what X-guard punishes."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Extend both legs to split their stance. If they fall backward, keep hugging the leg and come up on top with a [technical standup](technical-standup). If they fall forward or to the side, follow them and come up on top; see [X-guard sweep](x-guard-sweep) for the details.",
+        "To keep the guard, stay close to their feet with your shoulders under them and keep the near leg hugged tight. If they free that leg, go back to butterfly guard."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "From X-guard you can switch to single-leg X, take the back if they turn away, or stand up into a single leg takedown. If they kneel down, return to [butterfly guard](butterfly-guard) and start again."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between X-guard and single-leg X?",
+      "a": "In X-guard your legs control one of their legs while your arm holds the other leg. In single-leg X your arms and legs all work on the same leg."
+    },
+    {
+      "q": "How do you get to X-guard?",
+      "a": "Most often from butterfly guard. When they stand up or lean forward, slide your hips under them, hug one leg and turn your hooks into the X on the other."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "x-guard-sweep",
+    "de-la-riva-guard",
+    "open-guard"
+  ]
+}

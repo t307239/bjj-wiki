@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guarda laço no Jiu-Jitsu: como funciona, raspagem e passagem",
+  "description": "A guarda laço é uma guarda aberta de kimono em que você segura a manga do adversário e enrola a perna por fora desse braço. Como jogar e passar.",
+  "h1": "Guarda laço (lasso)",
+  "lede": "A guarda laço é uma guarda aberta de kimono em que você segura a manga do adversário e enrola a perna por fora desse braço. O laço prende o braço e a postura dele, por isso é uma guarda forte para controlar quem passa em pé ou de joelhos.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Você segura uma manga, e a perna do mesmo lado dá a volta por fora desse braço, de modo que a canela atravessa a parte de cima do braço e o pé fica na frente do ombro ou do peito dele.",
+        "A outra perna normalmente trabalha no quadril, no outro bíceps como na [guarda aranha](spider-guard) ou na perna da frente como na [guarda De La Riva](de-la-riva-guard). O laço mantém a distância de um lado enquanto a outra perna desequilibra."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quem está por cima quer quebrar a pegada na manga e prender a perna do laço. Mantenha o cotovelo colado no corpo para a perna não entrar fundo e empurre o joelho do laço para o chão.",
+        "Com a perna presa, contorne para o lado do laço e passe. Afastar-se com a pegada ainda montada só ajuda o guardeiro, porque o laço puxa você de volta."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "O guardeiro desequilibra com o laço e com a outra perna e raspa para o lado ou por cima da cabeça. O braço enrolado também fica exposto à [omoplata](omoplata) e ao triângulo.",
+        "Para manter a guarda, segure a manga firme e deixe a perna do laço pesada sobre o braço dele. Se ele prender a perna, refaça o laço ou troque para a guarda aranha antes que ele se ajeite."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele jogar o peso para trás para quebrar a pegada, sente e suba por cima. Se ele contornar, coloque a perna livre na De La Riva. Se ele levantar a postura com força, puxe de volta com a manga e o laço."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Dá para jogar guarda laço no sem kimono?",
+      "a": "Não do mesmo jeito. Ela precisa da pegada na manga, então é uma guarda de kimono."
+    },
+    {
+      "q": "Qual a diferença entre a guarda laço e a guarda aranha?",
+      "a": "Na guarda aranha você empurra a manga com o pé no bíceps dele. Na guarda laço a perna dá a volta por fora do braço, o que prende o braço com mais força, mas demora mais para soltar."
+    }
+  ],
+  "related": [
+    "spider-guard",
+    "de-la-riva-guard",
+    "open-guard",
+    "omoplata"
+  ]
+}

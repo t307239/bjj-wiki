@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Closed Guard in BJJ: How to Attack and How to Open It",
+  "description": "Closed guard is the position where you are on your back with your legs wrapped around your opponent's waist and your ankles crossed behind them.",
+  "h1": "Closed Guard",
+  "lede": "Closed guard is the position where you are on your back with your legs wrapped around your opponent's waist and your ankles crossed behind them. It is the first guard most people learn, and it gives the bottom player sweeps and submissions while keeping the top player in place.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "The guard player lies on their back with both legs around the top player's waist and the ankles locked. The top player kneels between the legs.",
+        "Whoever controls the posture controls the position. If the top player sits tall, the guard player has little to attack. If their posture is broken forward, the guard player's attacks open up."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "For the person passing, the first job is posture. Sit your hips back, keep your back straight and place your hands on their hips or belt, not on their chest.",
+        "Once your posture is safe, open the guard. Bring one knee up under their tailbone or stand up, then push their knee down to break the ankles apart. Only start passing after the legs are open."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "For the guard player, keep your knees pulled in and break their posture by pulling with your legs and a collar or sleeve grip. Angle your hips to the side instead of lying flat.",
+        "From a broken posture, attack the [armbar](armbar) and the [triangle choke](triangle-choke). If they sit up tall to escape, use the [hip bump sweep](hip-bump-sweep). If they lean back with a hand on the mat, the [scissor sweep](scissor-sweep) is there."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "When they break your ankles open or stand up, move to open guard right away: feet on the hips, grips on the sleeves. A successful sweep puts you on top in mount. If they pass, frame and recover half guard rather than letting them settle."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do you open someone's closed guard?",
+      "a": "Get good posture first, then create an angle. The usual ways are to place a knee under their tailbone and push the other knee down, or to stand up with your hands on their hips and let gravity pull their legs apart."
+    },
+    {
+      "q": "Is closed guard still useful in no-gi?",
+      "a": "Yes. Without gi grips, people control posture with overhooks, wrist control or a grip behind the head. Many of the same attacks work, like the armbar, the triangle and the kimura."
+    }
+  ],
+  "related": [
+    "open-guard",
+    "half-guard",
+    "hip-bump-sweep",
+    "triangle-choke"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Russian tie no Jiu-Jitsu: o controle de dois contra um",
+  "description": "O Russian tie é uma pegada de dois contra um em que você controla um braço do adversário com os seus dois, com o peito contra o ombro dele.",
+  "h1": "Russian tie (dois contra um)",
+  "lede": "O Russian tie é uma pegada de dois contra um em que você controla um braço do adversário com os seus dois, com o peito contra o ombro dele. Ele anula esse braço e prepara o single leg e a pegada nas costas, em pé ou da guarda sentada.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Uma mão segura o punho dele. O outro braço passa por cima do braço dele, com a sua axila sobre o ombro dele e a mão segurando o seu próprio punho ou o braço dele perto do cotovelo.",
+        "O seu quadril fica ao lado do quadril dele, não na frente. O braço dele fica preso contra o seu peito e a mão livre dele tem dificuldade para alcançar você."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quem tem a pegada, o objetivo é ficar do lado dele e manter o peso no braço preso. Apoie o peito sobre esse braço para ele ter que carregar você.",
+        "Daqui, baixe o nível e pegue a perna mais próxima para um [single leg](single-leg-takedown), ou solte o punho, passe por trás e pegue as costas. Você também pode transformar em [arm drag](arm-drag), puxando o braço para o outro lado quando ele der um passo."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quem está preso, o perigo é ficar de lado. Vire o peito de volta para ele e mantenha o cotovelo do braço preso colado nas costelas.",
+        "Dê um passo na direção dele para ficar de frente e gire a mão presa para baixo e para dentro para soltá-la. A mão livre pode empurrar a cabeça dele ou bloquear o ombro mais próximo para ele não descer nas suas pernas."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele ficar de frente, pegue um [underhook](underhook) ou uma pegada na nuca e continue buscando o ângulo. Se ele puxar o braço de volta com força, acompanhe e entre nas pernas. Na guarda sentada, a mesma pegada deixa você subir de lado e ir para as costas dele."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre Russian tie e arm drag?",
+      "a": "No Russian tie você segura o braço e fica do lado dele para montar o ataque. No arm drag você puxa o braço para o outro lado do seu corpo para passar por ele e ir para as costas. Muitas vezes o tie leva ao arm drag."
+    },
+    {
+      "q": "O Russian tie funciona de kimono?",
+      "a": "Sim. Funciona do mesmo jeito com e sem kimono. De kimono, você também pode segurar a manga em vez do punho."
+    }
+  ],
+  "related": [
+    "arm-drag",
+    "single-leg-takedown",
+    "underhook",
+    "snap-down"
+  ]
+}

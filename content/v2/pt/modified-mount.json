@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Montada modificada no Jiu-Jitsu: quando ele vira de lado",
+  "description": "A montada modificada é uma variação da montada usada quando o adversário vira de lado. Como manter, o que atacar e como escapar.",
+  "h1": "Montada modificada",
+  "lede": "A montada modificada é uma variação da montada usada quando o adversário vira de lado: um joelho fica colado nas costas dele e o outro pé fica apoiado perto da cabeça. Ela mantém você por cima durante a fuga dele e abre o armlock e as costas.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Seu peso vai para o lado das costas dele. O joelho desse lado fica no tatame, pressionado contra as costas dele para ele não raspar você. A outra perna sobe, com o pé apoiado no tatame perto da cabeça dele e o joelho alto.",
+        "Um braço costuma passar por baixo da cabeça dele ou em volta do braço de cima. Muitos professores chamam essa forma de montada técnica; o nome muda de academia para academia."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "O objetivo é mantê-lo de lado sem ser raspado. Fique pesado no ombro de cima dele e deixe o pé apoiado bem aberto para ter base.",
+        "O braço de cima dele costuma ficar exposto aqui, o que prepara o [armlock](armbar) e, de kimono, um estrangulamento na gola. Acompanhe o movimento dele em vez de forçar que ele volte a deitar de costas."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Virar de lado faz parte da [fuga cotovelo-joelho](elbow-knee-escape), então isso não é um erro por si só. O perigo é expor o braço de cima ou as costas. Mantenha o cotovelo de cima colado ao corpo e a mão perto do pescoço.",
+        "De lado, enquadre no joelho dele, faça a fuga de quadril e coloque o joelho por dentro para recuperar a meia-guarda. Faça isso antes que ele assente o peso."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele virar ainda mais, coloque os ganchos e pegue as [costas](back-mount). Se ele voltar a deitar de costas, volte para a [montada](mount) normal ou para a montada em S. Se perder a base, desça para os 100 quilos antes de ser raspado."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Montada modificada e montada técnica são a mesma coisa?",
+      "a": "Os nomes se misturam. Muitos professores chamam de montada técnica essa forma com um pé apoiado perto da cabeça, e algumas academias chamam de montada modificada."
+    },
+    {
+      "q": "Quando devo passar para a montada modificada?",
+      "a": "Quando o adversário vira de lado para escapar. Ficar na montada reta enquanto ele vira facilita para ele colocar o joelho ou raspar você."
+    }
+  ],
+  "related": [
+    "mount",
+    "s-mount",
+    "back-mount",
+    "armbar"
+  ]
+}
