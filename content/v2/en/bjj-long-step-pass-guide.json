@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Long Step Pass in BJJ: Step by Step",
+  "description": "The long step pass frees a trapped leg: you put your weight on their upper body and take one long step back, clearing their legs. Steps and mistakes.",
+  "h1": "Long Step Pass",
+  "lede": "The long step pass frees a trapped leg: you put your weight on their upper body and take one long step back, clearing their legs. It is often used when they block a knee slice.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "It often starts from the [headquarters](headquarters-pass) position or a [knee slice](knee-slice-pass) that they stop with a knee shield or [half guard](half-guard). Your knee is between their legs. Get a cross-face, an underhook or a grip on their far hip so your weight can rest on them."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Put your weight forward onto their chest or far hip with a cross-face, an underhook or a hip grip.",
+        "Lift your hips and pull your inside knee out from between their legs.",
+        "Step that leg far back and away, clearing their legs, so you land beside their hips with your chest still facing them.",
+        "Drop your hips low as you land, with your feet wide for balance.",
+        "Bring your chest onto theirs and settle into [side control](side-control), or go to [knee on belly](knee-on-belly) if they turn away."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Stepping with no weight on them. They sit up or turn in and recover guard.",
+        "Landing with your hips high. They get a knee back in front of you.",
+        "Leaving your leg hanging during a slow step. In rulesets that allow leg locks, that leg can be caught, so move decisively and check your ruleset."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they turn in and block the landing, put your knee back in and try the [knee slice](knee-slice-pass) again, or switch sides with the [back step](bjj-back-step-pass). If they keep their legs high and away from you, change to the [torreando](torreando-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the long step the same as the back step?",
+      "a": "No. In the long step you keep your chest facing them as you step. In the [back step](bjj-back-step-pass) you first turn your hips to face their legs."
+    },
+    {
+      "q": "Does the long step pass work in no-gi?",
+      "a": "Yes. A cross-face, an underhook or a grip around the hip replaces the gi grips."
+    }
+  ],
+  "related": [
+    "knee-slice-pass",
+    "headquarters-pass",
+    "bjj-back-step-pass",
+    "side-control"
+  ]
+}

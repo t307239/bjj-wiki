@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Passagem back step no Jiu-Jitsu: passo a passo",
+  "description": "Na passagem back step você vira o quadril de frente para as pernas dele e leva a perna livre para trás, passando pelo outro lado. Passos e erros comuns.",
+  "h1": "Passagem back step",
+  "lede": "Na passagem back step você vira o quadril de frente para as pernas dele e leva a perna livre para trás, passando pelo outro lado. Ela é útil quando ele bloqueia um lado com o knee shield ou a meia-guarda.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Ela costuma começar na [meia-guarda](half-guard) por cima ou num [knee slice](knee-slice-pass) que ele bloqueou. Prenda primeiro o tronco dele com o cross-face ou o underhook e segure o quadril ou a calça do lado de longe, para que ele não acompanhe o seu giro."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantenha o peito pesado sobre ele com o cross-face ou o underhook, para que os ombros dele fiquem no tatame.",
+        "Troque o quadril para ficar de frente para as pernas dele, com o peso apoiado no quadril de perto.",
+        "Leve a perna livre para trás e por fora das pernas dele, girando para o lado em que você quer passar.",
+        "Quando o giro afrouxar as pernas dele, puxe a perna que estava presa.",
+        "Vire de volta para ele, abaixe o quadril e estabilize nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Girar sem controlar o tronco dele. Ele sobe de lado e repõe a guarda ou pega as suas costas.",
+        "Deixar espaço entre o seu quadril e o dele durante o giro. Ele faz a fuga de quadril e coloca o joelho na frente de novo.",
+        "Girar devagar com as pernas soltas. Nas regras que permitem chave de pé, ele pode entrar numa leg entanglement; confira as regras e gire com controle."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele acompanhar o giro e fechar a meia-guarda do outro lado, volte para o [knee slice](knee-slice-pass) desse lado ou troque para o [leg drag](leg-drag-pass). Se ele virar de costas e ficar de joelhos, acompanhe na [tartaruga](turtle-position) e procure as costas."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre o back step e o long step?",
+      "a": "No back step você vira o quadril para as pernas dele antes de dar o passo. No [long step](bjj-long-step-pass-guide) você mantém o peito virado para ele e leva uma perna bem para trás."
+    },
+    {
+      "q": "O back step funciona no sem kimono?",
+      "a": "Sim. Use o cross-face ou o underhook e segure em volta do quadril dele em vez da calça."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "knee-slice-pass",
+    "bjj-long-step-pass-guide",
+    "side-control"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Passagem long step no Jiu-Jitsu: passo a passo",
+  "description": "A passagem long step solta uma perna presa: você joga o peso no tronco dele e dá um passo longo para trás, saindo das pernas dele. Passos e erros comuns.",
+  "h1": "Passagem long step",
+  "lede": "A passagem long step solta uma perna presa: você joga o peso no tronco dele e dá um passo longo para trás, saindo das pernas dele. Ela é muito usada quando ele bloqueia o knee slice.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Ela costuma começar na posição de [headquarters](headquarters-pass) ou num [knee slice](knee-slice-pass) que ele para com o knee shield ou a [meia-guarda](half-guard). O seu joelho está entre as pernas dele. Pegue o cross-face, o underhook ou o quadril do lado de longe, para poder apoiar o peso nele."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Jogue o peso para a frente, sobre o peito ou o quadril de longe dele, com o cross-face, o underhook ou a pegada no quadril.",
+        "Levante o quadril e tire o joelho de dentro do meio das pernas dele.",
+        "Leve essa perna num passo longo para trás e para longe, saindo das pernas dele, e caia ao lado do quadril dele com o peito ainda virado para ele.",
+        "Abaixe o quadril ao cair, com os pés afastados para equilibrar.",
+        "Leve o peito sobre o dele e estabilize nos [100 quilos](side-control), ou vá para o [joelho na barriga](knee-on-belly) se ele virar de costas."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dar o passo sem peso sobre ele. Ele senta ou vira para você e repõe a guarda.",
+        "Cair com o quadril alto. Ele coloca o joelho na frente de novo.",
+        "Deixar a perna para trás num passo lento. Nas regras que permitem chave de pé, essa perna pode ser pega; seja decidido e confira as regras."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele virar para você e bloquear a queda, coloque o joelho de volta e tente o [knee slice](knee-slice-pass) de novo, ou troque de lado com o [back step](bjj-back-step-pass). Se ele mantiver as pernas altas e longe, troque para a [toreando](torreando-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O long step é a mesma coisa que o back step?",
+      "a": "Não. No long step você mantém o peito virado para ele ao dar o passo. No [back step](bjj-back-step-pass) você primeiro vira o quadril para as pernas dele."
+    },
+    {
+      "q": "A passagem long step funciona no sem kimono?",
+      "a": "Sim. O cross-face, o underhook ou a pegada em volta do quadril substituem as pegadas no kimono."
+    }
+  ],
+  "related": [
+    "knee-slice-pass",
+    "headquarters-pass",
+    "bjj-back-step-pass",
+    "side-control"
+  ]
+}

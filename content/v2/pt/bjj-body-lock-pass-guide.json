@@ -1,0 +1,57 @@
+{
+  "kind": "pass",
+  "title": "Passagem body lock: passo a passo",
+  "description": "A passagem body lock envolve a cintura do adversário com os dois braços para travar o quadril dele enquanto você contorna as pernas. Passo a passo.",
+  "h1": "Passagem body lock",
+  "lede": "A passagem body lock envolve a cintura do adversário com os dois braços para travar o quadril dele enquanto você contorna as pernas. Funciona contra a guarda fechada, a guarda borboleta e a meia-guarda, com ou sem kimono.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Chegue perto do quadril dele e trave as mãos atrás da lombar. Mão com mão ou segurando o próprio punho, as duas pegadas funcionam. Mantenha a cabeça colada no peito dele e o quadril baixo para ele não conseguir te empurrar.",
+        "Contra a [guarda fechada](closed-guard), abra a guarda primeiro e trave as mãos quando as pernas dele descerem."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Trave as mãos atrás da lombar dele e puxe o quadril dele na sua direção.",
+        "Baixe o quadril e jogue o peso para a frente, para as costas dele ficarem no tatame e as pernas não terem espaço para empurrar.",
+        "Leve o quadril para um lado e prenda uma das pernas dele no tatame embaixo do seu quadril.",
+        "Passe a outra perna por cima da perna presa. Se ele prender o seu pé, você está na [meia-guarda](half-guard) dele com a trava ainda fechada.",
+        "Solte o pé empurrando o joelho dele para baixo com o outro pé e desça o joelho no tatame.",
+        "Só solte a trava quando estiver estável nos [100 quilos](side-control) ou na [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Deixar espaço entre o seu quadril e o dele. Ele faz a fuga de quadril e coloca o joelho na sua frente.",
+        "Travar as mãos alto, nas costelas. O quadril dele fica livre para girar e escapar.",
+        "Entrar com o pescoço exposto. Cole a cabeça no peito dele ou de um lado para ele não encaixar uma [guilhotina](guillotine-choke)."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele colocar um gancho de borboleta ou o joelho na frente, achate ele de novo com o peso antes de contornar. Se ele virar de lado para bloquear, troque para o [knee slice](knee-slice-pass). Se ele ficar de quatro, acompanhe e ataque da [tartaruga](turtle-position)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A passagem body lock funciona no sem kimono?",
+      "a": "Sim. Ela não usa pegadas na roupa, então funciona igual com e sem kimono."
+    },
+    {
+      "q": "Por que ele sempre foge com fuga de quadril do meu body lock?",
+      "a": "Normalmente o seu quadril está longe do dele. Mantenha o quadril perto, o peso em cima do quadril dele e as mãos travadas baixo nas costas."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "half-guard",
+    "knee-slice-pass",
+    "smash-pass"
+  ]
+}
