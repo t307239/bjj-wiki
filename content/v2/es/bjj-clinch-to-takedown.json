@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Del clinch al derribo en BJJ: underhooks, postura y final",
+  "description": "El clinch es el amarre de pie a corta distancia en el que ambos se sujetan la cabeza, los brazos o el cuerpo. Cómo pasar de ahí a un derribo.",
+  "h1": "Del clinch al derribo",
+  "lede": "El clinch es el amarre de pie a corta distancia en el que ambos se sujetan la cabeza, los brazos o el cuerpo. En BJJ es un punto de partida habitual para los derribos. El objetivo es ganar la posición interior, romper su postura y terminar antes de que pueda volver a ponerse de frente.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Pelea por el [underhook](underhook). El pummeling, meter tu brazo por dentro del suyo, es como lo ganas.",
+        "Mantén la cadera más baja que la suya y la cabeza arriba. La cadera baja te da potencia para empujar hacia delante.",
+        "Usa la frente sobre su hombro o su pecho para mover su postura, con la barbilla metida para proteger el cuello.",
+        "Haz que reaccione primero. Un empujón, un tirón o un cambio de nivel pone su peso en una pierna que puedes atacar."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Empieza haciendo pummeling para ganar un underhook. Cuando lo tengas, levanta un poco su brazo y acerca tu cadera. Desde ahí puedes cerrar las manos alrededor del cuerpo, bajar a un [derribo a una pierna](single-leg-takedown) o rodearlo hacia su espalda.",
+        "Si tienes un collar tie (agarre de nuca), tira de su cabeza hacia abajo para que empuje hacia arriba. Cuando se levante contra ti, cambia de nivel y entra a un [derribo a dos piernas](double-leg-takedown). Un dos contra uno sobre un brazo, o un [arm drag](arm-drag), también puede llevarte a su costado o a su espalda.",
+        "Cuando caiga, quédate pesado y empieza a pasar la guardia de inmediato. En el entrenamiento, derriba a tu compañero con control para que pueda caer con seguridad, y no lo proyectes más fuerte de lo que pide el drill."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Estar erguido con las piernas rectas. Puede levantarte o meterse bajo tu cadera.",
+        "Tirar solo con los brazos. Empuja con las piernas y acerca la cadera.",
+        "Entrar desde demasiado lejos o con la cabeza baja. Puede hacerte un sprawl o atraparte en un [control frontal de cabeza](front-headlock)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos puntos vale un derribo en BJJ?",
+      "a": "Según las reglas de la IBJJF, un derribo suma 2 puntos cuando caes arriba y mantienes la posición 3 segundos."
+    },
+    {
+      "q": "¿Necesito experiencia en lucha para esto?",
+      "a": "No. Unos pocos derribos básicos y un buen sprawl bastan para empezar, y te permiten elegir si pelear de pie o en el suelo."
+    }
+  ],
+  "related": [
+    "underhook",
+    "double-leg-takedown",
+    "single-leg-takedown",
+    "sprawl"
+  ]
+}

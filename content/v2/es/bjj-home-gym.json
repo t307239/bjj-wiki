@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Entrenar BJJ en casa: espacio, tatamis y drills en solitario",
+  "description": "Un pequeño espacio en casa te permite practicar movimientos de BJJ entre clases. Qué espacio y tatamis necesitas, qué drills hacer y cómo evitar lesiones.",
+  "h1": "Cómo montar tu espacio para entrenar BJJ en casa",
+  "lede": "Un pequeño espacio en casa te permite practicar movimientos de BJJ entre clases. No necesitas mucho: un suelo despejado, unos cuantos tatamis de espuma y una rutina corta que repitas. Entrenar en casa suma repeticiones, pero no reemplaza la clase con un compañero.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Despeja un espacio de unos metros por cada lado, lejos de muebles y esquinas afiladas.",
+        "Los tatamis de espuma tipo puzzle son la opción habitual. Elige tatamis más gruesos si piensas rodar o caer sobre ellos.",
+        "Las sesiones cortas y regulares rinden más que las largas y escasas. Con quince a veinte minutos unas cuantas veces por semana basta.",
+        "Un teléfono en un soporte te permite grabar tus drills y revisar tu técnica.",
+        "Un muñeco de grappling es opcional. La mayoría de los drills en solitario solo necesitan tu cuerpo."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Calienta unos minutos y luego elige de tres a cinco movimientos. Buenos básicos son el [escape de cadera](hip-escape), el puente, la [levantada técnica](technical-standup), las rodadas hacia adelante y hacia atrás, y el [granby roll](granby-roll). Haz cada uno despacio hacia los dos lados antes de añadir velocidad.",
+        "Cuando los básicos salgan fluidos, encadénalos en secuencias cortas, como un puente seguido de un escape de cadera y de vuelta a la guardia. También puedes repasar tú solo, paso a paso, una técnica de clase para que siga fresca en la próxima sesión.",
+        "Si viene un compañero de entrenamiento, mantén un ritmo suave y el espacio despejado. Sin un profesor ni un tatami completo, ve despacio, da el tap pronto y suelta despacio."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Hacer drills en un suelo duro. Las rodillas, los codos y la nuca se llevan los golpes.",
+        "Hacer cada drill rápido y descuidado. Las repeticiones lentas y limpias crean mejores hábitos.",
+        "Entrenar en casa en lugar de ir a clase. El timing y las reacciones solo llegan trabajando con un compañero."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo aprender BJJ en casa sin una academia?",
+      "a": "No del todo. Los drills en solitario mejoran tu movimiento y tu forma física, pero necesitas compañeros y un profesor para aprender el timing, la presión y una técnica segura."
+    }
+  ],
+  "related": [
+    "hip-escape",
+    "technical-standup",
+    "granby-roll",
+    "bjj-drilling-vs-rolling"
+  ]
+}

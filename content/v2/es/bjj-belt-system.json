@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Sistema de cinturones de BJJ: rangos, grados y niños",
+  "description": "El BJJ usa cinturones de colores para mostrar el rango. Los adultos van de blanco a azul, morado, marrón y negro. Cómo funcionan grados y promociones.",
+  "h1": "El sistema de cinturones de BJJ",
+  "lede": "El BJJ usa cinturones de colores para mostrar el rango. Los adultos van de blanco a azul, morado, marrón y negro. Las promociones las da tu instructor y suelen llevar años, no meses.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Cinturones de adultos en orden: blanco, azul, morado, marrón y negro.",
+        "La mayoría de las academias añaden hasta cuatro grados (rayas) a un cinturón para marcar el progreso antes del siguiente.",
+        "Los niños tienen sus propios cinturones, como gris, amarillo, naranja y verde. Según las reglas de la IBJJF, los cinturones de adulto empiezan a los 16 años.",
+        "Los cinturones negros ganan grados a lo largo de muchos años. Los grados más altos usan cinturones rojo y negro, rojo y blanco, y rojo.",
+        "No hay un calendario fijo. Decide tu instructor, según tu habilidad, tu comprensión y cómo entrenas."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Cada cinturón tiene un enfoque aproximado. En cinturón blanco aprendes a sobrevivir, escapar y entender las posiciones principales. Los [cinturones azules](bjj-blue-belt-game) construyen un juego básico y una defensa sólida, y los [cinturones morados](bjj-purple-belt-requirements) enlazan técnicas en un estilo propio. Los marrones pulen ese juego, y los [cinturones negros](bjj-black-belt-guide) tienen un juego completo y a menudo enseñan.",
+        "Las promociones suelen darse en clase por parte de tu instructor, y algunas academias hacen exámenes formales. Federaciones como la IBJJF fijan edades mínimas y tiempos requeridos en ciertos cinturones para inscribirse y competir, así que revisa sus reglas si piensas competir.",
+        "Pon tu atención en entrenar con constancia más que en el próximo cinturón. Para saber qué suelen buscar los instructores, consulta los [consejos para la promoción de cinturón](bjj-belt-promotion-tips)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Comparar tus tiempos con los de otras personas. La cantidad de entrenamiento y los criterios de cada academia cambian.",
+        "Tratar los grados como el objetivo. Marcan el progreso, pero lo que cuenta es la habilidad.",
+        "Dar por hecho que el mismo cinturón significa el mismo nivel en todas partes. Los criterios varían de una academia a otra."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto se tarda en conseguir el cinturón negro de BJJ?",
+      "a": "Normalmente muchos años de entrenamiento regular. No hay un tiempo fijo: depende de cuánto entrenes, tu experiencia previa y los criterios de tu academia."
+    },
+    {
+      "q": "¿Qué significan los grados de un cinturón?",
+      "a": "Marcan el progreso entre cinturones. La mayoría de las academias dan hasta cuatro antes del siguiente cinturón, pero cómo y cuándo se dan varía."
+    }
+  ],
+  "related": [
+    "bjj-belt-promotion-tips",
+    "bjj-blue-belt-game",
+    "bjj-purple-belt-requirements",
+    "bjj-black-belt-guide"
+  ]
+}

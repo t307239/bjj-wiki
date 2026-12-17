@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Ángulos y control en BJJ: por qué estar de frente es débil",
+  "description": "Un ángulo significa que tú estás de frente a tu compañero y él no puede ponerse de frente a ti. Cómo usar ángulos en guardia y arriba para atacar.",
+  "h1": "Ángulos y control en BJJ",
+  "lede": "Un ángulo significa que tú estás de frente a tu compañero y él no puede ponerse de frente a ti. Cuando están cara a cara, la fuerza decide mucho. Cuando te desplazas a un ángulo, todo tu cuerpo trabaja contra una pequeña parte del suyo.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Mueve la cadera, no solo los hombros. El ángulo depende de hacia dónde apunta tu cadera.",
+        "Desde la guardia, la mayoría de los ataques empiezan girando la cadera hacia un lado. La [llave de brazo](armbar), el [triángulo](triangle-choke) y el [barrido de tijera](scissor-sweep) lo necesitan.",
+        "Arriba, estar cruzado sobre su cuerpo es más fuerte que estar alineado con él. En [control lateral](side-control), tu pecho cruzado sobre el suyo le impide girar hacia ti.",
+        "Desequilíbralo hacia el lado donde no tiene mano ni pie para apoyarse. Ahí es donde el ángulo rinde.",
+        "Mantén un agarre o contacto con el cuerpo mientras te mueves. Un ángulo sin conexión solo le da espacio."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "En la [guardia cerrada](closed-guard), controla un brazo, apoya un pie en el tatami y úsalo para sacar la cadera hacia ese lado. Ahora tu cuerpo está en ángulo con el suyo, y su brazo y su cuello quedan alineados con tus piernas. Si levanta la postura, el mismo movimiento de cadera prepara un barrido.",
+        "Al pasar la guardia, evita entrar de frente contra sus piernas. Da un paso hacia un lado, como en el [pase de rodilla cruzada](knee-slice-pass) o el [pase torero](torreando-pass), para que sus piernas apunten lejos de ti. Una vez que pases, gira el pecho sobre él y baja la cadera para mantener la posición.",
+        "Para practicar, empieza rondas en una posición con un solo objetivo, como conseguir un ángulo desde la guardia antes de atacar. Ve despacio al principio y fíjate en cuánta menos fuerza necesita cada ataque cuando tu cadera está girada."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Atacar todavía de frente. Tu compañero puede encararte y empujar con los dos brazos.",
+        "Subir mucho la cadera y estrechar tu base arriba. Te vuelves fácil de barrer mientras te mueves.",
+        "Girar solo la parte superior del cuerpo. Tu cadera sigue frente a él y se pierde el ángulo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo consigo un ángulo contra un compañero más grande?",
+      "a": "Usa un marco o un agarre para fijarlo en su sitio y muévete tú en lugar de moverlo a él. Un pequeño desplazamiento de cadera suele bastar para dejar de estar de frente."
+    }
+  ],
+  "related": [
+    "bjj-pressure-fundamentals",
+    "closed-guard",
+    "side-control",
+    "guard-pass"
+  ]
+}

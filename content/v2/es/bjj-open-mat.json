@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Open mat de BJJ: etiqueta y cómo aprovechar el tiempo",
+  "description": "El open mat es tiempo de entrenamiento libre, sin clase: el tatami está abierto y tú eliges compañeros y qué trabajar. Etiqueta y cómo planificarlo.",
+  "h1": "Open mat de BJJ",
+  "lede": "El open mat es tiempo de entrenamiento libre, sin clase: el tatami está abierto y tú eliges compañeros y qué trabajar. Es un buen lugar para probar técnicas nuevas, y funciona mejor cuando llegas con un plan.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Llega con un objetivo, como pasar la guardia o escapar del control lateral.",
+        "Pide a tus compañeros rodar contigo y acepta un \"no\" con educación.",
+        "Ajústate a la intensidad de tu compañero y ríndete pronto.",
+        "Descansa entre rondas. Unas pocas rondas con foco enseñan más que muchas rondas cansado.",
+        "Para cuando avisen que se acabó el tiempo."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Elige un área antes de llegar: una posición débil, una técnica de las clases recientes o los escapes. Puedes pedirle a un compañero rondas posicionales, en las que empiezan en una posición y reinician cuando alguien pasa, barre o escapa. Los días en que estés cansado, rodar suave y fluido es otra opción.",
+        "Varía tus compañeros. Los cinturones más altos te muestran dónde están tus huecos, así que fíjate en cómo llegan a sus posiciones, no solo en cómo finalizan. Con compañeros de tu nivel, pon a prueba las cosas bajo presión real. Con alumnos más nuevos, rueda más suave y prueba tus movimientos nuevos.",
+        "Si visitas el open mat de otra academia, preséntate al instructor, lleva el equipo limpio y rueda con control. Eres un invitado, y que los locales te finalicen es normal."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rodar ronda tras ronda sin objetivo hasta que estás demasiado cansado para aprender.",
+        "Tratar cada ronda como una pelea que hay que ganar. El open mat es para practicar, no para llevar un marcador.",
+        "Corregir a tu compañero en mitad de una ronda. Guarda los consejos para después, y solo si te los pide."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Los cinturones blancos pueden ir al open mat?",
+      "a": "Sí. Diles a tus compañeros que eres nuevo, y la mayoría ajustará su ritmo."
+    },
+    {
+      "q": "¿Qué debo llevar al open mat?",
+      "a": "Un gi o una rashguard limpios, agua, sandalias para fuera del tatami y una toalla pequeña."
+    },
+    {
+      "q": "¿El open mat sirve para preparar una competición?",
+      "a": "Sí. Elige compañeros de un tamaño y un nivel parecidos a los tuyos, y empieza las rondas desde posiciones que esperas encontrar en un combate."
+    }
+  ],
+  "related": [
+    "bjj-drilling-vs-rolling",
+    "bjj-gi-culture-etiquette",
+    "bjj-training-tips"
+  ]
+}

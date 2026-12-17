@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Flow rolling y estado de flow en el entrenamiento de BJJ",
+  "description": "El flow es la sensación de moverte sin forzar, con toda tu atención en el sparring. Cómo funciona el flow rolling, cómo organizarlo y qué evitar.",
+  "h1": "Flow rolling y entrenar para el flow",
+  "lede": "El flow es la sensación de moverte sin forzar, con toda tu atención en el sparring. El flow rolling es una forma de entrenar ligera y cooperativa que hace más fácil alcanzarlo. Los dos compañeros se mueven, ceden y toman posiciones, y mantienen un ritmo tranquilo.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Mantén baja la resistencia. Los dos dejan que las técnicas empiecen y reaccionan como lo haría un oponente real, pero sin pelear fuerte.",
+        "Sigue moviéndote. Cuando una posición se estanca, cámbiala en lugar de aferrarte a ella.",
+        "Muestra las finalizaciones, no las termines. Toca la posición y sigue.",
+        "Respira despacio y afloja los agarres. La tensión vuelve bruscos tus movimientos y te cansa.",
+        "Ponte un solo foco, como las transiciones desde la media guardia, para que tu mente tenga algo simple que seguir."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Acuerda las reglas con tu compañero antes de empezar: el ritmo, si se muestran o se saltan las finalizaciones y cuándo parar. Entre tres y cinco minutos es suficiente. Un buen calentamiento, como el [granby roll](granby-roll) y el [escape de cadera](hip-escape), te ayuda a empezar suelto.",
+        "Durante el sparring, sigue el movimiento de tu compañero en lugar de planificar muy por adelantado. Si apoya una mano, busca el barrido o el brazo. Si te pasa la guardia, recupérala y sigue. Lo importante es pasar de una idea a la siguiente.",
+        "Después, tómate un minuto para anotar una transición que salió fluida y otra en la que te atascaste. Practica la que se atascó en tu próxima clase y luego vuelve a llevarla al flow rolling."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Convertir el flow rolling en un sparring duro. Si uno acelera, el otro tiene que pelear y se pierde el flow.",
+        "Aguantar posiciones para ganarlas. El flow rolling trata de moverse, no de puntuar.",
+        "Juzgarte durante el sparring. Deja el análisis para después."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿En qué se diferencia el flow rolling del drill?",
+      "a": "El drill repite una técnica de la misma manera muchas veces. El flow rolling une muchas técnicas en un orden libre, con poca resistencia y con los dos compañeros reaccionando."
+    },
+    {
+      "q": "¿Con quién hago flow rolling?",
+      "a": "Con un compañero en quien confíes para mantener un ritmo ligero. Los compañeros con experiencia suelen hacerlo bien porque pueden controlar la velocidad."
+    }
+  ],
+  "related": [
+    "bjj-drilling-vs-rolling",
+    "bjj-adaptation-bjj",
+    "bjj-breath-control-bjj",
+    "bjj-warm-up-routine"
+  ]
+}

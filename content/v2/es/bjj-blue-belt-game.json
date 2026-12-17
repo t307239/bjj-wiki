@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Cinturón azul de BJJ: construye tu propio juego",
+  "description": "En el cinturón azul empiezas a construir tu propio juego. Cómo elegir guardia y estilo de pase, profundizar en pocas técnicas y superar estancamientos.",
+  "h1": "Construye tu juego de cinturón azul",
+  "lede": "En el cinturón azul empiezas a construir tu propio juego. Ya conoces lo básico lo bastante bien como para planificar en lugar de solo sobrevivir, y empiezas a encontrar las posiciones que se adaptan a tu cuerpo y a tu estilo.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "La profundidad gana a la amplitud. Una guardia con algunos barridos y finalizaciones en los que confías vale más que muchas guardias que conoces a medias.",
+        "Elige una guardia para desarrollar, como la [guardia cerrada](closed-guard), la [media guardia](half-guard) o la [guardia mariposa](butterfly-guard).",
+        "Elige un estilo de pase: pases de presión como el de rodilla cruzada, o pases más rápidos como el [pase torero](torreando-pass).",
+        "Conecta tus técnicas, para que cuando defiendan una sepas cuál es el siguiente paso.",
+        "Los estancamientos son normales. La mayoría pasa por etapas en las que el progreso parece lento."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Elige tu guardia y tu pase, y dedica varias semanas a cada uno. Aprende algunas entradas, las defensas habituales y tu respuesta a cada una. El sparring posicional desde esa guardia te da muchos intentos en poco tiempo.",
+        "Mantén simples tus finalizaciones: la llave de brazo, el triángulo, la kimura y las estrangulaciones desde la montada y la espalda. Aprende las preparaciones y cómo mantener el control mientras finalizas.",
+        "Cuando te estanques, elige un punto débil y practícalo unas semanas antes de añadir nada nuevo. Rodar con compañeros nuevos o apuntarte a una competición también muestra huecos que el entrenamiento diario esconde."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Perseguir cada técnica nueva que ves en lugar de profundizar en lo que ya funciona.",
+        "Solo rodar y nunca hacer drills de tus movimientos principales.",
+        "Olvidar la defensa. Tus escapes siguen necesitando trabajo regular."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo elijo mi guardia?",
+      "a": "Prueba varias en el sparring y fíjate cuál te resulta natural para tu cuerpo y te mantiene seguro. Luego quédate con ella durante meses, no semanas. Tu instructor también puede sugerirte una que te encaje."
+    },
+    {
+      "q": "¿Deberían competir los cinturones azules?",
+      "a": "Es opcional, pero puede ayudar. Un combate muestra cómo aguanta tu juego contra alguien que no te conoce y revela huecos que es fácil pasar por alto en clase."
+    }
+  ],
+  "related": [
+    "bjj-belt-promotion-tips",
+    "bjj-purple-belt-requirements",
+    "bjj-guard-types-guide",
+    "bjj-submission-chain-guide"
+  ]
+}

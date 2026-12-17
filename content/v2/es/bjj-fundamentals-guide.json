@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Fundamentos de BJJ: base, postura, marcos y posición",
+  "description": "Los fundamentos del BJJ son las pocas ideas que hacen funcionar cada técnica: base, postura, marcos, agarres y posición. Qué son y cómo entrenarlos.",
+  "h1": "Fundamentos de BJJ",
+  "lede": "Los fundamentos del BJJ son las pocas ideas que hacen funcionar cada técnica: base, postura, marcos, agarres y posición. No son solo para principiantes. Los practicantes avanzados vuelven a ellos una y otra vez porque todo movimiento depende de ellos.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Base: una postura amplia, baja y equilibrada, difícil de empujar o de barrer.",
+        "Postura: espalda recta y cabeza arriba, para que sea más difícil estrangularte, bajarte o desarmarte.",
+        "[Marcos](frame): usa los huesos, no los músculos, para mantener la distancia. Un brazo recto o una rodilla bien colocada mantienen lejos a una persona más pesada.",
+        "Agarres: controla una manga, el cuello, una muñeca o la cabeza antes de atacar. Los buenos agarres ahorran energía.",
+        "Posición antes que finalización: avanza hacia las mejores posiciones, como la [montada](mount) y el control de espalda, y mantenlas antes de buscar finalizar."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Elige una idea por semana y búscala en cada drill y cada sparring. Si la semana es de postura, fíjate en cada vez que te bajan la cabeza y corrígelo enseguida.",
+        "El sparring posicional ayuda mucho. Empieza en una posición, como el control lateral, con un objetivo para cada uno: escapar o mantener. Las rondas cortas te dan muchas repeticiones del mismo problema.",
+        "Abajo, muévete con la cadera y las piernas, no con los brazos. El puente y el [escape de cadera](hip-escape) crean espacio para que tus brazos no se agoten."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Usar la fuerza en lugar de la palanca. Los brazos se cansan rápido y la técnica se vuelve descuidada.",
+        "Buscar una finalización desde una posición débil. Si falla, a menudo pierdes también la posición.",
+        "Moverte entre posiciones despacio y sin control. El espacio durante una transición es donde ocurren la mayoría de los escapes."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué se me cansan tanto los brazos al escapar desde abajo?",
+      "a": "La mayoría empuja con los brazos tensos. Usa los brazos como marcos para mantener el espacio, y deja que la cadera y las piernas hagan el movimiento con puentes y escapes de cadera."
+    },
+    {
+      "q": "¿Qué posiciones son mejores que otras?",
+      "a": "El control de espalda y la montada suelen considerarse las más fuertes, seguidas de la rodilla en el abdomen y el control lateral. Quedarte atrapado debajo de cualquiera de ellas es el peor lugar. Avanza hacia ellas y conserva lo que tienes."
+    }
+  ],
+  "related": [
+    "frame",
+    "hip-escape",
+    "mount",
+    "bjj-grip-fighting"
+  ]
+}

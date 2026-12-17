@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Sistemas de leg locks en BJJ: posiciones, entradas y defensa",
+  "description": "Un sistema de leg locks une varias posiciones de piernas para que, cuando defienden un ataque, pases al siguiente. Posiciones, entradas y defensa.",
+  "h1": "Sistemas avanzados de leg locks",
+  "lede": "Un sistema de leg locks une varias posiciones de piernas para que, cuando defienden un ataque, pases al siguiente. Abarca posiciones, entradas, finalizaciones y defensa, y solo funciona sobre una base de entrenamiento seguro.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Posiciones principales: single leg X (ashi garami), ashi garami exterior, el saddle (inside sankaku) y la [50/50](50-50-guard). Cada una controla la cadera y la rodilla de forma distinta.",
+        "El control de la cadera importa más que el agarre del pie. Si su cadera puede girar hacia fuera, la pierna se libera.",
+        "Las entradas más comunes son desde la guardia sentada, desde el pase de rodilla cruzada del que pasa y pasando por debajo de sus piernas desde la guardia.",
+        "Cuando bloquean un ataque, a menudo queda otra articulación libre. Si esconde el talón, puede quedar abierta la [llave de rodilla](knee-bar) o la llave de tobillo.",
+        "La defensa es la mitad del sistema. Aprende los escapes de cada posición desde la que atacas."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Empieza con una sola posición y aprende a mantenerla antes de finalizar desde ella. Mantén su rodilla atrapada entre tus piernas y su cadera girada para que no pueda ponerse de frente. Después aprende las una o dos finalizaciones que mejor funcionan ahí.",
+        "Luego añade las conexiones. Aprende a pasar de single leg X a ashi garami exterior y al saddle, y qué deja abierto cada defensa. Practica estos movimientos despacio con un compañero que conozca los escapes antes de usarlos en sparring en vivo.",
+        "Defiende en orden: saca tu rodilla de entre sus piernas, esconde el talón y luego libera la pierna. Si el talón ya está atrapado y girando, da el tap. Las reglas sobre heel hooks y reaping cambian según el cinturón, la división y el evento, así que revisa el reglamento antes de competir."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Buscar la finalización con un control de cadera flojo. El rival gira hacia fuera y la pierna se escapa.",
+        "Girar para salir con el talón atrapado. La rodilla puede lesionarse antes de que sientas dolor, así que da el tap.",
+        "Aprender solo ataques. Sin escapes, cada intercambio de leg locks pone en riesgo tus rodillas."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por dónde empiezo con los leg locks?",
+      "a": "Por la llave de tobillo recta, los enredos de piernas básicos y sus escapes. Añade los heel hooks más adelante, con un profesor y compañeros que den el tap pronto y suelten despacio."
+    },
+    {
+      "q": "¿Qué es la línea de la rodilla?",
+      "a": "Es la línea que cruza la articulación de la rodilla. Si las piernas del atacante están por encima de tu rodilla, controla la pierna y puede girar el talón. Pasar tu rodilla más allá de sus piernas es el primer objetivo de la mayoría de los escapes."
+    }
+  ],
+  "related": [
+    "bjj-leg-entanglement-fundamentals",
+    "50-50-guard",
+    "inside-heel-hook",
+    "best-bjj-leg-locks"
+  ]
+}

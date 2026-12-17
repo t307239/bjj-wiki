@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Lucha de agarres en BJJ: gi, no-gi y cómo romper agarres",
+  "description": "La lucha de agarres es la pelea por el control de las manos que ocurre antes de la mayoría de las técnicas. Los agarres principales y cómo romperlos.",
+  "h1": "Lucha de agarres",
+  "lede": "La lucha de agarres es la pelea por el control de las manos que ocurre antes de la mayoría de las técnicas. Quien tiene mejores agarres suele decidir adónde va el intercambio. Esta página cubre los principales agarres con gi y no-gi y cómo romper los que no quieres.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Con gi, el agarre de cuello controla la postura y el agarre de manga controla el brazo. Cuello y manga juntos es una combinación simple y fiable.",
+        "En no-gi, el control de muñeca sustituye al agarre de manga, y el [underhook](underhook) es el control más fuerte de la parte superior del cuerpo.",
+        "Rompe un agarre hacia el pulgar, donde los dedos se abren con más facilidad. No tires en línea recta contra toda la mano.",
+        "Agarra con un propósito. Cada agarre debería llevar a un pase, un barrido, un derribo o una finalización."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Ten un plan antes de tocar las manos. Decide qué agarre quieres primero, por ejemplo cuello y luego manga, y qué prepara. Mantén la espalda recta mientras peleas por él, porque una postura encorvada le regala agarres fáciles.",
+        "Para romper un agarre, usa dos manos contra una. Gira su muñeca hacia su pulgar y tira con fuerza, o aparta su mano mientras giras el cuerpo. Pasa a tu propio agarre justo después de romper el suyo, o simplemente volverá a agarrarte.",
+        "Arriba, quita los agarres al que juega guardia antes de intentar pasar. Abajo, mantén al menos un buen agarre en una manga, el cuello o el pantalón para que no pueda moverse con libertad. Un dos contra uno, tus dos manos sobre uno de sus brazos, controla un brazo tanto con gi como en no-gi."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Apretar lo más fuerte que puedes todo el tiempo. Se te cansan los antebrazos y más adelante en la ronda no puedes sujetar nada.",
+        "Tirar recto hacia atrás contra un agarre fuerte. Mejor gira su muñeca hacia el pulgar.",
+        "Dejar que agarre primero y solo reaccionar. Pelea por tu propio agarre mientras defiendes el suyo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es el agarre más importante en BJJ?",
+      "a": "Con gi, muchos profesores empiezan por el agarre de cuello porque controla la postura. En no-gi, el underhook cumple una función parecida controlando la parte superior del cuerpo."
+    },
+    {
+      "q": "¿Cómo evito que se me cansen los antebrazos?",
+      "a": "Agarra fuerte solo cuando importa y relaja la mano entre acciones. Romper agarres con las dos manos y con buenos ángulos también ahorra tus antebrazos."
+    }
+  ],
+  "related": [
+    "underhook",
+    "bjj-collar-and-elbow-control",
+    "guard-pass",
+    "bjj-grip-strength-bjj"
+  ]
+}

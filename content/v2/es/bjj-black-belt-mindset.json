@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Mentalidad de cinturón negro: cómo piensan los expertos",
+  "description": "Una mentalidad de cinturón negro no consiste en saber muchos movimientos, sino en cómo entrenas y piensas. Hábitos que puedes usar en cualquier cinturón.",
+  "h1": "Mentalidad de cinturón negro en BJJ",
+  "lede": "Una mentalidad de cinturón negro no consiste en saber muchos movimientos, sino en cómo entrenas y piensas. Los grapplers con experiencia siguen siendo curiosos, mantienen la calma en malas posiciones y siguen trabajando lo básico. Puedes empezar a crear estos hábitos en cualquier cinturón.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Profundidad antes que amplitud. Unas pocas técnicas que dominas valen más que muchas que conoces a medias.",
+        "Comodidad en malas posiciones. El tiempo que pasas abajo te enseña que la mayoría de las posiciones tienen respuesta.",
+        "Resolver problemas antes que ganar. Cada sparring es una oportunidad para probar una idea y ver qué pasa.",
+        "Los taps son información. Que te atrapen te muestra qué corregir después.",
+        "Enseñar y ayudar a otros forma parte del camino y profundiza tu propia comprensión."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Entra en cada sparring con una intención, como mantener tu guardia o finalizar desde una posición. Después, pregúntate qué funcionó, qué no y por qué. Así las rondas se vuelven estudio y no solo esfuerzo.",
+        "Dedica algunas rondas a empezar en posiciones que no te gustan, como el [control lateral](side-control) o la [montada por la espalda](back-mount) estando abajo. Mantén la calma, protégete y trabaja tus escapes. Con el tiempo el pánico desaparece y empiezas a ver opciones.",
+        "Vuelve una y otra vez a los [fundamentos](bjj-fundamentals-guide). Ayuda a los alumnos nuevos cuando puedas, entrena con gente de todos los niveles y cuida tu cuerpo para poder seguir muchos años."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pensar que el cinturón significa que el aprendizaje terminó. Muchos cinturones negros dicen que se sintió como un nuevo comienzo.",
+        "Evitar rondas con compañeros mejores o en malas posiciones para proteger tu ego.",
+        "Usar la fuerza para forzar un resultado en lugar de buscar la respuesta técnica."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto se tarda en conseguir el cinturón negro?",
+      "a": "Normalmente muchos años de entrenamiento constante. Depende de tu instructor, de cuánto entrenes y de cómo aprendes, así que es mejor centrarte en el progreso diario que en una fecha."
+    }
+  ],
+  "related": [
+    "bjj-black-belt-guide",
+    "bjj-belt-system",
+    "bjj-beginner-mind-bjj",
+    "bjj-drilling-vs-rolling"
+  ]
+}

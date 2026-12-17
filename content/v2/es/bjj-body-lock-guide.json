@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Body lock en BJJ: control, derribos y pase de guardia",
+  "description": "Un body lock es rodear el torso de tu compañero con los dos brazos y cerrar las manos. Cómo usarlo de pie, para pasar la guardia y tomar la espalda.",
+  "h1": "El body lock",
+  "lede": "Un body lock es rodear el torso de tu compañero con los dos brazos y cerrar las manos. Controla su cadera, donde empieza la mayor parte del movimiento. De pie, lleva a zancadillas y a devolverlo al tatami. En el suelo, fija la cadera para pasar la guardia y tomar la espalda.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Cierra las manos palma con palma (agarre gable) o agarrando una muñeca. No entrelaces los dedos, que se lesionan con facilidad.",
+        "Cierra abajo, alrededor de la cintura o justo por encima de la cadera. Un cierre alto en el pecho le deja girar y ponerte marcos.",
+        "Mantén tu pecho y tu cadera pegados a los suyos y aprieta los codos hacia dentro. El espacio entre los cuerpos le permite ponerse de frente o alejar la cadera.",
+        "Mantén la cabeza pegada a su pecho o a su hombro para que no pueda apartarla ni hacerte un snap down.",
+        "El mismo cierre por detrás es un body lock por la espalda, que lleva a la toma de espalda."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "De pie, sueles llegar al body lock desde un [underhook](underhook), desde el [clinch](bjj-clinch-to-takedown) o cuando él se gira de espaldas. Acerca la cadera y cierra las manos detrás de su zona lumbar. Para terminar, atrae su cadera hacia ti y pon el pie detrás de su pierna para una zancadilla por fuera, o bloquea su pierna mientras lo giras. Por detrás, levántalo un poco y devuélvelo al tatami con control. Nunca levantes a alguien para dejarlo caer de cabeza: los slams son ilegales en la mayoría de los reglamentos y peligrosos en el entrenamiento.",
+        "En el suelo, el body lock es una forma fuerte de pasar la guardia abierta o la [media guardia](half-guard). Cierras alrededor de su cintura, fijas su cadera al tatami y vas liberando las piernas; el [pase body lock](bjj-body-lock-pass-guide) muestra los pasos. Como su cadera no puede girar, le cuesta recuperar la guardia.",
+        "Si se pone de rodillas o te da la espalda, mantén el cierre y quédate pegado detrás de él. Desde ahí puedes meter los ganchos o cambiar al [agarre de cinturón de seguridad](seat-belt-control) y tomar la espalda."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Cerrar alto en el pecho. Gira, te empuja la cabeza y se escapa.",
+        "Dejar espacio entre tu cadera y la suya. Cierra la distancia antes de intentar la zancadilla o levantarlo.",
+        "Levantar con la espalda en lugar de con las piernas, o levantar más de lo necesario. Flexiona las rodillas, levanta poco y bájalo con control."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo defiendo un body lock?",
+      "a": "Evítalo antes de que cierre las manos: mantén la cadera atrás y pelea por los underhooks o los marcos. Si lo cierra, abre tu postura, aparta su cabeza y gira la cadera para crear espacio antes de romper el agarre."
+    },
+    {
+      "q": "¿El body lock es lo mismo que el triángulo de cuerpo?",
+      "a": "No. El body lock usa los brazos alrededor de su torso. El [triángulo de cuerpo](body-triangle) cierra las piernas alrededor de su cintura, normalmente desde la espalda."
+    }
+  ],
+  "related": [
+    "bjj-body-lock-pass-guide",
+    "underhook",
+    "bjj-clinch-to-takedown",
+    "seat-belt-control"
+  ]
+}

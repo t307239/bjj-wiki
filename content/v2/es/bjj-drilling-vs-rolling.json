@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Drill o sparring en BJJ: cómo equilibrarlos",
+  "description": "El drill construye una técnica con un compañero que coopera. El sparring la pone a prueba contra quien resiste. Necesitas ambos y los pasos intermedios.",
+  "h1": "Drill o sparring",
+  "lede": "El drill construye una técnica con un compañero que coopera. El sparring la pone a prueba contra alguien que resiste. Necesitas ambos, y los pasos intermedios, como el sparring posicional, son donde mucha gente mejora más rápido.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Hacer drill es repetir una técnica con un compañero que deja que funcione. El objetivo es un movimiento limpio y correcto.",
+        "El sparring, o rodar, es práctica en vivo en la que los dos intentan ganar. Muestra qué funciona bajo presión.",
+        "El sparring posicional está en medio. Empiezas desde una posición, como la montada o la guardia, cada uno tiene un objetivo claro y se reinicia cuando alguien lo consigue.",
+        "Los drills en solitario como el [camarón](hip-escape), la [levantada técnica](technical-standup), el puente y el [granby roll](granby-roll) no necesitan compañero y construyen movimientos que usas en cada sparring."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Añade resistencia paso a paso. Primero haz el drill sin resistencia y céntrate en la forma. Luego deja que tu compañero oponga poca resistencia para aprender el momento justo. Después pruébalo en sparring posicional y, por último, en un sparring completo.",
+        "Los principiantes suelen sacar más del drill, porque un movimiento nuevo se desmorona con resistencia total. A medida que ganas experiencia, más sparring y sparring posicional te ayudan a encontrar huecos. Dedica tiempo extra a tus posiciones más débiles, no solo a tus favoritas.",
+        "Acuerda con tu compañero la intensidad antes de empezar. En cualquier ronda en vivo, da el tap pronto y suelta las finalizaciones despacio."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Solo rodar. Repites los mismos errores y rara vez incorporas técnicas nuevas.",
+        "Hacer drills rápidos y descuidados. Las repeticiones rápidas con mala forma entrenan el movimiento equivocado.",
+        "Resistirte cuando tu compañero hace drill. Rompe el ejercicio, salvo que ambos hayan acordado añadir resistencia."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre drill y sparring?",
+      "a": "El drill es repetir una técnica con un compañero que coopera para aprender el movimiento. El sparring es rodar con alguien que resiste, para comprobar qué puedes hacer bajo presión."
+    },
+    {
+      "q": "¿Cuánto debería hacer drill y cuánto sparring?",
+      "a": "No hay una proporción fija. Como principiante, inclínate hacia el drill y el sparring posicional. Añade más sparring a medida que tus técnicas empiecen a funcionar."
+    },
+    {
+      "q": "¿Qué puedo practicar fuera de clase?",
+      "a": "Movimientos en solitario como el camarón, la levantada técnica, el puente y el granby roll. Con un compañero, elige una o dos técnicas de las clases recientes."
+    }
+  ],
+  "related": [
+    "hip-escape",
+    "technical-standup",
+    "guard-retention",
+    "bjj-training-tips"
+  ]
+}

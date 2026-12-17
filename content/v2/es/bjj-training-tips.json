@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Consejos de entrenamiento de BJJ: cómo mejorar más rápido",
+  "description": "Mejoras en BJJ entrenando a menudo, haciendo drills con un propósito y aprendiendo de cada ronda. Hábitos simples para progresar y lesionarte menos.",
+  "h1": "Consejos de entrenamiento de BJJ",
+  "lede": "Mejoras en BJJ entrenando a menudo, haciendo drills con un propósito y aprendiendo de cada ronda. Estos hábitos te ayudan a sacarle más a cada clase y a mantenerte lo bastante sano para seguir volviendo.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "La constancia le gana a la intensidad. Unas cuantas clases cada semana hacen más que una semana enorme seguida de nada.",
+        "Aprende posiciones antes que finalizaciones: escapar, mantener y pasar van primero.",
+        "Haz drills y luego rueda. Dedica parte de cada sesión a una o dos técnicas contra poca resistencia.",
+        "Lleva un diario de entrenamiento breve y léelo antes de clase.",
+        "Ríndete pronto y tómate en serio los días de descanso."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Elige un foco para una o dos semanas, como un pase de guardia o un escape. Practícalo antes de clase o en el open mat y luego pruébalo al rodar, aunque al principio falle. El sparring posicional, en el que cada ronda empieza desde la misma posición, te da muchos intentos ante el mismo problema.",
+        "Después de clase, anota qué funcionó, dónde te atascaste y una pregunta para tu instructor. Los videos de competiciones o instruccionales ayudan más cuando eliges una técnica y la practicas esa semana, en lugar de ver muchos.",
+        "Rueda con compañeros distintos: los cinturones más altos te muestran tus errores, y los alumnos más nuevos te dan espacio para probar cosas nuevas. Duerme lo suficiente, come bien y descansa. Si algo te duele, tómate un tiempo libre y ve al médico en lugar de entrenar con dolor."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rodar fuerte en cada ronda y no hacer nunca drills.",
+        "Intentar aprender muchas técnicas nuevas a la vez en lugar de unos pocos básicos bien.",
+        "Aguantar una finalización en lugar de rendirte. Una lesión cuesta mucho más tiempo de tatami que un tap."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos días por semana debo entrenar?",
+      "a": "Mucha gente progresa bien con tres o cuatro clases por semana. Los principiantes pueden empezar con dos o tres y añadir más a medida que el cuerpo se adapta. Entrenar todos los días sin descanso aumenta el riesgo de lesión."
+    },
+    {
+      "q": "¿Debo hacer más drills o rodar más?",
+      "a": "Las dos cosas. Los drills construyen una técnica limpia sin fatiga, y rodar la pone a prueba contra resistencia. Los principiantes suelen sacar más provecho de los drills de lo que esperan."
+    }
+  ],
+  "related": [
+    "bjj-drilling-vs-rolling",
+    "bjj-beginners-guide",
+    "bjj-injury-prevention",
+    "bjj-strength-program"
+  ]
+}

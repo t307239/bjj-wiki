@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Juego de abajo en BJJ: marcos, recuperar guardia y ataques",
+  "description": "Tu juego de abajo es todo lo que haces cuando tu compañero está arriba. Cómo usar marcos, recuperar la guardia y convertir la defensa en ataques.",
+  "h1": "Construye tu juego de abajo",
+  "lede": "Tu juego de abajo es todo lo que haces cuando tu compañero está arriba. Incluye escapar de malas posiciones, mantener tu guardia y atacar desde ella. Un buen juego de abajo significa que no te quedas atrapado cuando terminas debajo.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "No todas las posiciones de abajo son iguales. Debajo de la espalda o de la [montada](mount) es lo más urgente; debajo del [control lateral](side-control) viene después; dentro de tu propia guardia puedes atacar.",
+        "Primero el marco, luego el movimiento. Los antebrazos y las rodillas mantienen su peso lejos de ti para que tu cadera tenga espacio para escapar.",
+        "Vuelve a la guardia antes de intentar ganar. Un barrido desde una posición rota rara vez funciona.",
+        "Defiende y amenaza a la vez. Cuando tiene que preocuparse por un barrido, no puede poner todo su peso en el pase.",
+        "Mantén los codos pegados y no te quedes plano. De lado puedes moverte; plano sobre la espalda eres fácil de controlar."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Cuando estés inmovilizado, empieza por lo que tienes que proteger: el cuello y los brazos. Luego arma un [marco](frame), crea un pequeño hueco con un [escape de cadera](hip-escape) y vuelve a poner una rodilla o un pie delante de él. Desde la montada, el [escape codo-rodilla](elbow-knee-escape) sigue el mismo orden.",
+        "Cuando vuelvas a la [guardia cerrada](closed-guard) o a la [media guardia](half-guard), rompe su postura con los agarres y mantenlo ocupado. El momento justo después de recuperar la guardia es bueno para atacar, porque todavía está ajustando su base.",
+        "Elige unos pocos barridos y finalizaciones que se conecten. Una pareja común es el [barrido de tijera](scissor-sweep) y la [llave de brazo](armbar), o el [triángulo](triangle-choke) cuando saca un brazo. Practica cada cadena hasta que salga sola y luego ponla a prueba en rondas posicionales."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empujar con los brazos estirados. Los brazos extendidos se cansan rápido y son fáciles de atacar.",
+        "Solo sobrevivir. Si nunca amenazas nada, el de arriba puede tomarse su tiempo.",
+        "Moverte antes de tener los marcos. Creas espacio para él, no para ti."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Los principiantes deberían empezar con la guardia cerrada?",
+      "a": "La guardia cerrada es un punto de partida habitual porque te da mucho control. Aprende a mantenerla y recuperarla antes de depender de guardias más abiertas."
+    },
+    {
+      "q": "¿Cómo mantengo la guardia contra mucha presión?",
+      "a": "Quédate de lado, mantén una rodilla o un pie entre él y tú, y sigue moviendo la cadera. Si te aplasta contra el tatami, vuelve a los marcos y recupera la guardia paso a paso."
+    }
+  ],
+  "related": [
+    "guard-retention",
+    "frame",
+    "hip-escape",
+    "closed-guard"
+  ]
+}

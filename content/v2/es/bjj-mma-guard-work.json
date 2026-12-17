@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "La guardia de BJJ en MMA: qué cambia con los golpes",
+  "description": "El trabajo de guardia en MMA sigue las mismas ideas que en BJJ, pero los golpes cambian las prioridades. Primero protégete; luego ataca o levántate.",
+  "h1": "La guardia de BJJ en MMA",
+  "lede": "El trabajo de guardia en MMA sigue las mismas ideas que en BJJ, pero los golpes cambian las prioridades. Primero protégete; luego ataca o levántate. Una guardia que funciona en el BJJ deportivo a menudo necesita cambios cuando tu oponente puede golpear.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Tu primera tarea abajo es evitar el daño. Controla su postura o mantenlo a una distancia en la que sus golpes sean débiles.",
+        "Mantenlo cerca o mantenlo lejos. La distancia media, donde tiene espacio para golpear, es la más peligrosa.",
+        "Ataca cuando se rompa su postura. Las estrangulaciones como el [triángulo](triangle-choke) y la guillotina, y los ataques al brazo, son comunes desde la guardia.",
+        "Volver a ponerte de pie suele ser el mejor resultado. Planea cómo te vas a levantar desde cada guardia.",
+        "Usa la jaula o la pared para ayudarte a levantarte, y no dejes que él la use para inmovilizarte."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "En la [guardia cerrada](closed-guard), atráelo hacia abajo y sujétale la cabeza y los brazos para que no pueda apoyarse y golpear. Cuando se ponga de pie o recupere la postura, pasa a poner los pies en su cadera y crea distancia. Desde la [media guardia](half-guard), pelea por el underhook y úsalo para subir a las rodillas o ponerte de pie.",
+        "Cuando tengas espacio, levántate con la [levantada técnica](technical-standup) en lugar de darle la espalda. Si un intento de finalización falla, vuelve al control o levántate en vez de sostener un ataque largo mientras recibes golpes.",
+        "Entrena estas rondas con guantes y golpes suaves y controlados, bajo la supervisión de un profesor. Acuerda el ritmo con tu compañero antes de empezar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Usar una guardia deportiva sin cambios, como quedarte plano con agarres largos en las mangas mientras él golpea libremente.",
+        "Quedarte de espaldas sin un plan. El árbitro puede ponerlos de pie, y pierdes tiempo y rounds.",
+        "Sostener demasiado tiempo una finalización fallida. Cada segundo atascado es tiempo en el que puede golpearte."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué guardias funcionan mejor en MMA?",
+      "a": "La guardia cerrada y la media guardia son las más comunes, porque controlan la postura y dan formas de levantarse. Las guardias que dependen de agarres en el gi necesitan cambios en MMA."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "half-guard",
+    "technical-standup",
+    "rubber-guard"
+  ]
+}

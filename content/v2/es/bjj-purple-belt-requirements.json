@@ -1,0 +1,55 @@
+{
+  "kind": "idea",
+  "title": "Cinturón morado de BJJ: lo que suele hacer falta",
+  "description": "El cinturón morado es el rango intermedio en el BJJ de adultos, después del azul y antes del marrón. Qué suelen esperar los instructores y cómo prepararte.",
+  "h1": "Requisitos del cinturón morado de BJJ",
+  "lede": "El cinturón morado es el rango intermedio en el BJJ de adultos, después del azul y antes del marrón. No hay una única lista de reglas: cada academia y cada instructor fija sus propios criterios. La mayoría espera que un cinturón morado tenga un juego que funcione, con puntos fuertes reales, y que entienda por qué funcionan sus técnicas.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Un juego principal fiable: una guardia, uno o dos pases y unas cuantas finalizaciones que funcionen contra resistencia.",
+        "Encadenar técnicas en lugar de intentar movimientos sueltos.",
+        "Una defensa y unos escapes sólidos desde la montada, el control lateral y la espalda.",
+        "Entender por qué funcionan las técnicas, lo bastante bien como para explicarlas.",
+        "Ayudar a los cinturones más bajos en clase."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Mira tu juego con honestidad y encuentra el hueco más grande. Mucha gente llega a cinturón azul con una buena guardia pero poca presión arriba, o con un buen ataque pero una defensa con agujeros. Trabaja ese hueco durante unas semanas cada vez, y pídele a un profesor que te mire rodar.",
+        "Haz que tus técnicas se conecten: si defiende el barrido, toma la espalda; si bloquea el pase, cambia de lado. Empieza con las áreas que te has saltado, como los derribos o lo básico de las llaves de pierna como el [heel hook](heel-hook), despacio y con guía.",
+        "Enseñar es buena práctica. Explicarle una técnica a un alumno más nuevo te muestra qué partes entiendes de verdad. Competir no suele ser obligatorio, pero es una prueba útil."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Perseguir movimientos nuevos y complicados en lugar de dominar unos pocos.",
+        "Dejar sin tocar durante años las áreas débiles, como los derribos o los escapes desde abajo.",
+        "Tomarte las llaves de pierna a la ligera. Aplícalas despacio, y ríndete pronto cuando te atrapen en una."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto se tarda en llegar a cinturón morado?",
+      "a": "Varía mucho según la persona y la academia. Importan la frecuencia con la que entrenas, tu experiencia previa y los criterios de tu instructor, así que no hay un número fijo de años."
+    },
+    {
+      "q": "¿Tengo que competir para llegar a cinturón morado?",
+      "a": "En la mayoría de las academias, no. Competir es una buena forma de poner a prueba tu juego, pero la graduación suele depender de lo que tu instructor ve en el entrenamiento."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el cinturón azul y el morado?",
+      "a": "Los cinturones azules están construyendo su juego. De los cinturones morados se espera que ya tengan uno, que encadenen técnicas, que defiendan bien y que se adapten a compañeros distintos."
+    }
+  ],
+  "related": [
+    "bjj-blue-belt-game",
+    "bjj-belt-promotion-tips",
+    "bjj-black-belt-guide",
+    "bjj-submission-chain-guide"
+  ]
+}

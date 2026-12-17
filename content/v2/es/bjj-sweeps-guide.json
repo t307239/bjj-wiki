@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Barridos en BJJ: desequilibrar e invertir desde la guardia",
+  "description": "Un barrido te lleva de estar abajo en la guardia a estar arriba. Todo barrido rompe su equilibrio, bloquea el lado en el que se apoyaría y usa buen timing.",
+  "h1": "Barridos en BJJ",
+  "lede": "Un barrido te lleva de estar abajo en la guardia a estar arriba. Todo barrido rompe su equilibrio, bloquea el lado en el que se apoyaría y usa buen timing. La fuerza ayuda menos de lo que crees.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Primero desequilibra. Tira, empuja o levanta hasta que su peso ya no esté centrado sobre sus rodillas o sus pies.",
+        "Bloquea el apoyo. Controla el brazo o la pierna del lado hacia el que barres, para que no pueda sostenerse.",
+        "Barre cuando se mueva. Buscar un agarre, levantarse o dar un paso para pasar lo deja menos estable por un momento.",
+        "Con las reglas de la IBJJF, un barrido vale 2 puntos cuando empiezas desde la guardia, terminas arriba y lo mantienes 3 segundos.",
+        "Combina barridos con finalizaciones. Una amenaza de finalización lo obliga a reaccionar, y esa reacción a menudo abre el barrido."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Empieza por la guardia cerrada. El [barrido de tijera](scissor-sweep), el [barrido de cadera](hip-bump-sweep) y el [barrido de flor](flower-sweep) enseñan lo básico de romper la postura, bloquear un apoyo y mover la cadera.",
+        "Después suma dos o tres barridos desde la guardia que más usas, como la [guardia mariposa](butterfly-guard), la [media guardia](half-guard), la [De La Riva](de-la-riva-guard) o la [guardia X](x-guard-sweep). Unos pocos barridos que te salen contra compañeros que resisten valen más que muchos que solo conoces en teoría.",
+        "Une cada barrido a un ataque. Si apoya una mano para frenar el barrido de cadera, ese brazo queda ahí para la [kimura](kimura). Si se echa hacia atrás para frenar la kimura, el barrido de cadera vuelve a estar abierto. Practica estas parejas primero con poca resistencia y luego en sparring posicional."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Forzar un barrido cuando su base está firme. Espera a que se mueva, o haz que se mueva con un agarre o una amenaza.",
+        "Olvidarte de bloquear el apoyo. Con el brazo o la pierna libres, se sostiene y se queda arriba.",
+        "Quedarte a medias. Sube arriba de inmediato y asienta tu posición, o reconstruirá su base o recuperará la guardia."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es el mejor primer barrido para aprender?",
+      "a": "El barrido de tijera o el barrido de cadera desde la guardia cerrada. Los dos enseñan a desequilibrar y a bloquear un apoyo, algo que usarás en todos los demás barridos."
+    },
+    {
+      "q": "¿Por qué me fallan los barridos contra compañeros más grandes?",
+      "a": "Normalmente porque intentas levantarlos mientras su base está firme. Barre cuando se muevan, quítales el apoyo de ese lado y usa ángulos en vez de fuerza."
+    }
+  ],
+  "related": [
+    "scissor-sweep",
+    "hip-bump-sweep",
+    "flower-sweep",
+    "bjj-guard-types-guide"
+  ]
+}

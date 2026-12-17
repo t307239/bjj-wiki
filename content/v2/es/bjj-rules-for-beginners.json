@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Reglas de BJJ para principiantes: tu primera competición",
+  "description": "No necesitas saber todas las reglas para entrar en tu primera competición de jiu-jitsu. Cómo se gana un combate, qué no está permitido y cómo cuidarte.",
+  "h1": "Reglas de competición de BJJ para principiantes",
+  "lede": "No necesitas saber todas las reglas para entrar en tu primera competición de jiu-jitsu. Necesitas saber cómo se gana un combate, qué movimientos no tienes permitidos y cómo cuidarte. Muchos eventos usan las [reglas de la IBJJF](ibjjf-rules) o reglas basadas en ellas.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Una finalización termina el combate al instante. Cuando te atrapen, ríndete pronto y con claridad, con la mano o diciéndolo.",
+        "Sin finalización, deciden los puntos: derribo 2, barrido 2, rodilla en el abdomen 2, pase de guardia 3, montada 4, control de espalda 4. Cada posición debe mantenerse 3 segundos.",
+        "Se da una [ventaja](bjj-advantage-system) por un casi punto, como un barrido, un pase o una finalización que casi funciona. Las ventajas desempatan a puntos, antes que las penalizaciones.",
+        "Los slams (azotar al rival contra el suelo) son ilegales para todos. Las llaves de pierna y algunas torsiones están restringidas por cinturón y edad, así que revisa el reglamento vigente.",
+        "Cada evento puede tener sus propias reglas. Léelas antes de inscribirte."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Antes del evento, lee las reglas de tu división en el reglamento oficial vigente y pregúntale a tu profesor qué está permitido en tu cinturón. Si compites con gi, revisa también las reglas del gi. Un gi que no pasa la revisión puede impedirte competir.",
+        "Durante el combate, escucha al árbitro. Detente cuando te lo indique y sigue trabajando para mejorar tu posición. Pasar mucho tiempo sin hacer nada puede traerte penalizaciones por falta de combatividad.",
+        "Toma tu primer evento como un paso más en tu aprendizaje. Entra con un plan simple, como un barrido o un pase que conozcas bien, y céntrate en jugar de forma constante y segura más que en el marcador."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Esperar demasiado para rendirte. Con la adrenalina es fácil no notar cuánto se está doblando una articulación. Ríndete pronto.",
+        "Usar un movimiento del entrenamiento que no está permitido en tu división. Te pueden descalificar.",
+        "Soltar en cuanto llegas a una posición. Mantenla 3 segundos y sigue trabajando hasta que el árbitro te detenga."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto duran los combates de BJJ?",
+      "a": "Depende del cinturón y de la división de edad. Revisa las reglas del evento o el reglamento oficial vigente para tu división."
+    },
+    {
+      "q": "¿Los cinturones blancos pueden usar llaves de pierna?",
+      "a": "Muchas llaves de pierna no están permitidas en cinturón blanco. Las reglas cambian según el cinturón, la edad y el evento, así que revisa el reglamento vigente y pregúntale a tu profesor."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "bjj-advantage-system",
+    "bjj-competition-guide",
+    "bjj-beginners-guide"
+  ]
+}
