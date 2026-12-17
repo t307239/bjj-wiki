@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Raspagem balão no Jiu-Jitsu: passo a passo",
+  "description": "A raspagem balão levanta o adversário por cima da sua cabeça com os dois pés no quadril dele, como soltar um balão.",
+  "h1": "Raspagem balão",
+  "lede": "A raspagem balão levanta o adversário por cima da sua cabeça com os dois pés no quadril dele, como soltar um balão. Você rola para trás atrás dele e cai na montada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use da [guarda aberta](open-guard) quando ele está em pé ou de joelhos perto de você e inclinado para a frente, por exemplo tentando passar. Segure as duas mangas, ou uma gola e uma manga."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantenha as pegadas e coloque os dois pés na frente do quadril dele, joelhos dobrados, com o seu quadril bem embaixo dele.",
+        "Puxe ele para a frente para o peso dele vir para os seus pés.",
+        "Chute as pernas para cima e para trás, por cima da sua cabeça, enquanto puxa as pegadas na direção dos seus ombros. O corpo dele flutua por cima de você.",
+        "Deixe ele cair de costas acima da sua cabeça, ainda segurando pelo menos uma pegada.",
+        "Role para trás por cima do ombro e suba na [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pés baixos demais, nas coxas. Dali não dá para levantar; os pés vão no quadril.",
+        "Esticar as pernas antes de o peso dele estar nos seus pés. Ele só dá um passo para trás.",
+        "Soltar as duas pegadas. Ele pode cair de pé ou virar antes de você chegar por cima."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele jogar o peso para trás e ficar em pé, segure os calcanhares e vá para a [raspagem tripé](tripod-sweep). Se ele vier para a frente mas apoiar uma mão, deixe um pé no quadril, passe o outro por dentro da coxa e transforme em [raspagem por cima da cabeça](overhead-sweep)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Precisa de kimono para a raspagem balão?",
+      "a": "É mais fácil com pegadas de kimono nas mangas ou na gola. No sem kimono você pode segurar os punhos, mas as pegadas escapam com mais facilidade."
+    },
+    {
+      "q": "Onde você cai depois da raspagem balão?",
+      "a": "Normalmente na montada, depois de rolar para trás por cima do ombro."
+    }
+  ],
+  "related": [
+    "overhead-sweep",
+    "tripod-sweep",
+    "open-guard",
+    "mount"
+  ]
+}

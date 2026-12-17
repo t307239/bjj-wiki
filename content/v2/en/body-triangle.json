@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Body Triangle in BJJ: How to Lock It and Escape It",
+  "description": "The body triangle is a way to control someone's torso by locking your legs in a figure-four around their waist, usually from the back. How to use it.",
+  "h1": "Body Triangle",
+  "lede": "The body triangle is a way to control someone's torso by locking your legs in a figure-four around their waist, usually from the back. It is harder to shake off than hooks and leaves your hands free for the choke.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "From behind, wrap one leg across their stomach and place that ankle in the bend of your other knee. Then bend the other leg down to close the lock. Your legs now make a triangle around their waist.",
+        "It is most common from back mount. Some players also use it from the side or from the front, but the idea is the same: your legs hold their hips so they cannot turn."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Keep the [seat belt](seat-belt-control) on and your chest tight to their back. Squeeze only as much as you need to stop them from turning, and build up the pressure slowly in training.",
+        "With their hips pinned, both hands can work on the [rear naked choke](rear-naked-choke) or a collar choke. If they fall to one side, roll with them and keep your head next to theirs."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Defend the neck first: chin down, hands at your collar. Then work on the lock itself.",
+        "A common counter is to cross your leg over their locked foot and press down on it. This makes the lock uncomfortable and often opens it. Once it opens, continue with the usual [back defense](back-defense)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If the triangle starts to open, switch to hooks before it comes apart. If they turn their chest to the mat, keep the triangle and flatten them out, or let go and return to [back mount](back-mount) with hooks."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the body triangle better than hooks?",
+      "a": "It is not better, just different. The triangle is harder to escape and tires the person on the bottom, while hooks let you follow them more freely. Most people learn both."
+    },
+    {
+      "q": "Why do my legs get tired in the body triangle?",
+      "a": "You are probably squeezing too hard for too long. Lock it, squeeze only when they try to turn, and keep your hips close so your legs hold position instead of using force."
+    }
+  ],
+  "related": [
+    "back-mount",
+    "seat-belt-control",
+    "rear-naked-choke",
+    "back-defense"
+  ]
+}

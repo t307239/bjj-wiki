@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Front Headlock in BJJ: Control, Attacks and Escapes",
+  "description": "The front headlock is a front-on position where you control your opponent's head and one arm. Grips, attacks, and how to escape it.",
+  "h1": "Front Headlock",
+  "lede": "The front headlock is a front-on position where you control your opponent's head and one arm while they are bent forward or on their knees. It is the starting point for the guillotine, the d'arce, the anaconda and many back takes.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "You are in front of your opponent, who is bent forward, on their knees, or in turtle. One arm wraps around their head with the forearm under the chin, and the other hand holds one of their arms at the elbow or triceps.",
+        "Your chest rests on the back of their head and your hips stay back and low. This keeps your legs out of their reach."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Sprawl your weight onto their head so they keep looking at the mat. Move a little toward the side of the arm you control, so they cannot square up and drive into you.",
+        "With their arm trapped inside your grip, attack the [d'arce](darce-choke) or the [anaconda](anaconda-choke). With the head alone, attack the [guillotine](guillotine-choke). If they try to stand, snap them back down."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Keep your head up and your hips under you. A low head and flat hips make every choke from here easier.",
+        "Fight the hand around your neck first and pull it down, so the forearm cannot reach your throat. Keep your elbows close to your knees so they cannot thread an arm through, then lift your head and come up to your feet. If their weight is too far forward, you can also shoot for a leg."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they stay on their knees and turn away from the choke, spin behind them and finish the [back take](backtake). If they come up to stand, keep the head and go back to the guillotine or a snap-down."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the front headlock a submission?",
+      "a": "No, it is a control position. The finishes come from it: the guillotine, the d'arce and the anaconda chokes."
+    },
+    {
+      "q": "How do you get to the front headlock?",
+      "a": "Most often from a snap-down when standing, from a sprawl after a failed takedown, or when your opponent turtles in front of you."
+    }
+  ],
+  "related": [
+    "guillotine-choke",
+    "darce-choke",
+    "snap-down",
+    "turtle-position"
+  ],
+  "video": "H5vDaz-BTLs"
+}

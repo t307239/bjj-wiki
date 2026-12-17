@@ -1,0 +1,57 @@
+{
+  "kind": "sweep",
+  "title": "Berimbolo: como pegar as costas da De La Riva",
+  "description": "O berimbolo é uma inversão a partir da guarda De La Riva que gira por baixo do adversário até as costas dele. Entrada, passo a passo e erros comuns.",
+  "h1": "Berimbolo",
+  "lede": "O berimbolo é uma inversão a partir da guarda De La Riva que gira por baixo do adversário e sai atrás dele. É uma das formas mais comuns de ir da guarda aberta direto para as costas.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Comece na [guarda De La Riva](de-la-riva-guard), com o gancho na perna da frente dele e a pegada na faixa ou na calça do lado de longe. O berimbolo funciona quando o peso dele está baixo, então primeiro desequilibre até ele sentar ou apoiar um joelho.",
+        "Muitas vezes os dois chegam sentados, cada um segurando a perna do outro. Daí o giro é curto e rápido."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantenha o gancho De La Riva firme e segure a faixa ou a calça; essas duas conexões guiam o movimento todo.",
+        "Role para trás passando pelo ombro, não pelo pescoço, e gire o quadril por baixo dele até ficar de cabeça para baixo.",
+        "Durante o giro, use a perna do gancho para virar o quadril dele, de modo que as costas dele fiquem de frente para você.",
+        "Continue puxando a faixa e saia do giro atrás dele, levando o peito para as costas dele.",
+        "Coloque o segundo gancho e feche a pegada cinto de segurança para completar a pegada nas costas."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Soltar a faixa ou a calça. Sem essa pegada, ele vira de frente para você ou se afasta.",
+        "Inverter com ele ainda em pé e com boa base. Ele passa a guarda enquanto você está de cabeça para baixo.",
+        "Rolar reto para trás sobre o pescoço. Passe pelo ombro e, no treino, aprenda o giro devagar com um parceiro que colabore."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele virar de frente para bloquear o giro, normalmente você fica ao lado das pernas dele. Suba por cima dali e conclua como raspagem.",
+        "Se ele continuar em pé e você não conseguir entrar por baixo, volte para a De La Riva ou troque para a [De La Riva invertida](reverse-de-la-riva) e crie o desequilíbrio de novo. Depois de chegar às costas, veja a [pegada nas costas](back-mount) para mantê-la."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O berimbolo funciona no sem kimono?",
+      "a": "Funciona, mas é mais comum com kimono. As pegadas na faixa e na calça deixam o giro muito mais fácil de controlar."
+    },
+    {
+      "q": "O berimbolo força o pescoço?",
+      "a": "Pode forçar se você rolar reto para trás. Role por cima de um ombro, mantenha o queixo encostado no peito e treine a inversão devagar antes de usar no rola."
+    }
+  ],
+  "related": [
+    "de-la-riva-guard",
+    "reverse-de-la-riva",
+    "backtake",
+    "back-mount"
+  ]
+}

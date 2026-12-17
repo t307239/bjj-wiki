@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Norte-sul no Jiu-Jitsu: controle, ataques e fugas",
+  "description": "O norte-sul é a posição por cima em que você fica peito com peito com o adversário, mas virado para o lado oposto. Como manter, atacar e escapar.",
+  "h1": "Norte-sul",
+  "lede": "O norte-sul é a posição por cima em que você fica peito com peito com o adversário, mas virado para o lado oposto, com a cabeça sobre o quadril dele e o quadril sobre a cabeça dele. É uma imobilização pesada que prepara o estrangulamento norte-sul e a kimura.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Seu peito cobre o peito dele e o quadril fica acima da cabeça dele. Os braços envolvem a parte de cima do corpo dele ou controlam os dois braços perto dos ombros. Os joelhos ficam no tatame perto da cabeça dele, ou as pernas ficam esticadas para trás para pesar.",
+        "Normalmente você chega aqui andando em volta a partir dos 100 quilos, ou acompanhando um adversário que vira para você."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Deixe o peito pesado e o quadril baixo para ele não tirar você com a ponte. Controle os braços dele perto dos cotovelos para ele não enquadrar no seu quadril.",
+        "Os dois ataques principais são o [estrangulamento norte-sul](north-south-choke), com o seu braço em volta do pescoço dele, e a [kimura](kimura) num braço que sobe. Quando ele começar a virar, volte para os 100 quilos para mantê-lo deitado."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Mantenha os cotovelos fechados e enquadre no quadril ou nos ombros dele. Não deixe seu braço ficar preso em volta das costas dele, porque isso monta o estrangulamento.",
+        "Para escapar, vire para um lado, enquadre e gire o quadril para longe, trazendo as pernas de volta entre vocês. Se ele levantar o quadril, você também pode virar de quatro apoios e ficar de frente para ele."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Volte para os [100 quilos](side-control) de qualquer lado quando ele virar, ou passe a perna para a [montada](mount) quando os braços dele estiverem presos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quantos pontos vale o norte-sul?",
+      "a": "Nas regras da IBJJF, o norte-sul em si não vale pontos. Chegar a ele passando a guarda e manter por três segundos vale 3 pontos pela passagem."
+    },
+    {
+      "q": "Como evitar o estrangulamento norte-sul?",
+      "a": "Mantenha o braço mais próximo colado ao corpo, uma mão perto do pescoço e escape antes que o braço dele entre fundo por baixo do seu queixo."
+    }
+  ],
+  "related": [
+    "side-control",
+    "north-south-choke",
+    "kimura",
+    "knee-on-belly"
+  ],
+  "video": "cans383if9Q"
+}

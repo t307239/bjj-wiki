@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "100 quilos no Jiu-Jitsu: como manter e como escapar",
+  "description": "Os 100 quilos são a posição por cima em que você fica atravessado sobre o peito do adversário, de lado. Como manter e como escapar.",
+  "h1": "100 quilos (side control)",
+  "lede": "Os 100 quilos são a posição por cima em que você fica atravessado sobre o peito do adversário, de lado, com as costas dele no tatame e as pernas dele fora do caminho. A maioria das passagens termina aqui, e ela é uma base sólida para atacar e subir para a montada.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Seu peito fica sobre o peito dele e seu corpo fica mais ou menos em ângulo reto com o dele. Um braço costuma passar por baixo da cabeça ou em volta do ombro mais próximo, e o outro bloqueia o quadril mais próximo. Os joelhos ficam colados ao lado dele para ele não colocar o joelho.",
+        "Você pode deixar os joelhos no tatame ou esticar as pernas para trás para pesar mais. Em qualquer caso, o peso deve ficar nele, não nos seus joelhos."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Primeiro tire a cabeça e o braço mais próximo. Um cross-face vira o rosto dele para o outro lado, e assim ele não consegue virar para você e fazer a fuga de quadril. Mantenha o cotovelo mais próximo dele longe do corpo.",
+        "Daqui ataque a [kimura](kimura) ou a americana no braço do outro lado, ou passe a perna para a [montada](mount). Quando ele empurrar, mude o ângulo em vez de empurrar de volta."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Não empurre com os braços esticados; você vai cansar rápido. Monte enquadramentos: um antebraço no pescoço ou na clavícula dele e o outro no quadril. O enquadramento segura o espaço, não levanta o peso.",
+        "Quando ele se mexer, faça a [fuga de quadril](hip-escape) e coloque o joelho no espaço para repor a guarda. Se o cross-face estiver pesado, dê a ponte na direção dele primeiro e depois faça a fuga de quadril. Virar de quatro apoios é outra opção quando há espaço perto da cabeça."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Suba para a montada quando o joelho mais próximo dele estiver no chão, vá para o joelho na barriga quando ele empurrar você, ou para o [norte-sul](north-south) quando ele virar para você."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quantos pontos valem os 100 quilos?",
+      "a": "Nas regras da IBJJF, os 100 quilos em si não valem pontos. Passar a guarda até os 100 quilos e manter por três segundos vale 3 pontos pela passagem."
+    },
+    {
+      "q": "Devo virar de quatro apoios nos 100 quilos?",
+      "a": "Pode funcionar quando há espaço perto da cabeça, mas virar dá a ele a chance de pegar suas costas. A maioria dos professores ensina repor a guarda primeiro e virar de quatro como segunda opção."
+    }
+  ],
+  "related": [
+    "mount",
+    "knee-on-belly",
+    "north-south",
+    "kimura"
+  ]
+}

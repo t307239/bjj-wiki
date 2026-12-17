@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guarda aberta no Jiu-Jitsu: como jogar e como passar",
+  "description": "A guarda aberta é qualquer guarda em que as suas pernas não estão fechadas no adversário, e você o controla com os pés, os joelhos e as pegadas.",
+  "h1": "Guarda aberta",
+  "lede": "A guarda aberta é qualquer guarda em que as suas pernas não estão fechadas no adversário, e você o controla com os pés, as canelas, os joelhos e as pegadas. É de onde sai a maioria das raspagens, e é a base de guardas como a aranha, a De La Riva e a borboleta.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quem faz a guarda fica de costas ou sentado, com os pés em contato com o adversário: no quadril, nos bíceps, nos joelhos ou enganchados atrás de uma perna. As mãos seguram manga, gola, punhos ou calça.",
+        "Há espaço entre os dois. Esse espaço dá liberdade para quem faz a guarda se mexer, mas também dá espaço para quem passa contornar as pernas."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quem vai passar, primeiro quebre as pegadas, depois controle as pernas. Empurre os joelhos para o tatame, segure a calça na altura dos joelhos ou prenda uma canela antes de contornar.",
+        "Mude de direção com frequência. Passagens como a [toreando](torreando-pass) funcionam porque você contorna as pernas mais rápido do que ele consegue virar de frente para você."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quem faz a guarda, a regra é sempre manter algo entre você e quem passa: um pé, uma canela ou um joelho. Continue girando de costas para ficar de frente para ele quando ele se mexer.",
+        "Use pegadas e pés juntos. Puxe com as mãos enquanto empurra com os pés, e o equilíbrio dele quebra. Daí você pode raspar, levantar ou ir para uma guarda específica, como a [guarda aranha](spider-guard), a [De La Riva](de-la-riva-guard) ou a [guarda borboleta](butterfly-guard)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele chegar perto e jogar o peso, troque para os ganchos da borboleta ou para a meia-guarda. Se ele ficar em pé e longe, use pegadas nas mangas e pés nos bíceps. Quando a raspagem sair, suba por cima e se estabilize antes de atacar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre guarda aberta e guarda fechada?",
+      "a": "Na guarda fechada os seus tornozelos ficam cruzados atrás das costas dele. Na guarda aberta as pernas não estão fechadas, e você controla com os pés, os joelhos e as pegadas. A guarda aberta dá mais espaço para raspar, mas é mais fácil de passar se você parar de se mexer."
+    },
+    {
+      "q": "Qual a melhor guarda aberta para iniciantes?",
+      "a": "Muitos professores começam com a guarda simples de pés no quadril e com a guarda borboleta, porque ensinam distância e movimento de quadril sem pegadas complicadas. A aranha e a De La Riva vêm depois."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "spider-guard",
+    "de-la-riva-guard",
+    "guard-retention"
+  ]
+}

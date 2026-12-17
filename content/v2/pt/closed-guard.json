@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guarda fechada no Jiu-Jitsu: como atacar e como abrir",
+  "description": "A guarda fechada é a posição em que você está de costas no chão com as pernas em volta da cintura do adversário e os tornozelos cruzados atrás dele.",
+  "h1": "Guarda fechada",
+  "lede": "A guarda fechada é a posição em que você está de costas no chão com as pernas em volta da cintura do adversário e os tornozelos cruzados atrás dele. É a primeira guarda que quase todo mundo aprende, e dá a quem está por baixo raspagens e finalizações enquanto segura quem está por cima no lugar.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quem faz a guarda fica de costas, com as duas pernas em volta da cintura de quem está por cima e os tornozelos cruzados. Quem está por cima fica de joelhos entre as pernas.",
+        "Quem controla a postura controla a posição. Se quem está por cima fica com a coluna alta, quem faz a guarda tem pouco para atacar. Se a postura dele quebra para frente, os ataques de baixo se abrem."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quem vai passar, a primeira tarefa é a postura. Sente o quadril para trás, mantenha as costas retas e coloque as mãos no quadril ou na faixa dele, não no peito.",
+        "Com a postura segura, abra a guarda. Coloque um joelho embaixo do cóccix dele ou fique em pé, e empurre o outro joelho dele para baixo até os tornozelos se soltarem. Só comece a passar depois que as pernas abrirem."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quem faz a guarda, mantenha os joelhos puxados para você e quebre a postura dele puxando com as pernas e com uma pegada na gola ou na manga. Coloque o quadril em ângulo em vez de ficar reto no chão.",
+        "Com a postura quebrada, ataque o [armlock](armbar) e o [triângulo](triangle-choke). Se ele sentar alto para escapar, use a [raspagem de quadril](hip-bump-sweep). Se ele se apoiar para trás com a mão no tatame, a [raspagem de tesoura](scissor-sweep) aparece."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Quando ele abrir os seus tornozelos ou ficar em pé, vá para a guarda aberta na hora: pés no quadril, pegadas nas mangas. Uma raspagem certa coloca você por cima na montada. Se ele estiver passando, faça a moldura com os braços e recupere a meia-guarda antes que ele se estabilize."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como abrir a guarda fechada de alguém?",
+      "a": "Primeiro arrume a postura, depois crie um ângulo. Os jeitos mais comuns são colocar um joelho embaixo do cóccix dele e empurrar o outro joelho para baixo, ou ficar em pé com as mãos no quadril dele e deixar o peso das pernas abrir a guarda."
+    },
+    {
+      "q": "A guarda fechada funciona no sem kimono?",
+      "a": "Sim. Sem as pegadas do kimono, a postura é controlada com overhook, controle de punho ou uma mão atrás da cabeça. Muitos dos mesmos ataques funcionam, como o armlock, o triângulo e a kimura."
+    }
+  ],
+  "related": [
+    "open-guard",
+    "half-guard",
+    "hip-bump-sweep",
+    "triangle-choke"
+  ]
+}

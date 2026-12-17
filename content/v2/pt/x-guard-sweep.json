@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Raspagem da guarda X: passo a passo",
+  "description": "A raspagem básica da guarda X abre a perna do adversário com os seus ganchos até ele cair, e você levanta e fica por cima.",
+  "h1": "Raspagem da guarda X",
+  "lede": "A raspagem básica da guarda X abre a perna do adversário com os seus ganchos até ele cair, e você levanta e fica por cima. É a primeira raspagem que a maioria aprende na guarda X.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Comece na [guarda X](x-guard), embaixo de um adversário em pé. Abrace uma das pernas dele no seu ombro. Suas pernas fazem um X na outra perna dele: o pé de baixo atrás do joelho, o pé de cima na dobra do quadril."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Segure firme a perna no seu ombro com os dois braços, para ele não conseguir tirar.",
+        "Estique as duas pernas para empurrar a outra perna dele para fora. Ele fica aberto num espacate e muitas vezes apoia uma mão no chão.",
+        "Tire o pé de baixo de trás do joelho e empurre o joelho para abrir ainda mais.",
+        "Apoie a mão livre e um pé no tatame e levante com a [levantada técnica](technical-standup), mantendo a perna dele no seu ombro.",
+        "Empurre para a frente ou ande para trás com a perna até ele cair, depois passe as pernas dele para ficar por cima."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Segurar frouxo a perna abraçada. Ele tira a perna e passa por cima de você.",
+        "Empurrar com as pernas com o quadril longe dele. Fique embaixo do quadril dele para os ganchos conseguirem abrir.",
+        "Levantar sem apoiar a mão. Ele empurra você de volta para o chão."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele agachar e fechar as pernas para não abrir, desça o pé de baixo do joelho até o tornozelo e empurre o quadril com o pé de cima; com o tornozelo travado, ele senta. Se ele pesar em cima de você, volte para a [guarda borboleta](butterfly-guard) e procure outra raspagem."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como se chega na guarda X?",
+      "a": "A maioria entra pela guarda borboleta ou pela guarda De La Riva quando o adversário fica em pé. Você desliza para baixo dele, abraça uma perna e coloca os ganchos na outra."
+    },
+    {
+      "q": "A guarda X é a mesma coisa que o single leg X?",
+      "a": "Não. Na guarda X você abraça uma perna e cruza as suas pernas na outra. No single leg X, as suas duas pernas controlam a mesma perna dele."
+    }
+  ],
+  "related": [
+    "x-guard",
+    "butterfly-guard",
+    "technical-standup",
+    "de-la-riva-guard"
+  ],
+  "video": "Kng3k1eWkyQ"
+}

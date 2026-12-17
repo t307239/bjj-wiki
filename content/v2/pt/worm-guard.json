@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Worm guard no Jiu-Jitsu: a guarda de lapela explicada",
+  "description": "A worm guard é uma guarda de kimono em que você puxa a lapela do adversário, passa por trás da perna da frente dele e segura a ponta. Como funciona.",
+  "h1": "Worm guard (guarda de lapela)",
+  "lede": "A worm guard é uma guarda de kimono em que você puxa a lapela do adversário, passa por trás da perna da frente dele e segura a ponta. A lapela prende essa perna a você, então fica difícil ele se afastar e passar.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "O guardeiro normalmente começa na [guarda De La Riva](de-la-riva-guard) ou na [De La Riva invertida](reverse-de-la-riva). Ele puxa a lapela para fora do kimono, passa por trás da perna da frente e pega a ponta com a mão do mesmo lado.",
+        "Os pés continuam ativos no quadril e no joelho. Como a lapela é parte do próprio kimono do adversário, a pegada é muito difícil de quebrar depois de montada."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quem está por cima quer impedir que a lapela dê a volta na perna. Mantenha o kimono fechado ou a lapela presa na faixa e não deixe a perna da frente parada.",
+        "Se a lapela já estiver passada, quebre a pegada com as duas mãos ou recue a perna presa e gire o joelho para soltá-la. Passar para o lado oposto à lapela costuma funcionar melhor do que forçar contra ela."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "O guardeiro usa a lapela para puxar a perna e desequilibrar. Os ataques comuns são raspagens em que a perna presa é puxada de baixo dele e giros para as costas, como o [berimbolo](berimbolo).",
+        "Para manter a guarda, segure a lapela firme e mantenha o cotovelo perto do corpo. Se ele soltar a perna, troque para outra guarda aberta antes que ele passe."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Quando ele cair, suba por cima ainda segurando a lapela. Se ele virar, pegue as costas. Se ele ficar alto e pesado, troque para a De La Riva invertida ou para uma pegada de aranha na manga de longe."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A worm guard funciona no sem kimono?",
+      "a": "Não. Ela depende da lapela do kimono, então é uma guarda só para treino com kimono."
+    },
+    {
+      "q": "Como impedir alguém de jogar worm guard?",
+      "a": "Mantenha a lapela presa na faixa ou bem segura e não pare de mexer a perna da frente. Quebre a pegada na lapela cedo, antes que ela dê a volta na sua perna."
+    }
+  ],
+  "related": [
+    "de-la-riva-guard",
+    "reverse-de-la-riva",
+    "lasso-guard",
+    "spider-guard"
+  ]
+}

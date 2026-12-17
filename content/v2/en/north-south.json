@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "North-South Position in BJJ: Control, Attacks and Escapes",
+  "description": "North-south is the top position where you lie chest to chest with your opponent but facing the opposite way. How to hold it, attack and escape.",
+  "h1": "North-South",
+  "lede": "North-south is the top position where you lie chest to chest with your opponent but facing the opposite way, your head over their hips and your hips over their head. It is a heavy pin and sets up the north-south choke and the Kimura.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Your chest covers their chest and your hips sit above their head. Your arms wrap their upper body or control both arms near the shoulders. Your knees are on the mat near their head, or your legs are sprawled back for weight.",
+        "You usually get here by walking around from side control, or by following an opponent who turns toward you."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Keep your chest heavy and your hips low so they cannot bridge you off. Control their arms near the elbows so they cannot frame on your hips.",
+        "The two main attacks are the [north-south choke](north-south-choke), using your arm across their neck, and the [Kimura](kimura) on an arm that reaches up. When they start to turn, walk back to side control to keep them flat."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Keep your elbows tight and frame on their hips or shoulders. Do not let your arm get trapped around their back, which sets up the choke.",
+        "To escape, turn to one side, frame, and swing your hips away so your legs come back between you. If they lift their hips, you can also turn to your knees and face them."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Walk back to [side control](side-control) on either side when they turn, or step over to [mount](mount) when their arms are tied up."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many points is north-south worth?",
+      "a": "North-south itself scores nothing under IBJJF rules. Reaching it by passing the guard and holding it for three seconds scores 3 points for the pass."
+    },
+    {
+      "q": "How do I stop the north-south choke?",
+      "a": "Keep your near arm tight to your body, keep a hand near your neck, and escape before their arm is deep under your chin."
+    }
+  ],
+  "related": [
+    "side-control",
+    "north-south-choke",
+    "kimura",
+    "knee-on-belly"
+  ],
+  "video": "cans383if9Q"
+}

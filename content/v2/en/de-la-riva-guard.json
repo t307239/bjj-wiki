@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "De La Riva Guard in BJJ: Hook, Grips and Sweeps",
+  "description": "De La Riva guard is an open guard where you hook one leg around the outside of your opponent's lead leg and grip their ankle on the same side.",
+  "h1": "De La Riva Guard",
+  "lede": "De La Riva guard is an open guard where you hook one leg around the outside of your opponent's lead leg and grip their ankle on the same side. It is used mostly against a standing opponent and leads to sweeps, back takes and the berimbolo.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Your leg on the side of their lead leg wraps around it from the outside, with your foot behind their knee and your toes hooking the inside of their thigh. Your hand on the same side holds the back of their ankle.",
+        "Your other hand grips a sleeve or the collar, and your other foot sits on their far hip, their far knee or a bicep. Your hips stay close to their lead foot."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "For the person passing, the hook and the ankle grip are what hold you in place. Free the ankle first, then turn the knee of your lead leg inward or step back so the hook slips off.",
+        "Keep your hips low and do not lean back, or the guard player will sweep you. Once the hook is gone, pass to the side, for example with a knee cut or a leg drag."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "For the guard player, keep the hook tight and your hips close to their foot. If your hips drift away, the hook loses its power.",
+        "Use the hook to pull their lead leg while your other foot pushes, and their balance breaks backward or to the side. From here you can sweep, take the back, roll under with the [berimbolo](berimbolo), or come under them into [X-guard](x-guard)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they turn their knee in to kill the hook, switch to [reverse De La Riva](reverse-de-la-riva) on the same leg. If they drop down to their knees, change to a guard that works against a kneeling opponent, such as butterfly or half guard."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why is it called the De La Riva guard?",
+      "a": "It is named after Ricardo de la Riva, a Brazilian black belt who made the guard well known in competition."
+    },
+    {
+      "q": "What is the difference between De La Riva and reverse De La Riva?",
+      "a": "In De La Riva guard your hook wraps the lead leg from the outside. In reverse De La Riva your leg goes inside their lead leg and the foot hooks around it from the inside, which is useful when they turn their knee in."
+    }
+  ],
+  "related": [
+    "open-guard",
+    "reverse-de-la-riva",
+    "berimbolo",
+    "spider-guard"
+  ],
+  "video": "xa0c5HHTuhM"
+}

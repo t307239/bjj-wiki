@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "50/50 Guard in BJJ: Leg Locks, Sweeps and How to Escape",
+  "description": "50/50 guard is a leg entanglement where both people wrap one leg around the other's matching leg in the same shape. How it works and how to escape.",
+  "h1": "50/50 Guard",
+  "lede": "50/50 guard is a leg entanglement where both people wrap one leg around the other's matching leg in the same shape. Because the position is equal for both, either person can sweep or attack the legs.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Your inside leg goes between their legs and your outside leg wraps over their hip, so their leg is trapped between your legs. Their legs hold your leg on that side in a mirror image.",
+        "The trapped feet end up beside each other's hips. Whoever controls the foot and keeps their own foot hidden has the advantage."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Often one person is on their knees or trying to stand while the other sits. The person who wants to pass or escape should first hide their heel: point the toes, keep the foot tight to the other person's hip, and do not let them hug it.",
+        "From there, free the trapped knee by turning your hips and stepping the leg out, or use the position to come up on top."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "The guard player hugs the foot and attacks with the [straight ankle lock](ankle-lock) or the [inside heel hook](inside-heel-hook), where the rules allow it. They can also come up on top as a sweep, or spin under to the back with the [berimbolo](berimbolo).",
+        "To keep the position, keep your knees pinched and your outside leg over their hip so they cannot pull the leg out. In training, apply heel hooks slowly; the knee can be injured before pain is felt."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they pull their leg out, follow with a leg drag or come up on top. If they try to stand, switch to single-leg X. If they start attacking your foot first, protect your heel first and free your knee before you attack."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are heel hooks allowed from 50/50 in competition?",
+      "a": "It depends on the rules. Under IBJJF rules heel hooks are not allowed in the gi, and in no-gi they are only allowed at brown and black belt. Other events have their own rules, so check before you compete."
+    },
+    {
+      "q": "Why is 50/50 called 50/50?",
+      "a": "Because both people hold the same shape. Each one has the same chances to attack, sweep, or be attacked."
+    }
+  ],
+  "related": [
+    "inside-heel-hook",
+    "ankle-lock",
+    "bjj-leg-entanglement-fundamentals",
+    "berimbolo"
+  ]
+}

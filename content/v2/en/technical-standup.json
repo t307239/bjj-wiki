@@ -1,0 +1,58 @@
+{
+  "kind": "escape",
+  "title": "Technical Stand-Up in BJJ: How to Get Up Safely",
+  "description": "The technical stand-up is a way to get up from sitting while staying protected. Step by step, common mistakes, and when to use it.",
+  "h1": "Technical Stand-Up",
+  "lede": "The technical stand-up is a way to get up from sitting while staying protected, with one hand and foot on the mat and the other arm up to block. It keeps your head away from your opponent and puts you in a balanced stance.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Only stand when there is some distance between you. If they are close enough to land on you, stay down and use your feet.",
+        "Sit up on one hip, keep your free forearm in front of your face, and watch their hips rather than their hands."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Sit on one hip, post the hand on that side on the mat behind you, and plant the opposite foot flat near your hips.",
+        "Raise your free forearm in front of your face, or put that hand on their leg to keep distance.",
+        "Push off the posted hand and the planted foot to lift your hips off the mat.",
+        "Swing the free leg back under you, between your posted hand and planted foot, and set it down behind you.",
+        "Come up into a staggered stance with your hands up, then step back to make distance or close in to grip."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Standing straight up with both hands off the mat. Your head comes forward, close to their hands and knees.",
+        "Swinging the leg out in front instead of back under you. You end up close to them and off balance.",
+        "Getting up while they are already close. Stay in guard until you have space."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they rush in as you rise, sit back into [sitting guard](sitting-guard) and put your feet on their hips. If they grab your leg, keep your hips back, or go to the mat and use a [hip escape](hip-escape) to make space.",
+        "The same movement is taught in self-defense as [standing up in base](stand-in-base)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the technical stand-up the same as standing up in base?",
+      "a": "Yes. It is the same movement under another name, and it is one of the first things taught in many self-defense programs."
+    },
+    {
+      "q": "When should I use the technical stand-up in BJJ?",
+      "a": "When you are sitting and your opponent is standing at a distance, and you want to get back to your feet instead of playing guard. Do not use it when they are close enough to land on you."
+    }
+  ],
+  "related": [
+    "stand-in-base",
+    "sitting-guard",
+    "granby-roll",
+    "hip-escape"
+  ],
+  "video": "WVmPijtk9sw"
+}

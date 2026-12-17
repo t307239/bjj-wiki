@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Tripod Sweep from Open Guard: Step-by-Step BJJ Guide",
+  "description": "The tripod sweep is an open guard sweep against a standing opponent: you hold their heels and push their hip so they fall straight back.",
+  "h1": "Tripod Sweep",
+  "lede": "The tripod sweep is an open guard sweep against a standing opponent: you hold their heels, hook one foot behind an ankle and push their hip with the other foot, so they fall straight back. It is usually taught together with the sickle sweep.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use it from [open guard](open-guard) when they stand up in front of you, for example after they stand to open your closed guard. Their feet need to be close enough that you can reach both heels."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Sit on your back with your feet in front of their legs, and grab behind both of their heels.",
+        "Put one foot on their hip. Hook your other foot behind the heel of their other leg, so your legs make a diagonal across their body.",
+        "Pull both heels toward you so they cannot step back.",
+        "Push the hip away with a straight leg while the hook keeps the heel in place. With both feet trapped, they fall straight back.",
+        "Keep hold of one leg, sit up as they land, and come up to take the top position."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pushing without holding the heels. They simply step back and keep their balance.",
+        "Putting the foot on their thigh or knee instead of the hip. The push has less leverage and strains their knee.",
+        "Staying on your back after they fall. Come up right away, or they get back to their feet."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they drop their weight forward onto your hip foot, change to the [sickle sweep](sickle-sweep): keep one heel and chop the other leg out from behind. If they step far back out of reach, rebuild your guard and wait for them to come close again."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between the tripod sweep and the sickle sweep?",
+      "a": "Both start from the same heel grips. In the tripod sweep you push their hip and block the other ankle with a hook. In the sickle sweep you chop their free leg out from behind with your leg."
+    },
+    {
+      "q": "How many points is a sweep worth?",
+      "a": "Under IBJJF rules, a sweep is worth 2 points when you start from guard, end on top and hold the position for three seconds."
+    }
+  ],
+  "related": [
+    "sickle-sweep",
+    "open-guard",
+    "balloon-sweep",
+    "de-la-riva-guard"
+  ]
+}

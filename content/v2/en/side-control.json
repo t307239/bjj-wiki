@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Side Control in BJJ: How to Hold It and How to Escape",
+  "description": "Side control is the top position where you lie across your opponent's chest from the side, with their back on the mat. How to hold it and escape it.",
+  "h1": "Side Control",
+  "lede": "Side control is the top position where you lie across your opponent's chest from the side, with their back on the mat and their legs out of the way. Most guard passes end here, and it is a solid base for attacks and for moving to mount.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Your chest is on their chest and your body is roughly at a right angle to theirs. One arm usually goes under their head or around the near shoulder, and the other blocks the near hip. Your knees stay close to their side so they cannot slide a knee in.",
+        "You can keep your knees on the mat, or sprawl your legs back for more weight. Either way, your weight should rest on them, not on your knees."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Take away the head and the near arm first. A cross-face turns their head away so they cannot face you and shrimp. Keep their near elbow away from their body.",
+        "From here attack the [Kimura](kimura) or the Americana on the far arm, or step over to [mount](mount). When they push, change your angle instead of pushing back."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Do not push with straight arms; you will tire quickly. Build frames instead: one forearm across their neck or collarbone, the other on their hip. Frames hold space, they do not lift weight.",
+        "When they move, [hip escape](hip-escape) away and slide your knee into the gap to recover guard. If the cross-face is heavy, bridge into them first, then shrimp. Turning to your knees is another option when there is room near your head."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Move to mount when their near knee is down, to knee on belly when they push you away, or to [north-south](north-south) when they turn into you."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many points is side control worth?",
+      "a": "Side control itself scores nothing under IBJJF rules. Passing the guard to side control and holding it for three seconds scores 3 points for the pass."
+    },
+    {
+      "q": "Should I turn to my knees from side control?",
+      "a": "It can work when there is space near your head, but turning gives them a chance to take your back. Most coaches teach recovering guard first and turning to the knees as a second option."
+    }
+  ],
+  "related": [
+    "mount",
+    "knee-on-belly",
+    "north-south",
+    "kimura"
+  ]
+}

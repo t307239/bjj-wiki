@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Russian Tie in BJJ: The Two-on-One Arm Control",
+  "description": "The Russian tie is a two-on-one grip where you control one of your opponent's arms with both of yours, chest against their shoulder.",
+  "h1": "Russian Tie",
+  "lede": "The Russian tie is a two-on-one grip where you control one of your opponent's arms with both of yours, chest against their shoulder. It shuts down that arm and sets up single legs and back takes from standing or from seated guard.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "One hand holds their wrist. Your other arm goes over the top of their upper arm, with your armpit on their shoulder and your hand gripping your own wrist or their arm near the elbow.",
+        "Your hip is beside their hip, not in front of them. Their arm is pinned against your chest, and their free hand cannot reach you easily."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "For the person holding the tie, the goal is to stay on their side and keep your weight on their arm. Lean your chest down on the tied arm so they have to carry you.",
+        "From here, drop your level and grab the near leg for a [single leg](single-leg-takedown), or let go of the wrist, slip behind them and take the back. You can also turn it into an [arm drag](arm-drag) by pulling the arm across as they step."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "For the person being tied up, the danger is staying sideways. Turn your chest back to face them and keep your tied elbow close to your ribs.",
+        "Step toward them to square up, then circle your tied hand down and inside to pull it free. Your free hand can push on their head or block the near shoulder so they cannot drop to your legs."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they square up, take an [underhook](underhook) or a collar tie and keep working for an angle. If they pull the arm back hard, follow it and shoot on the legs. In seated guard, the same tie lets you come up on your side and go to their back."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between a Russian tie and an arm drag?",
+      "a": "With a Russian tie you hold the arm and stay on their side to set up an attack. With an arm drag you pull the arm across your body to get past it and go behind them. The tie often leads into the drag."
+    },
+    {
+      "q": "Is the Russian tie useful in the gi?",
+      "a": "Yes. It works the same way with or without the gi. In the gi you can also hold the sleeve instead of the wrist."
+    }
+  ],
+  "related": [
+    "arm-drag",
+    "single-leg-takedown",
+    "underhook",
+    "snap-down"
+  ]
+}

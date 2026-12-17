@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Overhead Sweep in BJJ: Step-by-Step Guide",
+  "description": "The overhead sweep throws your opponent over your head from open guard: you pull them forward, get under their hips and lift.",
+  "h1": "Overhead Sweep",
+  "lede": "The overhead sweep throws your opponent over your head from open guard: you pull them forward, get under their hips and lift them over you, then roll back to land on top. It works when they lean forward into your guard.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "A common start is collar-and-sleeve [open guard](open-guard) against an opponent who stands or kneels close and leans forward. Their weight moving toward you is what makes the sweep work."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Grip their collar with one hand and the sleeve of their other arm with the other hand.",
+        "Put one foot on their hip, and slide your other foot inside their thigh as a hook.",
+        "Pull with both grips to bring their weight forward over you, and slide your hips under their hips.",
+        "Lift with the hook and push with the foot on the hip, so their body goes up and over your head.",
+        "Keep the grips, roll back over one shoulder, and land on top, usually in [mount](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Trying it when their weight is back. You cannot lift someone who is sitting away from you.",
+        "Letting go of the grips too early. They land on their feet or post a hand and turn away.",
+        "Staying under them after they go over. Roll back right away, or they get up before you arrive."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they pull their weight back and stand tall, their feet stay close to you: grab the heels for the [tripod sweep](tripod-sweep). If they keep leaning in, put both feet on their hips and try the [balloon sweep](balloon-sweep)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the overhead sweep the same as the balloon sweep?",
+      "a": "They are close relatives, and some gyms use the two names for the same move. Both throw the opponent over your head. Balloon sweep usually means the version with both feet on their hips."
+    },
+    {
+      "q": "Where do you end up after an overhead sweep?",
+      "a": "Usually in mount, after a backward roll over your shoulder. If they turn as they land, you may end in side control instead."
+    }
+  ],
+  "related": [
+    "balloon-sweep",
+    "open-guard",
+    "tripod-sweep",
+    "mount"
+  ],
+  "video": "3s-Tkifj5Dg"
+}

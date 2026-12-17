@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Front headlock no Jiu-Jitsu: controle, ataques e defesa",
+  "description": "O front headlock é uma posição de frente em que você controla a cabeça e um braço do adversário. Pegadas, ataques e como escapar.",
+  "h1": "Front headlock (gravata pela frente)",
+  "lede": "O front headlock é uma posição de frente em que você controla a cabeça e um braço do adversário enquanto ele está curvado para frente ou de joelhos. É o ponto de partida para a guilhotina, o d'arce, a anaconda e muitas pegadas de costas.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Você está na frente do adversário, que está curvado, de joelhos ou na tartaruga. Um braço envolve a cabeça dele com o antebraço embaixo do queixo, e a outra mão segura um dos braços dele no cotovelo ou no tríceps.",
+        "Seu peito fica apoiado na nuca dele e o quadril fica para trás e baixo. Assim suas pernas ficam fora do alcance dele."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Faça o sprawl e coloque o peso na cabeça dele para que ele continue olhando para o tatame. Gire um pouco para o lado do braço que você controla, para que ele não consiga ficar de frente e empurrar você.",
+        "Com o braço dele preso dentro da sua pegada, ataque o [d'arce](darce-choke) ou a [anaconda](anaconda-choke). Só com a cabeça, ataque a [guilhotina](guillotine-choke). Se ele tentar levantar, puxe-o para baixo de novo com um snap down."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Mantenha a cabeça alta e o quadril embaixo do corpo. Cabeça baixa e quadril esticado facilitam qualquer estrangulamento daqui.",
+        "Primeiro brigue com a mão que envolve seu pescoço e puxe-a para baixo, para que o antebraço não chegue à garganta. Mantenha os cotovelos perto dos joelhos para que ele não passe o braço por dentro, levante a cabeça e fique de pé. Se o peso dele estiver muito para frente, você também pode entrar numa perna."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele continuar de joelhos e virar as costas para fugir do estrangulamento, gire por trás e termine a [pegada das costas](backtake). Se ele levantar, mantenha a cabeça e volte para a guilhotina ou para o snap down."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O front headlock é uma finalização?",
+      "a": "Não, é uma posição de controle. As finalizações saem dela: a guilhotina, o d'arce e a anaconda."
+    },
+    {
+      "q": "Como chegar ao front headlock?",
+      "a": "Na maioria das vezes com um snap down em pé, com um sprawl depois de uma queda que falhou, ou quando o adversário vira tartaruga na sua frente."
+    }
+  ],
+  "related": [
+    "guillotine-choke",
+    "darce-choke",
+    "snap-down",
+    "turtle-position"
+  ],
+  "video": "H5vDaz-BTLs"
+}

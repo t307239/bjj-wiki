@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Back Mount in BJJ: Control, Chokes and Escapes",
+  "description": "Back mount is the position behind your opponent with your chest on their back and your legs hooked around their hips. How to hold it and escape it.",
+  "h1": "Back Mount",
+  "lede": "Back mount is the position behind your opponent with your chest on their back and your legs hooked around their hips. It is worth 4 points under IBJJF rules and is one of the safest places to finish a choke.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Your chest is tight to their back and your heels are hooked inside their thighs. Your arms usually form a [seat belt](seat-belt-control): one arm over the shoulder and one under the armpit, hands joined on their chest.",
+        "Most of the time you are both lying a little to one side. Your head stays close to theirs so they cannot turn and face you."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Control comes before the choke. Keep the seat belt tight, keep your hips close to theirs, and follow when they slide down or turn.",
+        "Attack the neck with the [rear naked choke](rear-naked-choke). In the gi, grab the collar for the bow and arrow choke. If they defend the neck with both hands, their arms are busy and an armbar can open."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Protect your neck first. Keep your chin down and both hands near your collar so their arm cannot slide under your chin.",
+        "Then bring your shoulders to the mat on the side of their top arm, the one over your shoulder. Clear the hook on that side, turn your hips toward them, and come on top or into guard. The [back defense](back-defense) page covers this in more detail."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they turn toward you, follow them and land in [mount](mount). If you lose a hook, lock a body triangle or go back to the seat belt and work for the hooks again. If they turn to their knees, keep the seat belt and attack from turtle."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many points is back mount worth?",
+      "a": "Under IBJJF rules, taking the back with both hooks in is worth 4 points once you hold it for three seconds."
+    },
+    {
+      "q": "What is the difference between back mount and back control?",
+      "a": "Many people use the two names for the same position. Some coaches use back control for any control from behind and back mount for the version with both hooks in."
+    }
+  ],
+  "related": [
+    "seat-belt-control",
+    "body-triangle",
+    "rear-naked-choke",
+    "back-defense"
+  ]
+}

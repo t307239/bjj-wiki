@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guarda aranha no Jiu-Jitsu: pegadas, raspagens e passagem",
+  "description": "A guarda aranha é uma guarda aberta de kimono em que você segura as duas mangas do adversário e coloca os pés nos bíceps dele.",
+  "h1": "Guarda aranha",
+  "lede": "A guarda aranha é uma guarda aberta de kimono em que você segura as duas mangas do adversário e coloca os pés nos bíceps dele. Puxando com as mãos e empurrando com os pés, você controla os braços e a distância ao mesmo tempo.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quem faz a guarda segura as duas mangas perto dos punhos. Um ou os dois pés pressionam os bíceps do adversário, com os joelhos dobrados para as pernas funcionarem como molas.",
+        "Uma versão comum tem um pé no bíceps e o outro no quadril, ou uma perna enrolada no braço dele na [guarda laço](lasso-guard). Como depende das pegadas na manga, a guarda aranha é uma guarda só de kimono."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quem vai passar, o problema são as pegadas na manga. Quebre-as antes de qualquer coisa, por exemplo girando a mão para dentro ou empurrando o joelho dele para baixo para soltar o braço.",
+        "Mantenha os cotovelos baixos e perto do corpo para os pés escorregarem dos bíceps. Quando quebrar uma pegada, contorne as pernas rápido ou jogue o peso para frente e empilhe antes que ele refaça a guarda."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quem faz a guarda, mantenha tensão nos braços e nas pernas. Puxe as mangas para você enquanto empurra os bíceps dele para longe, assim os braços dele esticam e a postura quebra.",
+        "Quando ele jogar o peso para trás, raspe: puxe uma manga, chute a outra perna e derrube o peso dele para o lado. Quando ele vier para frente, os braços dele ficam perto do seu quadril, o que abre o [triângulo](triangle-choke) e a [omoplata](omoplata)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele quebrar uma pegada, troque para o laço no outro braço ou vá para a [guarda De La Riva](de-la-riva-guard) enganchando a perna da frente dele. Se ele chegar perto e jogar o peso, volte para a guarda fechada ou a meia-guarda antes de ser passado."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Dá para usar a guarda aranha no sem kimono?",
+      "a": "Não na forma verdadeira, porque ela depende das pegadas na manga. No sem kimono, usam-se posições parecidas com controle de punho e pés nos bíceps, mas são bem mais difíceis de manter."
+    },
+    {
+      "q": "A guarda aranha machuca os dedos?",
+      "a": "Pode machucar. Segurar as mangas com força por muito tempo sobrecarrega os dedos. Muitos usam a pegada de pistola, juntando a ponta da manga no punho fechado, e soltam quando o adversário puxa forte em vez de segurar a qualquer custo."
+    }
+  ],
+  "related": [
+    "open-guard",
+    "lasso-guard",
+    "de-la-riva-guard",
+    "triangle-choke"
+  ]
+}

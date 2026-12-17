@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Butterfly Guard in BJJ: Hooks, Sweeps and How to Pass",
+  "description": "Butterfly guard is a seated open guard where you put both feet inside your opponent's thighs as hooks. How to play it, sweep from it, and pass it.",
+  "h1": "Butterfly Guard",
+  "lede": "Butterfly guard is a seated open guard where you put both feet inside your opponent's thighs as hooks. It is one of the best guards for sweeping, because the hooks can lift their hips off the mat.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "You sit up facing them with your knees bent and the tops of your feet hooked inside their thighs. Your chest stays close and your head stays level with theirs or higher.",
+        "Your arms look for an underhook, control of one arm, or grips on the sleeve and collar in the gi. Without upper-body grips the hooks have little power."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "The passer wants to flatten the guard player. Push their head or shoulders back toward the mat, keep your hips low and back so the hooks cannot lift you, and keep your elbows tight.",
+        "Once they are flat, the [knee slice](knee-slice-pass), the torreando and passes that pin both knees together work well. Do not stay upright with your weight forward, since that is what the sweeps need."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "The main attack is the hook sweep. Get an underhook on one side and control their other arm, fall toward the arm you control, and lift with the hook on the underhook side to roll them over.",
+        "To keep the guard, stay sitting up and keep your hooks active. If they push you flat, frame on their shoulders or hips, make space with a hip escape and sit back up."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they lean forward or stand, slide under them into [X-guard](x-guard). If they back away, follow them up into a leg grab or a [single leg takedown](single-leg-takedown). If they drop their head low, the guillotine and the arm drag to the back are common attacks."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does butterfly guard work in no-gi?",
+      "a": "Yes. It does not need gi grips, so it is one of the main open guards in no-gi."
+    },
+    {
+      "q": "Why do my butterfly sweeps not work?",
+      "a": "Usually your upper body is not connected. Without an underhook or arm control, falling to the side just pulls you away from them. Get the grips first, then lift with the hook."
+    }
+  ],
+  "related": [
+    "x-guard",
+    "open-guard",
+    "half-guard",
+    "knee-slice-pass"
+  ]
+}

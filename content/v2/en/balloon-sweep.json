@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Balloon Sweep in BJJ: Step-by-Step Guide",
+  "description": "The balloon sweep lifts your opponent over your head with both feet on their hips, like letting go of a balloon.",
+  "h1": "Balloon Sweep",
+  "lede": "The balloon sweep lifts your opponent over your head with both feet on their hips, like letting go of a balloon. You roll back after them and land in mount.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use it from [open guard](open-guard) when they stand or kneel close to you and lean forward, for example while they try to pass. Grip both sleeves, or one collar and one sleeve."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Hold your grips and put both feet on the front of their hips, knees bent, with your hips close under them.",
+        "Pull them forward so their weight comes onto your feet.",
+        "Kick your legs up and back over your head while you pull the grips toward your shoulders. Their body floats over you.",
+        "Let them land on their back above your head, still holding at least one grip.",
+        "Roll back over your shoulder and come up in [mount](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Feet too low, on the thighs. You cannot lift them from there; the feet belong on the hips.",
+        "Straightening your legs before their weight is on your feet. They just step back.",
+        "Letting go of both grips. They can land on their feet or turn away before you get on top."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they sit their weight back and stand tall, grab their heels and go for the [tripod sweep](tripod-sweep). If they lean in but post a hand, keep one foot on the hip, put the other inside their thigh and turn it into the [overhead sweep](overhead-sweep)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do you need the gi for the balloon sweep?",
+      "a": "It is easiest with gi grips on the sleeves or collar. In no-gi you can hold their wrists, but the grips slip more easily."
+    },
+    {
+      "q": "Where do you land after a balloon sweep?",
+      "a": "Usually in mount, after a backward roll over your shoulder."
+    }
+  ],
+  "related": [
+    "overhead-sweep",
+    "tripod-sweep",
+    "open-guard",
+    "mount"
+  ]
+}

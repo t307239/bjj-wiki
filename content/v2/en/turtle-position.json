@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Turtle Position in BJJ: Attacks and How to Get Out",
+  "description": "Turtle is the position where one person is on their knees and elbows, curled up with their back toward their opponent. How to attack it and escape it.",
+  "h1": "Turtle Position",
+  "lede": "Turtle is the position where one person is on their knees and elbows, curled up with their back toward their opponent. It often comes up during scrambles and escapes, and the person on top has good chances to take the back.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "The person in turtle keeps knees and elbows close together, chin tucked and elbows tight to the knees so nothing can slide in. The person on top is usually behind or beside them, with their chest on the turtle's back.",
+        "Turtle is a short stop rather than a place to stay. It is safer than lying flat under side control, but the back is exposed."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Stay heavy on their back and keep your hips behind theirs. Get a [seat belt](seat-belt-control) grip and slide a hook in on the near side to take the back.",
+        "In the gi, the [clock choke](clock-choke) works well when they stay still. From the front, a [front headlock](front-headlock) controls the head and sets up chokes."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Keep your elbows glued to your knees and your hands guarding the neck. Do not leave a gap where a hook can come in.",
+        "Then move. You can sit through to recover guard, roll with a [granby roll](granby-roll) to put your back on the mat facing them, or come up to your feet. If they are beside you, reach for a leg and turn into them."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they flatten you out with hooks in, the position becomes back mount. If you are on top and they roll, follow to side control or take the back."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does turtle give up points?",
+      "a": "Being in turtle scores nothing on its own under IBJJF rules. If the person on top takes the back with both hooks in and holds it for three seconds, they score 4 points."
+    },
+    {
+      "q": "Is turtle a good position for beginners?",
+      "a": "It is a useful way to avoid a guard pass, but only if you move out of it quickly. Staying still in turtle gives away your back."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "clock-choke",
+    "granby-roll",
+    "back-mount"
+  ]
+}

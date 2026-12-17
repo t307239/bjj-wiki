@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Pegada nas costas no Jiu-Jitsu: controle e fugas",
+  "description": "A pegada nas costas é a posição atrás do adversário, com o peito nas costas dele e as pernas enganchadas no quadril. Como manter e como escapar.",
+  "h1": "Pegada nas costas",
+  "lede": "A pegada nas costas é a posição atrás do adversário, com o peito nas costas dele e as pernas enganchadas no quadril. Vale 4 pontos nas regras da IBJJF e é um dos lugares mais seguros para finalizar com um estrangulamento.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Seu peito fica colado nas costas dele e os calcanhares ficam enganchados por dentro das coxas (os ganchos). Os braços normalmente formam a [pegada de cinto](seat-belt-control): um braço por cima do ombro e outro por baixo da axila, com as mãos unidas no peito dele.",
+        "Na maior parte do tempo vocês dois ficam um pouco deitados de lado. Sua cabeça fica colada à dele para que ele não consiga virar de frente."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "O controle vem antes do estrangulamento. Mantenha a pegada de cinto firme, o quadril perto do dele e acompanhe quando ele escorregar ou virar.",
+        "Ataque o pescoço com o [mata-leão](rear-naked-choke). De kimono, pegue a gola para o arco e flecha. Se ele defender o pescoço com as duas mãos, os braços estão ocupados e um armlock pode aparecer."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Proteja o pescoço primeiro. Queixo para baixo e as duas mãos perto da gola, para o braço dele não entrar por baixo do queixo.",
+        "Depois leve os ombros ao tatame do lado do braço de cima dele, o que passa por cima do seu ombro. Tire o gancho desse lado, vire o quadril na direção dele e saia por cima ou para a guarda. A página de [defesa das costas](back-defense) explica isso com mais detalhes."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele virar para você, acompanhe e chegue à [montada](mount). Se perder um gancho, trave um triângulo de corpo ou volte à pegada de cinto e recoloque os ganchos. Se ele ficar de quatro apoios, mantenha a pegada de cinto e ataque da tartaruga."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quantos pontos vale a pegada nas costas?",
+      "a": "Nas regras da IBJJF, pegar as costas com os dois ganchos vale 4 pontos depois de mantida por três segundos."
+    },
+    {
+      "q": "Qual a diferença entre back mount e back control?",
+      "a": "Muita gente usa os dois nomes para a mesma posição. Alguns professores chamam de back control qualquer controle por trás e de back mount a versão com os dois ganchos."
+    }
+  ],
+  "related": [
+    "seat-belt-control",
+    "body-triangle",
+    "rear-naked-choke",
+    "back-defense"
+  ]
+}

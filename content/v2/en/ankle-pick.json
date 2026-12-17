@@ -1,0 +1,55 @@
+{
+  "kind": "takedown",
+  "title": "Ankle Pick Takedown for BJJ: Step-by-Step Guide",
+  "description": "The ankle pick is a takedown where you pull your opponent forward with a head or collar grip, then grab one ankle so they sit down.",
+  "h1": "Ankle Pick",
+  "lede": "The ankle pick is a takedown where you pull your opponent forward with a head or collar grip, then grab one ankle so they sit down. It needs little strength and works in gi and no-gi.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Start with a collar tie behind their neck in no-gi, or a collar grip in the gi. The moment to pick is when they step forward and put weight on the front foot, or when they bend forward to defend your legs."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Pull their head down and forward with your collar tie so they step forward and load that foot.",
+        "Drop your level by bending your knees, and reach your free hand to the heel of that front foot.",
+        "Cup the heel and pull it toward you.",
+        "At the same time, push their head back with your collar tie hand, over the leg you hold.",
+        "With no foot under them on that side, they sit down. Keep the ankle and step past their legs to the top."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Reaching for the ankle while standing tall. Bend your knees, not your back, so you can reach without losing balance.",
+        "Pulling the head without pushing it back at the end. They lean on you and keep their balance.",
+        "Grabbing a light foot. If their weight is not on that leg, they simply pull it away."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they step back and pull the foot away, keep the collar tie and use the reaction: a [snap down](snap-down) to the [front headlock](front-headlock), or a shot for the [single leg takedown](single-leg-takedown) on the leg that is now in front."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does the ankle pick work in the gi?",
+      "a": "Yes. A collar grip gives strong control of their head, and they often bend forward to protect their legs, which sets up the pick."
+    },
+    {
+      "q": "Which ankle do you pick?",
+      "a": "The ankle of the foot they just stepped forward with, while their weight is on it."
+    }
+  ],
+  "related": [
+    "single-leg-takedown",
+    "double-leg-takedown",
+    "snap-down",
+    "front-headlock"
+  ]
+}

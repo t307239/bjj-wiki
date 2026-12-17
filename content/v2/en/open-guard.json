@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Open Guard in BJJ: How to Play It and How to Pass It",
+  "description": "Open guard is any guard where your legs are not locked around your opponent, and you control them with your feet, shins, knees and grips instead.",
+  "h1": "Open Guard",
+  "lede": "Open guard is any guard where your legs are not locked around your opponent, and you control them with your feet, shins, knees and grips instead. It is where most sweeps happen, and it is the base for guards like spider, De La Riva and butterfly.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "The guard player is on their back or sitting, with the feet touching the opponent: on the hips, the biceps, the knees or hooked behind a leg. The hands hold sleeves, collar, wrists or pants.",
+        "There is space between the two people. That space gives the guard player room to move, but it also gives the passer room to get around the legs."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "For the person passing, break the grips first, then control the legs. Push the knees to the mat, grip the pants at the knees or pin a shin before you move around them.",
+        "Change direction often. Passes like the [torreando pass](torreando-pass) work by going around the legs faster than the guard player can turn to face you."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "For the guard player, the rule is to keep something between you and the passer at all times: a foot, a shin or a knee. Keep turning on your back to face them as they move.",
+        "Use grips and feet together. Pull with the hands while you push with the feet, and their balance breaks. From there you can sweep, stand up or move into a specific guard such as [spider guard](spider-guard), [De La Riva guard](de-la-riva-guard) or [butterfly guard](butterfly-guard)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they come close and drop their weight, switch to butterfly hooks or half guard. If they stand tall and stay far, use sleeve grips and feet on the biceps. When a sweep works, come up on top and settle before you attack."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between open guard and closed guard?",
+      "a": "In closed guard your ankles are crossed behind their back. In open guard your legs are not locked, so you control them with your feet, knees and grips. Open guard gives more room to sweep but is easier to pass if you stop moving."
+    },
+    {
+      "q": "What is the best open guard for beginners?",
+      "a": "Many coaches start beginners with simple feet-on-the-hips guard and butterfly guard, because they teach distance and hip movement without complex grips. Spider and De La Riva come later."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "spider-guard",
+    "de-la-riva-guard",
+    "guard-retention"
+  ]
+}

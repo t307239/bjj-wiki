@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "X-Guard Sweep: Step-by-Step BJJ Guide",
+  "description": "The basic X-guard sweep stretches your opponent's leg out with your hooks until they fall, then you stand up and take the top.",
+  "h1": "X-Guard Sweep",
+  "lede": "The basic X-guard sweep stretches your opponent's leg out with your hooks until they fall, then you stand up and take the top position. It is the first sweep most people learn from X-guard.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Start in [X-guard](x-guard) under a standing opponent. Hug one of their legs over your shoulder. Your legs make an X on their other leg: your bottom foot behind their knee, your top foot in the crease of their hip."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Hold the leg on your shoulder tight with both arms so they cannot pull it away.",
+        "Extend both legs to push their other leg out and away. They are stretched into a wide split and often put a hand down.",
+        "Take your bottom foot from behind their knee and push on the knee to stretch them further.",
+        "Post your free hand and one foot on the mat and come up with a [technical stand-up](technical-standup), keeping their leg on your shoulder.",
+        "Drive into them or walk back with the leg until they fall, then pass their legs to get on top."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "A loose hold on the hugged leg. They pull it free and step over you.",
+        "Pushing with your legs while your hips are far from them. Stay under their hips so the hooks can stretch them.",
+        "Standing up without posting a hand. They push you straight back down."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they squat low and close their legs to stop the stretch, slide your bottom foot down to their ankle and push their hip with your top foot; with the ankle blocked they sit down. If they get heavy and drop onto you, go back to [butterfly guard](butterfly-guard) and look for another sweep."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do you get to X-guard?",
+      "a": "Most people enter from butterfly guard or de la Riva guard when the opponent stands up. You slide under them, hug one leg and put your hooks on the other."
+    },
+    {
+      "q": "Is X-guard the same as single leg X?",
+      "a": "No. In X-guard you hug one leg and your legs cross on their other leg. In single leg X, both of your legs control the same leg."
+    }
+  ],
+  "related": [
+    "x-guard",
+    "butterfly-guard",
+    "technical-standup",
+    "de-la-riva-guard"
+  ],
+  "video": "Kng3k1eWkyQ"
+}

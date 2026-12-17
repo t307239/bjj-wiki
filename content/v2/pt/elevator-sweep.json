@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Raspagem elevador da guarda borboleta: passo a passo",
+  "description": "A raspagem elevador é a raspagem básica da guarda borboleta: você cai para um lado e levanta com o gancho para ele rolar.",
+  "h1": "Raspagem elevador",
+  "lede": "A raspagem elevador é a raspagem básica da guarda borboleta: você cai para um lado e levanta a perna dele com o gancho, e ele rola por cima de você. Muitas academias chamam de raspagem de gancho ou raspagem da borboleta.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use da [guarda borboleta](butterfly-guard) quando você está sentado perto dele, com os dois ganchos por dentro das coxas dele. Você precisa de um [underhook](underhook) de um lado e do controle do outro braço dele, na manga ou no cotovelo."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Sente alto, com o peito perto do dele. Pegue o underhook de um lado e segure o outro braço dele na manga ou no cotovelo.",
+        "Puxe ele para a frente para o peso dele vir para os seus ganchos.",
+        "Caia para o lado do braço que você segura, sobre o ombro, mantendo o peito colado nele.",
+        "Enquanto cai, levante com o gancho do lado do underhook. A perna dele sobe como um elevador e ele rola para o lado em que você caiu.",
+        "Mantenha o underhook, acompanhe o giro e suba por cima no 100 quilos ou na montada."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Não controlar o braço do lado para onde você cai. Ele apoia essa mão no tatame e trava a raspagem.",
+        "Cair reto de costas. Caia de lado, sobre o ombro, senão o gancho só levanta ele para cima.",
+        "Sentar longe dele. Sem peito colado, ele afasta o quadril e o gancho perde o peso dele."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele abrir uma perna para o lado em que você cai, mantenha o gancho embaixo dele e entre na [guarda X](x-guard) nessa perna. Se ele ficar em pé para fugir do levantamento, entre embaixo dele na guarda X da mesma forma."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A raspagem elevador é a mesma coisa que a raspagem da borboleta?",
+      "a": "Normalmente sim. O nome muda de academia para academia, mas a maioria quer dizer esta raspagem: cair de lado e levantar com o gancho da borboleta."
+    },
+    {
+      "q": "A raspagem elevador funciona no sem kimono?",
+      "a": "Sim. Use um underhook de um lado e um overhook ou controle de punho do outro, no lugar da pegada na manga."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "x-guard",
+    "underhook",
+    "x-guard-sweep"
+  ]
+}
