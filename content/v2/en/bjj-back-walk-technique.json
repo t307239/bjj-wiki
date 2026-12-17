@@ -1,0 +1,46 @@
+{
+  "kind": "idea",
+  "title": "Back Walk in BJJ: Walking Your Feet to Change Angle",
+  "description": "The back walk is a footwork idea: you walk your feet around your opponent in small steps to change your angle while you keep control of them.",
+  "h1": "Back Walk",
+  "lede": "The back walk is a footwork idea: you walk your feet around your opponent in small steps to change your angle while you keep control of them. You use it on top, for example to move toward their back or to a better side.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Keep your weight and your chest connected to them while your feet move.",
+        "Take short steps. Big steps or crossed feet cost you your base.",
+        "Keep your hips low so you stay heavy and hard to sweep.",
+        "Move toward the side where you have the most control, often toward their back."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Start from a stable top position, such as over a [turtled](turtle-position) opponent. Keep your chest on them and your grips tight, then walk your feet around in small steps. Your upper body stays on them, and only your feet change place.",
+        "Stop when you reach the angle you want, then settle your weight and your grips before you attack. From behind a turtled opponent, this can lead to a [back take](backtake) with a [seat belt](seat-belt-control) grip.",
+        "Drill it slowly with a partner who gives light resistance. Add speed only once you can keep contact the whole way around."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Losing contact while you step. They get space to turn in and face you.",
+        "Standing tall to walk faster. Your weight leaves them and your base gets high.",
+        "Rushing past the angle. Settle first, then attack."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the back walk the same as the back step pass?",
+      "a": "No. The [back step pass](bjj-back-step-pass) is a specific guard pass with its own page. The back walk is a general footwork idea used on top."
+    }
+  ],
+  "related": [
+    "backtake",
+    "back-mount",
+    "turtle-position",
+    "seat-belt-control"
+  ]
+}

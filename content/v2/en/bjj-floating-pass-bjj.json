@@ -1,0 +1,52 @@
+{
+  "kind": "pass",
+  "title": "Floating Pass: Step by Step BJJ Guide",
+  "description": "In the floating pass you keep your weight on your opponent's upper body while your legs stay light and free. Step by step.",
+  "h1": "Floating Pass",
+  "lede": "In the floating pass you keep your weight on your opponent's upper body while your legs stay light and free. You move around their hooks and knees instead of pushing through them. It is often used against butterfly guard and other seated guards.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Start close against a [butterfly guard](butterfly-guard) or another guard where their hooks are near your legs. Get an underhook on one side and a cross-face or head control on the other, and put your chest on their chest so they lean back toward the mat.",
+        "Your knees leave the mat and you stand on your toes. Most of your weight goes through your chest, not your legs, so their hooks have little to lift."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Win an underhook with one arm and control their head or far shoulder with the other.",
+        "Push them back until their shoulders are near the mat and keep your chest heavy on them.",
+        "Lift your knees off the mat and come up on your toes, with your legs wide for balance.",
+        "Step your legs around their hooks to one side, keeping your chest on them the whole time.",
+        "When your legs are past their knees, drop your hips and settle into [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Taking your weight off their chest while you move. Their hooks lift you and they sit back up or sweep you.",
+        "Leaving your knees on the mat between their legs. Hooks under your thighs are exactly what butterfly sweeps need.",
+        "Moving your legs before you have upper body control. They follow your hips and keep their guard."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they turn and follow you with their knees, change direction and float to the other side. If they trap one of your legs in [half guard](half-guard), keep the cross-face and work the [knee slice](knee-slice-pass). If they slide out from under your chest, pin them again with the underhook before you move your legs."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the floating pass the same as a pressure pass?",
+      "a": "Not quite. It uses the same chest pressure, but your hips and legs stay light and mobile instead of pinning their legs."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "guard-pass",
+    "pressure-pass",
+    "knee-slice-pass"
+  ]
+}

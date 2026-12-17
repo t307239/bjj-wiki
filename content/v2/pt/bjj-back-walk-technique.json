@@ -1,0 +1,46 @@
+{
+  "kind": "idea",
+  "title": "Back walk no jiu-jitsu: ande com os pés e mude o ângulo",
+  "description": "O back walk é uma ideia de movimentação: você anda com os pés ao redor do adversário em passos curtos para mudar o ângulo sem perder o controle.",
+  "h1": "Back walk",
+  "lede": "O back walk é uma ideia de movimentação: você anda com os pés ao redor do adversário em passos curtos para mudar o ângulo sem perder o controle. Ele é usado por cima, por exemplo para ir em direção às costas dele ou para um lado melhor.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Mantenha o peso e o peito colados nele enquanto os pés se movem.",
+        "Dê passos curtos. Passos grandes ou pés cruzados tiram a sua base.",
+        "Mantenha o quadril baixo para continuar pesado e difícil de raspar.",
+        "Vá para o lado em que você tem mais controle, muitas vezes em direção às costas dele."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Comece de uma posição estável por cima, como sobre um adversário na [tartaruga](turtle-position). Mantenha o peito nele e as pegadas firmes, e ande com os pés ao redor em passos curtos. A parte de cima do corpo fica nele, e só os pés mudam de lugar.",
+        "Pare quando chegar no ângulo que quer, acomode o peso e as pegadas e só então ataque. Atrás de um adversário na tartaruga, isso pode levar a [pegar as costas](backtake) com a pegada de [cinto de segurança](seat-belt-control).",
+        "Treine devagar com um parceiro que dê pouca resistência. Só aumente a velocidade quando conseguir manter o contato o caminho todo."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Perder o contato enquanto anda. Ele ganha espaço para virar de frente para você.",
+        "Ficar em pé para andar mais rápido. Seu peso sai dele e sua base fica alta.",
+        "Atacar antes de chegar no ângulo. Acomode primeiro, depois ataque."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O back walk é o mesmo que a passagem back step?",
+      "a": "Não. A [passagem back step](bjj-back-step-pass) é uma passagem de guarda específica, com página própria. O back walk é uma ideia geral de movimentação usada por cima."
+    }
+  ],
+  "related": [
+    "backtake",
+    "back-mount",
+    "turtle-position",
+    "seat-belt-control"
+  ]
+}

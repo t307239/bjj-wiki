@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Squid guard no Jiu-Jitsu: como funciona a lapela na perna",
+  "description": "A squid guard é uma guarda aberta de kimono em que você enrola a lapela do próprio adversário na perna dele e a segura. Como funciona e como passar.",
+  "h1": "Squid guard",
+  "lede": "A squid guard é uma guarda aberta de kimono em que você enrola a lapela do próprio adversário na perna dele e a segura. É uma guarda de lapela parecida com a worm guard, montada quase sempre a partir da De La Riva invertida, e serve para desequilibrar, raspar e pegar as costas.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quem está na guarda costuma começar na [De La Riva invertida](reverse-de-la-riva). Puxa a lapela para fora do kimono do adversário, passa por trás da perna da frente dele e segura a ponta, enquanto o outro pé empurra o quadril ou o braço.",
+        "É parente próxima da [worm guard](worm-guard). Como a lapela é do próprio kimono dele, a pegada é difícil de quebrar depois de montada, mas a guarda só funciona com kimono."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quem está passando quer impedir a lapela antes que ela dê a volta na perna. Mantenha o kimono fechado ou a lapela presa na faixa e não deixe a perna da frente parada.",
+        "Se a lapela já estiver enrolada, quebre a pegada com as duas mãos ou recue a perna presa e tire-a. Depois passe para o lado contrário da lapela, com o quadril baixo para não ser raspado."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Quem está na guarda usa a lapela para puxar a perna e tirar o equilíbrio do adversário. As continuações mais comuns são raspagens que puxam a perna presa para fora e giros por baixo até as costas, como no [berimbolo](berimbolo).",
+        "Para manter a guarda, segure a lapela firme e o cotovelo perto do corpo. Se ele soltar a perna, troque para outra guarda aberta, como a [guarda laço](lasso-guard), antes que ele passe."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Quando ele cair, suba por cima ainda segurando a lapela e passe a guarda. Se ele virar de costas para se defender, pegue as costas. Se ele ficar pesado e a lapela soltar, volte para a De La Riva invertida ou para a [guarda De La Riva](de-la-riva-guard) e monte de novo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A squid guard funciona no sem kimono?",
+      "a": "Não. Ela precisa da lapela do adversário, então é uma guarda só de kimono. No sem kimono, usam-se ganchos de perna parecidos sem a lapela, como na De La Riva invertida."
+    },
+    {
+      "q": "Qual a diferença entre squid guard e worm guard?",
+      "a": "As duas enrolam a lapela do adversário na perna dele. Elas mudam no ângulo e na guarda de onde partem, por isso as raspagens e as pegadas de costas que abrem são um pouco diferentes."
+    }
+  ],
+  "related": [
+    "worm-guard",
+    "reverse-de-la-riva",
+    "lasso-guard",
+    "berimbolo"
+  ]
+}

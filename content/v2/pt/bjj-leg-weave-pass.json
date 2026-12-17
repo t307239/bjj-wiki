@@ -1,0 +1,51 @@
+{
+  "kind": "pass",
+  "title": "Passagem leg weave: passo a passo no jiu-jitsu",
+  "description": "Na passagem leg weave você enfia uma das suas pernas entre as pernas do adversário, deixando a perna de cima dele sobre a sua coxa.",
+  "h1": "Passagem leg weave (trançando as pernas)",
+  "lede": "Na passagem leg weave você enfia uma das suas pernas entre as pernas do adversário, deixando a perna de cima dele sobre a sua coxa e a perna de baixo presa pela sua canela. Com as pernas dele amarradas, você pesa na parte de cima do corpo e desliza até os 100 quilos ou a montada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Ela é usada contra a [meia-guarda](half-guard) e a guarda com knee shield quando ele está de lado. Empurre o joelho de cima dele para o tatame com a mão, para que as pernas dobrem para um lado, e pegue o cross-face ou o underhook para manter o tronco dele no chão."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Empurre o joelho de cima dele para o tatame com a mão, para que as pernas dobrem para um lado.",
+        "Coloque uma perna entre as pernas dele: a sua perna passa por cima da perna de baixo e por baixo da perna de cima.",
+        "Abaixe o quadril para que a perna de cima dele fique sobre a sua coxa e a sua canela prenda a perna de baixo no tatame.",
+        "Coloque o peito na parte de cima do corpo dele com o cross-face ou o underhook, para que ele não consiga virar para você.",
+        "Mantenha a pressão, solte a perna trançada e deslize o quadril para além dos joelhos dele até os [100 quilos](side-control) ou a [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Trançar a perna sem controlar a parte de cima. Ele vira para você e coloca o knee shield de volta.",
+        "Manter o quadril alto. As pernas dele encontram espaço para se soltar e repor a guarda.",
+        "Deixar a perna trançada frouxa. Ele pode prender essa perna na meia-guarda enquanto você passa."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele ficar de frente e trouxer os joelhos de volta, troque para a [passagem smash](smash-pass) e prenda os dois joelhos para um lado de novo. Se ele prender a sua perna na meia-guarda, achate ele com o cross-face e trabalhe o [knee slice](knee-slice-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A passagem leg weave funciona sem kimono?",
+      "a": "Sim. Ela depende de onde você coloca as pernas e da pressão do peito, não das pegadas no kimono."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "smash-pass",
+    "guard-pass",
+    "knee-slice-pass"
+  ]
+}

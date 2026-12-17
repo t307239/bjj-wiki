@@ -1,0 +1,51 @@
+{
+  "kind": "pass",
+  "title": "Passagem log splitter: abra as pernas e prenda o quadril",
+  "description": "A log splitter é uma passagem de pressão em que você abre as pernas do adversário, prende o quadril dele com seu peso e vai para os 100 quilos.",
+  "h1": "Passagem log splitter",
+  "lede": "A log splitter é uma passagem de pressão em que você abre as pernas do adversário, prende o quadril dele com seu peso e vai para os 100 quilos. A ideia é simples: manter as pernas dele separadas para ele não conseguir repor a guarda na sua frente.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use contra a guarda aberta quando conseguir pegar os dois joelhos ou a calça na altura dos joelhos. Fique baixo, com o quadril para baixo e o peso indo para frente, em cima dele."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Pegue os dois joelhos dele ou a calça na altura dos joelhos.",
+        "Empurre um joelho até o tatame e prenda essa coxa com o seu joelho ou a sua canela.",
+        "Empurre o outro joelho dele para fora, deixando as pernas separadas.",
+        "Coloque o peito e o ombro sobre o quadril dele e mantenha o seu quadril baixo e pesado.",
+        "Mantenha a pressão enquanto passa pelas pernas e estabilize nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Não se comprometer com a pressão. O espaço entre o seu peito e o quadril dele deixa ele fugir o quadril e repor a guarda.",
+        "Soltar a pegada nas pernas. A perna livre volta para a sua frente.",
+        "Deixar o quadril subir. Seu peso para de prender e ele consegue escapar."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele virar de quatro, fique pesado nas costas dele e trabalhe a partir da [tartaruga](turtle-position). Se ele bloquear o seu joelho com a canela, mude para o [knee slice](knee-slice-pass). Se ele voltar com os pés no seu quadril, saia e mude para uma passagem por fora das pernas, como a [toreando](torreando-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A log splitter é uma passagem de pressão?",
+      "a": "Sim. Ela depende de manter o peso no quadril dele com as pernas separadas, como outras [passagens de pressão](pressure-pass)."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "pressure-pass",
+    "knee-slice-pass",
+    "side-control"
+  ]
+}

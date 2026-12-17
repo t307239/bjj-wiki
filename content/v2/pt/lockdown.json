@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Lockdown no Jiu-Jitsu: como segurar e como escapar",
+  "description": "O lockdown é uma meia-guarda em que você trava as pernas na perna presa do adversário e a estica. Como segurar, atacar e escapar.",
+  "h1": "Lockdown",
+  "lede": "O lockdown é uma meia-guarda em que você trava as pernas na perna presa do adversário e a estica. Ele impede que um passador pesado te achate e abre raspagens e pegadas de costas por baixo. Aparece mais no sem kimono.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Por baixo da [meia-guarda](half-guard), suas duas pernas envolvem a perna presa dele bem embaixo, perto do tornozelo. Uma perna engancha a canela dele e a outra trava por cima, deixando seus pés amarrados.",
+        "Depois você estica as duas pernas e vira o quadril de lado. Isso estica a perna dele e tira o peso de cima de você. O tronco fica colado nele, normalmente com um underhook ou com a mão nas costas dele."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quem está por cima quer impedir o estiramento e deixar o adversário chapado. Mantenha o joelho preso dobrado e coloque o peso no tronco dele com um cross-face, para que ele não consiga virar de lado.",
+        "Para soltar a perna, empurre as pernas dele para baixo com a mão ou com o pé livre e tire sua perna mantendo o joelho dobrado. Quando as pernas abrirem, passe com o [knee slice](knee-slice-pass) ou com a [passagem smash](smash-pass)."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quem está por baixo, o lockdown é uma posição de segurar. Estique a perna toda vez que ele tentar se acomodar e use esse momento para ganhar o [underhook](underhook) e ficar de lado.",
+        "Daí você pode subir para a [posição dogfight](bjj-dogfight-position-guide), rolar o adversário por cima da perna presa ou entrar por baixo na [meia-guarda profunda](deep-half-guard). A [cadeira elétrica](electric-chair) é um ataque comum aqui, mas força muito o quadril e a virilha, então confira as regras do seu evento e solte devagar."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele soltar a perna, volte para a meia-guarda normal ou para o knee shield antes que ele se acomode. Se ele recuar o quadril para defender, suba numa single leg ou pegue as costas. Se ele jogar o peso para frente para escapar, role-o para o lado da perna presa e suba por cima."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O lockdown funciona com kimono?",
+      "a": "Funciona, mas é mais usado no sem kimono. Com kimono, quem está por cima pode pegar no seu kimono para te manter chapado, o que dificulta usar o estiramento."
+    },
+    {
+      "q": "Por que o adversário consegue tirar a perna do meu lockdown?",
+      "a": "Normalmente a trava está alta demais, perto da coxa, ou suas pernas ficam dobradas. Trave embaixo, perto do tornozelo, e estique as pernas."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "deep-half-guard",
+    "electric-chair",
+    "bjj-dogfight-position-guide"
+  ]
+}

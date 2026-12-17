@@ -1,0 +1,51 @@
+{
+  "kind": "pass",
+  "title": "Leg Weave Pass: Step by Step BJJ Guide",
+  "description": "The leg weave pass threads one of your legs between your opponent's legs, so their top leg lies over your thigh. Step by step.",
+  "h1": "Leg Weave Pass",
+  "lede": "The leg weave pass threads one of your legs between your opponent's legs, so their top leg lies over your thigh and their bottom leg is pinned under your shin. With their legs tied together, you press on their upper body and slide past to side control or mount.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "It is used against [half guard](half-guard) and knee shield guards when they lie on their side. Push their top knee down toward the mat with your hand so their legs fold to one side, and get a cross-face or an underhook so their upper body stays flat."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Push their top knee down toward the mat with your hand, so their legs fold to one side.",
+        "Step one leg between their legs: your leg goes over their bottom leg and under their top leg.",
+        "Drop your hips so their top leg rests on your thigh and your shin pins their bottom leg to the mat.",
+        "Bring your chest onto their upper body with a cross-face or underhook so they cannot turn in.",
+        "Keep the pressure, free your woven leg and slide your hips past their knees to [side control](side-control) or [mount](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Weaving the leg with no upper body control. They turn toward you and put a knee shield back in.",
+        "Keeping your hips high. Their legs find space to untangle and recover guard.",
+        "Leaving your woven leg loose. They can trap it in half guard as you try to pass."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they square up and bring their knees back toward you, switch to the [smash pass](smash-pass) and pin both knees to one side again. If they lock your leg in half guard, flatten them with the cross-face and work the [knee slice](knee-slice-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does the leg weave pass work in no-gi?",
+      "a": "Yes. It relies on where you put your legs and on chest pressure, not on gi grips."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "smash-pass",
+    "guard-pass",
+    "knee-slice-pass"
+  ]
+}

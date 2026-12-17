@@ -1,0 +1,51 @@
+{
+  "kind": "pass",
+  "title": "Log Splitter Pass: Split the Legs and Pin the Hips",
+  "description": "The log splitter is a pressure pass where you split your opponent's legs apart, pin their hips with your weight and move to side control.",
+  "h1": "Log Splitter Pass",
+  "lede": "The log splitter is a pressure pass where you split your opponent's legs apart, pin their hips with your weight and move to side control. The idea is simple: keep their legs apart so they cannot bring a guard back in front of you.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use it against an open guard when you can get both hands on their knees or pants. Stay low, with your hips down and your weight moving forward into them."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Grip both of their knees or the pants at the knees.",
+        "Push one knee down to the mat and pin that thigh with your knee or shin.",
+        "Push their other knee away so their legs are split apart.",
+        "Drop your chest and shoulder onto their hips and keep your hips low and heavy.",
+        "Keep the pressure on as you move past their legs and settle into [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Half-committing to the pressure. A gap between your chest and their hips lets them shrimp and recover guard.",
+        "Losing the grip on their legs. The free leg comes back in front of you.",
+        "Letting your hips rise. Your weight stops pinning them and they can move away."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they turn to their knees, stay heavy on their back and work from [turtle](turtle-position). If they block your knee with their shin, change to the [knee slice](knee-slice-pass). If they get their feet back on your hips, back out and switch to a pass around the legs like the [torreando](torreando-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the log splitter a pressure pass?",
+      "a": "Yes. It relies on keeping your weight on their hips while their legs are split apart, like other [pressure passes](pressure-pass)."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "pressure-pass",
+    "knee-slice-pass",
+    "side-control"
+  ]
+}

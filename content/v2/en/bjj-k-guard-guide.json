@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "K-Guard in BJJ: Entries to Leg Locks and the Back",
+  "description": "K-guard is an open guard where you lie turned to one side, with one leg between your opponent's legs. How it works and how to pass it.",
+  "h1": "K-Guard",
+  "lede": "K-guard is an open guard where you lie turned to one side, with one leg between your opponent's legs and the other foot on their hip. It is used mostly as a way into leg entanglements and back takes.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Your opponent is usually kneeling or standing in front of you. You turn onto one side so your legs point at one of their legs. Your inside leg goes between their legs, and your outside foot pushes on their near hip or thigh. Seen from above, your bent legs look a little like the letter K.",
+        "Your hands hold their near leg, for example at the ankle, the pants or behind the knee. The aim is to keep that leg close to you and stop their hips from pressing forward."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "For the passer, stay low and keep your weight off the near leg. Clear the foot on your hip, pin their legs to the mat and move around to the side, or press your hips down so they cannot get under you.",
+        "Do not stand tall with your weight on the near leg. That is the leg they want to wrap."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "The guard player uses the inside leg to lift and turn under the near leg. From there you can move into leg entanglements such as [50/50 guard](50-50-guard) and attack the foot where the rules allow.",
+        "If they turn away to protect the leg, come up behind them for a [back take](backtake). If they start to pass toward your head, bring your knees back in and return to [open guard](open-guard)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "K-guard connects to [X-guard](x-guard) when they stand tall, to 50/50 when they step deep, and to the [inside heel hook](inside-heel-hook) or the [straight ankle lock](ankle-lock) once you control the leg. Drill leg locks slowly with a partner who taps early, and release slowly."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are heel hooks from K-guard legal in IBJJF?",
+      "a": "IBJJF allows heel hooks only in adult brown and black belt no-gi divisions, not in the gi. Other events have their own rules, so check before you compete."
+    },
+    {
+      "q": "Is K-guard for beginners?",
+      "a": "The entries are safe to drill, but the leg locks they lead to need care. Learn basic open guard and leg lock defense first."
+    }
+  ],
+  "related": [
+    "bjj-leg-entanglement-fundamentals",
+    "50-50-guard",
+    "inside-heel-hook",
+    "x-guard"
+  ]
+}

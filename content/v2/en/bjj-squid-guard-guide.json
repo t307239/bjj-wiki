@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Squid Guard in BJJ: How the Lapel Wrap Works",
+  "description": "Squid guard is a gi open guard where you wrap your opponent's own lapel around their leg and hold it. How it works and how to pass it.",
+  "h1": "Squid Guard",
+  "lede": "Squid guard is a gi open guard where you wrap your opponent's own lapel around their leg and hold it. It is a lapel guard close to worm guard, usually built from reverse De La Riva, and it is used to off-balance, sweep and take the back.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "The guard player usually starts in [reverse De La Riva](reverse-de-la-riva). They pull the opponent's lapel out of the jacket, feed it around the back of the lead leg and hold the end, while the other foot pushes on the hip or arm.",
+        "It is a close relative of [worm guard](worm-guard). Because the lapel belongs to their own jacket, the grip is hard to break once it is set, but the guard only works in the gi."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "The person passing wants to stop the lapel before it goes around the leg. Keep the jacket closed or the lapel tucked into the belt, and keep the lead leg moving so it cannot be wrapped.",
+        "If the wrap is set, break the grip on the lapel with both hands, or step the wrapped leg back and out. Then pass to the side away from the wrap and keep your hips low so you are not tipped over."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "The guard player uses the wrap to pull the leg in and tip them off balance. Common follow-ups are sweeps that pull the trapped leg out from under them, and spins under them to the back, as in the [berimbolo](berimbolo).",
+        "To keep the guard, keep the lapel tight and your elbow close to your body. If they free the leg, change to another open guard, such as [lasso guard](lasso-guard), before they can pass."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "When they fall, come up on top while still holding the lapel, then pass. If they turn away to defend, take the back. If they stay heavy and you lose the wrap, go back to reverse De La Riva or [De La Riva guard](de-la-riva-guard) and set it up again."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does squid guard work in no-gi?",
+      "a": "No. It needs the opponent's lapel, so it is a gi-only guard. In no-gi, people use similar leg hooks without the lapel, such as reverse De La Riva."
+    },
+    {
+      "q": "What is the difference between squid guard and worm guard?",
+      "a": "Both wrap the opponent's lapel around their leg. They differ in the angle and in the guard they are built from, so the sweeps and back takes they lead to are a little different."
+    }
+  ],
+  "related": [
+    "worm-guard",
+    "reverse-de-la-riva",
+    "lasso-guard",
+    "berimbolo"
+  ]
+}

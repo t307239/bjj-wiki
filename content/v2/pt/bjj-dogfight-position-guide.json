@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Dogfight no Jiu-Jitsu: a briga pelo underhook na meia-guarda",
+  "description": "O dogfight é uma posição de disputa em que os dois estão de joelhos lado a lado, um deles com underhook. Como vencer e como impedir.",
+  "h1": "Dogfight",
+  "lede": "O dogfight é uma posição de disputa em que os dois estão de joelhos lado a lado, um deles com underhook e o outro com overhook. Normalmente começa quando quem está por baixo na meia-guarda sobe com o underhook.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quase sempre vem da [meia-guarda](half-guard). Quem está por baixo ganha o [underhook](underhook), vira de lado e sobe de joelhos, muitas vezes ainda prendendo a perna do outro. Agora os dois olham mais ou menos para o mesmo lado, quadril com quadril.",
+        "Quem tem o underhook mantém a cabeça baixa e colada no peito ou no ombro do outro. O outro reage com um [overhook](overhook), também chamado de whizzer, e tenta empurrar a cabeça e os ombros para baixo."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Se você estava por cima na meia-guarda, o primeiro objetivo é não deixar ele subir. Use o cross face e bloqueie o underhook antes que ele chegue aos joelhos.",
+        "Se ele já subiu, aperte bem o whizzer, leve o quadril para trás e jogue o peso nos ombros dele. Empurrando a cabeça dele para o tatame, você o achata de volta na meia-guarda e pode começar a passar de novo."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Se você subiu de baixo, mantenha o underhook fundo, a cabeça colada no peito dele e o quadril mais baixo que o dele. Se você subir alto demais, o whizzer puxa você de volta para baixo.",
+        "Daqui, empurre o corpo contra ele e raspe por cima da perna presa, suba num single leg, ou vá para trás dele quando ele se apoiar no whizzer e pegue as costas com o [cinto de segurança](seat-belt-control)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele achatar você, volte para a meia-guarda com o joelho como escudo e brigue de novo pelo underhook, ou entre por baixo dele na [meia-guarda profunda](deep-half-guard). Se chegar atrás dele, coloque os ganchos para o [controle das costas](back-mount). Se ele cair, suba por cima e estabilize no [cem-quilos](side-control)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quem leva vantagem no dogfight?",
+      "a": "Normalmente quem tem o underhook mais fundo e a cabeça e o quadril mais baixos. Um whizzer forte com bastante peso ainda pode virar a situação."
+    },
+    {
+      "q": "Chegar ao dogfight vale pontos?",
+      "a": "Sozinho, não. Os pontos vêm do que acontece depois, como uma raspagem em que você termina por cima ou uma pegada de costas com ganchos."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "underhook",
+    "overhook",
+    "seat-belt-control"
+  ]
+}
