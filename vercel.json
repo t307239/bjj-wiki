@@ -3150,6 +3150,16 @@
       "source": "/:lang(en|ja|pt)/triangle-vs-guillotine.html",
       "destination": "/:lang/guillotine-choke.html",
       "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/:slug([^./]+)",
+      "destination": "/:lang/:slug.html",
+      "permanent": true
+    },
+    {
+      "source": "/:page(about|athletes|closed-guard|de-la-riva-guard|guard-pass|half-guard|headquarters-pass|knee-slice-pass|leg-drag-pass|news|open-guard|privacy|spider-guard|techniques-az)",
+      "destination": "/:page.html",
+      "permanent": true
     }
   ]
 }
