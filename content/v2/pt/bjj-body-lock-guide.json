@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Body lock no Jiu-Jitsu: controle, quedas e passagem",
+  "description": "O body lock é quando você abraça o tronco do parceiro com os dois braços e tranca as mãos. Como usar em pé, na passagem e para pegar as costas.",
+  "h1": "Body lock",
+  "lede": "O body lock é quando você abraça o tronco do parceiro com os dois braços e tranca as mãos. Ele controla o quadril, onde começa a maior parte dos movimentos. Em pé, leva a rasteiras e a devolver o parceiro ao chão. No chão, prende o quadril para passar a guarda e pegar as costas.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Tranque as mãos palma com palma ou segurando um punho. Não entrelace os dedos, que se machucam com facilidade.",
+        "Tranque baixo, na cintura ou logo acima do quadril. Com a pegada alta no peito, ele consegue girar e colocar os braços na frente.",
+        "Mantenha peito e quadril colados nos dele e feche os cotovelos. Espaço entre vocês deixa ele se ajeitar de frente ou fugir com o quadril.",
+        "Encoste a cabeça firme no peito ou no ombro dele, para que ele não consiga empurrá-la nem puxar você para baixo.",
+        "Por trás, a mesma pegada vira um body lock pelas costas, que leva à pegada das costas."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Em pé, você costuma chegar ao body lock a partir de um [underhook](underhook), do [clinche](bjj-clinch-to-takedown) ou quando ele vira de costas. Aproxime o quadril e tranque as mãos atrás da lombar dele. Para finalizar, puxe o quadril dele contra você e passe a perna por trás da dele numa rasteira por fora, ou bloqueie a perna dele enquanto gira o corpo. Por trás, levante-o um pouco e devolva-o ao chão com controle. Nunca levante alguém para jogá-lo de cabeça no chão: o slam é proibido na maioria das regras e perigoso no treino.",
+        "No chão, o body lock é uma forma forte de passar a guarda aberta ou a [meia-guarda](half-guard). Você tranca os braços na cintura dele, prende o quadril no chão e solta as pernas; veja os passos na [passagem de body lock](bjj-body-lock-pass-guide). Como ele não consegue girar o quadril, fica difícil repor a guarda.",
+        "Se ele virar de quatro ou de costas, mantenha a pegada e fique colado atrás dele. Daí você pode colocar os ganchos ou trocar para a [pegada de cinto](seat-belt-control) e pegar as costas."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Trancar alto no peito. Ele gira, empurra sua cabeça e escapa.",
+        "Deixar espaço entre o seu quadril e o dele. Cole o corpo antes de tentar a rasteira ou levantar.",
+        "Levantar com as costas em vez das pernas, ou mais alto do que o necessário. Dobre os joelhos, levante pouco e traga-o ao chão com controle."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como defender o body lock?",
+      "a": "O melhor é impedir antes que ele tranque as mãos: quadril para trás e briga por underhooks ou apoios com os braços. Se ele trancar, abra a base, empurre a cabeça dele e gire o quadril para criar espaço antes de soltar a pegada."
+    },
+    {
+      "q": "Body lock e triângulo de corpo são a mesma coisa?",
+      "a": "Não. No body lock você abraça o tronco com os braços. O [triângulo de corpo](body-triangle) tranca as pernas em volta da cintura, quase sempre pelas costas."
+    }
+  ],
+  "related": [
+    "bjj-body-lock-pass-guide",
+    "underhook",
+    "bjj-clinch-to-takedown",
+    "seat-belt-control"
+  ]
+}

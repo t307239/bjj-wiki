@@ -1,0 +1,57 @@
+{
+  "kind": "pass",
+  "title": "Body Lock Pass: Step by Step BJJ Guide",
+  "description": "The body lock pass wraps both arms around your opponent's waist so their hips cannot move while you step around their legs. Step by step.",
+  "h1": "Body Lock Pass",
+  "lede": "The body lock pass wraps both arms around your opponent's waist so their hips cannot move while you step around their legs. It works against closed guard, butterfly guard and half guard, with or without the gi.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Get close to their hips and lock your hands around their lower back. A palm-to-palm grip or a hand on your own wrist both work. Keep your head tight on their chest and your hips low so they cannot push you away.",
+        "Against [closed guard](closed-guard), open the guard first, then lock your hands as their legs come down."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Lock your hands around their lower back and pull their hips toward you.",
+        "Drop your hips and lean your weight forward so their back stays on the mat and their legs have no room to push.",
+        "Walk your hips to one side and pin one of their legs to the mat under your hip.",
+        "Step your other leg over that pinned leg. If they catch your foot, you are in their [half guard](half-guard) with the lock still on.",
+        "Free your foot by pushing their knee down with your other foot, then slide your knee to the mat.",
+        "Let go of the lock only when you are settled in [side control](side-control) or [mount](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Leaving space between your hips and theirs. They shrimp away and bring a knee in front of you.",
+        "Locking your hands high on their ribs. Their hips stay free to turn and escape.",
+        "Diving in with your neck exposed. Keep your head tight to their chest or to one side so they cannot wrap a [guillotine](guillotine-choke)."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they get a butterfly hook or a knee in front, flatten them again with your weight before you step around. If they turn on their side to block, switch to the [knee slice](knee-slice-pass). If they turn to their knees, follow them and attack from [turtle](turtle-position)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does the body lock pass work in no-gi?",
+      "a": "Yes. It needs no grips on the clothes, so it works the same way in gi and no-gi."
+    },
+    {
+      "q": "Why do they keep shrimping away from my body lock?",
+      "a": "Usually your hips are too far from theirs. Keep your hips close, your weight on their hips, and your hands locked low on their back."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "half-guard",
+    "knee-slice-pass",
+    "smash-pass"
+  ]
+}

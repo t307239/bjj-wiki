@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Passagem estrela (cartwheel pass) no Jiu-Jitsu",
+  "description": "A passagem estrela passa por cima da guarda aberta: você apoia as mãos no tatame e gira as pernas por cima das dele até cair do outro lado.",
+  "h1": "Passagem estrela (cartwheel pass)",
+  "lede": "A passagem estrela passa por cima da guarda aberta: você apoia as mãos no tatame e gira as pernas por cima das dele até cair do outro lado. É uma passagem avançada, que exige tempo certo e uma aterrissagem segura.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use contra uma guarda aberta em que ele mantém as pernas altas e você longe, o que dificulta passar por baixo. Segure primeiro os joelhos ou a calça dele e veja se há espaço do outro lado para cair."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Segure os joelhos ou a calça dele e saia para um lado das pernas, para ficar em ângulo e não bem na frente.",
+        "Apoie as duas mãos no tatame ao lado do quadril dele e leve o peso para cima das mãos.",
+        "Jogue as pernas para cima e por cima das pernas dele, como uma estrela, girando o quadril para o lado de longe.",
+        "Caia com os pés ou os joelhos do outro lado das pernas dele, com o peito virado para ele.",
+        "Leve o peito sobre o dele na hora e estabilize nos [100 quilos](side-control) ou no [joelho na barriga](knee-on-belly)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Ir sem controlar as pernas dele. Ele levanta você com os pés ou acompanha e repõe a guarda.",
+        "Cair com o peso sobre a cabeça ou o pescoço dele. Mire a queda ao lado do corpo dele e treine devagar com um parceiro primeiro.",
+        "Parar depois de cair. Se você não prender na hora, ele vira para você e repõe a guarda."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele acompanhar e colocar o pé de volta no seu quadril, troque para a [toreando](torreando-pass) ou o [leg drag](leg-drag-pass) a partir de onde você caiu. Se a estrela parecer arriscada numa troca, fique de pé e passe por baixo. Ela é uma opção entre as suas passagens, não a principal."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A passagem estrela serve para iniciantes?",
+      "a": "É melhor aprender depois das passagens básicas. Treine devagar num tatame macio, com um parceiro que saiba o que você vai fazer, e pare se o punho ou o ombro doer."
+    },
+    {
+      "q": "Onde eu caio depois da passagem estrela?",
+      "a": "Normalmente ao lado do quadril dele, do lado de longe. Dali, prenda nos 100 quilos ou passe para o joelho na barriga."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "torreando-pass",
+    "leg-drag-pass",
+    "side-control"
+  ]
+}

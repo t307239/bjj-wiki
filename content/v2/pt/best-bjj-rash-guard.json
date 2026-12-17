@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Rash guard para jiu-jitsu: como escolher e cuidar",
+  "description": "A rash guard é uma camisa de treino justa e elástica que cobre a parte de cima do corpo. Como escolher caimento, manga e tecido, e como cuidar dela.",
+  "h1": "Como escolher uma rash guard para jiu-jitsu",
+  "lede": "A rash guard é uma camisa de treino justa e elástica que cobre a parte de cima do corpo. Ela protege a pele do ralado do tatame, segura menos suor que o algodão e não deixa pano solto para prender dedos. Você usa nas aulas de no-gi, e muita gente usa também por baixo do kimono.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "O caimento deve ser justo. Ela não deve subir quando você faz ponte ou estica os braços, e não deve ter pano sobrando.",
+        "A manga longa cobre mais pele e protege os braços do ralado do tatame. A manga curta é mais fresca e fácil de usar por baixo do kimono.",
+        "Procure um tecido sintético elástico, em geral poliéster com elastano, e costuras planas que não machuquem.",
+        "Os campeonatos de no-gi da IBJJF exigem uma camisa justa e têm regras de cor e de estampa. Confira o regulamento atual antes de comprar uma para competir.",
+        "Combine com bermuda de grappling ou legging sem bolsos, zíperes ou partes duras."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Escolha o tamanho pela tabela do fabricante, porque os tamanhos mudam de uma marca para outra. Se você ficar entre dois tamanhos, pense no uso: mais justa para o no-gi, um pouco mais folgada se for usar por baixo do kimono. Faça algumas pontes e estique os braços para ver se ela continua no lugar.",
+        "Por baixo do [kimono](best-bjj-gi-guide), a rash guard absorve o suor e impede que o casaco áspero esfole a pele. Alguns campeonatos de kimono têm regras sobre o que se pode usar por baixo do casaco, então confira as [regras da IBJJF](ibjjf-rules) ou o regulamento do evento antes.",
+        "Lave depois de cada treino, do avesso, em água fria ou morna. Pendure para secar em vez de usar secadora quente, que acaba com a elasticidade. Evite amaciante, que pode deixar uma película no tecido, e nunca deixe a camisa úmida na mochila."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Usar uma camiseta de algodão larga no lugar. Ela segura suor, fica pesada e prende dedos.",
+        "Achar que a camisa basta para a higiene. Sozinha ela não evita infecções de pele, então tome banho logo depois do treino e lave a camisa toda vez.",
+        "Secar na secadora em temperatura alta. O tecido perde a elasticidade e o caimento."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Preciso de rash guard nas aulas de kimono?",
+      "a": "Não, na maioria das academias é opcional. Muita gente usa pelo conforto e para absorver o suor. Siga o costume da sua academia e as regras do campeonato."
+    },
+    {
+      "q": "O que usar nas pernas no no-gi?",
+      "a": "Bermuda de grappling sem bolsos nem zíperes. Muita gente usa legging ou bermuda de compressão por baixo para cobrir mais."
+    }
+  ],
+  "related": [
+    "best-bjj-gi-guide",
+    "ibjjf-rules",
+    "best-bjj-bag",
+    "bjj-beginners-guide"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Crucifixo no Jiu-Jitsu: controle, ataques e saídas",
+  "description": "O crucifixo é uma posição em que você prende um braço do adversário com as pernas e o outro com o seu braço. Como manter e como escapar.",
+  "h1": "Crucifixo",
+  "lede": "O crucifixo é uma posição em que você prende um braço do adversário com as pernas e o outro com o seu braço. Com os dois braços presos, ele não tem mão para defender o pescoço. Na maioria das vezes começa da [tartaruga](turtle-position).",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Você fica atrás dos ombros dele, atravessado em diagonal sobre as costas. Um dos braços dele está preso entre as suas pernas, e o seu braço controla o outro braço dele pelo punho ou acima do cotovelo.",
+        "Dá para manter a posição com ele ainda de quatro, ou depois de rolar ele para ficar de barriga para cima, por cima do seu corpo."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Primeiro aperte bem as pernas no braço preso para ele não escapar. Depois controle o braço livre e mantenha ele longe do pescoço.",
+        "Os ataques principais são um estrangulamento com o seu braço em volta do pescoço dele, muitas vezes finalizado pegando a gola no kimono, e uma [chave de braço](armbar) no braço entre as suas pernas, estendendo o quadril. Alguns ataques daqui pressionam o próprio pescoço e contam como neck crank. Confira o seu regulamento e, no treino, aplique devagar ou não aplique."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Impeça cedo. Na [tartaruga](turtle-position), mantenha os cotovelos colados nos joelhos para nenhum braço ser puxado e não fique muito tempo ali.",
+        "Se um braço já estiver preso, mantenha a mão livre perto do pescoço e o queixo baixo. Faça a ponte para criar espaço, solte o braço preso e vire para ele para voltar aos joelhos ou à guarda."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Se ele soltar um braço, pegue a [pegada nas costas](back-mount) com a pegada de cinto e os ganchos, ou estabilize nos [100 quilos](side-control). Se ele mantiver o braço livre fora do alcance, continue no braço preso e trabalhe o estrangulamento com a mão livre."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como chegar no crucifixo?",
+      "a": "Na maioria das vezes, da tartaruga. Do lado dele, passe a perna entre o cotovelo e o joelho do lado de perto, prenda esse braço entre as pernas, controle o braço de longe e role ele para ficar de barriga para cima."
+    },
+    {
+      "q": "O crucifixo é permitido em competição?",
+      "a": "A posição em si é permitida. Alguns ataques a partir dela são neck cranks, que muitos regulamentos restringem, então confira o regulamento antes de usar."
+    }
+  ],
+  "related": [
+    "turtle-position",
+    "back-mount",
+    "rear-naked-choke",
+    "armbar"
+  ]
+}

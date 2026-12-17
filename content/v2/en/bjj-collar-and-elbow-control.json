@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Collar and Elbow Control in BJJ: Standing and Guard",
+  "description": "Collar and elbow control means holding the back of the neck or the collar with one hand and the elbow with the other. How to use it standing and in guard.",
+  "h1": "Collar and Elbow Control",
+  "lede": "Collar and elbow control means holding the back of the neck or the collar with one hand and the elbow with the other. It is one of the most basic ties in grappling. Standing, it slows your partner down and sets up takedowns. From guard, it breaks their posture and opens sweeps and submissions.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Your collar hand controls the head. Where the head goes, the body follows, so pulling it down breaks their posture.",
+        "Your other hand cups the elbow of the arm they use to grip you. This makes it hard for them to push, pull or change grips.",
+        "In the gi, the collar hand grips the lapel or the back of the collar, and the elbow hand grips the sleeve near the elbow. In no-gi, cup the back of the neck and the elbow with open hands.",
+        "Keep your elbows bent and pointing down, with your forearm against their collarbone. This frame keeps the distance and stops them from crashing in.",
+        "Keep your feet moving. A tie held while standing still turns into a pushing match."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Standing, take the tie as you step in: your right hand on the back of their neck or their left collar, your left hand cupping their right elbow. Keep your head up, your hips a little back and your feet moving. Pull their head down and to the side so they push back up, then use that reaction.",
+        "From the tie you can [snap them down](snap-down), pull the elbow across for an [arm drag](arm-drag), or drop to an [ankle pick](ankle-pick) or [single leg](single-leg-takedown) when their weight shifts onto one leg. If you prefer to fight from guard, the same grips let you [pull guard](bjj-guard-pull-system) safely.",
+        "In [closed guard](closed-guard), grip the collar deep with one hand and control their sleeve or elbow with the other. Pull them down with your knees and grips so they cannot sit up. The [scissor sweep](scissor-sweep), [hip bump sweep](hip-bump-sweep) and [triangle](triangle-choke) all start from here."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Holding the tie with straight arms. You lose your frame and tire quickly. Keep your elbows bent and down.",
+        "Standing still with your grips. A static tie is easy to break, so keep moving and changing the pressure.",
+        "Pulling the head with your arms while your own back is rounded. Keep your back straight and your head up, or they can snap you down instead."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is collar and elbow control a takedown?",
+      "a": "No. It is a grip, a way to hold your partner. Takedowns, guard pulls and sweeps come from what you do with it."
+    },
+    {
+      "q": "How do I break their tie on my neck?",
+      "a": "Push their elbow up and pull your head out the outside of their grip. Then go back to fighting for the inside position."
+    }
+  ],
+  "related": [
+    "snap-down",
+    "arm-drag",
+    "closed-guard",
+    "bjj-grip-fighting"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Belt System: Ranks, Stripes and Kids' Belts",
+  "description": "BJJ uses colored belts to show rank. Adults go from white to blue, purple, brown and black. How stripes, kids' belts and promotions work.",
+  "h1": "The BJJ Belt System",
+  "lede": "BJJ uses colored belts to show rank. Adults go from white to blue, purple, brown and black. Promotions come from your instructor, and they usually take years rather than months.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Adult belts in order: white, blue, purple, brown, black.",
+        "Most academies add up to four stripes to a belt to mark progress before the next one.",
+        "Children have their own belts, such as grey, yellow, orange and green. Under IBJJF rules, adult belts start at age 16.",
+        "Black belts earn degrees over many years. The highest degrees use red-and-black, red-and-white and red belts.",
+        "There is no fixed timeline. Your instructor decides, based on your skill, your understanding and how you train."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Each belt has a rough focus. At white belt you learn to survive, escape and understand the main positions. [Blue belts](bjj-blue-belt-game) build a basic game and solid defense, and [purple belts](bjj-purple-belt-requirements) link techniques into a style of their own. Brown belts refine that game, and [black belts](bjj-black-belt-guide) have a complete game and often teach.",
+        "Promotions are usually given in class by your instructor, and some academies hold formal gradings. Federations such as the IBJJF set minimum ages and time requirements at certain belts for registration and competition, so check their rules if you plan to compete.",
+        "Put your attention on steady training rather than the next belt. For what instructors usually look for, see [belt promotion tips](bjj-belt-promotion-tips)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Comparing your timeline with other people. Training amounts and academy standards differ.",
+        "Treating stripes as the goal. They mark progress, but skill is what counts.",
+        "Assuming the same belt means the same level everywhere. Standards vary from academy to academy."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long does it take to get a BJJ black belt?",
+      "a": "Usually many years of regular training. There is no fixed time: it depends on how often you train, your background and your academy's standards."
+    },
+    {
+      "q": "What do the stripes on a belt mean?",
+      "a": "They mark progress between belts. Most academies give up to four before the next belt, but how and when they are given varies."
+    }
+  ],
+  "related": [
+    "bjj-belt-promotion-tips",
+    "bjj-blue-belt-game",
+    "bjj-purple-belt-requirements",
+    "bjj-black-belt-guide"
+  ]
+}

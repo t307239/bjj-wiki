@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Faixas do Jiu-Jitsu: ordem, graus e faixas infantis",
+  "description": "O Jiu-Jitsu usa faixas coloridas para mostrar a graduação. Os adultos passam da branca para a azul, a roxa, a marrom e a preta. Graus e faixas infantis.",
+  "h1": "O sistema de faixas do Jiu-Jitsu",
+  "lede": "O Jiu-Jitsu usa faixas coloridas para mostrar a graduação. Os adultos passam da branca para a azul, a roxa, a marrom e a preta. Quem decide a promoção é o seu professor, e ela costuma levar anos, não meses.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Ordem das faixas adultas: branca, azul, roxa, marrom e preta.",
+        "A maioria das academias coloca até quatro graus na faixa para marcar o progresso antes da próxima.",
+        "As crianças têm faixas próprias, como cinza, amarela, laranja e verde. Pelas regras da IBJJF, as faixas adultas começam aos 16 anos.",
+        "Os faixas-pretas recebem graus ao longo de muitos anos. Os graus mais altos usam as faixas vermelha e preta, vermelha e branca e vermelha.",
+        "Não existe prazo fixo. O professor decide olhando a sua técnica, o seu entendimento e a forma como você treina."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Cada faixa tem um foco aproximado. Na branca você aprende a sobreviver, escapar e entender as posições principais. Na [azul](bjj-blue-belt-game) você monta um jogo básico e uma defesa sólida, e na [roxa](bjj-purple-belt-requirements) liga as técnicas num estilo próprio. Na marrom você refina esse jogo, e o [faixa-preta](bjj-black-belt-guide) tem um jogo completo e muitas vezes ensina.",
+        "A promoção normalmente é dada na aula pelo professor, e algumas academias fazem exames formais. Federações como a IBJJF definem idades e tempos mínimos em certas faixas para registro e competição, então confira as regras delas se você pretende competir.",
+        "Dê mais atenção ao treino constante do que à próxima faixa. Para saber o que os professores costumam observar, veja as [dicas de graduação](bjj-belt-promotion-tips)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Comparar o seu tempo com o dos outros. A quantidade de treino e o critério de cada academia mudam.",
+        "Fazer dos graus o objetivo. Eles marcam o progresso, mas o que conta é a técnica.",
+        "Achar que a mesma faixa significa o mesmo nível em qualquer lugar. O critério muda de academia para academia."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quanto tempo leva para chegar à faixa preta?",
+      "a": "Normalmente muitos anos de treino regular. Não existe prazo fixo: depende de quantas vezes você treina, da sua experiência e do critério da academia."
+    },
+    {
+      "q": "O que significam os graus na faixa?",
+      "a": "Eles marcam o progresso entre uma faixa e outra. A maioria das academias dá até quatro antes da próxima faixa, mas como e quando eles são dados muda de lugar para lugar."
+    }
+  ],
+  "related": [
+    "bjj-belt-promotion-tips",
+    "bjj-blue-belt-game",
+    "bjj-purple-belt-requirements",
+    "bjj-black-belt-guide"
+  ]
+}

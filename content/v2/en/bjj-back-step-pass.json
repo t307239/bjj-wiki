@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Back Step Pass in BJJ: How to Switch Sides and Pass",
+  "description": "The back step pass turns your hips to face their legs, then steps your free leg back so you pass on the other side. Steps, mistakes and follow-ups.",
+  "h1": "Back Step Pass",
+  "lede": "The back step pass turns your hips to face their legs, then steps your free leg back so you pass on the other side. It is useful when they block one side with a knee shield or half guard.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "It usually starts from top [half guard](half-guard) or from a [knee slice](knee-slice-pass) that they have blocked. Pin their upper body first with a cross-face or an underhook, and grip their far hip or pants so they cannot follow you as you turn."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Keep your chest heavy on them with a cross-face or an underhook so their shoulders stay on the mat.",
+        "Switch your hips so you face their legs, with your weight sitting on their near hip.",
+        "Step your free leg back and around their legs, turning toward the side you want to pass to.",
+        "As the turn loosens their legs, pull your trapped leg free.",
+        "Turn back to face them, drop your hips and settle into [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Turning without control of their upper body. They come up on their side and recover guard or take your back.",
+        "Leaving space between your hips and theirs during the turn. They shrimp away and put a knee back in front of you.",
+        "Turning slowly with your legs loose. In rulesets that allow leg locks, they can enter a leg entanglement, so check your ruleset and move with control."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they follow your turn and lock half guard on the new side, go back to the [knee slice](knee-slice-pass) on that side or switch to the [leg drag](leg-drag-pass). If they turn away onto their knees, follow them into the [turtle](turtle-position) and look for the back."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between the back step and the long step pass?",
+      "a": "In the back step you turn your hips to face their legs before you step. In the [long step](bjj-long-step-pass-guide) you keep your chest facing them and step one leg far back."
+    },
+    {
+      "q": "Does the back step pass work in no-gi?",
+      "a": "Yes. Use a cross-face or an underhook, and grip around their hip instead of the pants."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "knee-slice-pass",
+    "bjj-long-step-pass-guide",
+    "side-control"
+  ]
+}

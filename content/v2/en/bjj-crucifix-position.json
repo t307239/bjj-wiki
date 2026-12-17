@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Crucifix Position in BJJ: Control, Attacks and Escapes",
+  "description": "The crucifix is a position where you trap one of your opponent's arms with your legs and the other with your arm. How to hold it and escape it.",
+  "h1": "Crucifix",
+  "lede": "The crucifix is a position where you trap one of your opponent's arms with your legs and the other with your arm. With both arms tied up, they have no hands left to defend their neck. It most often starts from [turtle](turtle-position).",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "You are behind their shoulders, at an angle across their back. One of their arms is locked between your legs, and your arm controls their other arm at the wrist or above the elbow.",
+        "You can hold it while they are still on their knees, or after you roll them so they lie face up across your body."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Keep your legs tight on the trapped arm first, so it cannot slip out. Then control the free arm and keep it away from their neck.",
+        "The main attacks are a choke with your arm around their neck, often finished by grabbing the collar in the gi, and an [armbar](armbar) on the arm between your legs by stretching your hips. Some attacks from here press on the neck itself and count as neck cranks. Check your ruleset, and in training apply them slowly or not at all."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Stop it early. In [turtle](turtle-position), keep your elbows tight to your knees so no arm can be pulled out, and do not stay there long.",
+        "If an arm is already trapped, keep your free hand near your neck and your chin down. Bridge to make space, pull the trapped arm free, and turn toward them to get back to your knees or into guard."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they free an arm, take [back mount](back-mount) with a seat belt and hooks, or settle into [side control](side-control). If they keep the free arm out of reach, stay on the trapped arm and work the choke with your free hand."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do you get to the crucifix?",
+      "a": "Most often from turtle. From their side, slide your leg between their near elbow and knee, lock that arm between your legs, then control their far arm and roll them over so they face up."
+    },
+    {
+      "q": "Is the crucifix legal in competition?",
+      "a": "The position itself is allowed. Some attacks from it are neck cranks, which many rulesets restrict, so check your ruleset before you use them."
+    }
+  ],
+  "related": [
+    "turtle-position",
+    "back-mount",
+    "rear-naked-choke",
+    "armbar"
+  ]
+}

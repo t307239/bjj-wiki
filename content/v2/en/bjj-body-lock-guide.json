@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Body Lock in BJJ: Control, Takedowns and Passing",
+  "description": "A body lock is when you wrap both arms around your partner's torso and lock your hands. How to use it standing, for passing and to reach the back.",
+  "h1": "The Body Lock",
+  "lede": "A body lock is when you wrap both arms around your partner's torso and lock your hands. It controls their hips, where most movement starts. Standing, it leads to trips and returns to the mat. On the ground, it pins the hips for passing and taking the back.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Lock your hands palm to palm (a gable grip) or by holding one wrist. Do not interlace your fingers, which are easy to hurt.",
+        "Lock low, around the waist or just above the hips. A lock high on the chest lets them turn and frame on you.",
+        "Keep your chest and hips tight to theirs and squeeze your elbows in. Space between your bodies lets them square up or move their hips away.",
+        "Keep your head tight against their chest or shoulder so they cannot push it away or snap you down.",
+        "The same lock from behind is a rear body lock, which leads to the back."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Standing, you usually reach the body lock from an [underhook](underhook), from the [clinch](bjj-clinch-to-takedown) or when they turn away. Step your hips in close and lock your hands behind their lower back. To finish, pull their hips into you and step behind their leg for an outside trip, or block their leg as you turn them. From behind, lift them a little and bring them back to the mat with control. Never lift someone and drop them on their head: slams are illegal in most rulesets and dangerous in training.",
+        "On the ground, the body lock is a strong way to pass open guard or [half guard](half-guard). You lock around their waist, pin their hips to the mat and walk your legs free; the [body lock pass](bjj-body-lock-pass-guide) shows the steps. Because their hips cannot turn, they struggle to recover guard.",
+        "If they turn to their knees or face away, keep the lock and stay tight behind them. From there you can put in your hooks or switch to a [seat belt](seat-belt-control) and take the back."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Locking high on the chest. They turn, push on your head and slip out.",
+        "Leaving space between your hips and theirs. Close the gap before you try to trip or lift.",
+        "Lifting with your back instead of your legs, or lifting higher than needed. Bend your knees, keep the lift small and bring them down with control."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I defend a body lock?",
+      "a": "Stop it before the hands lock: keep your hips back and fight for underhooks or frames. If they lock it, widen your stance, push their head away and turn your hips to make space before you break the grip."
+    },
+    {
+      "q": "Is a body lock the same as a body triangle?",
+      "a": "No. A body lock uses your arms around their torso. A [body triangle](body-triangle) locks your legs around their waist, usually from the back."
+    }
+  ],
+  "related": [
+    "bjj-body-lock-pass-guide",
+    "underhook",
+    "bjj-clinch-to-takedown",
+    "seat-belt-control"
+  ]
+}
