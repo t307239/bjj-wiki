@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Can opener (torsión de cuello): cómo funciona y seguridad",
+  "description": "El can opener es una torsión de cuello desde dentro de la guardia cerrada. Tiras de su cabeza hacia delante hasta que abra las piernas o dé el tap.",
+  "h1": "Can opener",
+  "lede": "El can opener es una torsión de cuello desde dentro de la guardia cerrada. Tiras de su cabeza hacia delante hasta que abra las piernas o dé el tap. Es ilegal en muchos reglamentos y en cinturones bajos, así que revisa tu reglamento antes de usarlo.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Estás de rodillas dentro de su [guardia cerrada](closed-guard). Mantén una buena postura con las manos en sus caderas o su pecho. La oportunidad llega cuando su cabeza se despega del tatami, por ejemplo cuando se sienta para atacar o te tira hacia abajo."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantén las rodillas abiertas y lleva las caderas atrás, hacia tus talones, para tener una base estable.",
+        "Lleva las dos manos detrás de su cabeza y únelas.",
+        "Mantén los codos juntos, apoyados en su pecho.",
+        "Tira de su cabeza despacio hacia tu pecho. Aumenta la presión poco a poco.",
+        "Para en cuanto abra las piernas o dé el tap, y suelta despacio."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Tirar de la cabeza de golpe. El cuello puede lesionarse antes de que tu compañero tenga tiempo de dar el tap.",
+        "Inclinarte mucho hacia delante con las dos manos detrás de su cabeza. Te quedas sin base y es fácil barrerte.",
+        "Usarlo donde no está permitido. Revisa tu reglamento y, en el entrenamiento, pregunta antes a tu compañero y a tu instructor."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "El objetivo habitual es que abra la guardia, no finalizar. En cuanto abra las piernas, suelta la cabeza y empieza a pasar, por ejemplo con un [pase de rodilla cruzada](knee-slice-pass) o el [pase torero](torreando-pass). Si se sienta hacia ti para aliviar la presión, recupera tu postura y trabaja un [pase de guardia](guard-pass) normal."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El can opener es legal en competencia?",
+      "a": "A menudo no. Muchos reglamentos prohíben las torsiones de cuello, y otros solo las permiten en cinturones altos o en algunas divisiones. Revisa las reglas de tu evento."
+    },
+    {
+      "q": "¿Cómo me defiendo del can opener?",
+      "a": "No lo combatas con la fuerza del cuello. Abre tu guardia para quitar la presión, pon los pies en sus caderas y haz marcos para crear espacio. Da el tap pronto si la presión aumenta."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "guard-pass",
+    "bjj-injury-from-submissions",
+    "bjj-rules-for-beginners"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Llave de brazo desde la montada: guía paso a paso de BJJ",
+  "description": "La llave de brazo estira el brazo de tu oponente sobre tus caderas y dobla el codo al revés. Cómo finalizarla desde la montada, paso a paso.",
+  "h1": "Llave de brazo",
+  "lede": "La llave de brazo estira el brazo de tu oponente sobre tus caderas y dobla el codo al revés. Funciona desde la montada, la guardia cerrada y la espalda; esta página explica la versión desde la montada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Sube a montada alta para que tus rodillas queden cerca de sus axilas. Cuando te empuje el pecho o estire los brazos para hacer marco, ese es el brazo que debes tomar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Atrapa el brazo contra tu pecho con los dos brazos, con su pulgar hacia arriba.",
+        "Pasa tu peso a la rodilla del lado del brazo atrapado y sube tu otro pie junto a su cabeza.",
+        "Pasa esa pierna por encima de su cara y siéntate con las caderas bien pegadas a su hombro.",
+        "Aprieta las rodillas, déjate caer hacia atrás y mantén su muñeca abrazada contra tu pecho.",
+        "Levanta las caderas despacio hasta que dé el tap. En el entrenamiento, ve despacio para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sentarte lejos de su hombro. El espacio le deja sacar el codo.",
+        "Dejar que se abran tus rodillas. Así puede sentarse y apilarte sobre tus hombros.",
+        "Subir las caderas rápido. El codo puede lesionarse antes de que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se agarra las manos, mantén el brazo apretado y rompe el agarre: tira de la muñeca con todo el cuerpo, o engancha su antebrazo con tu brazo y échate hacia atrás. Si el codo se escapa y caes de espaldas, ahora estás en guardia. Busca el [triángulo](triangle-choke) o la [omoplata](omoplata) sobre el mismo brazo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hacia dónde debe apuntar el pulgar en una llave de brazo?",
+      "a": "Hacia arriba, al techo. Con el pulgar arriba, el codo mira hacia tus caderas y al estirar el brazo presionas la articulación."
+    },
+    {
+      "q": "¿La llave de brazo es legal para cinturones blancos?",
+      "a": "Sí. Según las reglas de la IBJJF, la llave de brazo es legal en todos los cinturones adultos."
+    }
+  ],
+  "related": [
+    "mount",
+    "triangle-choke",
+    "kimura",
+    "omoplata"
+  ]
+}

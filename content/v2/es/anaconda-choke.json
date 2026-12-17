@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Estrangulación anaconda: entrada y gator roll",
+  "description": "La anaconda atrapa la cabeza y un brazo desde el control frontal de cabeza y suele finalizarse con un giro.",
+  "h1": "Estrangulación anaconda",
+  "lede": "La anaconda atrapa la cabeza y un brazo desde el control frontal de cabeza y suele finalizarse con un giro. Es un ataque común cuando el oponente está de rodillas o entra bajo a buscar las piernas.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza desde el [control frontal de cabeza](front-headlock), o cuando está en [tortuga](turtle-position) con la cabeza cerca de tu pecho. Necesitas su cabeza y un brazo juntos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Pasa tu brazo por debajo de su cuello desde el frente y luego hacia arriba por debajo de uno de sus brazos, de modo que la cabeza y ese brazo queden dentro de tu lazo.",
+        "Con esa mano agarra tu otro bíceps y pon tu mano libre sobre su espalda o detrás de su cabeza.",
+        "Aprieta para cerrar bien el agarre antes de moverte.",
+        "Da un paso hacia el lado del brazo atrapado y rueda sobre tu hombro por debajo de tu oponente, para que quede de espaldas. Este es el gator roll.",
+        "Después del giro, mantén a tu oponente pegado, acerca tus caderas y junta los codos. Aplícala despacio en el entrenamiento para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rodar antes de cerrar bien el agarre. La cabeza se escapa durante el giro.",
+        "Rodar hacia el lado equivocado. Rueda hacia el brazo atrapado o la estrangulación se abre.",
+        "Sujetar solo con las manos. La presión viene de cerrar los codos y el pecho."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si apoya una mano y bloquea el giro, cambia a la [estrangulación D'Arce](darce-choke) con el mismo control de cabeza y brazo. Si se le escapa el brazo, conserva la cabeza y busca la [guillotina](guillotine-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el gator roll?",
+      "a": "Es el giro que se usa para finalizar la anaconda. Ruedas sobre tu hombro por debajo de tu oponente, para que caiga de espaldas con la cabeza y el brazo todavía atrapados."
+    },
+    {
+      "q": "¿La anaconda es lo mismo que la D'Arce?",
+      "a": "No. Las dos atrapan la cabeza y un brazo, pero el recorrido del brazo es al revés. En la anaconda tu brazo pasa primero por debajo del cuello; en la D'Arce pasa primero por debajo del brazo."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "darce-choke",
+    "guillotine-choke",
+    "turtle-position"
+  ]
+}

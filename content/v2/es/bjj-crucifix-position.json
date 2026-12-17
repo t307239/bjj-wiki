@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Crucifijo en BJJ: control, ataques y escapes",
+  "description": "El crucifijo es una posición en la que atrapas un brazo del oponente con tus piernas y el otro con tu brazo. Cómo mantenerlo y cómo escapar.",
+  "h1": "Crucifijo",
+  "lede": "El crucifijo es una posición en la que atrapas un brazo del oponente con tus piernas y el otro con tu brazo. Con los dos brazos atados, no le quedan manos para defender el cuello. Casi siempre empieza desde la [tortuga](turtle-position).",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Estás detrás de sus hombros, en ángulo sobre su espalda. Uno de sus brazos está trabado entre tus piernas, y tu brazo controla su otro brazo por la muñeca o por encima del codo.",
+        "Puedes mantenerlo mientras sigue de rodillas, o después de rodarlo para que quede boca arriba sobre tu cuerpo."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Primero aprieta bien las piernas sobre el brazo atrapado para que no se escape. Luego controla el brazo libre y mantenlo lejos de su cuello.",
+        "Los ataques principales son una estrangulación con tu brazo alrededor de su cuello, que con gi muchas veces se finaliza agarrando el cuello del gi, y una [llave de brazo](armbar) en el brazo que está entre tus piernas, estirando la cadera. Algunos ataques desde aquí presionan el propio cuello y cuentan como torsiones de cuello. Revisa tu reglamento y, en el entrenamiento, aplícalos despacio o no los apliques."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Páralo pronto. En [tortuga](turtle-position), mantén los codos pegados a las rodillas para que no te puedan sacar un brazo, y no te quedes ahí mucho tiempo.",
+        "Si ya tienes un brazo atrapado, mantén la mano libre cerca del cuello y la barbilla abajo. Haz puente para crear espacio, saca el brazo atrapado y gira hacia él para volver a tus rodillas o a la guardia."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si libera un brazo, toma la [montada por la espalda](back-mount) con el cinturón de seguridad y los ganchos, o asiéntate en [control lateral](side-control). Si mantiene el brazo libre fuera de tu alcance, quédate con el brazo atrapado y trabaja la estrangulación con tu mano libre."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se llega al crucifijo?",
+      "a": "Casi siempre desde la tortuga. Desde su lado, mete tu pierna entre su codo y su rodilla cercanos, traba ese brazo entre tus piernas, luego controla su brazo lejano y ruédalo para que quede boca arriba."
+    },
+    {
+      "q": "¿El crucifijo está permitido en competición?",
+      "a": "La posición en sí está permitida. Algunos ataques desde ella son torsiones de cuello, que muchos reglamentos restringen, así que revisa tu reglamento antes de usarlos."
+    }
+  ],
+  "related": [
+    "turtle-position",
+    "back-mount",
+    "rear-naked-choke",
+    "armbar"
+  ]
+}

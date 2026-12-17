@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Triángulo de cuerpo en BJJ: cómo cerrarlo y escapar",
+  "description": "El triángulo de cuerpo es una forma de controlar el torso cerrando las piernas en una figura de cuatro alrededor de la cintura, casi siempre desde atrás.",
+  "h1": "Triángulo de cuerpo",
+  "lede": "El triángulo de cuerpo es una forma de controlar el torso cerrando las piernas en una figura de cuatro alrededor de la cintura, normalmente desde la espalda. Es más difícil de sacudirse que los ganchos y te deja las manos libres para la estrangulación.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Desde atrás, pasa una pierna por delante de su abdomen y pon ese tobillo en el pliegue de tu otra rodilla. Luego dobla la otra pierna hacia abajo para cerrar. Tus piernas forman ahora un triángulo alrededor de su cintura.",
+        "Es más común desde la montada por la espalda. Algunos también lo usan desde el lado o desde delante, pero la idea es la misma: tus piernas sujetan su cadera para que no pueda girar."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Mantén el [agarre de cinturón de seguridad](seat-belt-control) y el pecho pegado a su espalda. Aprieta solo lo necesario para impedir que gire, y en el entrenamiento sube la presión poco a poco.",
+        "Con su cadera fija, las dos manos pueden trabajar el [mata león](rear-naked-choke) o una estrangulación con el cuello del gi. Si cae hacia un lado, rueda con él y mantén tu cabeza junto a la suya."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Primero defiende el cuello: barbilla abajo, manos en el cuello de tu gi. Luego trabaja sobre el cierre.",
+        "Una respuesta común es cruzar tu pierna sobre su pie trabado y presionarlo hacia abajo. Eso hace el cierre incómodo y a menudo lo abre. Cuando se abra, sigue con la [defensa de espalda](back-defense) habitual."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si el triángulo empieza a abrirse, cambia a ganchos antes de que se deshaga. Si gira el pecho hacia el tatami, mantén el triángulo y aplánalo, o suelta y vuelve a la [montada por la espalda](back-mount) con ganchos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El triángulo de cuerpo es mejor que los ganchos?",
+      "a": "No es mejor, solo distinto. El triángulo es más difícil de escapar y cansa al de abajo, mientras que los ganchos te dejan seguirlo con más libertad. La mayoría aprende los dos."
+    },
+    {
+      "q": "¿Por qué se me cansan las piernas en el triángulo de cuerpo?",
+      "a": "Probablemente aprietas demasiado y durante demasiado tiempo. Ciérralo, aprieta solo cuando intente girar y mantén la cadera cerca para que tus piernas sostengan la posición en vez de usar fuerza."
+    }
+  ],
+  "related": [
+    "back-mount",
+    "seat-belt-control",
+    "rear-naked-choke",
+    "back-defense"
+  ]
+}

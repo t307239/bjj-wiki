@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Triángulo desde guardia cerrada: guía paso a paso",
+  "description": "El triángulo atrapa la cabeza y un brazo de tu oponente entre tus piernas y aprieta el cuello con tu muslo y su propio hombro.",
+  "h1": "Triángulo",
+  "lede": "El triángulo atrapa la cabeza y un brazo de tu oponente entre tus piernas y aprieta el cuello con tu muslo y su propio hombro. Es uno de los ataques principales desde la guardia cerrada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Desde [guardia cerrada](closed-guard), rompe su postura tirando hacia abajo de su cabeza o del cuello de su gi. El triángulo necesita uno de sus brazos dentro de tus piernas y el otro fuera.",
+        "Un buen momento es cuando empuja tu cadera o tu abdomen con una mano. Esa es la mano que tienes que sacar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Controla una muñeca y empújala hacia el tatami junto a tu cadera, para que ese brazo quede fuera.",
+        "Sube la pierna de ese mismo lado alto por encima de su hombro y detrás de su cuello, dejando su otro brazo dentro.",
+        "Agarra tu espinilla para mantener su cabeza abajo y luego traba el tobillo de esa pierna detrás de la rodilla de tu otra pierna.",
+        "Tira de su brazo atrapado para cruzarlo por delante de su cuello y gira la cadera para quedar un poco de lado respecto a él.",
+        "Aprieta las rodillas y tira de su cabeza hacia abajo. En el entrenamiento hazlo despacio para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Cerrar las piernas rectas delante de su cabeza. Sin ángulo, la estrangulación queda floja.",
+        "Dejar los dos brazos dentro o los dos fuera. Con los dos dentro bloquea la estrangulación; con los dos fuera no hay nada contra qué apretar.",
+        "Dejar que recupere la postura recta antes de que el cierre esté apretado. Sigue tirando de la cabeza hacia abajo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se levanta y te apila, mantén las piernas cerradas y ataca la [llave de brazo](armbar) en el brazo atrapado. Si libera ese brazo y recupera la postura, ve a la [omoplata](omoplata) en el brazo que todavía controlas o vuelve a cerrar la guardia."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué no me sale el triángulo?",
+      "a": "Normalmente falta el ángulo o su brazo atrapado no cruza por delante de su cuello. Gira la cadera para quedar más de lado y cruza ese brazo antes de apretar."
+    },
+    {
+      "q": "¿El triángulo está permitido para cinturones blancos?",
+      "a": "Sí. Con las reglas de la IBJJF el triángulo está permitido en todos los cinturones de adultos."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "armbar",
+    "omoplata",
+    "arm-triangle-choke"
+  ]
+}

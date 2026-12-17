@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Dog fight en BJJ: ganar el underhook desde media guardia",
+  "description": "El dog fight es una posición de scramble en la que los dos están de rodillas, uno al lado del otro, y uno tiene un underhook. Cómo ganarla y cómo pararla.",
+  "h1": "Posición de dog fight",
+  "lede": "El dog fight es una posición de scramble en la que los dos están de rodillas, uno al lado del otro, y uno tiene un underhook y el otro un overhook. Normalmente empieza cuando el de abajo en la media guardia sube con el underhook.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Sale sobre todo de la [media guardia](half-guard). El de abajo gana el [underhook](underhook), se pone de lado y sube a sus rodillas, a menudo todavía atrapando la pierna del otro. Ahora los dos miran más o menos hacia el mismo lado, cadera con cadera.",
+        "El que tiene el underhook mantiene la cabeza baja y pegada al pecho o al hombro del otro. El otro responde con un [overhook](overhook), también llamado whizzer, e intenta empujar hacia abajo la cabeza y los hombros."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Si estabas arriba en la media guardia, el primer objetivo es impedir que suba. Usa un cross-face y bloquea el underhook antes de que llegue a sus rodillas.",
+        "Cuando ya está arriba, aprieta un whizzer fuerte, lleva la cadera hacia atrás y apoya tu peso sobre sus hombros. Empujar su cabeza hacia el tatami lo aplasta de vuelta a la media guardia, donde puedes empezar a pasar otra vez."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Si subiste desde abajo, mantén el underhook profundo, la cabeza pegada a su pecho y la cadera más baja que la suya. Si te levantas demasiado, el whizzer te vuelve a bajar.",
+        "Desde aquí, empuja hacia él y bárrelo por encima de la pierna atrapada, levántate con un single leg, o ponte detrás de él cuando se apoye en el whizzer y toma la espalda con un [agarre de cinturón de seguridad](seat-belt-control)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si te aplasta, vuelve a la media guardia con un knee shield y pelea otra vez por el underhook, o métete por debajo a la [media guardia profunda](deep-half-guard). Si quedas detrás de él, pon los ganchos para el [control de espalda](back-mount). Si se cae, sube arriba y asiéntate en [control lateral](side-control)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Quién tiene ventaja en el dog fight?",
+      "a": "Normalmente quien tiene el underhook más profundo y la cabeza y la cadera más bajas. Un whizzer fuerte con mucho peso todavía puede darle la vuelta."
+    },
+    {
+      "q": "¿Llegar al dog fight da puntos?",
+      "a": "No por sí solo. Los puntos vienen de lo que sigue, como un barrido que termina contigo arriba o una toma de espalda con ganchos."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "underhook",
+    "overhook",
+    "seat-belt-control"
+  ]
+}

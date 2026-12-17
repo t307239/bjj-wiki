@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Loop choke: estrangulación con el cuello del gi paso a paso",
+  "description": "El loop choke es una estrangulación de gi que usa un agarre en el cuello del gi y tu antebrazo detrás del cuello.",
+  "h1": "Loop choke",
+  "lede": "El loop choke es una estrangulación de gi que usa un agarre en el cuello del gi y tu antebrazo detrás del cuello. Atrapa a oponentes que bajan la cabeza, por ejemplo cuando intentan pasar o entrar a un derribo.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Búscalo cuando su cabeza baje frente a ti: cuando entran a un derribo, cuando intentan pasar con la cabeza baja o cuando quedan en [control frontal de cabeza](front-headlock). Puedes montarlo desde la guardia, desde arriba o de pie.",
+        "Primero va el agarre. Consíguelo pronto, antes de que baje la cabeza."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra bien profundo el cuello de su gi con una mano, pulgar adentro, pegado a su cuello.",
+        "Mantén ese codo bajo y espera a que baje la cabeza.",
+        "Cuando baje, pasa ese antebrazo por encima de la nuca para que el cuello del gi y tu brazo rodeen el cuello como un lazo.",
+        "Empuja su cabeza hacia abajo con la mano libre para mantenerla baja.",
+        "Gira el cuerpo por debajo de él hacia sus piernas y lleva el codo hacia el tatami para cerrar el lazo. En el entrenamiento aplícalo despacio para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Un agarre poco profundo en el cuello del gi. El lazo queda flojo y la estrangulación nunca se cierra.",
+        "Tirar hacia arriba con el brazo en vez de girar el cuerpo. La estrangulación se aprieta cuando te mueves hacia sus piernas."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si levanta la cabeza y recupera la postura, no sueltes el agarre de cuello. Puedes usarlo para romperle la postura otra vez o para montar la [estrangulación cruzada](cross-collar-choke). Si se pone en cuatro apoyos, el mismo agarre profundo lleva a la [estrangulación del reloj](clock-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué se llama loop choke?",
+      "a": "Porque el cuello del gi y tu antebrazo forman un lazo (loop) alrededor del cuello. Es una estrangulación de gi, porque necesita el cuello del gi."
+    },
+    {
+      "q": "¿Cómo se defiende el loop choke?",
+      "a": "Mantén la cabeza arriba y la postura recta cuando tenga un agarre profundo en el cuello de tu gi, y rompe ese agarre pronto. Cuando el lazo ya está apretado, es difícil escapar."
+    }
+  ],
+  "related": [
+    "cross-collar-choke",
+    "guillotine-choke",
+    "clock-choke",
+    "front-headlock"
+  ],
+  "video": "1q_f6LIfxmw"
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Guillotina en BJJ: cómo hacerla paso a paso",
+  "description": "La guillotina rodea con tu brazo la parte delantera del cuello mientras su cabeza queda bajo tu axila.",
+  "h1": "Guillotina",
+  "lede": "La guillotina rodea con tu brazo la parte delantera del cuello mientras su cabeza queda bajo tu axila. Funciona siempre que su cabeza baje delante de ti, de pie o en el suelo.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "La guillotina aparece cuando su cabeza está baja delante de ti: después de un derribo fallido, desde un [control frontal de cabeza](front-headlock) o cuando se inclina hacia delante en tu [guardia cerrada](closed-guard).",
+        "Puedes hacerla con sus dos brazos fuera (sin brazo) o con un brazo atrapado junto a la cabeza (con brazo). Esta página muestra la versión sin brazo desde guardia cerrada."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Rodea su cuello con el brazo para que el borde óseo de tu muñeca quede bajo su barbilla, contra la garganta.",
+        "Mantén su cabeza apretada en tu axila y agarra con la otra mano la mano o la muñeca del brazo que estrangula.",
+        "Mantén la guardia cerrada alrededor de su cintura para que no pueda caminar hacia un lado.",
+        "Sube el antebrazo contra la garganta mientras empujas sus caderas con las piernas. Aplícala despacio en el entrenamiento para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sujetar la cabeza en lugar del cuello. Con el antebrazo en la cara no hay estrangulación.",
+        "Tirar solo con los brazos. Usa las piernas para empujar al mismo tiempo.",
+        "Caer hacia atrás con la guardia abierta. Camina hacia un lado, pasa, y la estrangulación pierde el ángulo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si recupera la postura o se mueve hacia un lado para aliviar la presión, suelta la estrangulación y aprovecha su movimiento para barrer o recuperar la guardia. Cuando uno de sus brazos está delante de su cuello, cambia a la [estrangulación D'Arce](darce-choke) o a la [anaconda](anaconda-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre la guillotina con brazo y sin brazo?",
+      "a": "En la versión sin brazo solo el cuello está dentro de tu agarre. En la versión con brazo, uno de sus brazos queda atrapado con la cabeza, lo que le quita una mano para defenderse pero exige apretar más."
+    },
+    {
+      "q": "¿Cómo te defiendes de una guillotina?",
+      "a": "Pelea primero las manos: tira de su muñeca hacia abajo para hacer espacio a tu cuello. Luego recupera la postura o muévete hacia un lado para quitarle el ángulo."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "closed-guard",
+    "darce-choke",
+    "anaconda-choke"
+  ]
+}

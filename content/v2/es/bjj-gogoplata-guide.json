@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Gogoplata desde rubber guard: guía paso a paso de BJJ",
+  "description": "La gogoplata es una estrangulación desde la guardia en la que presionas tu espinilla contra la garganta del oponente. Cómo montarla y finalizarla.",
+  "h1": "Gogoplata",
+  "lede": "La gogoplata es una estrangulación desde la guardia en la que presionas tu espinilla contra la garganta del oponente. La preparas desde la guardia cerrada o la rubber guard, con una pierna alta por encima de su hombro.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza en [guardia cerrada](closed-guard) y rompe su postura para que baje la cabeza. Sube tu pierna izquierda alta por encima de su hombro derecho, manteniendo su brazo derecho dentro de tus piernas. Esta posición de pierna alta es la base de la [rubber guard](rubber-guard).",
+        "Mantén su cabeza baja con los brazos todo el tiempo. El movimiento exige caderas y rodillas flexibles, así que calienta antes y nunca fuerces la pierna a su sitio."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantén tu pierna izquierda alta en su espalda y su cabeza abajo para que no pueda recuperar la postura.",
+        "Gira un poco las caderas para hacer espacio y luego pasa tu pie izquierdo por delante de su cara, de modo que tu espinilla quede bajo su barbilla, cruzando la garganta.",
+        "Comprueba que su brazo derecho sigue atrapado entre tu pierna izquierda y tu cuerpo.",
+        "Lleva las dos manos detrás de su cabeza, una sobre la otra, manteniendo la espinilla bajo su barbilla.",
+        "Tira de su cabeza hacia tu espinilla despacio hasta que dé el tap. La presión entra de golpe, así que ve especialmente despacio en el entrenamiento."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pasar el pie antes de romper su postura. Se incorpora y la pierna se resbala.",
+        "Dejar que se libere el brazo atrapado. Entonces puede empujar tu pie fuera de su cara.",
+        "Tirar de la cabeza fuerte y rápido. Tu compañero puede no tener tiempo de dar el tap, y puedes forzar tu propia rodilla."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si recupera la postura y saca la cabeza, mantén la pierna sobre su hombro y gira hacia sus piernas para la [omoplata](omoplata) sobre el mismo brazo. Si empuja tu pierna hacia abajo y libera el brazo, vuelve a la [guardia cerrada](closed-guard), rompe otra vez su postura y busca el [triángulo](triangle-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hace falta ser flexible para hacer la gogoplata?",
+      "a": "Ayuda. Tu espinilla tiene que subir por delante de su cara, y eso cuesta con caderas o rodillas rígidas. Primero acostúmbrate a mantener una guardia alta y llega solo hasta donde tu cuerpo te permita."
+    },
+    {
+      "q": "¿Cuándo conviene usar la gogoplata?",
+      "a": "Cuando está en tu guardia con la postura rota y la cabeza baja, sobre todo si ya tienes una guardia alta o rubber guard. Combina bien con la omoplata, ya que las dos empiezan desde la misma posición de pierna."
+    }
+  ],
+  "related": [
+    "rubber-guard",
+    "omoplata",
+    "triangle-choke",
+    "closed-guard"
+  ]
+}

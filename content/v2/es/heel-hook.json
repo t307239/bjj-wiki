@@ -1,0 +1,57 @@
+{
+  "kind": "submission",
+  "title": "Heel hook en BJJ: cómo funciona y cómo finalizarlo",
+  "description": "El heel hook es una llave de pierna que atrapa el pie y gira el talón, lo que tuerce la rodilla. Cómo funciona, paso a paso, y cómo entrenarlo seguro.",
+  "h1": "Heel hook",
+  "lede": "El heel hook es una llave de pierna que atrapa el pie y gira el talón, lo que tuerce la rodilla. Es una de las finalizaciones más fuertes del grappling no-gi y una de las formas más fáciles de lesionar a un compañero.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Los heel hooks empiezan desde un enredo de piernas, donde una de sus piernas queda atrapada entre las tuyas. Las dos versiones principales son el [heel hook exterior](outside-heel-hook), donde su pie se queda del mismo lado de tu cuerpo, y el [heel hook interior](inside-heel-hook), donde su pie cruza tu cuerpo.",
+        "En las dos versiones, el control de la rodilla va primero. Si su rodilla está atrapada y no puede girarla para liberarla, el talón está listo para atacar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Atrapa su pierna entre las tuyas y aprieta las rodillas para que su rodilla no pueda salirse.",
+        "Lleva su pie bajo tu brazo y sujétalo firme contra tus costillas.",
+        "Encaja su talón en el pliegue de tu codo, con el antebrazo enganchado alrededor.",
+        "Une las manos cerca de tu pecho y mantén el talón pegado a tu cuerpo.",
+        "Gira el torso despacio, rotando el talón con los hombros y no con los brazos. La rodilla puede lesionarse antes de que tu compañero sienta dolor, así que ve muy despacio y suelta al primer tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sujetar el pie en lugar del talón. El talón se sale de tu codo y libera la pierna.",
+        "Dejar que su rodilla pase tus caderas. Con la rodilla libre, puede girar con la torsión y escapar.",
+        "Girar rápido. Un heel hook rápido puede romper ligamentos de la rodilla antes de que sea posible dar el tap."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si el talón se escapa, conserva la pierna y cambia a un [toe hold](toe-hold) o a una llave de tobillo recta. Si gira y libera la rodilla, vuelve al enredo y reconstruye el control antes de atacar otra vez."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Los heel hooks son legales en competencias de la IBJJF?",
+      "a": "La IBJJF permite los heel hooks en las divisiones no-gi adulto de cinturón marrón y negro. No están permitidos en las divisiones con gi. Otros reglamentos son distintos, así que revisa las reglas de cada evento."
+    },
+    {
+      "q": "¿Por qué se considera peligroso el heel hook?",
+      "a": "La torsión va a la rodilla, y sus ligamentos pueden romperse con muy poco dolor de aviso. Por eso los dos deben dar el tap pronto y aplicar la llave despacio en el entrenamiento."
+    }
+  ],
+  "related": [
+    "inside-heel-hook",
+    "outside-heel-hook",
+    "ankle-lock",
+    "bjj-leg-entanglement-fundamentals"
+  ],
+  "video": "zQ-FNH5a01k"
+}

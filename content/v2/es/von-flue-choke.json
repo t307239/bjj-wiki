@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Estrangulación Von Flue: contra la guillotina con brazo",
+  "description": "La estrangulación Von Flue es un contraataque a la guillotina con brazo adentro. Pasas a control lateral y clavas tu hombro en su cuello.",
+  "h1": "Estrangulación Von Flue",
+  "lede": "La estrangulación Von Flue es un contraataque a la guillotina con brazo adentro. Pasas a control lateral y clavas tu hombro en su cuello mientras él todavía sujeta la guillotina. Su propio brazo alrededor de tu cabeza lo deja atrapado en la estrangulación.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza cuando te atrapa en una [guillotina](guillotine-choke) con brazo adentro mientras pasas su guardia: tu cabeza y uno de tus brazos quedan dentro de su agarre. Con tu brazo adentro, a él le cuesta finalizar la guillotina, y eso te da tiempo para trabajar.",
+        "Si la estrangulación ya está apretada, da el tap. El contraataque es para una guillotina con la que todavía puedes respirar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantén la cabeza y el brazo atrapado bien juntos y no saques la cabeza.",
+        "Pasa sus piernas y asiéntate en [control lateral](side-control), con la cabeza todavía dentro de su agarre.",
+        "Camina con las piernas alejándolas de su cabeza y baja la cadera al tatami.",
+        "Clava el hombro hacia abajo en el costado de su cuello. Apoya la mano libre en el tatami para mantener el equilibrio.",
+        "Añade peso despacio hasta que dé el tap. Si antes suelta la guillotina, quedas en control lateral."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Intentarlo contra una guillotina sin brazo adentro. Esa versión sí te puede finalizar, así que primero defiéndela.",
+        "Quedarte en su guardia. El contraataque solo funciona cuando ya pasaste sus piernas y estás de lado.",
+        "Mantener la cadera alta. Sin tu peso abajo con el sprawl, no hay presión en el cuello."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si suelta la guillotina para escapar, ya pasaste la guardia. Asienta tu control lateral y ataca desde ahí, por ejemplo con el [triángulo de brazo](arm-triangle-choke). Si te mantiene en su guardia, céntrate en defender la guillotina y en [pasar la guardia](guard-pass) antes de intentar el contraataque."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué se llama estrangulación Von Flue?",
+      "a": "Lleva el nombre de Jason Von Flue, que finalizó con ella a un oponente en la UFC después de quedar atrapado en una guillotina."
+    },
+    {
+      "q": "¿La estrangulación Von Flue funciona contra cualquier guillotina?",
+      "a": "No. Funciona contra la guillotina con brazo adentro, en la que uno de tus brazos está dentro de su agarre. Contra una guillotina sin brazo adentro, primero defiende la estrangulación."
+    }
+  ],
+  "related": [
+    "guillotine-choke",
+    "side-control",
+    "guard-pass",
+    "arm-triangle-choke"
+  ]
+}

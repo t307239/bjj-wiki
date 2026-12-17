@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Montada por la espalda: control, estrangulaciones y escapes",
+  "description": "La montada por la espalda es la posición detrás del oponente, con tu pecho en su espalda y tus piernas enganchadas en su cadera. Cómo mantenerla y escapar.",
+  "h1": "Montada por la espalda",
+  "lede": "La montada por la espalda es la posición detrás del oponente, con tu pecho en su espalda y tus piernas enganchadas en su cadera. Vale 4 puntos con las reglas de la IBJJF y es uno de los lugares más seguros para finalizar con una estrangulación.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu pecho está pegado a su espalda y tus talones enganchados por dentro de sus muslos. Tus brazos suelen formar un [agarre de cinturón de seguridad](seat-belt-control): un brazo por encima del hombro y otro por debajo de la axila, con las manos juntas sobre su pecho.",
+        "La mayor parte del tiempo los dos están tumbados un poco hacia un lado. Tu cabeza se queda cerca de la suya para que no pueda girar y ponerse de frente."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "El control va antes que la estrangulación. Mantén el cinturón de seguridad apretado, la cadera cerca de la suya y síguelo cuando se deslice hacia abajo o gire.",
+        "Ataca el cuello con el [mata león](rear-naked-choke). Con gi, agarra el cuello del gi para el arco y flecha. Si defiende el cuello con las dos manos, tiene los brazos ocupados y se puede abrir una llave de brazo."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Primero protege el cuello. Mantén la barbilla abajo y las dos manos cerca del cuello de tu gi para que su brazo no pueda pasar por debajo de tu barbilla.",
+        "Luego lleva los hombros al tatami del lado de su brazo de arriba, el que pasa por encima de tu hombro. Quita el gancho de ese lado, gira la cadera hacia él y sube arriba o recupera la guardia. La página de [defensa de espalda](back-defense) lo explica con más detalle."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si gira hacia ti, síguelo y termina en la [montada](mount). Si pierdes un gancho, cierra un triángulo de cuerpo o vuelve al cinturón de seguridad y trabaja otra vez los ganchos. Si se pone de rodillas, mantén el cinturón de seguridad y ataca desde la tortuga."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos puntos vale la montada por la espalda?",
+      "a": "Con las reglas de la IBJJF, tomar la espalda con los dos ganchos puestos vale 4 puntos cuando la mantienes tres segundos."
+    },
+    {
+      "q": "¿Qué diferencia hay entre montada por la espalda y control de espalda?",
+      "a": "Mucha gente usa los dos nombres para la misma posición. Algunos instructores llaman control de espalda a cualquier control desde atrás y montada por la espalda a la versión con los dos ganchos puestos."
+    }
+  ],
+  "related": [
+    "seat-belt-control",
+    "body-triangle",
+    "rear-naked-choke",
+    "back-defense"
+  ]
+}

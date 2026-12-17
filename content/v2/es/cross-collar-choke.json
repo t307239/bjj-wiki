@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Estrangulación cruzada desde guardia cerrada: guía de BJJ",
+  "description": "La estrangulación cruzada usa las dos manos metidas en el cuello del gi del oponente, cruzadas por las muñecas. Cómo finalizarla desde guardia cerrada.",
+  "h1": "Estrangulación cruzada",
+  "lede": "La estrangulación cruzada usa las dos manos metidas en el cuello del gi del oponente, cruzadas por las muñecas, para apretar los lados del cuello. Funciona desde la guardia cerrada y la montada; esta página explica la versión desde guardia cerrada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "En [guardia cerrada](closed-guard), rompe primero su postura. Bájalo con las rodillas y las manos para que su cabeza quede cerca de tu pecho. Una estrangulación contra alguien que está bien erguido rara vez funciona."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Abre el cuello de su gi con una mano y mete la otra bien profundo, cuatro dedos adentro y palma hacia arriba, lo más cerca de la nuca que puedas.",
+        "Pasa tu segunda mano por encima de la primera y agarra el otro lado del cuello del gi, pulgar adentro y palma hacia abajo.",
+        "Sigue tirando de tu oponente hacia abajo con las piernas para que no pueda recuperar la postura.",
+        "Abre los codos hacia fuera y hacia abajo y gira las muñecas para que el borde de tus antebrazos presione los lados de su cuello.",
+        "Aprieta despacio en el entrenamiento y dale tiempo a tu compañero para dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Un primer agarre poco profundo. Si tu mano se queda cerca de su barbilla en lugar de detrás del cuello, la estrangulación no tiene presión.",
+        "Dejar que recupere la postura mientras tomas el segundo agarre. Mantenlo abajo con las piernas.",
+        "Tirar hacia tu pecho solo con los brazos. La presión viene de abrir los codos y girar las muñecas."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si recupera la postura y aparta tus brazos, sus manos están ocupadas defendiendo. Suelta el segundo agarre y ataca el brazo que empuja con una [llave de brazo](armbar) o un triángulo. Desde la [montada](mount), los agarres son los mismos, y finalizas bajando tu cabeza al tatami junto a la suya."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La segunda mano va con el pulgar adentro o con los dedos adentro?",
+      "a": "Se enseñan las dos formas. Una versión común desde guardia cerrada usa los dedos adentro en la primera mano y el pulgar adentro en la segunda. Lo más importante es que el primer agarre sea profundo."
+    },
+    {
+      "q": "¿La estrangulación cruzada es legal para cinturones blancos?",
+      "a": "Sí. Las estrangulaciones con el cuello del gi como esta son legales en todos los cinturones adultos según las reglas de la IBJJF."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "mount",
+    "armbar",
+    "baseball-choke"
+  ],
+  "video": "8wLWTw8G0c0"
+}

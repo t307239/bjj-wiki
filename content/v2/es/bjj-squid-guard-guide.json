@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Squid guard en BJJ: cómo funciona el enrollado de solapa",
+  "description": "La squid guard es una guardia abierta de gi en la que enrollas la propia solapa del oponente alrededor de su pierna. Cómo funciona y cómo pasarla.",
+  "h1": "Squid guard",
+  "lede": "La squid guard es una guardia abierta de gi en la que enrollas la propia solapa del oponente alrededor de su pierna y la sujetas. Es una guardia de solapa cercana a la worm guard, normalmente construida desde la De La Riva invertida, y se usa para desequilibrar, barrer y tomar la espalda.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "El que hace guardia normalmente empieza en [De La Riva invertida](reverse-de-la-riva). Saca la solapa del oponente de la chaqueta, la pasa por detrás de la pierna adelantada y sujeta el extremo, mientras el otro pie empuja la cadera o el brazo.",
+        "Es pariente cercana de la [worm guard](worm-guard). Como la solapa es de su propia chaqueta, el agarre es difícil de romper una vez montado, pero la guardia solo funciona con gi."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quien pasa quiere parar la solapa antes de que rodee la pierna. Mantén la chaqueta cerrada o la solapa metida en el cinturón, y mueve la pierna adelantada para que no te la puedan enrollar.",
+        "Si el enrollado ya está montado, rompe el agarre de la solapa con las dos manos, o lleva la pierna enrollada hacia atrás y afuera. Luego pasa hacia el lado contrario al enrollado y mantén la cadera baja para que no te volteen."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "El que hace guardia usa el enrollado para atraer la pierna y desequilibrarlo. Las continuaciones comunes son barridos que sacan la pierna atrapada de debajo de él, y giros por debajo hacia la espalda, como en el [berimbolo](berimbolo).",
+        "Para mantener la guardia, mantén la solapa tensa y el codo cerca del cuerpo. Si libera la pierna, cambia a otra guardia abierta, como la [guardia lazo](lasso-guard), antes de que pueda pasar."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Cuando cae, sube arriba sin soltar la solapa y luego pasa. Si se gira para defenderse, toma la espalda. Si se mantiene pesado y pierdes el enrollado, vuelve a la De La Riva invertida o a la [guardia De La Riva](de-la-riva-guard) y móntalo otra vez."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La squid guard funciona en no-gi?",
+      "a": "No. Necesita la solapa del oponente, así que es una guardia solo para gi. En no-gi se usan ganchos de pierna parecidos sin la solapa, como la De La Riva invertida."
+    },
+    {
+      "q": "¿Qué diferencia hay entre la squid guard y la worm guard?",
+      "a": "Las dos enrollan la solapa del oponente alrededor de su pierna. Se diferencian en el ángulo y en la guardia desde la que se construyen, así que los barridos y las tomas de espalda a los que llevan son un poco distintos."
+    }
+  ],
+  "related": [
+    "worm-guard",
+    "reverse-de-la-riva",
+    "lasso-guard",
+    "berimbolo"
+  ]
+}

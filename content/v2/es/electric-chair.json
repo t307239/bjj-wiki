@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Electric chair en BJJ: finalización y barrido con lockdown",
+  "description": "La electric chair es un estiramiento de cadera desde el lockdown en media guardia: atrapas una de sus piernas y levantas la otra hacia arriba y afuera.",
+  "h1": "Electric chair",
+  "lede": "La electric chair es un estiramiento de cadera desde el lockdown en media guardia: atrapas una de sus piernas y levantas la otra hacia arriba y hacia fuera. Fuerza la cadera y la rodilla, así que revisa tu reglamento, levanta despacio y da el tap pronto.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza abajo en [media guardia](half-guard) con el [lockdown](lockdown) en su pierna atrapada: tus piernas la rodean en figura de cuatro. Su otra pierna está libre y apoyada en el tatami.",
+        "Ponte de lado y saca las caderas para que tu cuerpo quede casi en ángulo recto con el suyo. Este ángulo es lo que hace que el estiramiento funcione."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantén el lockdown apretado en su pierna atrapada.",
+        "Ponte de lado y saca las caderas hasta quedar mirando hacia sus piernas.",
+        "Pasa tu brazo por debajo de su pierna libre y engancha detrás de la rodilla.",
+        "Apóyate en el codo y levanta esa pierna hacia arriba y hacia fuera, mientras el lockdown estira la pierna atrapada hacia el otro lado.",
+        "Levanta despacio. El estiramiento en la cadera y la cara interna del muslo entra rápido, así que dale tiempo a tu compañero para dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Un lockdown flojo. Si la pierna atrapada se libera, no hay nada contra lo que estirar.",
+        "Tirar de la pierna libre recto hacia arriba en lugar de hacia arriba y hacia fuera. El estiramiento es mucho más débil.",
+        "Quedarte plano de espaldas. Sin ponerte de lado, no tienes ángulo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se inclina hacia delante y busca base para frenar el estiramiento, sigue levantando la pierna libre y sube para barrer a tu oponente por encima de la pierna atrapada. Este es el barrido electric chair. Si rueda para escapar, sigue el movimiento y haz una [toma de espalda](backtake)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La electric chair es legal en competencia?",
+      "a": "Las reglas sobre técnicas que estiran o tuercen la cadera y la rodilla cambian según el reglamento y el cinturón. Revisa las reglas de tu evento antes de usarla."
+    },
+    {
+      "q": "¿Es un barrido o una finalización?",
+      "a": "Las dos cosas. El mismo movimiento que estira las caderas puede hacerle pasar por encima, así que si defiende el estiramiento, puedes terminar con el barrido."
+    }
+  ],
+  "related": [
+    "lockdown",
+    "half-guard",
+    "deep-half-guard",
+    "backtake"
+  ]
+}

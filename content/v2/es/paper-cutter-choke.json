@@ -1,0 +1,57 @@
+{
+  "kind": "submission",
+  "title": "Paper cutter choke desde control lateral: guía de gi",
+  "description": "El paper cutter choke es una estrangulación de gi desde control lateral. Una mano agarra profundo el cuello lejano del gi y tu antebrazo cae como cuchilla.",
+  "h1": "Paper cutter choke",
+  "lede": "El paper cutter choke es una estrangulación de gi desde control lateral. Una mano agarra profundo el cuello lejano del gi y tu otro antebrazo cae sobre el cuello como una cuchilla. El cuello del gi aprieta un lado del cuello y tu antebrazo aprieta el otro.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Asiéntate en un [control lateral](side-control) pesado, con el pecho sobre el suyo y la cadera baja. Abre el cuello de su gi del lado lejano para poder meter la mano bien profundo.",
+        "Necesita gi, porque el cuello del gi hace la mitad del trabajo. Mantenlo plano mientras lo preparas; si gira hacia ti, el cuello del gi se afloja."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mete una mano bien profundo en el cuello de su gi, del lado lejano, pulgar adentro, lo más cerca posible de la nuca.",
+        "Lleva tu otro antebrazo sobre su cuello, con el borde óseo del antebrazo contra el lado cercano del cuello.",
+        "Baja ese codo hacia el tatami, del lado lejano de su cabeza, como la cuchilla de una guillotina de papel que cae.",
+        "Mantén el pecho pesado y la cadera baja para que no pueda hacer puente ni girar hacia ti.",
+        "Junta los codos despacio hasta que dé el tap. En el entrenamiento, dale tiempo a tu compañero para dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Un agarre poco profundo en el cuello del gi, cerca de la barbilla. No hay presión en el costado del cuello.",
+        "Levantar el pecho para hacer espacio a los brazos. Gira hacia ti y la estrangulación se deshace.",
+        "Presionar la garganta o la mandíbula en vez de los costados del cuello. Duele, pero no estrangula."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si mete la barbilla y empuja tu antebrazo con las dos manos, tiene los brazos ocupados. No sueltes el agarre de cuello y pasa a la [montada](mount), o usa el mismo agarre para la [estrangulación de bate de béisbol](baseball-choke).",
+        "Si gira hacia ti, camina a [norte-sur](north-south) y busca la [estrangulación norte-sur](north-south-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Se puede hacer el paper cutter choke sin gi?",
+      "a": "Esta versión no. La presión del lado lejano viene del cuello del gi, así que sin gi necesitas otra estrangulación, como la estrangulación norte-sur."
+    },
+    {
+      "q": "¿En qué se diferencia de la estrangulación cruzada?",
+      "a": "La estrangulación cruzada usa las dos manos en el cuello del gi, normalmente desde la guardia o la montada. El paper cutter usa un agarre de cuello y tu otro antebrazo como cuchilla, desde control lateral."
+    }
+  ],
+  "related": [
+    "side-control",
+    "cross-collar-choke",
+    "baseball-choke",
+    "north-south-choke"
+  ]
+}

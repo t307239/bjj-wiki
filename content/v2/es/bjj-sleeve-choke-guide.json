@@ -1,0 +1,61 @@
+{
+  "kind": "submission",
+  "title": "Estrangulación con la manga dentro de la guardia cerrada",
+  "description": "La estrangulación con la manga usa tu propia manga como ancla mientras el borde de tu otro antebrazo presiona el cuello. Cómo hacerla en la guardia.",
+  "h1": "Estrangulación con la manga",
+  "lede": "La estrangulación con la manga usa tu propia manga como ancla mientras el borde de tu otro antebrazo presiona el cuello. Es la misma estrangulación que la [Ezequiel](ezekiel-choke) desde la montada; esta página explica la versión desde dentro de la guardia cerrada de tu oponente.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Estás arriba, de rodillas dentro de su [guardia cerrada](closed-guard). La oportunidad llega cuando te baja la cabeza y te abraza el cuello o la parte alta de la espalda: tu cabeza queda cerca de la suya y un brazo puede pasar detrás de su cabeza.",
+        "Antes de empezar, abre las rodillas y mantén las caderas bajas. Tendrás las dos manos ocupadas, así que tu base tiene que frenar el barrido."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Pasa tu brazo derecho por detrás de su cabeza.",
+        "Con los dedos de la mano derecha, agarra por dentro la manga izquierda de tu gi, cerca de la muñeca.",
+        "Lleva tu mano izquierda por delante de su garganta, con la palma hacia abajo, para que el borde de la mano y del antebrazo quede cruzando el cuello.",
+        "Mantén el pecho bajo y la cabeza cerca de la suya para que no pueda alejarte.",
+        "Presiona el antebrazo izquierdo contra el cuello mientras tu brazo derecho tira de su cabeza hacia arriba, como si cerraras unas tijeras. Aprieta despacio en el entrenamiento para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Estar de rodillas con las rodillas juntas. Sin una mano libre para apoyarte, un barrido sencillo te deja de espaldas.",
+        "Un agarre flojo de la manga. La manga es el ancla; si se suelta, la estrangulación se abre.",
+        "Presionar la mandíbula o la cara en lugar de la garganta."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si mete la barbilla y aparta tu brazo, suelta la estrangulación y recupera la postura. Luego abre la guardia y trabaja tu [pase de guardia](guard-pass).",
+        "En cuanto llegas a la [montada](mount), el mismo agarre se convierte en la [Ezequiel](ezekiel-choke), con tu peso encima ayudando. La [estrangulación cruzada](cross-collar-choke) es otra estrangulación con gi que combina bien con ella."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La estrangulación con la manga es lo mismo que la Ezequiel?",
+      "a": "Sí. Los dos nombres describen la estrangulación en la que una mano sujeta el interior de tu otra manga y el otro antebrazo presiona cruzando el cuello. En judo se llama sode guruma jime."
+    },
+    {
+      "q": "¿Se puede hacer la estrangulación con la manga en no-gi?",
+      "a": "Sí. Agarra tu propia muñeca o antebrazo en lugar de la manga. Funciona igual, pero el agarre se resbala con más facilidad."
+    },
+    {
+      "q": "¿Cómo te defiendes de la estrangulación con la manga?",
+      "a": "Mantén la barbilla metida y evita que la mano cruce tu garganta empujando el codo de ese brazo hacia fuera. Romper el agarre de la manga también abre la estrangulación."
+    }
+  ],
+  "related": [
+    "ezekiel-choke",
+    "closed-guard",
+    "cross-collar-choke",
+    "mount"
+  ]
+}

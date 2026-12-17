@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Llave de rodilla en BJJ: guía paso a paso",
+  "description": "La llave de rodilla estira la pierna de tu oponente sobre tus caderas y dobla la rodilla al revés. Cómo montarla y finalizarla, paso a paso.",
+  "h1": "Llave de rodilla",
+  "lede": "La llave de rodilla estira la pierna de tu oponente sobre tus caderas y dobla la rodilla al revés. Funciona como una llave de brazo en la pierna y se puede llegar a ella desde arriba y desde abajo.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Se basa en la misma idea que la [llave de brazo](armbar): atrapar la extremidad, poner tus caderas justo más allá de la articulación y estirarla. Una entrada común es desde arriba en [media guardia](half-guard) o guardia abierta. Cuando una de sus piernas queda aislada, pasa por encima, abrázala contra tu pecho y déjate caer de lado para que la pierna quede entre las tuyas.",
+        "La posición lo decide todo. Tus caderas deben quedar justo por encima de su rodilla, en el muslo, antes de finalizar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Abraza su pierna con los dos brazos, con su pie cerca de tu hombro.",
+        "Atrapa su muslo entre tus piernas y aprieta las rodillas o cruza los pies.",
+        "Sube las caderas para que queden justo por encima de su rodilla.",
+        "Tira de su pie hacia tu hombro y empuja las caderas hacia delante despacio. En el entrenamiento, aumenta la presión despacio para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Caderas por debajo de la rodilla. La rodilla puede doblarse y la libera.",
+        "Piernas flojas. Gira la rodilla hacia fuera y escapa antes de que finalices.",
+        "Tirar solo con los brazos. Las caderas hacen el trabajo; los brazos solo mantienen el pie cerca."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si dobla la rodilla o gira hacia ti, conserva la pierna y cambia a un [toe hold](toe-hold). Si saca la pierna, sube arriba y sigue pasando."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Todos los cinturones pueden usar la llave de rodilla en competencia?",
+      "a": "No. La IBJJF restringe la llave de rodilla según cinturón y edad. La tabla de técnicas ilegales del reglamento vigente de la IBJJF muestra qué divisiones pueden usarla."
+    },
+    {
+      "q": "¿En qué se diferencia la llave de rodilla de un heel hook?",
+      "a": "La llave de rodilla estira la rodilla, como una llave de brazo en la pierna. Un heel hook tuerce la rodilla girando el talón."
+    }
+  ],
+  "related": [
+    "heel-hook",
+    "toe-hold",
+    "calf-slicer",
+    "half-guard"
+  ],
+  "video": "g9VeIn85cYU"
+}

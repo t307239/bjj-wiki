@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guardia K en BJJ: entradas a llaves de pierna y a la espalda",
+  "description": "La guardia K es una guardia abierta en la que estás tumbado girado hacia un lado, con una pierna entre las del oponente. Cómo funciona y cómo pasarla.",
+  "h1": "Guardia K",
+  "lede": "La guardia K es una guardia abierta en la que estás tumbado girado hacia un lado, con una pierna entre las piernas del oponente y el otro pie en su cadera. Se usa sobre todo como entrada a enredos de piernas y a tomas de espalda.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu oponente normalmente está de rodillas o de pie delante de ti. Te giras hacia un lado para que tus piernas apunten a una de sus piernas. Tu pierna de dentro va entre sus piernas y tu pie de fuera empuja su cadera o su muslo cercano. Vistas desde arriba, tus piernas dobladas se parecen un poco a la letra K.",
+        "Tus manos sujetan su pierna cercana, por ejemplo por el tobillo, el pantalón o detrás de la rodilla. El objetivo es mantener esa pierna cerca de ti e impedir que su cadera presione hacia delante."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Si eres quien pasa, mantente bajo y no cargues el peso en la pierna cercana. Quita el pie de tu cadera, fija sus piernas al tatami y rodea hacia el lado, o baja la cadera para que no pueda meterse debajo de ti.",
+        "No te quedes de pie bien erguido con el peso en la pierna cercana. Esa es la pierna que quiere enredar."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "El que hace guardia usa la pierna de dentro para levantar y girar por debajo de la pierna cercana. Desde ahí puedes entrar en enredos de piernas como la [guardia 50/50](50-50-guard) y atacar el pie donde las reglas lo permitan.",
+        "Si se gira para proteger la pierna, sube por detrás para una [toma de espalda](backtake). Si empieza a pasar hacia tu cabeza, vuelve a meter las rodillas y regresa a la [guardia abierta](open-guard)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "La guardia K conecta con la [guardia X](x-guard) cuando se queda erguido, con la 50/50 cuando entra profundo, y con el [heel hook interior](inside-heel-hook) o la [llave de tobillo recta](ankle-lock) cuando controlas la pierna. Haz drills de llaves de pierna despacio, con un compañero que dé el tap pronto, y suelta despacio."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Los heel hooks desde la guardia K están permitidos en la IBJJF?",
+      "a": "La IBJJF permite los heel hooks solo en las divisiones no-gi de adultos de cinturón marrón y negro, no con gi. Otros torneos tienen sus propias reglas, así que revísalas antes de competir."
+    },
+    {
+      "q": "¿La guardia K es para principiantes?",
+      "a": "Las entradas son seguras para hacer drills, pero las llaves de pierna a las que llevan requieren cuidado. Aprende primero la guardia abierta básica y la defensa de llaves de pierna."
+    }
+  ],
+  "related": [
+    "bjj-leg-entanglement-fundamentals",
+    "50-50-guard",
+    "inside-heel-hook",
+    "x-guard"
+  ]
+}

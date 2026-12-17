@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Llave de tobillo recta en BJJ: guía paso a paso",
+  "description": "La llave de tobillo recta atrapa el pie bajo tu brazo y hace palanca con tu antebrazo contra el tendón de Aquiles. Cómo montarla y finalizarla.",
+  "h1": "Llave de tobillo recta",
+  "lede": "La llave de tobillo recta atrapa el pie bajo tu brazo y hace palanca con tu antebrazo contra el tendón de Aquiles, doblando el pie y forzando el tobillo. Es la primera llave de pierna que aprende la mayoría.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Sale del ashi garami, donde su pierna queda atrapada entre las tuyas y uno de tus pies empuja su cadera para mantener la distancia. Entradas comunes: desde la [guardia X](x-guard), desde single leg X o cuando quien pasa se pone de pie en tu guardia abierta."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Atrapa su pierna entre las tuyas, con un pie en su cadera y las rodillas apretadas.",
+        "Pon su pie en tu axila del mismo lado y sujétalo firme contra tus costillas.",
+        "Desliza el borde fino de tu antebrazo por debajo de su tendón de Aquiles, justo encima del talón, y cierra el agarre con la otra mano.",
+        "Empuja su cadera con el pie y arquea la espalda despacio. Ve despacio en el entrenamiento para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Antebrazo demasiado bajo, en el talón. La presión no llega a ningún lado; mantenlo alto, en el Aquiles.",
+        "Dejar que su rodilla se deslice hacia tus caderas. Puede sentarse y sacar el pie.",
+        "Quedarte plano con las piernas sueltas. Fija su cadera con el pie antes de arquear."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si apunta los dedos o gira el pie para escapar, cambia a un [toe hold](toe-hold) o, donde las reglas lo permitan, a un [heel hook](heel-hook). Si se sienta hacia ti, conserva la pierna y pasa arriba."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Los cinturones blancos pueden usar la llave de tobillo recta?",
+      "a": "Desde el 1 de enero de 2027, las reglas de la IBJJF ya no permiten la llave de pie recta a los cinturones blancos en las divisiones adulto y máster, ni a los competidores de 16 y 17 años de cualquier cinturón. Los cinturones azules en adelante de las divisiones adulto y máster todavía pueden usarla."
+    },
+    {
+      "q": "¿Dónde va el antebrazo en la llave de tobillo?",
+      "a": "Debajo del tendón de Aquiles, justo encima del talón, con el borde fino del antebrazo presionando hacia arriba."
+    }
+  ],
+  "related": [
+    "heel-hook",
+    "toe-hold",
+    "x-guard",
+    "bjj-leg-entanglement-fundamentals"
+  ]
+}

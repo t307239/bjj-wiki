@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Heel hook interior: guía paso a paso de BJJ",
+  "description": "El heel hook interior ataca el talón desde dentro de sus piernas, con su pie cruzado sobre tu cuerpo. Cómo finalizarlo desde el saddle, paso a paso.",
+  "h1": "Heel hook interior",
+  "lede": "El heel hook interior ataca el talón desde dentro de sus piernas, con su pie cruzado sobre tu cuerpo. Suele finalizarse desde el saddle, un enredo de piernas interior también llamado inside sankaku o honey hole.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "En el saddle, su pierna está entre las tuyas y tus piernas se cierran en triángulo sobre su cadera. Entradas comunes: desde la [guardia 50/50](50-50-guard) y desde single leg X.",
+        "Esta posición atrapa su rodilla bien adentro entre tus muslos y lleva su pie a cruzar tu cuerpo. Eso deja expuesto el talón por el lado interior de la pierna."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Cierra las piernas en el saddle y aprieta las rodillas para que su rodilla siga atrapada y no pueda girar hacia fuera.",
+        "Lleva su pie a cruzar tu cuerpo y atrápalo bajo tu brazo.",
+        "Busca el talón en el lado interior de su pie y engánchalo con el pliegue del codo.",
+        "Une las manos cerca del pecho y mantén los codos pegados al cuerpo.",
+        "Rota despacio girando los hombros y las caderas a la vez, no tirando con los brazos. La rodilla puede lesionarse antes de que tu compañero sienta dolor, así que ve despacio y suelta al primer tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dejar espacio entre tus caderas y su rodilla. Saca la rodilla y el talón se va con ella.",
+        "Agarrar antes de cerrar las piernas. Gira o libera la rodilla en cuanto buscas el talón.",
+        "Girar rápido. Una rotación lenta le da tiempo a tu compañero para dar el tap antes de que la rodilla se dañe."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si esconde el talón girando el pie o empujando tus piernas, mantén el saddle y ten paciencia: controla la rodilla, aparta sus manos y vuelve a atacar. Si el talón sigue escondido, a menudo tienes un [toe hold](toe-hold) en el mismo pie."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre el heel hook interior y el exterior?",
+      "a": "La posición de las piernas. En el heel hook interior atacas desde dentro de sus piernas y su pie cruza tu cuerpo. En el [heel hook exterior](outside-heel-hook) estás por fuera de la pierna y su pie se queda del mismo lado. Los dos giran el talón y tuercen la rodilla."
+    },
+    {
+      "q": "¿Se puede usar el heel hook interior con gi?",
+      "a": "No en las divisiones con gi de la IBJJF, donde los heel hooks son ilegales. La IBJJF permite los heel hooks en las divisiones no-gi adulto de cinturón marrón y negro."
+    }
+  ],
+  "related": [
+    "heel-hook",
+    "outside-heel-hook",
+    "50-50-guard",
+    "bjj-leg-entanglement-fundamentals"
+  ]
+}

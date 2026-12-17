@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Triángulo de brazo desde la montada: guía paso a paso",
+  "description": "El triángulo de brazo atrapa la cabeza y un brazo y aprieta el cuello con su propio hombro.",
+  "h1": "Triángulo de brazo",
+  "lede": "El triángulo de brazo atrapa la cabeza y un brazo y aprieta el cuello con su propio hombro. Lo preparas desde la montada y normalmente lo finalizas de lado.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Desde la [montada](mount), espera a que te empuje el pecho o cruce un brazo. Un brazo estirado se puede empujar por delante de su cara."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Empuja su brazo por delante de su cara con tu mano y baja tu cabeza justo a su lado, fijando el brazo contra su cuello.",
+        "Pasa el brazo del mismo lado que tu cabeza por debajo de su cuello y une tus manos.",
+        "Sal de la montada hacia el lado contrario a tu cabeza y baja el pecho hacia el tatami, bien pegado a su cuerpo.",
+        "Abre bien las piernas para tener base.",
+        "Junta los codos y empuja tu hombro contra su brazo. Aplícalo despacio en el entrenamiento para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Intentar finalizar de frente desde la montada. Pasar al lado da un ángulo mucho más fuerte.",
+        "Dejar espacio entre tu cabeza y su brazo. El brazo se vuelve a salir y la estrangulación desaparece.",
+        "Apretar solo con los brazos. Empuja también con las piernas y el pecho."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se le sale el brazo, mantén tu peso arriba y estabilízate en [control lateral](side-control). Puedes llegar a la misma forma de cabeza y brazo desde arriba en media guardia, donde la [estrangulación D'Arce](darce-choke) es otra opción. Desde control lateral, la [estrangulación norte-sur](north-south-choke) es un buen seguimiento cuando gira hacia ti."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El triángulo de brazo es lo mismo que el kata gatame?",
+      "a": "Sí. Kata gatame es el nombre en judo de la misma forma. En BJJ el foco está en la estrangulación."
+    },
+    {
+      "q": "¿Por qué hay que salir de la montada para finalizar?",
+      "a": "Pasar al lado deja que tu peso empuje la presión y aprieta más su hombro contra su cuello. De frente es mucho más difícil de finalizar."
+    }
+  ],
+  "related": [
+    "mount",
+    "side-control",
+    "darce-choke",
+    "north-south-choke"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guardia 50/50 en BJJ: llaves de pierna, barridos y escapes",
+  "description": "La guardia 50/50 es un enredo de piernas en el que cada uno rodea con una pierna la pierna equivalente del otro, con la misma forma. Cómo funciona.",
+  "h1": "Guardia 50/50",
+  "lede": "La guardia 50/50 es un enredo de piernas en el que cada uno rodea con una pierna la pierna equivalente del otro, con la misma forma. Como la posición es igual para los dos, cualquiera puede barrer o atacar las piernas.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu pierna de dentro va entre sus piernas y tu pierna de fuera rodea su cadera por encima, así que su pierna queda atrapada entre las tuyas. Sus piernas sujetan tu pierna de ese lado como en un espejo.",
+        "Los pies atrapados terminan junto a la cadera del otro. Quien controla el pie y mantiene el suyo escondido tiene la ventaja."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "A menudo uno está de rodillas o intentando levantarse mientras el otro está sentado. Quien quiere pasar o escapar primero debe esconder el talón: estira la punta del pie, mantén el pie pegado a la cadera del otro y no dejes que lo abrace.",
+        "Desde ahí, libera la rodilla atrapada girando la cadera y sacando la pierna, o usa la posición para quedar arriba."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "El que hace guardia abraza el pie y ataca con la [llave de tobillo recta](ankle-lock) o con el [heel hook interior](inside-heel-hook), donde las reglas lo permitan. También puede quedar arriba con un barrido o girar por debajo hacia la espalda con el [berimbolo](berimbolo).",
+        "Para mantener la posición, aprieta las rodillas y deja tu pierna de fuera sobre su cadera para que no pueda sacar la pierna. En el entrenamiento aplica los heel hooks despacio; la rodilla se puede lesionar antes de sentir dolor."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si saca la pierna, sigue con un leg drag o sube arriba. Si intenta levantarse, cambia a single-leg X. Si empieza a atacar tu pie primero, protege antes tu talón y libera la rodilla antes de atacar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Están permitidos los heel hooks desde la 50/50 en competición?",
+      "a": "Depende de las reglas. Con las reglas de la IBJJF los heel hooks no están permitidos con gi, y en no-gi solo están permitidos en cinturón marrón y negro. Otros torneos tienen sus propias reglas, así que revísalas antes de competir."
+    },
+    {
+      "q": "¿Por qué la 50/50 se llama 50/50?",
+      "a": "Porque los dos tienen la misma forma. Cada uno tiene las mismas opciones de atacar, de barrer o de ser atacado."
+    }
+  ],
+  "related": [
+    "inside-heel-hook",
+    "ankle-lock",
+    "bjj-leg-entanglement-fundamentals",
+    "berimbolo"
+  ]
+}

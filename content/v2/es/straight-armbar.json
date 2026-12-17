@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Llave de brazo recta (ude-gatame) en BJJ: paso a paso",
+  "description": "La llave de brazo recta estira el brazo del oponente y presiona el codo sin pasar las piernas por encima de su cuerpo. Paso a paso.",
+  "h1": "Llave de brazo recta",
+  "lede": "La llave de brazo recta estira el brazo del oponente y presiona el codo sin pasar las piernas por encima de su cuerpo. Esta página explica la versión común desde arriba, en la que atrapas su muñeca sobre tu hombro.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Desde [control lateral](side-control) o la montada, muchas veces te empujan la cara o el cuello con el brazo estirado para hacer espacio. Ese brazo estirado es la oportunidad."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Atrapa su muñeca sobre tu hombro girando la cabeza hacia ella y apretándola contra tu cuello.",
+        "Junta las manos justo por encima de su codo.",
+        "Mantén tu peso sobre él para que no pueda girar hacia ti y doblar el brazo.",
+        "Aprieta el codo hacia tu pecho mientras tu cabeza y tu hombro mantienen la muñeca en su sitio, para que el brazo se estire más allá de su rango normal.",
+        "En el entrenamiento añade presión despacio. Un codo estirado se puede lesionar rápido."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Las manos demasiado bajas en el antebrazo. La presión tiene que estar en el codo o justo por encima.",
+        "Dejar que el brazo se doble. Cuando el codo se dobla, la llave recta se pierde; cambia a una llave de brazo doblado."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si dobla el brazo para escapar, a menudo queda en posición para la [Americana](americana) o la [kimura](kimura). Si libera el brazo y se gira, mantén la posición de arriba y busca la [llave de brazo](armbar) normal."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre la llave de brazo recta y la llave de brazo?",
+      "a": "Las dos atacan el codo. En la llave de brazo habitual, tus piernas controlan el brazo y tu cadera hace el trabajo. En la llave de brazo recta trabajan tus manos, tu cabeza y tu hombro, así que necesita menos movimiento pero agarres precisos."
+    },
+    {
+      "q": "¿La llave de brazo recta es lo mismo que ude-gatame?",
+      "a": "Ude-gatame, la llave de judo con la muñeca atrapada sobre tu hombro y las dos manos en el codo, es una llave de brazo recta. El nombre llave de brazo recta también se usa para otras llaves con el brazo estirado, por ejemplo desde la guardia."
+    }
+  ],
+  "related": [
+    "armbar",
+    "americana",
+    "kimura",
+    "side-control"
+  ]
+}

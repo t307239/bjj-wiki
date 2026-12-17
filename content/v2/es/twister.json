@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Twister en BJJ: cómo funciona la llave de columna",
+  "description": "El twister es una llave de columna: tus piernas sujetan una de sus piernas mientras tus brazos giran su cabeza y sus hombros hacia el otro lado.",
+  "h1": "Twister",
+  "lede": "El twister es una llave de columna: tus piernas sujetan una de sus piernas mientras tus brazos giran su cabeza y sus hombros hacia el otro lado. Las llaves de columna son ilegales en muchos reglamentos y en los cinturones más bajos. Revisa tu reglamento, aplica la presión despacio y da el tap pronto.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Normalmente sale del truck: una posición detrás y a un lado de un oponente en [tortuga](turtle-position), con tus piernas atrapando una de sus piernas de forma muy parecida a un [lockdown](lockdown). También puedes llegar desde la espalda cuando tu pierna ya controla una de las suyas.",
+        "Mantén el pecho sobre su espalda para que no pueda girar hacia ti mientras preparas el agarre."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Cierra tus piernas alrededor de una de sus piernas para que su cadera no pueda girar.",
+        "Mantén el pecho pesado sobre su espalda.",
+        "Pasa un brazo por debajo de su brazo cercano y lleva el otro brazo alrededor de su cabeza. Junta las manos.",
+        "Tira de su cabeza y sus hombros alejándolos de la pierna atrapada, para que el torso gire mientras la cadera queda fija.",
+        "Aplícalo muy despacio. La columna se puede lesionar gravemente, así que para en el momento en que tu compañero dé el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Ir a por la cabeza antes de tener la pierna cerrada. Su cadera gira con la torsión y no hay llave.",
+        "Girar rápido o fuerte en el entrenamiento. La presión sube rápido y queda poco tiempo para dar el tap.",
+        "Dejar espacio entre tu pecho y su espalda. Gira hacia ti y escapa de la posición."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si mete la barbilla y mantiene el brazo pegado, sigue con la pierna atrapada y cambia al [calf slicer](calf-slicer) en esa pierna. O suelta la pierna, toma la espalda con una [toma de espalda](backtake) y busca el [mata león](rear-naked-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El twister está permitido en competición?",
+      "a": "En muchos reglamentos no. Las llaves de columna son ilegales en muchos torneos y en los cinturones más bajos. Revisa las reglas de tu torneo antes de usarlo."
+    },
+    {
+      "q": "¿Qué es la posición de truck?",
+      "a": "Es una posición detrás y a un lado del oponente, con tus piernas atrapando una de sus piernas. Lleva al twister, al calf slicer y a tomas de espalda."
+    }
+  ],
+  "related": [
+    "turtle-position",
+    "lockdown",
+    "calf-slicer",
+    "backtake"
+  ]
+}
