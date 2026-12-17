@@ -298,7 +298,7 @@
       <p style="margin:0 0 4px;font-size:.95rem;font-weight:700;color:#e2e2ee">{{ t.cta_sim.dynamic_heading }}</p>
       <p style="margin:0;font-size:.82rem;color:#7a7a9a">{{ t.cta_sim.dynamic_body }}</p>
     </div>
-    <a href="{{ t.site.app_url }}/simulator?ref={{ ('wiki_dy_' ~ _sim_slug)[:50] }}" target="_blank" rel="noopener noreferrer" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'dynamic_sim',lang:'en'})" style="flex-shrink:0;background:var(--accent2,#e94560);color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-size:.85rem;font-weight:700;white-space:nowrap">{{ t.cta_sim.cta_text }}</a>
+    <a href="{{ t.site.app_url }}/simulator?ref={{ ('wiki_dy_' ~ _sim_slug)[:50] }}" target="_blank" rel="noopener noreferrer" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'dynamic_sim',lang:'en'})" style="flex-shrink:0;background:var(--accent2,#e94560);color:#1c1c1e;padding:10px 20px;border-radius:8px;text-decoration:none;font-size:.85rem;font-weight:700;white-space:nowrap">{{ t.cta_sim.cta_text }}</a>
   </div>
 {%- else %}
   <!-- Dynamic Contextual CTA Banner -->
@@ -307,7 +307,7 @@
       <p style="margin:0 0 4px;font-size:.95rem;font-weight:700;color:#e2e2ee">{{ t.cta_dynamic.heading.replace('{tech}', page.h1_simple) }}</p>
       <p style="margin:0;font-size:.82rem;color:#7a7a9a">{{ t.cta_dynamic.body }}</p>
     </div>
-    <a href="{{ t.site.app_url }}/login?ref=wiki&page={{ page.slug }}-dynamic" target="_blank" rel="noopener noreferrer" onclick="gtag&&gtag('event','app_cta_click',{page:location.pathname,lang:'{{ lang }}',tech:'{{ page.slug }}'})" style="flex-shrink:0;background:var(--accent2,#e94560);color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-size:.85rem;font-weight:700;white-space:nowrap">{{ t.cta_dynamic.cta_text }}</a>
+    <a href="{{ t.site.app_url }}/login?ref=wiki&page={{ page.slug }}-dynamic" target="_blank" rel="noopener noreferrer" onclick="gtag&&gtag('event','app_cta_click',{page:location.pathname,lang:'{{ lang }}',tech:'{{ page.slug }}'})" style="flex-shrink:0;background:var(--accent2,#e94560);color:#1c1c1e;padding:10px 20px;border-radius:8px;text-decoration:none;font-size:.85rem;font-weight:700;white-space:nowrap">{{ t.cta_dynamic.cta_text }}</a>
   </div>
 {%- endif %}
 

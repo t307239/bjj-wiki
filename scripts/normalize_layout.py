@@ -136,7 +136,9 @@ APP_REF_RE = re.compile(r"[^a-z0-9_]")
 
 
 def sim_dynamic_cta(slug: str) -> str:
-    """本文下のシミュレーター案内。templates/archetypes/technique.html.j2 と同じ HTML。"""
+    """本文下のシミュレーター案内。templates/archetypes/technique.html.j2 と同じ HTML。
+
+    Why: ボタンの地は --accent2（明るい灰色）なので文字は暗い色にする。白文字だと読めなかった。"""
     ref = ("wiki_dy_" + APP_REF_RE.sub("_", slug.lower().replace("-", "_")))[:50]
     return (
         "<!-- Dynamic Contextual CTA Banner (simulator) -->\n"
@@ -151,7 +153,7 @@ def sim_dynamic_cta(slug: str) -> str:
         "    </div>\n"
         f'    <a href="https://bjj-app.net/simulator?ref={ref}" target="_blank" rel="noopener noreferrer" '
         "onclick=\"window.gtag&&gtag('event','wiki_cta_click',{position:'dynamic_sim',lang:'en'})\" "
-        'style="flex-shrink:0;background:var(--accent2,#e94560);color:#fff;padding:10px 20px;border-radius:8px;'
+        'style="flex-shrink:0;background:var(--accent2,#e94560);color:#1c1c1e;padding:10px 20px;border-radius:8px;'
         'text-decoration:none;font-size:.85rem;font-weight:700;white-space:nowrap">Try the Simulator →</a>\n'
         "  </div>"
     )
