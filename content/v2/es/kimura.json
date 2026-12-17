@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Kimura desde guardia cerrada: guía paso a paso de BJJ",
+  "description": "La kimura es una llave de hombro en la que sujetas la muñeca del oponente con un agarre en figura de cuatro y llevas su brazo detrás de su espalda.",
+  "h1": "Kimura",
+  "lede": "La kimura es una llave de hombro en la que sujetas la muñeca del oponente con un agarre en figura de cuatro y llevas su brazo detrás de su espalda. Funciona desde la guardia, el control lateral y norte-sur; esta página explica la versión desde guardia cerrada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "En [guardia cerrada](closed-guard), la kimura suele aparecer cuando tu oponente apoya una mano en el tatami junto a tu cadera. Rompe primero su postura y luego siéntate hacia ese brazo cuando vuelva a empujar para incorporarse."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra la muñeca de la mano apoyada con tu mano del mismo lado.",
+        "Abre la guardia, siéntate, pasa tu otro brazo por encima de su hombro y agarra tu propia muñeca para cerrar la figura de cuatro.",
+        "Déjate caer en ángulo y pasa la pierna del lado del brazo atrapado sobre su espalda para que no pueda recuperar la postura ni rodar hacia delante.",
+        "Mantén su codo doblado a unos 90 grados y gira su mano hacia arriba y detrás de su espalda, hacia su cabeza.",
+        "Gira despacio en el entrenamiento para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dejar que estire el brazo. Con el codo abierto, la presión en el hombro desaparece.",
+        "Quedarte de frente debajo de tu oponente. Sin el ángulo y la pierna sobre la espalda, puede recuperar la postura o rodar para salir.",
+        "Forzar rápido. El hombro puede lesionarse antes de que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se agarra el cinturón o el gi para bloquear, mantén la figura de cuatro. Su brazo sigue controlado, así que úsalo para un [barrido de cadera](hip-bump-sweep) o para ir hacia su espalda. Si estira el brazo para sacarlo, cambia a la [llave de brazo](armbar)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué se llama kimura?",
+      "a": "Lleva el nombre del judoca Masahiko Kimura, que la usó para vencer a Helio Gracie en 1951. En judo es una forma de ude-garami."
+    },
+    {
+      "q": "¿Qué diferencia hay entre la kimura y la americana?",
+      "a": "Las dos usan un agarre en figura de cuatro sobre un brazo doblado. La kimura lleva la mano detrás de la espalda; la [americana](americana) gira el brazo en el otro sentido, con el antebrazo apuntando hacia su cabeza."
+    }
+  ],
+  "related": [
+    "americana",
+    "armbar",
+    "closed-guard",
+    "omoplata"
+  ]
+}

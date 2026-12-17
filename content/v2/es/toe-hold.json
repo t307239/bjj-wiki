@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Toe hold en BJJ: agarre, finalización y errores comunes",
+  "description": "El toe hold agarra el pie con una figura de cuatro y lo gira hacia dentro, lo que tuerce el tobillo y fuerza la rodilla. Cómo agarrarlo y finalizarlo.",
+  "h1": "Toe hold",
+  "lede": "El toe hold agarra el pie con una figura de cuatro y lo gira hacia dentro, lo que tuerce el tobillo y fuerza la rodilla. Funciona desde muchas posiciones de piernas y desde arriba cuando queda un pie suelto.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Busca el toe hold cuando su pie esté cerca de tu pecho y puedas mantener su pierna en su sitio. Lugares comunes son la [guardia 50/50](50-50-guard), las posiciones de llave de tobillo cuando se defiende girando el pie, y las posiciones de arriba cuando el que hace guardia deja un pie suelto.",
+        "El control importa más que el agarre. Si su rodilla se mueve libre, girará con la torsión."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Con una mano, agarra el borde exterior de su pie, cerca del dedo pequeño.",
+        "Pasa el otro brazo por debajo de su tobillo, detrás del tendón de Aquiles, y agarra tu propia muñeca para formar una figura de cuatro.",
+        "Mantén su rodilla doblada y atrapada con tus piernas o tu cuerpo para que no pueda girar.",
+        "Dobla el pie hacia abajo y gíralo hacia dentro despacio. En el entrenamiento, ve despacio para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Agarrar cerca del tobillo en vez de cerca de los dedos. El agarre necesita el largo del pie para girarlo.",
+        "Dejar su rodilla libre. Gira el cuerpo con el pie y la presión desaparece."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si estira la pierna para escapar, cambia a una [llave de tobillo recta](ankle-lock) o a una [llave de rodilla](knee-bar). Si se suelta de una patada, síguelo arriba y sigue pasando."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hacia qué lado se gira el pie en un toe hold?",
+      "a": "Hacia dentro, hacia el interior de su cuerpo, mientras doblas el pie hacia abajo. Esto tuerce el tobillo y fuerza la rodilla."
+    },
+    {
+      "q": "¿El toe hold está permitido en la IBJJF?",
+      "a": "La IBJJF restringe el toe hold según el cinturón y la edad. Revisa la tabla de técnicas ilegales de las reglas actuales de la IBJJF para tu división."
+    }
+  ],
+  "related": [
+    "ankle-lock",
+    "knee-bar",
+    "estima-lock",
+    "50-50-guard"
+  ],
+  "video": "o8jrAKnGqnw"
+}

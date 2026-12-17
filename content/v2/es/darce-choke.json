@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Estrangulación D'Arce: cómo hacerla paso a paso",
+  "description": "La estrangulación D'Arce atrapa la cabeza y un brazo pasando tu brazo por debajo del suyo y por delante del cuello.",
+  "h1": "Estrangulación D'Arce",
+  "lede": "La estrangulación D'Arce atrapa la cabeza y un brazo pasando tu brazo por debajo del suyo y por delante del cuello. Funciona desde el control frontal de cabeza, desde arriba en media guardia y cuando tu oponente se pone de rodillas.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Búscala desde el [control frontal de cabeza](front-headlock), desde arriba en [media guardia](half-guard) cuando busca un underhook, o cuando entra a las piernas y su cabeza y un brazo quedan cerca.",
+        "Necesitas su cabeza y un brazo juntos, con su brazo pegado a su cuello."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Pasa tu brazo por debajo de su brazo, por delante de su cuello y hasta salir por el otro lado, para que la cabeza y ese brazo queden dentro de tu lazo.",
+        "Con la mano que pasaste, agarra tu otro bíceps.",
+        "Pon tu mano libre detrás de su cabeza o sobre su espalda.",
+        "Baja el pecho sobre su hombro y junta los codos.",
+        "Si todavía no aprieta, déjate caer de lado y sigue apretando. Aplícala despacio en el entrenamiento para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pasar el brazo solo a medias. Tu brazo tiene que entrar profundo para que la mano salga más allá del otro lado de su cuello.",
+        "Dejar espacio entre tu pecho y su hombro. Saca la cabeza."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se le sale el brazo y solo queda dentro la cabeza, cambia a la [guillotina](guillotine-choke). Si sale la cabeza pero todavía tienes el brazo, vuelve al control frontal de cabeza y empieza de nuevo. La [anaconda](anaconda-choke) es una prima cercana que puedes probar desde la misma posición."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre la D'Arce y la anaconda?",
+      "a": "Las dos atrapan la cabeza y un brazo. En la D'Arce tu brazo pasa primero por debajo de su brazo y luego por delante del cuello. En la anaconda pasa primero por debajo del cuello y luego por debajo del brazo, y suele finalizarse con un giro."
+    },
+    {
+      "q": "¿La D'Arce funciona con gi?",
+      "a": "Sí. Funciona con y sin gi; el recorrido del brazo y el agarre son los mismos."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "anaconda-choke",
+    "guillotine-choke",
+    "half-guard"
+  ]
+}

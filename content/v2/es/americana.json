@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Americana desde control lateral: guía paso a paso de BJJ",
+  "description": "La americana es una llave de hombro en la que fijas contra el tatami el brazo doblado del oponente. Cómo finalizarla desde control lateral.",
+  "h1": "Americana",
+  "lede": "La americana es una llave de hombro en la que fijas contra el tatami el brazo doblado del oponente y deslizas su mano hacia sus caderas mientras levantas el codo. Es una de las primeras finalizaciones que casi todos aprenden desde control lateral y montada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Desde [control lateral](side-control), mantén tu pecho pesado sobre el suyo. Cuando te empuje la cara o el cuello con el brazo lejano, o lo deje doblado junto a su cabeza, ese brazo es el objetivo."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Fija su muñeca lejana contra el tatami con la mano más cercana a su cabeza, con su codo doblado a unos 90 grados y la palma hacia arriba.",
+        "Pasa tu otra mano por debajo de la parte alta de su brazo, cerca del codo, y agarra tu propia muñeca para formar una figura de cuatro.",
+        "Mantén todo el tiempo tu pecho pesado sobre tu oponente y su muñeca contra el tatami.",
+        "Desliza su mano por el tatami hacia sus caderas, como una brocha, mientras levantas un poco su codo.",
+        "Ve despacio en el entrenamiento; el hombro avisa muy poco antes de lesionarse."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dejar que la muñeca se despegue del tatami. Puede estirar el brazo y sacarlo.",
+        "Levantar el pecho para usar los brazos. Tu peso se sale de encima y puede hacer puente o girar hacia ti."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si estira el brazo para escapar, conserva la muñeca y cambia a una [llave de brazo recta](straight-armbar). Si gira hacia ti y el brazo queda doblado detrás de su espalda, la [kimura](kimura) está en ese mismo brazo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La americana es lo mismo que el keylock?",
+      "a": "Sí. Americana y keylock son dos nombres de la misma llave. En judo es una forma de ude-garami."
+    },
+    {
+      "q": "¿Se puede hacer la americana desde la montada?",
+      "a": "Sí. Desde la [montada](mount), los agarres y el movimiento de brocha son los mismos. Mantén las caderas pesadas para que no pueda sacarte con un puente mientras trabajas."
+    }
+  ],
+  "related": [
+    "kimura",
+    "side-control",
+    "mount",
+    "straight-armbar"
+  ]
+}

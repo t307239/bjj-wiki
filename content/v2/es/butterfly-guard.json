@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guardia mariposa en BJJ: ganchos, barridos y cómo pasarla",
+  "description": "La guardia mariposa es una guardia abierta sentada en la que pones los dos pies por dentro de los muslos del oponente como ganchos. Cómo jugarla y pasarla.",
+  "h1": "Guardia mariposa",
+  "lede": "La guardia mariposa es una guardia abierta sentada en la que pones los dos pies por dentro de los muslos del oponente como ganchos. Es una de las mejores guardias para barrer, porque los ganchos pueden levantar su cadera del tatami.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Estás sentado de frente a él, con las rodillas dobladas y el empeine enganchado por dentro de sus muslos. Tu pecho se queda cerca y tu cabeza a la altura de la suya o más arriba.",
+        "Tus brazos buscan un underhook, el control de un brazo, o, con gi, agarres en la manga y en el cuello del gi. Sin agarres en la parte de arriba del cuerpo, los ganchos tienen poca fuerza."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quien pasa quiere aplastar al que hace guardia. Empuja su cabeza o sus hombros hacia atrás, hacia el tatami, mantén la cadera baja y atrás para que los ganchos no te levanten, y los codos pegados.",
+        "Cuando está aplastado, funcionan bien el [pase de rodilla cruzada](knee-slice-pass), el pase torero y los pases que juntan sus dos rodillas. No te quedes erguido con el peso hacia delante, porque eso es lo que necesitan los barridos."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "El ataque principal es el barrido con gancho. Consigue un underhook de un lado y controla su otro brazo, déjate caer hacia el brazo que controlas y levanta con el gancho del lado del underhook para voltearlo.",
+        "Para mantener la guardia, quédate sentado y mantén los ganchos activos. Si te empuja hacia atrás, pon marcos en sus hombros o su cadera, crea espacio con un escape de cadera y vuelve a sentarte."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si se inclina hacia delante o se levanta, métete por debajo a la [guardia X](x-guard). Si se aleja, síguelo levantándote para agarrar una pierna o para un [derribo a una pierna](single-leg-takedown). Si baja mucho la cabeza, la guillotina y el arm drag a la espalda son ataques comunes."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La guardia mariposa funciona en no-gi?",
+      "a": "Sí. No necesita agarres de gi, así que es una de las guardias abiertas principales en no-gi."
+    },
+    {
+      "q": "¿Por qué no me salen los barridos desde mariposa?",
+      "a": "Normalmente porque tu tren superior no está conectado. Sin un underhook o un control del brazo, dejarte caer de lado solo te aleja de él. Primero consigue los agarres y luego levanta con el gancho."
+    }
+  ],
+  "related": [
+    "x-guard",
+    "open-guard",
+    "half-guard",
+    "knee-slice-pass"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Estrangulación brabo desde control lateral: paso a paso",
+  "description": "La estrangulación brabo atrapa la cabeza y un brazo pasando tu brazo por debajo del suyo y por delante del cuello.",
+  "h1": "Estrangulación brabo",
+  "lede": "La estrangulación brabo atrapa la cabeza y un brazo pasando tu brazo por debajo del suyo y por delante del cuello. Es la misma estrangulación de cabeza y brazo que muchos practicantes de no-gi llaman [estrangulación D'Arce](darce-choke); esta página la muestra desde control lateral.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Mantén un [control lateral](side-control) pesado. La oportunidad llega cuando gira hacia ti y levanta el brazo cercano para hacer marco o buscar un underhook. Ahora su cabeza y ese brazo están juntos, y hay un hueco debajo del brazo.",
+        "Mantén las caderas bajas y el pecho sobre tu oponente mientras la buscas, para que no pueda girar del todo y ponerse de rodillas ni recuperar la guardia."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Pasa tu brazo por debajo de su brazo cercano, por delante de su cuello y hasta salir por el otro lado, con la palma hacia arriba y lo más profundo que puedas.",
+        "Con la mano que pasaste, agarra tu otro bíceps.",
+        "Pon tu mano libre detrás de su cabeza o sobre su espalda.",
+        "Baja las caderas en sprawl, lleva el pecho sobre su hombro y junta los codos.",
+        "Si todavía no aprieta, camina con tus caderas hacia su cabeza y sigue apretando. Aplícala despacio en el entrenamiento para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pasar el brazo solo a medias. Tu mano tiene que salir más allá del otro lado de su cuello.",
+        "Dejar espacio entre tu pecho y su hombro. Saca la cabeza.",
+        "Levantar las caderas mientras la preparas. Hace puente o se pone de rodillas y escapa."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si estira el brazo y lo saca, todavía tienes la cabeza y el hombro cercano: cambia al [triángulo de brazo](arm-triangle-choke) o vuelve a estabilizarte en control lateral. Si se pone de rodillas, la [anaconda](anaconda-choke) usa la misma posición del brazo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La estrangulación brabo es lo mismo que la D'Arce?",
+      "a": "Son nombres de la misma estrangulación de cabeza y brazo, con el brazo pasado por debajo de su axila. En gi se suele decir brabo, y en no-gi, D'Arce."
+    },
+    {
+      "q": "¿La estrangulación brabo necesita gi?",
+      "a": "No. La versión básica usa solo tus brazos. Con gi también hay versiones con la solapa, en las que su propia solapa te ayuda a cerrar la estrangulación."
+    }
+  ],
+  "related": [
+    "darce-choke",
+    "side-control",
+    "arm-triangle-choke",
+    "anaconda-choke"
+  ]
+}

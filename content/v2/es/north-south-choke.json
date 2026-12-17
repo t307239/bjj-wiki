@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Estrangulación norte-sur: cómo finalizarla paso a paso",
+  "description": "La estrangulación norte-sur aprieta el cuello entre tu brazo y tu cuerpo mientras estás encima, mirando hacia sus piernas.",
+  "h1": "Estrangulación norte-sur",
+  "lede": "La estrangulación norte-sur aprieta el cuello entre tu brazo y tu cuerpo mientras estás encima, mirando hacia sus piernas. Funciona en gi y no-gi desde la posición norte-sur.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Desde [control lateral](side-control), camina alrededor de su cabeza hasta [norte-sur](north-south), con el pecho pesado sobre el suyo para que no pueda girar.",
+        "Su cuello tiene que estar cerca de tu axila antes de empezar la estrangulación."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Rodea su cuello con un brazo de modo que tu bíceps quede apretado contra el costado del cuello.",
+        "Usa el costado de tus costillas para girarle la cabeza hasta que mire al techo.",
+        "Junta las manos para mantener el brazo en su sitio.",
+        "Alinea tu cuerpo recto con el suyo, cabeza con pies, y baja la cadera al tatami con un sprawl.",
+        "Mueve el cuerpo hacia atrás y deja caer tu peso para apretar; la fuerza viene del cuerpo, no de los brazos. En el entrenamiento aplícala despacio para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Apretar solo con los brazos. Sin el sprawl y sin el movimiento del cuerpo la estrangulación queda floja.",
+        "Dejar su cabeza girada de lado. Primero gírala para que mire hacia arriba."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si gira hacia ti para escapar, vuelve al control lateral y ataca la [kimura](kimura) en el brazo cercano. Si su brazo cruza frente a su cara, cambia al [triángulo de brazo](arm-triangle-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La estrangulación norte-sur funciona con gi?",
+      "a": "Sí. El gi añade fricción, y eso puede hacer más fácil girarle la cabeza y mantener la estrangulación."
+    },
+    {
+      "q": "¿Por qué cuesta aprender la estrangulación norte-sur?",
+      "a": "Los detalles son pequeños: el bíceps en el cuello, la cabeza girada hacia arriba y la cadera abajo con el sprawl. Si falla uno solo, la estrangulación queda floja."
+    }
+  ],
+  "related": [
+    "north-south",
+    "side-control",
+    "arm-triangle-choke",
+    "kimura"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Estima lock en BJJ: cómo funciona esta llave de pie",
+  "description": "El Estima lock es una llave de pie con torsión, parecida al toe hold, que suele hacerse desde arriba cuando quien juega guardia apoya un pie en tu cadera.",
+  "h1": "Estima lock",
+  "lede": "El Estima lock es una llave de pie con torsión, parecida al toe hold, que suele hacerse desde arriba cuando quien juega guardia apoya un pie en tu cadera. Lleva el nombre de los hermanos Estima, que lo popularizaron en competencia.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Fíjate en el pie que apoya en tu cadera mientras pasas, por ejemplo desde la [guardia De La Riva](de-la-riva-guard) u otras posiciones de [guardia abierta](open-guard). Ese pie ya está pegado contra tu cuerpo, y eso es la mitad de la llave."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Atrapa su pie contra tu cadera con el brazo del mismo lado, envolviendo el pie por encima.",
+        "Pasa tu otro brazo por debajo de su tobillo y agarra tu propia muñeca en figura de cuatro.",
+        "Mantén su pie pegado a tu cadera para que no se deslice.",
+        "Da un paso adelante y gira el cuerpo despacio, para que tu cadera y el agarre tuerzan el pie a la vez. Ve despacio en el entrenamiento; el tobillo puede lesionarse rápido."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dejar que el pie se deslice de tu cadera. Sin la cadera fijándolo, te queda un toe hold débil.",
+        "Torcer rápido. Esta llave entra rápido y puede lesionar el tobillo antes del tap."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si retira el pie, sigue pasando; el pie que estaba en tu cadera ya no te está frenando. Si deja el pie ahí pero lo gira, cambia a un [toe hold](toe-hold) o a una [llave de tobillo recta](ankle-lock)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El Estima lock es lo mismo que el toe hold?",
+      "a": "Son parecidos. Los dos tuercen el pie con un agarre en figura de cuatro. El Estima lock suele empezar desde arriba y usa tu cadera para fijar su pie."
+    },
+    {
+      "q": "¿Por qué el Estima lock causa lesiones?",
+      "a": "Su pie ya está fijado, así que basta un giro pequeño y la presión llega casi sin aviso. Da el tap pronto y aplícalo despacio en el entrenamiento."
+    }
+  ],
+  "related": [
+    "toe-hold",
+    "ankle-lock",
+    "de-la-riva-guard",
+    "open-guard"
+  ],
+  "video": "dwoUiTFBEaM"
+}

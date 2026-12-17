@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guardia cangrejo: tomas de espalda y ataques a las piernas",
+  "description": "La guardia cangrejo, a menudo llamada crab ride, es una posición en la que te sientas detrás y a un lado de la cadera del oponente. Cómo usarla y pararla.",
+  "h1": "Guardia cangrejo",
+  "lede": "La guardia cangrejo, a menudo llamada crab ride, es una posición en la que te sientas detrás y a un lado de la cadera del oponente, con tus piernas enganchadas en las suyas. Desde ahí puedes ir a la espalda o atacar las piernas.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Estás sentado o tumbado de lado junto a una de sus caderas, girado hacia su espalda. Una pierna se engancha por dentro de su muslo cercano y la otra cruza hacia su pierna lejana, así tus piernas dirigen su cadera.",
+        "Tus manos ayudan desde arriba, a menudo alrededor de la cintura o en la cadera. El otro suele estar sentado, de rodillas o intentando levantarse, y le cuesta girar para ponerse de frente."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Si eres tú quien está atrapado en el crab ride, el objetivo es girar y ponerte de frente con la cadera baja. Quita el gancho cercano con las manos, mantén las rodillas juntas y los talones cerca del cuerpo.",
+        "Defender un peligro suele abrir el otro. Si solo proteges la espalda, le puedes regalar una pierna; si solo escondes las piernas, puedes entregar la espalda. Primero libera el gancho y luego gira poco a poco."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Usa los ganchos para dirigir su cadera. Cuando se incline hacia delante o se gire, síguelo, toma un [agarre de cinturón de seguridad](seat-belt-control) y pon los ganchos para tomar la espalda.",
+        "Cuando gira hacia ti, sus piernas quedan cerca de las tuyas y puedes entrar en un enredo de piernas. Algunos también ruedan por debajo de él para salir por detrás, un movimiento que se suele llamar tornado roll. Necesita buen timing y una rodada segura sobre el hombro, no sobre el cuello."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Desde el cangrejo puedes ir al [control de espalda](back-mount), a enredos de piernas como la [guardia 50/50](50-50-guard) o al truck, donde atrapas una de sus piernas entre las tuyas desde atrás. El truck lleva a tomas de espalda, al [calf slicer](calf-slicer) y al [twister](twister). Muchos reglamentos restringen los calf slicers y las llaves de columna como el twister, así que revisa el tuyo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La guardia cangrejo está permitida en competición?",
+      "a": "La posición en sí está permitida. Algunos ataques desde ella, como el calf slicer y el twister, están restringidos por cinturón, edad o división en muchos reglamentos, así que revisa las reglas de tu torneo."
+    },
+    {
+      "q": "¿La guardia cangrejo es una buena posición para principiantes?",
+      "a": "Es una posición avanzada. Aprende primero el control de espalda, el cinturón de seguridad y la defensa básica de enredos de piernas, y añade el cangrejo cuando eso esté sólido."
+    }
+  ],
+  "related": [
+    "backtake",
+    "seat-belt-control",
+    "bjj-leg-entanglement-fundamentals",
+    "calf-slicer"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Posición New York en la rubber guard: cómo funciona",
+  "description": "New York es una posición de rubber guard en la que tu pierna se queda alta sobre la parte alta de la espalda del oponente. Cómo funciona y qué atacar.",
+  "h1": "Posición New York",
+  "lede": "New York es una posición de rubber guard en la que tu pierna se queda alta sobre la parte alta de la espalda del oponente y tu mano libre controla uno de sus brazos. Mantiene su postura rota mientras preparas los ataques.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Llegas desde la [rubber guard](rubber-guard), normalmente desde el control llamado mission control. Una pierna está alta sobre su hombro y la parte alta de su espalda, y la sujetas ahí para que no pueda incorporarse.",
+        "Tu mano libre toma el control de uno de sus brazos, a menudo por la muñeca, para que no pueda apoyarlo ni volver a meterlo para defenderse. Su cabeza queda baja y tiene pocas formas de recuperar la postura."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quien está dentro de la guardia, la postura lo es todo. Mantén la cabeza arriba y la espalda recta desde el principio, antes de que la pierna suba.",
+        "Si ya te atraparon, primero libera el brazo controlado. Luego vuelve a meter los codos y empuja la rodilla alta fuera de tu hombro mientras te incorporas. Apilar su cadera hacia su cabeza también le quita el ángulo que necesita."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "El que hace guardia mantiene la cabeza abajo y usa el control del brazo para preparar el [triángulo](triangle-choke) o la [omoplata](omoplata). Algunos también buscan la [gogoplata](bjj-gogoplata-guide) desde posiciones de rubber guard.",
+        "Para mantener la posición, no sueltes el control de la pierna. Si empieza a recuperar la postura, vuelve a mission control o a la [guardia cerrada](closed-guard) y rómpele la postura otra vez."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si defiende el triángulo, cambia a la omoplata en el mismo brazo, y al revés. Si se levanta, abre las piernas y pasa a una guardia abierta. Si notas tensión en la cadera o la rodilla, baja la pierna; esta guardia necesita una movilidad que se construye con el tiempo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre mission control y New York?",
+      "a": "Las dos mantienen tu pierna alta sobre su espalda. New York añade el control de uno de sus brazos con tu mano libre, y eso hace más fácil preparar el triángulo y la omoplata."
+    },
+    {
+      "q": "¿Necesito ser flexible para la posición New York?",
+      "a": "Necesitas buena movilidad de cadera. Constrúyela poco a poco y nunca fuerces la pierna a su sitio, porque puedes forzar la rodilla y la cadera."
+    }
+  ],
+  "related": [
+    "rubber-guard",
+    "closed-guard",
+    "omoplata",
+    "triangle-choke"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Corbata peruana: estrangulación paso a paso",
+  "description": "La corbata peruana es una estrangulación desde control frontal de cabeza: atrapas la cabeza y un brazo y apoyas las piernas en su espalda.",
+  "h1": "Corbata peruana",
+  "lede": "La corbata peruana es una estrangulación desde control frontal de cabeza: atrapas la cabeza y un brazo, te sientas de lado y pasas las piernas por encima de su espalda. Las piernas empujan su torso hacia abajo mientras tus brazos aprietan, así que también fuerza el cuello y la columna. Revisa tu reglamento, ve despacio y da el tap pronto.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Normalmente empieza desde el [control frontal de cabeza](front-headlock), a menudo después de hacer un [sprawl](sprawl) ante un derribo o cuando está en [tortuga](turtle-position). El agarre es el mismo agarre con brazo adentro de la [anaconda](anaconda-choke): tu brazo pasa por debajo de su cuello y sube por debajo de uno de sus brazos, y juntas las manos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Desde el control frontal de cabeza, pasa el brazo por debajo de su cuello y súbelo por debajo de uno de sus brazos; luego junta las manos.",
+        "Aprieta fuerte el agarre y mantén su cabeza pegada a tu pecho.",
+        "Siéntate de lado junto a su cabeza sin soltar el agarre.",
+        "Pasa una pierna por encima de la parte alta de su espalda, cerca de los hombros, y luego lleva también la otra pierna sobre su espalda.",
+        "Empuja hacia abajo con las piernas mientras juntas los codos. Aplícala despacio, porque el cuello se puede lesionar rápido, y dale tiempo a tu compañero para dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sentarte antes de que el agarre esté apretado. La cabeza se escapa cuando te mueves.",
+        "No poner las piernas sobre su espalda. Sin las piernas empujando hacia abajo, es solo un control de cabeza débil.",
+        "Forzar fuerte y rápido. La presión en el cuello sube muy rápido y puede lesionar a tu compañero."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si saca el brazo atrapado, quédate con la cabeza y cambia a la [guillotina](guillotine-choke). Si apoya una mano y mantiene la cabeza arriba, vuelve al control frontal de cabeza y prueba la [D'Arce](darce-choke) con el mismo control de cabeza y brazo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La corbata peruana está permitida en competición?",
+      "a": "Depende del reglamento. Como también presiona el cuello y la columna, algunos reglamentos la restringen, sobre todo en los cinturones más bajos. Revisa las reglas de tu torneo."
+    },
+    {
+      "q": "¿En qué se diferencia de la anaconda?",
+      "a": "Las dos atrapan la cabeza y un brazo desde el control frontal de cabeza. La anaconda se finaliza con un giro; la corbata peruana se finaliza sentándote de lado y presionando su espalda con las piernas."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "anaconda-choke",
+    "darce-choke",
+    "guillotine-choke"
+  ]
+}

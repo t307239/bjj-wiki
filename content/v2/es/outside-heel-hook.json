@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Heel hook exterior: guía de BJJ paso a paso",
+  "description": "El heel hook exterior ataca el talón desde el lado de fuera de la pierna, con su pie sujeto en el mismo lado de tu cuerpo. Cómo finalizarlo.",
+  "h1": "Heel hook exterior",
+  "lede": "El heel hook exterior ataca el talón desde el lado de fuera de la pierna, con su pie sujeto en el mismo lado de tu cuerpo. Normalmente se finaliza desde ashi garami exterior, una posición de piernas parecida a la que se usa para la llave de tobillo recta.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "En ashi garami exterior, su pierna está entre las tuyas y una de tus piernas cruza por delante de su cadera desde fuera. Puedes llegar desde single leg X, desde la [guardia X](x-guard) o cuando un pasador entra profundo en tu guardia abierta.",
+        "Comparte la entrada con la [llave de tobillo recta](ankle-lock), por eso los dos ataques se suelen entrenar juntos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Atrapa su pierna entre las tuyas, con tu pierna de fuera cruzando su cadera, y aprieta las rodillas.",
+        "Atrapa los dedos de su pie en la axila del mismo lado y pega el pie a tus costillas.",
+        "Engancha su talón con el pliegue del codo.",
+        "Junta las manos cerca del pecho y mantén el talón pegado a tu cuerpo.",
+        "Gira el torso despacio, todo en bloque. La rodilla se puede lesionar antes de que tu compañero sienta dolor, así que ve despacio y suelta al primer tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dejar que su rodilla pase más allá de tu cadera. Con la rodilla libre, puede girar con la torsión y escapar.",
+        "Agarrar el pie en vez del talón. El talón se escapa del codo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si el talón se escapa, quédate con la pierna y pasa a la llave de tobillo recta o a un [toe hold](toe-hold). Si gira y libera la rodilla, rehaz el enredo o pasa a la saddle para el [heel hook interior](inside-heel-hook)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El heel hook exterior está permitido en la IBJJF?",
+      "a": "La IBJJF permite los heel hooks, interiores o exteriores, en las divisiones no-gi de adultos de cinturón marrón y negro. No están permitidos en las divisiones con gi."
+    },
+    {
+      "q": "¿En qué se diferencia del heel hook interior?",
+      "a": "En el heel hook exterior estás por fuera de su pierna y su pie queda en el mismo lado de tu cuerpo. En el heel hook interior atacas desde dentro de sus piernas y el pie cruza tu cuerpo."
+    }
+  ],
+  "related": [
+    "heel-hook",
+    "inside-heel-hook",
+    "ankle-lock",
+    "x-guard"
+  ],
+  "video": "zQ-FNH5a01k"
+}

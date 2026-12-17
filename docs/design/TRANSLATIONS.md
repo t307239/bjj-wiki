@@ -54,3 +54,22 @@
    - **チェック用のスクリプト**: `scripts/check_*.py` など 50 ほどが言語の一覧（`en|ja|pt`）を中に持っている。`from locales import LANGS` に置き換える。
    - **simplify_pages.py** の `HEADING_JA` などは古い型のページを直すためのもので、新しい言語には要らない。
    - sitemap の URL、`vercel.json` の転送、ページ上部の言語の切り替えリンク（`FLAG` に足せば）は一覧から自動で増える。
+
+## スペイン語の言葉の決めごと
+
+中南米とスペインのどちらでも通じる言葉にする（tú で書く。vosotros・jalar・coger など地域でしか使わない言葉は避ける）。
+
+| 英語 | スペイン語 |
+| --- | --- |
+| collar（道着の襟） | cuello / cuello del gi |
+| lapel | solapa |
+| collar tie | collar tie（ページで最初だけ「collar tie (agarre de nuca)」） |
+| pull guard | sentarse en guardia（最初だけ「(pull guard)」） |
+| submission | finalización |
+| sweep / takedown | barrido / derribo |
+| roll（動詞・名詞） | rodar / ronda・sparring |
+| tap | dar el tap |
+| crossface | cross-face |
+| gi / no-gi | gi / no-gi（kimono は使わない） |
+
+技の名前は `data/glossary.csv` の `es` 列が正本。heel hook・underhook・berimbolo など英語のまま使われている言葉は訳さない。

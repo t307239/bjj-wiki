@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Estrangulación con la solapa desde la espalda en BJJ",
+  "description": "Una estrangulación con la solapa usa el cuello y la solapa del propio gi del oponente para estrangularlo. Paso a paso desde el control de espalda.",
+  "h1": "Estrangulación con la solapa",
+  "lede": "Una estrangulación con la solapa usa el cuello y la solapa del propio gi del oponente para estrangularlo. La más común es desde el control de espalda, también llamada sliding collar choke, y es la que se explica aquí.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza desde el [control de espalda](back-mount) con los ganchos puestos y un brazo por encima de su hombro. Mantén el pecho pegado a su espalda. Si se desliza lejos de tu pecho, la estrangulación pierde presión."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Pasa el brazo que va por encima de su hombro por delante de su cuello y agarra el cuello del gi del lado lejano, profundo, con el pulgar adentro.",
+        "Mete la otra mano por debajo de su axila de ese mismo lado y agarra su otra solapa, abajo en el pecho.",
+        "Tira de esa solapa recto hacia abajo para quitar la holgura. Ahora el cuello del gi se cierra alrededor de su cuello.",
+        "Mantén tu cabeza junto a la suya, lleva atrás el codo del brazo que estrangula y empuja la mano de abajo recto hacia abajo.",
+        "Aplícala despacio en el entrenamiento para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Un primer agarre poco profundo. Tu mano debe llegar cerca de su nuca, no quedarse cerca de la barbilla.",
+        "Tirar de la mano de abajo hacia un lado. Tira recto hacia abajo, hacia sus caderas, para que el cuello del gi se cierre.",
+        "Perder los ganchos. Sin ellos, puede deslizarse hacia abajo y girar hacia ti."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si sujeta tu brazo de estrangular con las dos manos, conserva el agarre en el cuello del gi y cambia a la [estrangulación arco y flecha](bow-and-arrow-choke): agarra su pantalón con la mano de abajo y pasa tu pierna por encima de su hombro. Si escapa de tus ganchos y gira hacia ti, sube arriba y toma la montada o el control lateral."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre una estrangulación con la solapa y una con el cuello del gi?",
+      "a": "A menudo los dos nombres se usan para lo mismo. El cuello suele ser la parte de la chaqueta que rodea el cuello, y la solapa, el borde largo de delante. Muchas estrangulaciones usan las dos, como la de esta página."
+    },
+    {
+      "q": "¿La arco y flecha es una estrangulación con la solapa?",
+      "a": "Sí. Empieza con el mismo agarre profundo en el cuello del gi desde la espalda y luego usa su pierna o su pantalón en lugar de la segunda solapa para finalizar."
+    }
+  ],
+  "related": [
+    "back-mount",
+    "bow-and-arrow-choke",
+    "cross-collar-choke",
+    "clock-choke"
+  ],
+  "video": "VLQGyGIsN_0"
+}

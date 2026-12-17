@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Cement mixer en BJJ: torsión de cuello desde la tortuga",
+  "description": "El cement mixer es una torsión de cuello desde la tortuga: cierras los brazos alrededor de su cabeza y ruedas por encima, y el giro le tuerce el cuello.",
+  "h1": "Cement mixer",
+  "lede": "El cement mixer es una torsión de cuello desde la tortuga: cierras los brazos alrededor de su cabeza y ruedas por encima, y el giro le tuerce el cuello. Las torsiones de cuello son ilegales en muchos reglamentos y en cinturones bajos. Revisa tu reglamento, aplica la presión despacio y da el tap pronto.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza encima de un oponente en [tortuga](turtle-position). Arrodíllate junto a su hombro con el pecho sobre la parte alta de su espalda, para que no pueda girar hacia ti.",
+        "Antes de atacar, asienta tu peso y controla la tortuga. El movimiento solo funciona cuando su cabeza está cerca de tu pecho."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Desde al lado de su hombro, rodea su cabeza con los brazos y une las manos. En muchas versiones también queda atrapado uno de sus brazos dentro del agarre.",
+        "Mantén el pecho pegado a su cabeza y a la parte alta de su espalda.",
+        "Mete la cabeza y rueda por encima de tu oponente sobre tu hombro, sin soltar el agarre.",
+        "Al rodar, su cabeza gira con tu agarre mientras su cuerpo se queda atrás. Esa torsión es la que ataca el cuello.",
+        "Termina el giro y para en cuanto notes resistencia. Suelta despacio cuando dé el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rodar antes de cerrar el agarre. Saca la cabeza y terminas debajo.",
+        "Girar rápido en el entrenamiento. El cuello puede lesionarse antes de que tu compañero tenga tiempo de dar el tap.",
+        "Atacar sin controlar la tortuga. Asienta primero tu posición."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si mantiene los codos pegados y rueda contigo, suelta la cabeza y vuelve arriba. Desde ahí, haz una [toma de espalda](backtake), atrapa un brazo para el [crucifijo](bjj-crucifix-position) o busca la [anaconda](anaconda-choke) cuando su cabeza vaya hacia delante."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El cement mixer es legal en competencia?",
+      "a": "En muchos reglamentos no. Las torsiones de cuello son ilegales en muchos eventos y en cinturones bajos. Revisa tu reglamento antes de usarlo, y entrénalo solo con compañeros que sepan dar el tap pronto."
+    },
+    {
+      "q": "¿Cómo me defiendo del cement mixer?",
+      "a": "En tortuga, mantén los codos pegados al cuerpo y la cabeza baja. Si notas que empieza el giro, muévete con él para quitar presión al cuello, y da el tap pronto si se te tuerce el cuello."
+    }
+  ],
+  "related": [
+    "turtle-position",
+    "bjj-crucifix-position",
+    "backtake",
+    "anaconda-choke"
+  ]
+}

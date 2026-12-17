@@ -1,0 +1,57 @@
+{
+  "kind": "submission",
+  "title": "Bicep slicer: cómo hacer esta llave de compresión de BJJ",
+  "description": "El bicep slicer mete tu antebrazo o tu espinilla en la cara interna de un codo doblado y cierra el brazo sobre esa cuña.",
+  "h1": "Bicep slicer",
+  "lede": "El bicep slicer mete tu antebrazo o tu espinilla en la cara interna de un codo doblado y cierra el brazo sobre esa cuña. Es una llave de compresión: la cuña aplasta el bíceps y hace palanca en la articulación del codo, así que puede lesionar rápido a un compañero.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Necesitas tres cosas: su brazo doblado, tu cuña bien metida en el pliegue del codo y control de su muñeca. Suele aparecer desde posiciones de arriba cuando mantiene el brazo doblado para evitar una [llave de brazo](armbar), o cuando un brazo queda atrapado en un scramble.",
+        "Las llaves de compresión están restringidas para algunos cinturones y categorías de edad. Revisa tu reglamento antes de usarla en competencia."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Aísla uno de sus brazos mientras está doblado y mantenlo lejos de su cuerpo.",
+        "Mete tu antebrazo bien adentro en la cara interna de su codo, con el borde óseo del antebrazo contra el bíceps.",
+        "Sujeta su muñeca con la otra mano. Si puedes, une tus manos para que la cuña no se salga.",
+        "Dobla su antebrazo despacio hacia su hombro, cerrando el codo sobre tu cuña.",
+        "Para en cuanto dé el tap. En el entrenamiento, aumenta la presión despacio para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Una cuña poco profunda, cerca del antebrazo. La llave pierde presión y estira el brazo.",
+        "Perder la muñeca. Puede liberar el brazo o girar hacia ti.",
+        "Forzar rápido. El bíceps y el codo pueden lesionarse antes de que tu compañero pueda dar el tap."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si estira el brazo para escapar de la compresión, el codo queda expuesto para una [llave de brazo](armbar). Si recoge el brazo hacia su cuerpo, conserva la muñeca y cambia al agarre de [kimura](kimura).",
+        "La misma idea funciona en la pierna con el [calf slicer](calf-slicer)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El bicep slicer es legal en competencia?",
+      "a": "Depende del reglamento, el cinturón y la categoría de edad. Las llaves de compresión están restringidas en algunas divisiones, así que revisa las reglas de tu evento antes de usarlo."
+    },
+    {
+      "q": "¿Es una llave articular o muscular?",
+      "a": "Las dos cosas. La cuña presiona el bíceps y, al doblar el brazo, también fuerza la articulación del codo para abrirla. Por eso puede ser peligrosa y debe aplicarse despacio."
+    }
+  ],
+  "related": [
+    "armbar",
+    "kimura",
+    "calf-slicer",
+    "wrist-lock"
+  ]
+}

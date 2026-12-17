@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Monoplata en BJJ: la llave de hombro con una pierna",
+  "description": "La monoplata es una llave de hombro en la que atrapas el brazo del oponente con una pierna, como una omoplata con una sola pierna.",
+  "h1": "Monoplata",
+  "lede": "La monoplata es una llave de hombro en la que atrapas el brazo del oponente con una pierna, como una omoplata con una sola pierna. El nombre se usa para varias entradas; esta página explica una común desde control lateral arriba.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Estás arriba en [control lateral](side-control) y tu oponente pelea por el underhook, a menudo poniéndose de lado. En lugar de pelear contra el underhook, lo aprovechas."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Inclina tu peso hacia su cabeza para que la pierna cercana a su cadera quede ligera.",
+        "Pasa esa pierna por encima de su cuerpo a la montada, con el pie apoyado en el tatami y la rodilla cerca de su hombro. Su brazo del underhook queda atrapado.",
+        "Aprieta el brazo entre tus costillas y la parte de arriba de tu muslo. Tus manos quedan libres.",
+        "Cierra la axila sobre su brazo, pega los codos a los costados, gira la cadera e inclínate hacia atrás para cargar el hombro.",
+        "En el entrenamiento inclínate hacia atrás despacio para que tu compañero tenga tiempo de dar el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sujetar el brazo con las manos. El atrapado se hace con las costillas y el muslo, así tus manos quedan libres para finalizar o para otros ataques.",
+        "Pasar la pierna sin inclinarte antes hacia su cabeza. Tu pierna sigue pesada y él se levanta a cuatro apoyos."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si estira el brazo para sacarlo, cambia a la [llave de brazo](armbar). Si lo dobla y lo esconde, con las manos libres puedes tomar un agarre de [kimura](kimura) en el mismo brazo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre la omoplata y la monoplata?",
+      "a": "La [omoplata](omoplata) atrapa el brazo con las dos piernas, normalmente desde abajo. La monoplata lo atrapa con una pierna, a menudo desde arriba, y te deja las manos libres."
+    },
+    {
+      "q": "¿La monoplata funciona en no-gi?",
+      "a": "Sí. La versión desde arriba no usa agarres en el gi, solo tus piernas, tus costillas y la posición del cuerpo."
+    }
+  ],
+  "related": [
+    "omoplata",
+    "kimura",
+    "armbar",
+    "side-control"
+  ],
+  "video": "hdvgFwEb7PU"
+}

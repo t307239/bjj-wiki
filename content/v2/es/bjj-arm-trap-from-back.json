@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Atrapar el brazo desde la espalda en BJJ: control y ataques",
+  "description": "Atrapar el brazo desde la espalda fija uno de los brazos del oponente y le deja una sola mano para defender el cuello. Cómo montarlo y escapar.",
+  "h1": "Atrapar el brazo desde la espalda",
+  "lede": "Atrapar el brazo desde la espalda fija uno de los brazos del oponente y le deja una sola mano para defender el cuello. Lo montas desde la [montada por la espalda](back-mount), sujetando el brazo con la pierna o con la mano.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Estás detrás de él con un [agarre de cinturón de seguridad](seat-belt-control) y los ganchos puestos. Uno de sus brazos está fijo y no puede llegar a tu brazo que estrangula. O tu pierna está sobre ese brazo y lo sujeta contra su cuerpo, o tu mano sujeta su muñeca abajo, junto a su cadera.",
+        "Una versión parecida tira de su brazo para cruzarlo por delante de su propio cuello y lo sujeta ahí desde atrás. Muchos instructores la llaman gift wrap."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Espera a que defienda la estrangulación con las dos manos. Empuja una muñeca hacia su cadera y luego pasa tu pierna de ese lado por encima del brazo para sujetarlo ahí. Así liberas las manos.",
+        "Con un brazo fuera de la pelea, el [mata león](rear-naked-choke) es mucho más difícil de parar. Con gi, tu mano libre también puede tomar el cuello del gi para una estrangulación como el [arco y flecha](bow-and-arrow-choke)."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para el atrapado antes de que empiece. Mantén los codos pegados a los costados, las manos cerca del cuello y la barbilla abajo.",
+        "Si ya tienes un brazo atrapado, tira de ese codo hacia atrás, hacia tus costillas, para sacarlo, y usa la otra mano para pelear contra la mano que estrangula. Luego escapa como en la [defensa de espalda](back-defense): lleva los hombros al tatami, quita un gancho y gira hacia él."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si defiende bien el cuello con la mano libre, cierra un [triángulo de cuerpo](body-triangle) para tener más control y sigue trabajando. Si gira hacia ti, síguelo hasta la [montada](mount). Si el brazo se escapa, vuelve al cinturón de seguridad y a los ganchos y móntalo otra vez."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Atrapar el brazo desde la espalda funciona en no-gi?",
+      "a": "Sí. El atrapado con la pierna por encima y la muñeca fijada no necesitan ropa. Con gi también tienes estrangulaciones con el cuello del gi."
+    },
+    {
+      "q": "¿Y si mantiene los brazos pegados y no puedo atrapar ninguno?",
+      "a": "Primero mantén el control. Quédate pegado con el cinturón de seguridad y los ganchos, espera a que intente agarrar tus manos y atrapa el brazo en ese momento."
+    }
+  ],
+  "related": [
+    "back-mount",
+    "rear-naked-choke",
+    "seat-belt-control",
+    "back-defense"
+  ]
+}
