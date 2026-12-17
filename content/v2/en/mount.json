@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Mount in BJJ: How to Hold It and How to Escape",
+  "description": "Mount is the top position where you sit on your opponent's torso with a knee on each side. How to hold it, what to attack, and how to escape.",
+  "h1": "Mount",
+  "lede": "Mount is the top position where you sit on your opponent's torso with a knee on each side of their body. It is worth 4 points under IBJJF rules and gives you the most direct path to a submission.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Your knees are on the mat beside their ribs and your hips sit low on their belly. Your weight goes down through your hips, not your knees or hands.",
+        "Keep your chest up just enough to see their arms, and keep your hands free to post on the mat if they bridge."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Stay heavy first, then climb. Walk your knees up toward their armpits to reach high mount, where their arms can no longer push on your hips.",
+        "Control the head and one arm with a cross-face or a hand behind the neck so they cannot turn. From there attack the [armbar](armbar), the [Americana](americana), the [cross collar choke](cross-collar-choke) or the [arm triangle](arm-triangle)."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Before anything else, keep your elbows tight to your ribs and your hands near your neck. Most submissions from mount start with an arm that has drifted away from the body.",
+        "There are two main escapes. With the [trap and roll](bjj-trap-and-roll-escape), you trap one of their arms and the foot on the same side, then bridge high over that shoulder. With the [elbow-knee escape](elbow-knee-escape), you frame on their hip, shrimp, and slide your knee inside to recover half guard or closed guard."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they turn away to escape, take the back with hooks in. If they push your hips, step to [S-mount](s-mount) and finish the armbar. If you lose balance, drop to [side control](side-control) rather than getting rolled."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many points is mount worth?",
+      "a": "Under IBJJF rules, mount is worth 4 points once you hold it for three seconds."
+    },
+    {
+      "q": "Why do I keep getting rolled from mount?",
+      "a": "Usually one of your arms is trapped and your foot on that side is pinned, which is exactly what the bridge needs. Keep your arms free, keep your knees wide, and post a hand on the mat the moment they bridge."
+    }
+  ],
+  "related": [
+    "side-control",
+    "back-mount",
+    "s-mount",
+    "knee-on-belly"
+  ]
+}

@@ -1,0 +1,326 @@
+#!/usr/bin/env python3
+"""書き直したページ（content/v2/<lang>/<slug>.json）から本番の HTML を作り直す。
+
+使い方:
+  python3 scripts/content_v2/build_v2.py --apply          # 全部書き込む
+  python3 scripts/content_v2/build_v2.py --check          # 書き込み結果とずれていれば exit 1
+  python3 scripts/content_v2/build_v2.py --apply en/mount # 1ページだけ
+
+Why: Gemini が作った長い本文は節の数も中身もばらばら。3つの骨組み（技・ポジション・考え方）に
+そろえた短い本文を JSON で持ち、見出しの言葉はここで固定する。ほかのパッチが本文を上書きしないよう、
+書き直したページには MARKER を入れ、各パッチはそれを見て飛ばす。
+
+触るのは <main> の中身と <head> の題名・説明・構造化データだけ。共通ヘッダー・フッター・CSS は今のまま。
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import html as htmllib
+import json
+import re
+import sys
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[2]
+SRC = REPO / "content" / "v2"
+LANGS = ("en", "ja", "pt")
+SITE = "https://wiki.bjj-app.net"
+MARKER = "<!-- z-content-v2 -->"
+
+TITLE_MAX, DESC_MAX = 60, 155
+FAQ_MAX, RELATED_MAX = 3, 4
+
+# 骨組みごとの節（順番どおり）。見出しの言葉は言語ごとにここで固定する
+SKELETONS: dict[str, list[str]] = {
+    "submission": ["entry", "steps", "mistakes", "next"],
+    "sweep": ["entry", "steps", "mistakes", "next"],
+    "pass": ["entry", "steps", "mistakes", "next"],
+    "takedown": ["entry", "steps", "mistakes", "next"],
+    "escape": ["first", "steps", "mistakes", "next"],
+    "position": ["shape", "top", "bottom", "from_here"],
+    "idea": ["points", "how", "mistakes"],
+}
+HEADINGS: dict[str, dict[str, str]] = {
+    "en": {"entry": "How to get there", "first": "Protect yourself first", "steps": "Step by step",
+           "mistakes": "Common mistakes", "next": "If they defend",
+           "shape": "The position", "top": "On top", "bottom": "On the bottom: how to escape",
+           "from_here": "Where to go next", "points": "Key points", "how": "How to do it",
+           "video": "Video", "faq": "FAQ", "related": "Related pages"},
+    "ja": {"entry": "入り方", "first": "まず守ること", "steps": "手順",
+           "mistakes": "よくある間違い", "next": "返されたときの次の一手",
+           "shape": "形", "top": "上の人の狙い", "bottom": "下の人の狙いと逃げ方",
+           "from_here": "ここからの技", "points": "要点", "how": "やり方",
+           "video": "動画", "faq": "よくある質問", "related": "関連ページ"},
+    "pt": {"entry": "Como chegar", "first": "Proteja-se primeiro", "steps": "Passo a passo",
+           "mistakes": "Erros comuns", "next": "Se ele defender",
+           "shape": "A posição", "top": "Por cima", "bottom": "Por baixo: como escapar",
+           "from_here": "Para onde ir depois", "points": "Pontos-chave", "how": "Como fazer",
+           "video": "Vídeo", "faq": "Perguntas frequentes", "related": "Páginas relacionadas"},
+}
+# 技の種類ごとに「返されたときの次の一手」の言葉を変える
+NEXT_HEADINGS = {
+    "sweep": {"en": "If they post or base", "ja": "相手が耐えたときの次の一手", "pt": "Se ele fizer base"},
+    "pass": {"en": "If they recover guard", "ja": "ガードを戻されたときの次の一手", "pt": "Se ele repuser a guarda"},
+    "takedown": {"en": "If they sprawl or defend", "ja": "切られたときの次の一手", "pt": "Se ele defender"},
+    "escape": {"en": "If it doesn't work", "ja": "うまくいかないときの次の一手", "pt": "Se não funcionar"},
+}
+LIST_ROLES = {"steps": "ol", "mistakes": "ul", "points": "ul"}
+LINK_RE = re.compile(r"\[([^\]]+)\]\(([a-z0-9-]+)\)")
+
+
+def esc(s: str) -> str:
+    return htmllib.escape(s, quote=False)
+
+
+def attr(s: str) -> str:
+    return htmllib.escape(s, quote=True)
+
+
+def redirected() -> set[str]:
+    with open(REPO / "data" / "redirects.csv", encoding="utf-8") as f:
+        return {r["slug"] for r in csv.DictReader(f)}
+
+
+def glossary() -> dict[str, dict[str, str]]:
+    p = REPO / "data" / "glossary.csv"
+    if not p.exists():
+        return {}
+    with open(p, encoding="utf-8") as f:
+        return {r["slug"]: r for r in csv.DictReader(f)}
+
+
+def inline(text: str, lang: str, gone: set[str], errs: list[str]) -> str:
+    """本文中の [言葉](slug) をページへのリンクにする。残っているページだけ。"""
+    out, pos = [], 0
+    for m in LINK_RE.finditer(text):
+        out.append(esc(text[pos:m.start()]))
+        slug = m.group(2)
+        if slug in gone or not (REPO / lang / f"{slug}.html").exists():
+            errs.append(f"link to missing or redirected page: {slug}")
+        out.append(f'<a href="{slug}.html">{esc(m.group(1))}</a>')
+        pos = m.end()
+    out.append(esc(text[pos:]))
+    return "".join(out)
+
+
+def plain(text: str) -> str:
+    return LINK_RE.sub(r"\1", text)
+
+
+def validate(d: dict, lang: str, slug: str, gone: set[str]) -> list[str]:
+    errs = []
+    kind = d.get("kind")
+    if kind not in SKELETONS:
+        return [f"unknown kind {kind!r}"]
+    if len(d["title"]) > TITLE_MAX:
+        errs.append(f"title {len(d['title'])} > {TITLE_MAX}")
+    if len(d["description"]) > DESC_MAX:
+        errs.append(f"description {len(d['description'])} > {DESC_MAX}")
+    # Why: normalize_layout.py は説明文の先頭50字が本文に無いと「要約の箱」を足す。冒頭の1文と説明文の頭をそろえる
+    if plain(d["description"])[:50] not in plain(d["lede"]):
+        errs.append("description must start like the lede (first 50 chars)")
+    roles = [s["role"] for s in d["sections"]]
+    if roles != SKELETONS[kind]:
+        errs.append(f"sections {roles} != {SKELETONS[kind]}")
+    for s in d["sections"]:
+        if s["role"] == "steps" and not 3 <= len(s["items"]) <= 6:
+            errs.append(f"steps {len(s['items'])} not 3-6")
+        if s["role"] == "mistakes" and not 2 <= len(s["items"]) <= 3:
+            errs.append(f"mistakes {len(s['items'])} not 2-3")
+        if "paras" in s and not 1 <= len(s["paras"]) <= 3:
+            errs.append(f"{s['role']} paragraphs {len(s['paras'])} not 1-3")
+    if len(d.get("faq", [])) > FAQ_MAX:
+        errs.append("too many FAQ")
+    rel = d.get("related", [])
+    if len(rel) > RELATED_MAX:
+        errs.append("too many related")
+    for r in rel:
+        if r in gone or r == slug or not (REPO / lang / f"{r}.html").exists():
+            errs.append(f"related page not kept: {r}")
+    return errs
+
+
+def related_label(slug: str, lang: str, gloss: dict) -> str:
+    g = gloss.get(slug)
+    if g and g.get(lang):
+        return g[lang]
+    if g and g.get("en"):
+        return g["en"]
+    return slug.replace("-", " ").title()
+
+
+def build_main(old_main: str, d: dict, lang: str, slug: str, gone: set[str], gloss: dict,
+               video: str | None, errs: list[str]) -> str:
+    h = HEADINGS[lang]
+    kind = d["kind"]
+    # 題名の上の「種類・帯」はそのまま残す
+    pre = old_main[: old_main.find("<h1")]
+    pre = pre.replace('<main id="main">', "", 1).replace(MARKER, "").strip() + "\n"
+    parts = [pre, MARKER, f"\n<h1>{esc(d['h1'])}</h1>",
+             f'\n<p class="v2-lede">{inline(d["lede"], lang, gone, errs)}</p>']
+    if video:
+        # Why figure: normalize_layout.py は yt-wrap を本文の下へ動かす。動画は冒頭の1文の直下に置きたい
+        parts.append(
+            f'\n<figure class="v2-video"><div class="v2-frame">'
+            f'<iframe src="https://www.youtube.com/embed/{video}?rel=0&amp;modestbranding=1" '
+            f'title="{attr(d["h1"])}" width="560" height="315" loading="lazy" '
+            f'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" '
+            f'allowfullscreen></iframe></div></figure>')
+    for s in d["sections"]:
+        role = s["role"]
+        head = h[role]
+        if role == "next" and kind in NEXT_HEADINGS:
+            head = NEXT_HEADINGS[kind][lang]
+        parts.append(f'\n<h2>{esc(head)}</h2>')
+        if "items" in s:
+            tag = LIST_ROLES.get(role, "ul")
+            lis = "".join(f"\n<li>{inline(x, lang, gone, errs)}</li>" for x in s["items"])
+            parts.append(f'\n<{tag} class="v2-list">{lis}\n</{tag}>')
+        for p in s.get("paras", []):
+            parts.append(f"\n<p>{inline(p, lang, gone, errs)}</p>")
+    faq = d.get("faq", [])
+    if faq:
+        qs = "".join(f'\n<div class="faq"><div class="faq-q">{esc(q["q"])}</div><p>{inline(q["a"], lang, gone, errs)}</p></div>'
+                     for q in faq)
+        parts.append(f'\n<div class="wb-faq">\n<h2>{h["faq"]}</h2>{qs}\n</div>')
+    rel = d.get("related", [])
+    if rel:
+        links = "".join(f'\n<a href="{r}.html">{esc(related_label(r, lang, gloss))}</a>' for r in rel)
+        parts.append(f'\n<div class="wb-related">\n<h2>{h["related"]}</h2>\n<div>{links}\n</div>\n</div>')
+    # シミュレーターの案内と、その目印は今のまま残す
+    # 残すのはシミュレーターの案内だけ（ほかの案内は simplify_pages.py が外す）
+    cta = next((m for m in re.finditer(r"(?:<!--[^>]*-->\s*)?<div class=\"wb-cta\">[\s\S]*?</a>\s*</div>", old_main)
+                if "/simulator?ref=wiki_dy_" in m.group(0)), None)
+    if cta:
+        parts.append("\n" + cta.group(0).strip())
+    else:
+        # シミュレーターの案内が無いページ（日本語・ポルトガル語）は、下の帯の案内を残す
+        bottom = re.search(r"(?:<!-- z243-bottom-cta -->\s*)?<div class=\"z243-bottom-cta[^\"]*\">[\s\S]*?</a>\s*</div>", old_main)
+        if bottom:
+            parts.append("\n" + bottom.group(0).strip())
+    if "<!-- z243-sim-optout -->" in old_main:
+        parts.append("\n<!-- z243-sim-optout -->")
+    return '<main id="main">\n' + "".join(parts) + "\n</main>"
+
+
+def sub_meta(head: str, pattern: str, value: str) -> str:
+    return re.sub(pattern, lambda m: m.group(1) + attr(value) + m.group(2), head, count=1)
+
+
+def build_head(head: str, d: dict, lang: str, slug: str, video: str | None) -> str:
+    t, desc = d["title"], d["description"]
+    head = re.sub(r"<title>[^<]*</title>", f"<title>{esc(t)}</title>", head, count=1)
+    for name in ("description",):
+        head = sub_meta(head, rf'(<meta name="{name}" content=")[^"]*(")', desc)
+    head = sub_meta(head, r'(<meta property="og:title" content=")[^"]*(")', t)
+    head = sub_meta(head, r'(<meta property="og:description" content=")[^"]*(")', desc)
+    head = sub_meta(head, r'(<meta property="og:image:alt" content=")[^"]*(")', t)
+    head = sub_meta(head, r'(<meta name="twitter:title" content=")[^"]*(")', t)
+    head = sub_meta(head, r'(<meta name="twitter:description" content=")[^"]*(")', desc)
+
+    def fix_ld(m: re.Match) -> str:
+        try:
+            obj = json.loads(m.group(2))
+        except json.JSONDecodeError:
+            return m.group(0)
+        typ = obj.get("@type")
+        if typ == "Article":
+            obj["headline"], obj["description"] = t, desc
+        elif typ == "BreadcrumbList":
+            items = obj.get("itemListElement", [])
+            if items:
+                items[-1]["name"] = d["h1"]
+        elif typ == "VideoObject":
+            obj["name"] = d["h1"]
+            obj["description"] = desc
+        elif typ == "FAQPage":
+            return ""  # 下で作り直す
+        else:
+            return m.group(0)
+        return m.group(1) + json.dumps(obj, ensure_ascii=False) + m.group(3)
+
+    head = re.sub(r'(<script type="application/ld\+json">\s*)([\s\S]*?)(\s*</script>)', fix_ld, head)
+    head = re.sub(r"\n\s*\n+", "\n", head)
+    faq = d.get("faq", [])
+    if faq:
+        ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": plain(q["a"])}}
+            for q in faq]}
+        block = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
+        head = head.replace("</head>", block + "</head>", 1)
+    return head
+
+
+def page_video(html: str) -> str | None:
+    m = re.search(r"youtube\.com/embed/([A-Za-z0-9_-]{6,})", html)
+    return m.group(1) if m else None
+
+
+def build_page(fp: Path, d: dict, gone: set[str], gloss: dict) -> tuple[str, list[str]]:
+    lang, slug = fp.parent.name, fp.stem
+    html = fp.read_text(encoding="utf-8")
+    errs = validate(d, lang, slug, gone)
+    video = d.get("video") or page_video(html)
+    hi = html.find("<head>")
+    he = html.find("</head>") + len("</head>")
+    mi = html.find('<main id="main">')
+    me = html.find("</main>") + len("</main>")
+    if min(hi, mi) < 0 or he < len("</head>") or me < len("</main>"):
+        return html, errs + ["page has no <head> or <main id=main>"]
+    new_head = build_head(html[hi:he], d, lang, slug, video)
+    new_main = build_main(html[mi:me], d, lang, slug, gone, gloss, video, errs)
+    return html[:hi] + new_head + html[he:mi] + new_main + html[me:], errs
+
+
+def sources(only: list[str]) -> list[tuple[Path, Path]]:
+    out = []
+    for lang in LANGS:
+        for js in sorted((SRC / lang).glob("*.json")) if (SRC / lang).exists() else []:
+            key = f"{lang}/{js.stem}"
+            if only and key not in only:
+                continue
+            out.append((js, REPO / lang / f"{js.stem}.html"))
+    return out
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--check", action="store_true")
+    ap.add_argument("pages", nargs="*", help="en/mount のように指定")
+    a = ap.parse_args()
+    gone, gloss = redirected(), glossary()
+    bad = changed = 0
+    pairs = sources(a.pages)
+    for js, fp in pairs:
+        d = json.loads(js.read_text(encoding="utf-8"))
+        if not fp.exists():
+            print(f"ERROR {js.relative_to(REPO)}: no page {fp.relative_to(REPO)}")
+            bad += 1
+            continue
+        if fp.stem in gone:
+            print(f"ERROR {js.relative_to(REPO)}: page is redirected")
+            bad += 1
+            continue
+        old = fp.read_text(encoding="utf-8")
+        new, errs = build_page(fp, d, gone, gloss)
+        if errs:
+            bad += 1
+            print(f"ERROR {fp.relative_to(REPO)}: {'; '.join(errs)}")
+            continue
+        if new != old:
+            changed += 1
+            if a.apply:
+                fp.write_text(new, encoding="utf-8")
+            elif a.check:
+                print(f"DRIFT {fp.relative_to(REPO)}: HTML differs from content/v2 (run build_v2.py --apply)")
+    mode = "updated" if a.apply else "would update"
+    print(f"content v2: {len(pairs)} pages, {mode}: {changed}, errors: {bad}")
+    if a.check:
+        return 1 if (bad or changed) else 0
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

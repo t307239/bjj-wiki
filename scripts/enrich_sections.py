@@ -278,6 +278,9 @@ def find_targets(lang, limit):
         # Skip athlete pages
         if slug.startswith("athlete-"):
             continue
+        # 書き直したページ（content/v2）は build_v2.py が本文を持つ。Gemini で足さない
+        if "z-content-v2" in content:
+            continue
 
         # Check what's missing
         has_faq = bool(re.search(r"faq.section|<details.*?<summary", content, re.IGNORECASE | re.DOTALL))

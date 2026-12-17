@@ -341,6 +341,11 @@ def main() -> int:
                 print(f"[WARNING] {tech['name']}: structure validation failed, skip write", file=sys.stderr)
                 continue
 
+            # 書き直したページ（content/v2）は build_v2.py が本文を持つ。上書きしない
+            if os.path.exists(out_path) and "z-content-v2" in open(out_path, encoding="utf-8").read():
+                print(f"[SKIP] {out_path}: content v2 page", file=sys.stderr)
+                continue
+
             if args.dry_run:
                 print(f"[DRY] would write {out_path} ({len(html)} bytes)", file=sys.stderr)
             else:
