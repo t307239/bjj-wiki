@@ -17,6 +17,21 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/best-bjj-instructionals.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/best-bjj-techniques-beginners.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/best-no-gi-techniques.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-50-50-guard.html",
       "destination": "/:lang/50-50-guard.html",
       "permanent": true
@@ -32,8 +47,63 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-absolute-division-bjj.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-academies-guide.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-academy-selection.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-academy-startup-guide.html",
+      "destination": "/:lang/bjj-home-gym.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-adcc-rules-complete.html",
+      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-advanced-concepts-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-advanced-game-plan.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-advanced-guard-passing.html",
       "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-advanced-transitions-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-advantage-system-bjj.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-adversity-response-guide.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-after-competition-bjj.html",
+      "destination": "/:lang/bjj-competition-guide.html",
       "permanent": true
     },
     {
@@ -49,6 +119,21 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-anaconda-choke-guide.html",
       "destination": "/:lang/anaconda-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-analyzing-tape-bjj.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-andre-galvao-system.html",
+      "destination": "/:lang/athlete-andre-galvao.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-angles-in-bjj-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {
@@ -69,6 +154,16 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-arm-collection-bjj.html",
       "destination": "/:lang/bjj-arm-trap-from-back.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-arm-control-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-arm-defense-guide.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
       "permanent": true
     },
     {
@@ -207,6 +302,16 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-athlete-mindset.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-athletic-bjj-game.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-attacking-from-turtle.html",
       "destination": "/:lang/turtle-position.html",
       "permanent": true
@@ -214,6 +319,31 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-attacking-from-turtle-advanced.html",
       "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-attribute-development.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-attacks-advanced.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-attacks-fundamentals.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-attacks-guide.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-attacks-system.html",
+      "destination": "/:lang/backtake.html",
       "permanent": true
     },
     {
@@ -312,8 +442,18 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-back-mastery-guide.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-back-retention.html",
       "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-system-advanced.html",
+      "destination": "/:lang/backtake.html",
       "permanent": true
     },
     {
@@ -362,13 +502,43 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-bad-position-survival.html",
+      "destination": "/:lang/elbow-knee-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-balance-in-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-balance-training-bjj.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-balloon-sweep-bjj.html",
       "destination": "/:lang/balloon-sweep.html",
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-base-and-balance.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-base-balance-guide.html",
       "destination": "/:lang/bjj-crossbody-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-base-in-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-base-step-movements.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {
@@ -387,6 +557,31 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-beginner-game-plan.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-beginner-mistakes.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-beginner-mistakes-avoid.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-belt-promotion-criteria.html",
+      "destination": "/:lang/bjj-belt-promotion-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-belt-promotion-guide.html",
+      "destination": "/:lang/bjj-belt-promotion-tips.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-berimbolo.html",
       "destination": "/:lang/berimbolo.html",
       "permanent": true
@@ -402,6 +597,81 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-bernardo-faria-system.html",
+      "destination": "/:lang/athlete-bernardo-faria.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-between-matches-bjj.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-biomechanics-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bjj-academy-guide.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bjj-belt-ceremony.html",
+      "destination": "/:lang/bjj-belt-promotion-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bjj-community.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bjj-culture-guide.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bjj-for-adults.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bjj-for-women.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bjj-habits-guide.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bjj-lineage-guide.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bjj-strength-training.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bjj-travel-guide.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-black-belt-concepts.html",
+      "destination": "/:lang/bjj-black-belt-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-black-belt-requirements.html",
+      "destination": "/:lang/bjj-black-belt-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-blast-double-guide.html",
       "destination": "/:lang/bjj-clinch-to-takedown.html",
       "permanent": true
@@ -409,6 +679,36 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-blast-double-leg.html",
       "destination": "/:lang/double-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-blue-belt-curriculum.html",
+      "destination": "/:lang/bjj-blue-belt-game.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-blue-belt-guide.html",
+      "destination": "/:lang/bjj-blue-belt-game.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-blue-belt-requirements.html",
+      "destination": "/:lang/bjj-blue-belt-game.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-body-lock-takedown.html",
+      "destination": "/:lang/bjj-body-lock-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-body-lock-takedowns.html",
+      "destination": "/:lang/bjj-body-lock-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-body-mechanic-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {
@@ -432,6 +732,16 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-bottom-game-guide.html",
+      "destination": "/:lang/bjj-bottom-game-mastery.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bottom-game-system.html",
+      "destination": "/:lang/bjj-bottom-game-mastery.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-bow-and-arrow-choke.html",
       "destination": "/:lang/bow-and-arrow-choke.html",
       "permanent": true
@@ -447,8 +757,28 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-bracket-reading.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bracket-strategy-guide.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-breakdown-technique-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-breaking-down-guard.html",
       "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-breaking-grips-guide.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
       "permanent": true
     },
     {
@@ -459,6 +789,31 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-breaking-posture-guard.html",
       "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-breathing-techniques.html",
+      "destination": "/:lang/bjj-breath-control-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bridging-details.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-brown-belt-requirements.html",
+      "destination": "/:lang/bjj-belt-promotion-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-business-guide.html",
+      "destination": "/:lang/bjj-home-gym.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butt-scoot-technique.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {
@@ -532,6 +887,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-c-clamp-grip-guide.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-calf-slicer-finish.html",
       "destination": "/:lang/calf-slicer.html",
       "permanent": true
@@ -544,6 +904,66 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-calf-slicer-system.html",
       "destination": "/:lang/calf-slicer.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-capitalizing-mistakes.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cardio-systems-guide.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cardio-training.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cardio-training-bjj.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cardio-training-guide.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-carlos-gracie-legacy.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cement-mixer-guide.html",
+      "destination": "/:lang/cement-mixer.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-chain-attacks-guide.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-chest-to-chest-control.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-choke-defense-guide.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-choke-mechanics.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-choose-gym.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
       "permanent": true
     },
     {
@@ -617,6 +1037,16 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-coaching-principles.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-coaching-tips.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-collar-choke-details.html",
       "destination": "/:lang/cross-collar-choke.html",
       "permanent": true
@@ -652,6 +1082,16 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-collar-grip-fighting.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-grip-guide.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-collar-sleeve-guard.html",
       "destination": "/:lang/bjj-collar-and-elbow-control.html",
       "permanent": true
@@ -669,6 +1109,221 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-collar-tie-takedowns.html",
       "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-combat-base-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-combination-attacks.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-combination-attacks-bjj.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-community-culture-guide.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-anxiety.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-anxiety-guide.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-calendar-2026.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-day-nutrition.html",
+      "destination": "/:lang/bjj-competition-diet-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-game-planning.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-nerves-management.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-prep-advanced.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-prep-checklist.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-rules-complete.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-strategy.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-tactics-advanced.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-warmup-bjj.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-weight-classes.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-weight-cutting.html",
+      "destination": "/:lang/bjj-weight-cutting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-complete-beginners-guide.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-complete-game-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-compression-locks-bjj.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-conceptual-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-conceptual-bjj-approach.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-conceptual-learning-bjj.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-conceptual-learning-framework.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-conditioning-science.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-confidence-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-confidence-building-guide.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-connection-control-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-connection-points-guide.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-connection-principle.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-connection-principles.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-consistency-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cool-down-guide-bjj.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cool-down-recovery.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cool-down-stretches.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-coordination-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-copy-elite-bjj.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-core-exercises.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-core-strength.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-core-strength-development.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-core-training-guide.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-counter-attack-bjj.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
       "permanent": true
     },
     {
@@ -697,6 +1352,21 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-crab-ride-guide.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-craig-jones-game-plan.html",
+      "destination": "/:lang/athlete-craig-jones.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-creating-angles-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-cross-collar-choke.html",
       "destination": "/:lang/cross-collar-choke.html",
       "permanent": true
@@ -719,6 +1389,16 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-crucifix-position-system.html",
       "destination": "/:lang/bjj-crucifix-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-curriculum-bjj.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cutting-weight-bjj.html",
+      "destination": "/:lang/bjj-weight-cutting.html",
       "permanent": true
     },
     {
@@ -762,6 +1442,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-dealing-with-feet.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-deep-guard-recovery.html",
       "destination": "/:lang/guard-retention.html",
       "permanent": true
@@ -797,13 +1482,48 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-defense-combinations.html",
+      "destination": "/:lang/elbow-knee-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-defensive-bjj-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-defensive-frames-guide.html",
       "destination": "/:lang/frame.html",
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-defensive-game-plan.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-defensive-guard-play.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-defensive-posture-guide.html",
       "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-diet-for-bjj.html",
+      "destination": "/:lang/bjj-diet-nutrition.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-distance-management.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-distance-management-bjj.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
       "permanent": true
     },
     {
@@ -887,6 +1607,41 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-drilling-guide.html",
+      "destination": "/:lang/bjj-drilling-methodology.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-drilling-partner-guide.html",
+      "destination": "/:lang/bjj-drilling-methodology.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-drilling-routines-bjj.html",
+      "destination": "/:lang/bjj-drilling-methodology.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-duck-under-guide.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ebi-overtime-rules.html",
+      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ebi-rules-strategy.html",
+      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ego-in-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-elbow-control-bjj.html",
       "destination": "/:lang/bjj-collar-and-elbow-control.html",
       "permanent": true
@@ -902,8 +1657,83 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-electric-chair-guide.html",
+      "destination": "/:lang/electric-chair.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-electric-fence-guide.html",
+      "destination": "/:lang/electric-chair.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-endurance-conditioning.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-endurance-game-bjj.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-energy-systems.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-entanglement-recovery.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-escape-side-control.html",
       "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-escapes-from-bad-positions.html",
+      "destination": "/:lang/elbow-knee-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-escapes-guide.html",
+      "destination": "/:lang/elbow-knee-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-escapes-masterclass.html",
+      "destination": "/:lang/elbow-knee-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-etiquette-dojo-guide.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-explosive-bjj-game.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-explosive-offense-guide.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-explosive-power-bjj.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-explosive-strength-guide.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-explosiveness-training.html",
+      "destination": "/:lang/bjj-strength-program.html",
       "permanent": true
     },
     {
@@ -917,6 +1747,146 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-failed-sweep-recovery.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-famous-quotes.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-faq.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-feel-in-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-feint-techniques-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-fight-iq-development.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-film-study-bjj.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-film-study-guide.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-finishing-principles.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-finishing-sequences-guide.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-fireman-carry-guide.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-first-competition-guide.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-first-year-bjj.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-first-year-guide.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flattening-opponent.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flexibility-bjj-guide.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flexibility-for-bjj.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flexibility-mobility.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flexibility-mobility-program.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flexibility-program.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flexibility-routine.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flexibility-training.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flexibility-training-bjj.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flexible-grapplers-guide.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flow-between-positions.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flow-rolling.html",
+      "destination": "/:lang/bjj-open-mat.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flow-rolling-benefits.html",
+      "destination": "/:lang/bjj-open-mat.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flow-state-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-flower-sweep-details.html",
       "destination": "/:lang/flower-sweep.html",
       "permanent": true
@@ -924,6 +1894,76 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-flower-sweep-guide.html",
       "destination": "/:lang/flower-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-foam-rolling-bjj.html",
+      "destination": "/:lang/bjj-open-mat.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-focus-concentration-guide.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-focus-techniques-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-foot-sweeps-bjj.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-grapplers.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-kids.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-life-guide.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-mma.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-mma-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-older-adults.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-self-defense.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-seniors.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-women.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-women-guide.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
       "permanent": true
     },
     {
@@ -972,8 +2012,103 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-game-plan.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-game-plan-building.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-game-plan-development.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-game-planning-bjj.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-game-planning-guide.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-game-theory-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-garry-tonon-game-plan.html",
+      "destination": "/:lang/athlete-garry-tonon.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gear-checklist.html",
+      "destination": "/:lang/best-bjj-gi-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-brands-guide.html",
+      "destination": "/:lang/best-bjj-gi-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-buying-guide.html",
+      "destination": "/:lang/best-bjj-gi-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-care-guide.html",
+      "destination": "/:lang/best-bjj-gi-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-choke-systems.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-chokes-guide.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-etiquette.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-grip-fighting.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-grip-fundamentals.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-grips-guide.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-guard-attacks.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-gi-lapel-grips.html",
       "destination": "/:lang/lapel-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-vs-nogi-comparison.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
       "permanent": true
     },
     {
@@ -992,6 +2127,31 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-gordon-ryan-game-plan.html",
+      "destination": "/:lang/athlete-gordon-ryan.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gordon-ryan-leg-locks.html",
+      "destination": "/:lang/athlete-gordon-ryan.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gordon-ryan-system-guide.html",
+      "destination": "/:lang/athlete-gordon-ryan.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gracie-family-legacy.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gracies-family-history.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-granby-roll-advanced.html",
       "destination": "/:lang/granby-roll.html",
       "permanent": true
@@ -1002,8 +2162,143 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-grappling-iq.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-grinding-bjj-game.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-grip-breaking-defense.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-grip-breaks-system.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-grip-endurance-training.html",
+      "destination": "/:lang/bjj-grip-strength-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-grip-fighting-advanced.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-grip-fighting-guide.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-grip-strength.html",
+      "destination": "/:lang/bjj-grip-strength-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-grip-strength-development.html",
+      "destination": "/:lang/bjj-grip-strength-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-grip-strength-training.html",
+      "destination": "/:lang/bjj-grip-strength-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-grip-strip-guide.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-grip-training.html",
+      "destination": "/:lang/bjj-grip-strength-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-growth-mindset-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-attack-guide.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-attack-systems.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-attacks-advanced-system.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-break-guide.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-guard-break-prevention.html",
       "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-concepts-advanced.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-connection-points.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-development-system.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-engagement-bjj.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-fundamentals-closed.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-game-plan.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-game-strategy.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-gripping-systems.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-hierarchy-guide.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-mastery-guide.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
       "permanent": true
     },
     {
@@ -1042,6 +2337,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-guard-pull-competition.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-guard-pull-strategy.html",
       "destination": "/:lang/bjj-guard-pull-system.html",
       "permanent": true
@@ -1054,6 +2354,11 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-guard-pull-timing.html",
       "destination": "/:lang/bjj-guard-pull-system.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-pull-vs-takedown.html",
+      "destination": "/:lang/bjj-competition-guide.html",
       "permanent": true
     },
     {
@@ -1102,6 +2407,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-guard-replace-guide.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-guard-retention.html",
       "destination": "/:lang/guard-retention.html",
       "permanent": true
@@ -1142,6 +2452,56 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-guard-setups-masterclass.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-survival-guide.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-sweeps-masterclass.html",
+      "destination": "/:lang/bjj-sweeps-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-systems-advanced.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-to-submission-guide.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-to-top-transition.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-vs-pass-dynamic.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-vs-pressure.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-vs-speed.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-vs-standing.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-guillotine-details.html",
       "destination": "/:lang/guillotine-choke.html",
       "permanent": true
@@ -1169,6 +2529,16 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-guillotine-variations.html",
       "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gym-culture-guide.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gym-etiquette.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
       "permanent": true
     },
     {
@@ -1224,6 +2594,11 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-harai-goshi-bjj.html",
       "destination": "/:lang/harai-goshi.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-head-control-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {
@@ -1287,8 +2662,18 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-helio-gracie-techniques.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-high-crotch-takedown.html",
       "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-high-crotch-technique.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
       "permanent": true
     },
     {
@@ -1317,6 +2702,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-hip-control-leg-locks.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-hip-control-passing.html",
       "destination": "/:lang/guard-pass.html",
       "permanent": true
@@ -1342,8 +2732,38 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-hip-mobility-bjj.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-movement-defense.html",
+      "destination": "/:lang/elbow-knee-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-recovery-guide.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-hip-switch-passing.html",
       "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-thrust-guard.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-history-origins.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-home-training.html",
+      "destination": "/:lang/bjj-home-gym.html",
       "permanent": true
     },
     {
@@ -1357,8 +2777,48 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-hydration-bjj.html",
+      "destination": "/:lang/bjj-diet-nutrition.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hygiene-guide.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ibjjf-nogi-strategy.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ibjjf-rules-complete-guide.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ice-bath-bjj.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-imanari-roll-guide.html",
       "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-initiative-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-injury-prevention-guide.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-injury-recovery.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
       "permanent": true
     },
     {
@@ -1377,8 +2837,28 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-inside-position-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-inside-step-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-inside-trip-guide.html",
       "destination": "/:lang/hip-throw.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-instructional-review.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-intermediate-game-plan.html",
+      "destination": "/:lang/bjj-competition-guide.html",
       "permanent": true
     },
     {
@@ -1407,6 +2887,16 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-john-danaher-system.html",
+      "destination": "/:lang/athlete-john-danaher.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-joint-lock-mechanics.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-judo-for-bjj.html",
       "destination": "/:lang/hip-throw.html",
       "permanent": true
@@ -1424,6 +2914,16 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-k-guard-system.html",
       "destination": "/:lang/bjj-k-guard-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kids-bjj-competition.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kids-competition-guide.html",
+      "destination": "/:lang/bjj-competition-guide.html",
       "permanent": true
     },
     {
@@ -1499,6 +2999,11 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-knee-cut-pass-mechanics.html",
       "destination": "/:lang/knee-slice-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-health-bjj.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
       "permanent": true
     },
     {
@@ -1602,6 +3107,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-kuzushi-bjj.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-lapel-choke-details.html",
       "destination": "/:lang/lapel-choke.html",
       "permanent": true
@@ -1624,6 +3134,21 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-lasso-guard-system.html",
       "destination": "/:lang/lasso-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-late-defense-bjj.html",
+      "destination": "/:lang/elbow-knee-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-learning-bjj-faster.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-learning-styles-bjj.html",
+      "destination": "/:lang/bjj-training-tips.html",
       "permanent": true
     },
     {
@@ -1652,13 +3177,63 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-chain-attacks.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-chains.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-concepts.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-defense.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-defense-system.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-entries-advanced.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-entry-systems.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-leg-lock-exchanges.html",
       "destination": "/:lang/best-bjj-leg-locks.html",
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-from-guard.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-fundamentals.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-leg-lock-safety-bjj.html",
       "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-system.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
       "permanent": true
     },
     {
@@ -1674,6 +3249,36 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-leg-weave-passing-guide.html",
       "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-legacy-in-bjj.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-level-change-guide.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leverage-principles-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lineage-affiliation.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lineage-guide.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-live-rolling-progression.html",
+      "destination": "/:lang/bjj-open-mat.html",
       "permanent": true
     },
     {
@@ -1702,8 +3307,28 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-long-game-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-long-game-development.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-long-step-pass.html",
       "destination": "/:lang/bjj-long-step-pass-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-longevity-bjj.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-longevity-guide.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
       "permanent": true
     },
     {
@@ -1712,13 +3337,153 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-losing-in-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-low-mount-system.html",
       "destination": "/:lang/mount.html",
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-marcelo-garcia-system.html",
+      "destination": "/:lang/athlete-marcelo-garcia.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-marcelo-garcia-system-guide.html",
+      "destination": "/:lang/athlete-marcelo-garcia.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-massage-therapy-bjj.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-masters-bjj-tips.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-masters-competition-guide.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mastery-concepts.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mastery-vs-breadth.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mat-culture-etiquette.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mat-etiquette.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mat-hygiene-guide.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mat-time-importance.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mata-leao-guide.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-match-review-guide.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-match-strategy-guide.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-match-visualization.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mental-game.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mental-performance.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mental-preparation.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-metatechniques-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mikey-musumeci-game-plan.html",
+      "destination": "/:lang/athlete-mikey-musumeci.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mindfulness.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mindfulness-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mindset-for-beginners.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mission-control-guide.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mma-crossover.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-modern-guard-systems.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-modified-x-guard-variations.html",
       "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-motivation-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
       "permanent": true
     },
     {
@@ -1857,8 +3622,83 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-naga-rules-guide.html",
+      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-neck-defense-guide.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-neck-spine-injury-guide.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-neck-ties-guide.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-neck-training.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-never-stop-learning-bjj.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nicholas-meregali-game-plan.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-back-attacks.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-clinch-guide.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-concepts.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-fundamentals.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-grip-fighting.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-guard-game.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-guard-guide.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-no-gi-guard-passing.html",
       "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-guide.html",
+      "destination": "/:lang/best-bjj-gi-guide.html",
       "permanent": true
     },
     {
@@ -1867,13 +3707,73 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-strategy-guide.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-takedowns-guide.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-wrestling.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-chokes-guide.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-gear-guide.html",
+      "destination": "/:lang/best-bjj-rash-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-guard-advanced.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-guard-guide.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-guard-systems.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-nogi-leg-entanglements-deep.html",
       "destination": "/:lang/best-bjj-leg-locks.html",
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-leg-locks-guide.html",
+      "destination": "/:lang/bjj-advanced-leg-lock-systems.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-nogi-passing-guide.html",
       "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-strategy.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-submissions.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-top-control-advanced.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
       "permanent": true
     },
     {
@@ -1917,8 +3817,43 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-nutrition-guide.html",
+      "destination": "/:lang/bjj-diet-nutrition.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nutrition-science.html",
+      "destination": "/:lang/bjj-diet-nutrition.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nutrition-timing.html",
+      "destination": "/:lang/bjj-diet-nutrition.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-off-balancing-guide.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-offense-first-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-offensive-bjj-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-old-school-half-guard.html",
       "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-older-athlete-bjj.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
       "permanent": true
     },
     {
@@ -1939,6 +3874,11 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-omoplata-to-triangle.html",
       "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-online-coaching-guide.html",
+      "destination": "/:lang/bjj-training-tips.html",
       "permanent": true
     },
     {
@@ -1964,6 +3904,16 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-open-guard-transitions.html",
       "destination": "/:lang/open-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-opening-gym-guide.html",
+      "destination": "/:lang/bjj-home-gym.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-optimal-training-guide.html",
+      "destination": "/:lang/bjj-strength-program.html",
       "permanent": true
     },
     {
@@ -2007,6 +3957,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-over-under-details.html",
+      "destination": "/:lang/over-under-pass.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-over-under-pass.html",
       "destination": "/:lang/over-under-pass.html",
       "permanent": true
@@ -2037,6 +3992,16 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-overtime-strategy-bjj.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-overtraining-signs-bjj.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-paper-cutter-choke.html",
       "destination": "/:lang/paper-cutter-choke.html",
       "permanent": true
@@ -2044,6 +4009,11 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-parterre-escapes.html",
       "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-partner-drills.html",
+      "destination": "/:lang/bjj-drilling-methodology.html",
       "permanent": true
     },
     {
@@ -2117,6 +4087,21 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-peak-performance.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-peak-performance-guide.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-penalty-avoidance-bjj.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-pendulum-sweep-bjj.html",
       "destination": "/:lang/pendulum-sweep.html",
       "permanent": true
@@ -2124,6 +4109,166 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-pendulum-sweep-details.html",
       "destination": "/:lang/pendulum-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-penetration-step-guide.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-periodization.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-periodization-bjj.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-periodization-guide.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-periodization-program.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-periodization-training.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-philosophy.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-physical-chess-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pin-escape-fundamentals.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pins-pressure.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pistol-grip-usage.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-plateaus-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pocket-grip-control.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-points-scoring-guide.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-points-scoring-strategy.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-points-strategy.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-points-strategy-guide.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-points-system-guide.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-polaris-rules-strategy.html",
+      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-position-before-submission.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-position-map.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-position-transition-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-positional-control-fundamentals.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-positional-drilling.html",
+      "destination": "/:lang/bjj-drilling-methodology.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-positional-drilling-system.html",
+      "destination": "/:lang/bjj-drilling-methodology.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-positional-hierarchy.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-positional-hierarchy-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-positional-sparring.html",
+      "destination": "/:lang/bjj-open-mat.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-positional-sparring-guide.html",
+      "destination": "/:lang/bjj-open-mat.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-post-competition-analysis.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-post-match-analysis.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-post-training-nutrition.html",
+      "destination": "/:lang/bjj-diet-nutrition.html",
       "permanent": true
     },
     {
@@ -2139,6 +4284,26 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-posture-in-guard.html",
       "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pre-tournament-routine.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pre-training-nutrition.html",
+      "destination": "/:lang/bjj-diet-nutrition.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-prehab-routine.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-game-mastery.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
       "permanent": true
     },
     {
@@ -2172,6 +4337,71 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-pressure-game-guide.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-testing-guide.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-top-game.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-vs-movement.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-vs-speed-guide.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-principle-based-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-private-lessons.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-proactive-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-probing-attacks-bjj.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-problem-solving-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-progressive-overload-bjj.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-proprioception-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-protein-for-bjj.html",
+      "destination": "/:lang/bjj-diet-nutrition.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-pulling-guard-guide.html",
       "destination": "/:lang/bjj-guard-pull-system.html",
       "permanent": true
@@ -2179,6 +4409,31 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-pummel-to-takedown.html",
       "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pummeling-guide.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-purple-belt-curriculum.html",
+      "destination": "/:lang/bjj-purple-belt-requirements.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-purple-belt-guide.html",
+      "destination": "/:lang/bjj-purple-belt-requirements.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-purple-belt-refinement.html",
+      "destination": "/:lang/bjj-purple-belt-requirements.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-push-pull-guard.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
       "permanent": true
     },
     {
@@ -2204,6 +4459,41 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-rdlr-x-guard-combo.html",
       "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-reaction-based-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-reaction-training-bjj.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-reactive-defense-guide.html",
+      "destination": "/:lang/elbow-knee-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-reactive-vs-proactive.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-reading-opponent-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-reading-opponents.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-reaping-rules-bjj.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
       "permanent": true
     },
     {
@@ -2237,6 +4527,56 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-recovery-methods.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-recovery-optimization-guide.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-recovery-protocol-bjj.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-recovery-protocols.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-recovery-protocols-bjj.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-recovery-science.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-referee-position-bjj.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-referee-rules-guide.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-referee-understanding.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-resilience-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-reverse-de-la-riva.html",
       "destination": "/:lang/reverse-de-la-riva.html",
       "permanent": true
@@ -2257,8 +4597,48 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-rickson-gracie-philosophy.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rickson-gracie-system.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-roger-gracie-system.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-roger-gracie-system-guide.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-rolling-kneebar-guide.html",
       "destination": "/:lang/knee-bar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rolling-tips.html",
+      "destination": "/:lang/bjj-open-mat.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-round-robin-training.html",
+      "destination": "/:lang/bjj-open-mat.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-royce-gracie-ufc-techniques.html",
+      "destination": "/:lang/bjj-history.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-royler-gracie-guard-game.html",
+      "destination": "/:lang/bjj-history.html",
       "permanent": true
     },
     {
@@ -2287,6 +4667,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-rule-sets-comparison.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-russian-tie-guide.html",
       "destination": "/:lang/russian-tie.html",
       "permanent": true
@@ -2312,6 +4697,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-safe-training-guide.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-sambo-for-bjj.html",
       "destination": "/:lang/hip-throw.html",
       "permanent": true
@@ -2324,6 +4714,36 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-scissor-sweep-guide.html",
       "destination": "/:lang/scissor-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-scoring-system.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-scouting-opponents.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-scramble-concepts.html",
+      "destination": "/:lang/bjj-411-position-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-scramble-survival-guide.html",
+      "destination": "/:lang/bjj-411-position-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-scramble-systems.html",
+      "destination": "/:lang/bjj-411-position-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-scrambles.html",
+      "destination": "/:lang/bjj-411-position-guide.html",
       "permanent": true
     },
     {
@@ -2347,8 +4767,43 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-self-defense.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-self-defense-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-seminar-learning-guide.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sensitivity-training.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-seoi-nage-bjj.html",
       "destination": "/:lang/ippon-seoi-nage.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-setup-principles-bjj.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-setups-and-traps-guide.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-shark-tank-training.html",
+      "destination": "/:lang/bjj-open-mat.html",
       "permanent": true
     },
     {
@@ -2359,6 +4814,26 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-shin-to-shin-guide.html",
       "destination": "/:lang/sitting-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-short-grapplers-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-shot-defense-bjj.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-shoulder-health-bjj.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-shoulder-lock-guide.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
       "permanent": true
     },
     {
@@ -2517,6 +4992,36 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-situational-awareness-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sleep-for-bjj.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sleep-performance.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sleep-recovery.html",
+      "destination": "/:lang/bjj-active-recovery-bjj.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sleeve-grip-guide.html",
+      "destination": "/:lang/bjj-grip-fighting.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-small-person-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-smash-pass-guide.html",
       "destination": "/:lang/smash-pass.html",
       "permanent": true
@@ -2539,6 +5044,46 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-snap-down-guide.html",
       "destination": "/:lang/snap-down.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-solo-drilling-guide.html",
+      "destination": "/:lang/bjj-home-gym.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-solo-drills.html",
+      "destination": "/:lang/bjj-home-gym.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-solo-training-guide.html",
+      "destination": "/:lang/bjj-home-gym.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sparring-partners-bjj.html",
+      "destination": "/:lang/bjj-open-mat.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sparring-schedule.html",
+      "destination": "/:lang/bjj-open-mat.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sparring-tips.html",
+      "destination": "/:lang/bjj-open-mat.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-specific-training-bjj.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-speed-advantage-bjj.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
       "permanent": true
     },
     {
@@ -2607,6 +5152,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-sport-psychology.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-sprawl-and-brawl.html",
       "destination": "/:lang/sprawl.html",
       "permanent": true
@@ -2642,8 +5192,28 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-stalling-prevention.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-stalling-rules-bjj.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-stance-footwork-bjj.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-stiff-arm-frames.html",
       "destination": "/:lang/frame.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-stocky-grapplers-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {
@@ -2662,8 +5232,318 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-strength-and-conditioning.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-strength-conditioning-program.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-strength-in-bjj.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-strength-programming-guide.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-strength-training-bjj.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-strength-training-guide.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-strength-training-program.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-stress-management-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-stripes-system-bjj.html",
+      "destination": "/:lang/bjj-belt-promotion-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-style-development-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-chain-attacks.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-defence.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-defense.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-defense-guide.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-defense-system.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-defense-systems.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-escape-fundamentals.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-finish-details.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-finishing-details.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-flow-drill.html",
+      "destination": "/:lang/bjj-drilling-methodology.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-flow-guide.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-hunting.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-hunting-advanced.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-hunting-bjj.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-hunting-guide.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-matrix.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-only-competition.html",
+      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-only-rules.html",
+      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-only-rules-guide.html",
+      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-only-strategy.html",
+      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-pressure-guide.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-prevention.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-resistance.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-setup-chains.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-setups.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submission-timing-bjj.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-submissions-from-guard.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-supplement-guide.html",
+      "destination": "/:lang/bjj-diet-nutrition.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-survival-position-bjj.html",
+      "destination": "/:lang/elbow-knee-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sweep-fundamentals.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sweep-mechanics-guide.html",
+      "destination": "/:lang/bjj-sweeps-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sweep-to-submission-guide.html",
+      "destination": "/:lang/bjj-sweeps-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sweeps-to-submissions.html",
+      "destination": "/:lang/bjj-sweeps-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sweeps-to-submissions-chain-mechanics.html",
+      "destination": "/:lang/bjj-sweeps-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-systematic-study-bjj.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-takedown-defense.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-takedown-entries.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-takedown-entry-systems.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-takedown-mastery-guide.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-takedown-to-position.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-takedown-wrestling-fundamentals.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-takedowns-for-beginners.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-taking-back-from-guard.html",
       "destination": "/:lang/bjj-back-walk-technique.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tall-grapplers-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tap-early-bjj.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tap-protocols-bjj.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tap-recognition-guide.html",
+      "destination": "/:lang/bjj-injury-from-submissions.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-teach-to-learn-bjj.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-teaching-bjj.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-teaching-coaching-guide.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-team-scoring-bjj.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-team-training.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-technical-bjj-game.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {
@@ -2682,8 +5562,48 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-technical-sweep-guide.html",
+      "destination": "/:lang/bjj-sweeps-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-terminology.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-three-year-bjj.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-tie-up-control-bjj.html",
       "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tight-submissions-bjj.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-time-management-bjj.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-timing-and-reactions.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-timing-in-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-timing-reactions-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
       "permanent": true
     },
     {
@@ -2692,8 +5612,53 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-tomoe-nage-bjj.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-top-game-concepts.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-top-game-fundamentals.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-top-game-guide.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-top-game-plan.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-top-game-pressure.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-top-game-system.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-top-half-guard-guide.html",
       "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-top-pressure-guide.html",
+      "destination": "/:lang/bjj-pressure-fundamentals.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-top-to-back-transition.html",
+      "destination": "/:lang/backtake.html",
       "permanent": true
     },
     {
@@ -2719,6 +5684,91 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-torreando-pass-variations.html",
       "destination": "/:lang/torreando-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tournament-bracket-guide.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tournament-bracket-strategy.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tournament-preparation.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tournament-strategy.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-training-equipment-guide.html",
+      "destination": "/:lang/bjj-home-gym.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-training-intensity-guide.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-training-journal.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-training-journal-guide.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-training-partners-guide.html",
+      "destination": "/:lang/bjj-drilling-methodology.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-training-philosophy.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-training-schedule.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-training-with-advanced.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-training-with-beginners.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-transfer-of-training.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-transition-game-advanced.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-travel-guide.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-travel-training.html",
+      "destination": "/:lang/bjj-gi-culture-etiquette.html",
       "permanent": true
     },
     {
@@ -2882,8 +5932,23 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-twister-guide.html",
+      "destination": "/:lang/twister.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-twister-setup-guide.html",
+      "destination": "/:lang/twister.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-twister-side-control.html",
       "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-twister-system.html",
+      "destination": "/:lang/twister.html",
       "permanent": true
     },
     {
@@ -2904,6 +5969,16 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-two-on-one-guide.html",
       "destination": "/:lang/russian-tie.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-uchi-mata-guide.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ufc-bjj-influence.html",
+      "destination": "/:lang/bjj-history.html",
       "permanent": true
     },
     {
@@ -2932,6 +6007,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-understanding-bjj.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-upa-escape-guide.html",
       "destination": "/:lang/bridge-and-roll.html",
       "permanent": true
@@ -2942,13 +6022,93 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-video-analysis-guide.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-video-scouting-guide.html",
+      "destination": "/:lang/bjj-training-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-visualization-bjj.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-von-flue-choke-guide.html",
       "destination": "/:lang/von-flue-choke.html",
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-vs-judo.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-vs-wrestling.html",
+      "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-waiter-sweep-system.html",
       "destination": "/:lang/bjj-waiter-sweep-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-warm-up-drills.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-warm-up-importance.html",
+      "destination": "/:lang/bjj-warm-up-routine.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-weakness-exploitation-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-weight-advantage-bjj.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-weight-advantage-counter.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-weight-class-bjj.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-weight-classes-guide.html",
+      "destination": "/:lang/bjj-competition-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-weight-distribution-guide.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-weight-distribution-mastery.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-white-belt-curriculum.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-white-belt-survival.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
       "permanent": true
     },
     {
@@ -2964,6 +6124,16 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-whizzer-half-guard.html",
       "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-winning-mindset-guide.html",
+      "destination": "/:lang/bjj-competition-mindset.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-winning-on-points.html",
+      "destination": "/:lang/bjj-ibjjf-scoring-guide.html",
       "permanent": true
     },
     {
@@ -3012,6 +6182,16 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-wrist-control-bjj.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-wrist-control-guide.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-wrist-lock-complete.html",
       "destination": "/:lang/wrist-lock.html",
       "permanent": true
@@ -3019,6 +6199,11 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-wrist-lock-guide.html",
       "destination": "/:lang/wrist-lock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-wrist-locks.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
       "permanent": true
     },
     {
@@ -3082,6 +6267,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/blue-belt-bjj-guide.html",
+      "destination": "/:lang/bjj-blue-belt-game.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/closed-guard-vs-half-guard.html",
       "destination": "/:lang/closed-guard.html",
       "permanent": true
@@ -3097,13 +6287,28 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/dog-fight.html",
+      "destination": "/:lang/bjj-dogfight-position-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/double-leg-vs-single-leg.html",
       "destination": "/:lang/double-leg-takedown.html",
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/gi-vs-nogi-bjj.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/heel-hook-vs-ankle-lock.html",
       "destination": "/:lang/ankle-lock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/how-long-to-black-belt-bjj.html",
+      "destination": "/:lang/bjj-black-belt-guide.html",
       "permanent": true
     },
     {
@@ -3142,13 +6347,33 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/purple-belt-bjj-guide.html",
+      "destination": "/:lang/bjj-purple-belt-requirements.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/russian-2-on-1.html",
       "destination": "/:lang/russian-tie.html",
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/stand-in-base.html",
+      "destination": "/:lang/bjj-fundamentals-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/top-bjj-submissions.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/triangle-vs-guillotine.html",
       "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/white-belt-bjj-guide.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
       "permanent": true
     },
     {
