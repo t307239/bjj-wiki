@@ -58,22 +58,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Knee Injury Prevention?",
-   "a": "Most practitioners develop functional competency with Knee Injury Prevention within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Knee Injury Prevention effective for beginners?",
-   "a": "Yes. Knee Injury Prevention is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Knee Injury Prevention?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Knee Injury Prevention?",
-   "a": "BJJ is a linked system. Knee Injury Prevention flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What are the most common BJJ knee injuries?",
    "a": "The most common BJJ knee injuries are MCL and ACL tears, meniscus tears, and patellar tendonitis. These often occur from hyperextension, twisting forces, or direct impact during grappling."
   },
@@ -106,14 +90,8 @@
   "bjj-straight-ankle-lock-finish",
   "bjj-calf-slicer-guide",
   "bjj-inside-heel-hook-guide",
-  "bjj-outside-heel-hook-guide",
-  "bjj-injury-prevention-guide",
-  "bjj-injury-prevention",
-  "bjj-injury-prevention-training",
-  "knee-shield",
-  "knee-on-belly",
-  "knee-bar"
+  "bjj-outside-heel-hook-guide"
  ],
  "notes": {},
- "source_sha1": "de09d261c44786241bc770aab24931391d81f88c"
+ "source_sha1": "54a7351c6c59e2f92987458daefe4e3d85432e76"
 }

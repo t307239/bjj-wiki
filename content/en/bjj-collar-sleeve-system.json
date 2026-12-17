@@ -19,67 +19,9 @@
    "blocks": [
     "<p>Complete guide to collar sleeve system.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Collar Sleeve System",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping <strong>Drilling</strong></h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
-  },
-  {
-   "heading": "Training Tips for Collar Sleeve System",
-   "id": null,
-   "blocks": [
-    "<h3>Shadow Drill at Full Speed</h3>",
-    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
-    "<h3>Use a Skilled Partner</h3>",
-    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
-    "<h3>Isolate Weak Phases</h3>",
-    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
-    "<h3>Compete in Tournaments</h3>",
-    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
-   ]
-  },
-  {
-   "heading": "Learning Progression for Collar Sleeve System",
-   "id": null,
-   "blocks": [
-    "<ol><li>Start with controlled drilling of the core mechanics at 30% resistance.</li><li>Progress to positional <strong>sparring</strong>: your partner starts in the relevant position and you practice Collar Sleeve System with moderate resistance.</li><li>Integrate into flow rolling — actively hunt for Collar Sleeve System opportunities without forcing.</li><li>Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li>Record and review footage to identify timing gaps and mechanical errors.</li></ol>"
-   ]
-  },
-  {
-   "heading": "Recommended Drills for Collar Sleeve System",
-   "id": null,
-   "blocks": [
-    "<ul><li><strong>Isolated Entry Drill</strong> — With a cooperative partner, repeat the entry sequence for Collar Sleeve System 20 times each side. Focus on timing and body positioning.</li><li><strong>Reaction Drill</strong> — Partner resists at 40–60%. Practice recognizing when the Collar Sleeve System window opens and executing within 1–2 seconds.</li><li><strong>Chain Drill</strong> — Link Collar Sleeve System with 2 follow-up attacks. If the primary is defended, flow immediately into the backup without pausing.</li><li><strong>Timed Round</strong> — 3-minute positional round: start in the setup position and apply Collar Sleeve System as many times as possible. Track completions per session.</li></ul>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Collar Sleeve System?",
-   "a": "Most practitioners develop functional competency with Collar Sleeve System within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Collar Sleeve System effective for beginners?",
-   "a": "Yes. Collar Sleeve System is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Collar Sleeve System?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Collar Sleeve System?",
-   "a": "BJJ is a linked system. Collar Sleeve System flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why does my neck feel strained and uncomfortable when I try to use the Collar Sleeve Guard in Brazilian Jiu-Jitsu?",
    "a": "Neck strain in Collar Sleeve Guard often comes from overextending your neck to create space or leverage. Instead, focus on pulling your opponent's collar down and away from their head with your forearm, while simultaneously using your sleeve grip to control their arm's angle, keeping your spine neutral and head tucked."
@@ -113,14 +55,8 @@
   "bjj-grip-fighting-guide",
   "bjj-grip-strip-guide",
   "bjj-two-on-one-guide",
-  "bjj-collar-grip-guide",
-  "bjj-collar-tie-system",
-  "bjj-collar-sleeve-guard",
-  "bjj-collar-choke-system",
-  "bjj-underhook-system-bjj",
-  "bjj-twister-system",
-  "bjj-stripes-system-bjj"
+  "bjj-collar-grip-guide"
  ],
  "notes": {},
- "source_sha1": "d542f0220089d1c8755dd858fe1ac9e690b66dbc"
+ "source_sha1": "8087443ef5c87026ab8a4bd354605d9a5e7a6be5"
 }

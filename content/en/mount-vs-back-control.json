@@ -24,7 +24,7 @@
    ]
   },
   {
-   "heading": "📊 Head-to-Head",
+   "heading": "Head-to-Head",
    "id": null,
    "blocks": [
     "<table><tr><th>Aspect</th><th>🏔️ Mount</th><th>🎯 Back Control</th></tr><tr><td>IBJJF Points</td><td>4 points</td><td>4 points</td></tr><tr><td>Escape Difficulty</td><td>Moderate — bridge/upa, elbow-knee</td><td>Hardest — opponent must remove hooks</td></tr><tr><td>Submission Rate</td><td>High — <strong>armbar</strong>, chokes, americanas</td><td>Highest — <strong>rear naked choke</strong> is #1 sub</td></tr><tr><td>Top Submission</td><td>Armbar, cross collar choke</td><td>Rear naked choke</td></tr><tr><td>Gi Specific Subs</td><td>Cross collar, Ezekiel, bow-and-arrow</td><td>Bow-and-arrow choke</td></tr><tr><td>Maintenance</td><td>Active weight management needed</td><td>Hip control + hooks = very stable</td></tr><tr><td>Entry Difficulty</td><td>Moderate from <strong>guard</strong><strong>pass</strong></td><td>Harder — requires dedicated back take</td></tr><tr><td>Common Escape</td><td>Bridge-and-roll, elbow-knee</td><td>Hands-to-hips, turn into opponent</td></tr></table>",
@@ -33,7 +33,7 @@
    ]
   },
   {
-   "heading": "❓ FAQ",
+   "heading": "FAQ",
    "id": null,
    "blocks": [
     "<p>Is back control better than mount in BJJ?</p>",
@@ -56,27 +56,6 @@
     "<p>Without controlling the hips through knee pressure and foot hooks, escapes become trivially easy. Drive knees inward and maintain active pressure.</p>",
     "<h3>Abandoning <strong>Base</strong></h3>",
     "<p>Losing base while attacking submissions allows reversals. Keep your base wide, weight centered, and never over-commit to a single <strong>attack</strong>.</p>"
-   ]
-  },
-  {
-   "heading": "Training Tips for Mount Vs Back Control",
-   "id": null,
-   "blocks": [
-    "<h3>Shadow Drill at Full Speed</h3>",
-    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
-    "<h3>Use a Skilled Partner</h3>",
-    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
-    "<h3>Isolate Weak Phases</h3>",
-    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate <strong>drilling</strong> time on that specific phase.</p>",
-    "<h3>Compete in Tournaments</h3>",
-    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
-   ]
-  },
-  {
-   "heading": "Learning Progression for Mount Vs Back Control",
-   "id": null,
-   "blocks": [
-    "<ol><li>Start with controlled drilling of the core mechanics at 30% resistance.</li><li>Progress to positional <strong>sparring</strong>: your partner starts in the relevant position and you practice Mount Vs Back Control with moderate resistance.</li><li>Integrate into flow <strong>rolling</strong> — actively hunt for Mount Vs Back Control opportunities without forcing.</li><li>Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li>Record and review footage to identify timing gaps and mechanical errors.</li></ol>"
    ]
   }
  ],
@@ -104,5 +83,5 @@
   "bjj-cross-collar-from-mount"
  ],
  "notes": {},
- "source_sha1": "50d558793e9c4d9d38227665d7295ed565519c17"
+ "source_sha1": "686e09019ab2e35007f3bc82c36576b1c52d2f7c"
 }

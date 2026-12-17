@@ -62,20 +62,6 @@
     "<h3>What's the fastest way to recover from hard BJJ training?</h3>",
     "<p>The most effective recovery combination: proper cool down stretching + adequate protein within 45 minutes + 8 hours of sleep. Nothing replaces sleep for BJJ recovery.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Cool Down Recovery",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping <strong>Drilling</strong></h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -112,14 +98,8 @@
   "bjj-takedown-mastery-guide",
   "bjj-takedowns-guide",
   "bjj-clinch-work-bjj",
-  "bjj-clinch-to-takedown",
-  "bjj-cool-down-guide-bjj",
-  "bjj-cool-down-stretches",
-  "snap-down",
-  "bjj-snap-down-guide",
-  "bjj-sleep-recovery",
-  "bjj-recovery-science"
+  "bjj-clinch-to-takedown"
  ],
  "notes": {},
- "source_sha1": "d6db736cc03380111528a918f4c62fef511dcaef"
+ "source_sha1": "0a9dd953579ef725987946c72682a8a7ff81b73a"
 }

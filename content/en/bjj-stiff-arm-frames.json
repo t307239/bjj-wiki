@@ -25,67 +25,9 @@
     "<ul><li>Position combinations</li><li>Pressure optimization</li><li>Timing and setups</li><li>Live training integration</li></ul>",
     "<p><strong>💡 Pro Tip:</strong> Consistent practice and understanding principles yield the best results. Focus on technique over power.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Stiff Arm Frames",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
-  },
-  {
-   "heading": "Training Tips for Stiff Arm Frames",
-   "id": null,
-   "blocks": [
-    "<h3>Shadow Drill at Full Speed</h3>",
-    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
-    "<h3>Use a Skilled Partner</h3>",
-    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
-    "<h3>Isolate Weak Phases</h3>",
-    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
-    "<h3>Compete in Tournaments</h3>",
-    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
-   ]
-  },
-  {
-   "heading": "Learning Progression for Stiff Arm Frames",
-   "id": null,
-   "blocks": [
-    "<ol><li>Start with controlled drilling of the core mechanics at 30% resistance.</li><li>Progress to positional sparring: your partner starts in the relevant position and you practice Stiff Arm Frames with moderate resistance.</li><li>Integrate into flow rolling — actively hunt for Stiff Arm Frames opportunities without forcing.</li><li>Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li>Record and review footage to identify timing gaps and mechanical errors.</li></ol>"
-   ]
-  },
-  {
-   "heading": "Recommended Drills for Stiff Arm Frames",
-   "id": null,
-   "blocks": [
-    "<ul><li><strong>Isolated Entry Drill</strong> — With a cooperative partner, repeat the entry sequence for Stiff Arm Frames 20 times each side. Focus on timing and body positioning.</li><li><strong>Reaction Drill</strong> — Partner resists at 40–60%. Practice recognizing when the Stiff Arm Frames window opens and executing within 1–2 seconds.</li><li><strong>Chain Drill</strong> — Link Stiff Arm Frames with 2 follow-up attacks. If the primary is defended, flow immediately into the backup without pausing.</li><li><strong>Timed Round</strong> — 3-minute positional round: start in the setup position and apply Stiff Arm Frames as many times as possible. Track completions per session.</li></ul>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Stiff Arm Frames?",
-   "a": "Most practitioners develop functional competency with Stiff Arm Frames within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Stiff Arm Frames effective for beginners?",
-   "a": "Yes. Stiff Arm Frames is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Stiff Arm Frames?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Stiff Arm Frames?",
-   "a": "BJJ is a linked system. Stiff Arm Frames flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "How do I prevent my opponent from escaping the side control when I'm trying to establish it?",
    "a": "Focus on maintaining hip pressure and controlling their hips with your own. Keep your chest heavy on their chest and use your arm to frame against their neck or shoulder to limit their movement."
@@ -117,13 +59,8 @@
   "arm-drag",
   "bjj-armbar-details-bjj",
   "bjj-armbar-finishing-details",
-  "bjj-armbar-omoplata-chain",
-  "bjj-defensive-frames-guide",
-  "bjj-arm-in-guillotine",
-  "bjj-arm-drag",
-  "bjj-arm-defense-guide",
-  "bjj-arm-control-bjj"
+  "bjj-armbar-omoplata-chain"
  ],
  "notes": {},
- "source_sha1": "18bfce9bb87ec1bbbf48cc5310add2bd725a54c9"
+ "source_sha1": "f3a1331c03c9c6201cae6e0860ec923c8c246345"
 }

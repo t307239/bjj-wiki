@@ -231,6 +231,11 @@ jobs:
         id: layout_frame
         run: python3 scripts/normalize_layout.py --check
 
+      # 白地1列の型に合わせた引き算が全ページに当たっているか（使い回しの節・案内の重なり・黒地の直書き）
+      - name: Check white template (simplify_pages --check)
+        id: white_template
+        run: python3 scripts/simplify_pages.py --check
+
       - name: Notify Telegram on Critical
         if: failure()
         env:

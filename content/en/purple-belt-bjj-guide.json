@@ -22,28 +22,28 @@
    ]
   },
   {
-   "heading": "🥋 What Changes at Purple Belt",
+   "heading": "What Changes at Purple Belt",
    "id": null,
    "blocks": [
     "<p>You're expected to have a complete game — offense and defense from multiple positions. Purple belts are often asked to help teach lower belts, which forces a deeper understanding of mechanics.</p>"
    ]
   },
   {
-   "heading": "🔑 Technical Priorities",
+   "heading": "Technical Priorities",
    "id": null,
    "blocks": [
     "<ul><li><a href=\"leg-locks.html\">Leg lock fundamentals</a> — heel hooks, reaping concepts, entering the leg entanglement</li><li><a href=\"guard-passing.html\">Systematic guard passing</a> — not just one pass, but a connected passing game</li><li><a href=\"back-control.html\">Back control offense</a> — multiple ways to take and finish from the back</li><li>Pressure passing — knee slide, torreando, body-lock passing</li><li>Wrestle-up sequences from bottom positions</li></ul>"
    ]
   },
   {
-   "heading": "💡 The Purple Belt Trap to Avoid",
+   "heading": "The Purple Belt Trap to Avoid",
    "id": null,
    "blocks": [
     "<p>Purple belts often get addicted to complexity — trying every new technique from social media. The fix: <strong>depth over breadth</strong>. Master 5 techniques completely rather than half-knowing 50.</p>"
    ]
   },
   {
-   "heading": "❓ FAQ",
+   "heading": "FAQ",
    "id": null,
    "blocks": [
     "<p>How long does purple belt take?</p>",
@@ -55,24 +55,10 @@
    ]
   },
   {
-   "heading": "🥋 Advanced Purple Belt Techniques",
+   "heading": "Advanced Purple Belt Techniques",
    "id": null,
    "blocks": [
     "<p><a href=\"heel-hook.html\">Heel Hook— Powerful leg lock</a><a href=\"kneebar.html\">Kneebar— Straight knee submission</a><a href=\"calf-slicer.html\">Calf Slicer— Compression leg lock</a><a href=\"50-50-guard.html\">50/50 Guard— Leg entanglement position</a><a href=\"lasso-guard.html\">Lasso Guard— Sleeve and leg control</a><a href=\"bjj-de-la-riva-system.html\">De La Riva Guard— Outside leg hooking guard</a><a href=\"deep-half-guard.html\">Deep Half Guard— Under-the-leg half guard</a><a href=\"north-south-choke.html\">North-South Choke— Chest-to-face choke</a><a href=\"baseball-choke.html\">Baseball Choke— Collar choke from top</a></p>"
-   ]
-  },
-  {
-   "heading": "Common Mistakes in Purple Belt Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
    ]
   }
  ],
@@ -96,14 +82,8 @@
   "bjj-belt-promotion-tips",
   "bjj-black-belt-guide",
   "bjj-black-belt-mindset",
-  "bjj-blue-belt-game",
-  "bjj-purple-belt-guide",
-  "bjj-purple-belt-requirements",
-  "bjj-purple-belt-refinement",
-  "bjj-purple-belt-curriculum",
-  "white-belt-bjj-guide",
-  "blue-belt-bjj-guide"
+  "bjj-blue-belt-game"
  ],
  "notes": {},
- "source_sha1": "fd26a49d898b185ed313b69477caf7e7889ecff7"
+ "source_sha1": "708a91f7b68cfbe4e40681bb8b95925a9c6f37b4"
 }

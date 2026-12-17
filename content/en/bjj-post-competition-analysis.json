@@ -47,39 +47,9 @@
    "blocks": [
     "<p>Incorporate this material into your weekly training plan. Set specific goals for each session and track your progress over 4-6 week blocks to measure genuine improvement.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Post Competition Analysis",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Post Competition Analysis?",
-   "a": "Most practitioners develop functional competency with Post Competition Analysis within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Post Competition Analysis effective for beginners?",
-   "a": "Yes. Post Competition Analysis is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Post Competition Analysis?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Post Competition Analysis?",
-   "a": "BJJ is a linked system. Post Competition Analysis flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "How do I objectively analyze my BJJ matches after a competition?",
    "a": "Record your matches and watch them back without emotion. Focus on identifying recurring patterns in your offense and defense, noting what worked and what didn't. Look for specific transitions, submission attempts, and escapes that were successful or unsuccessful."
@@ -111,11 +81,8 @@
   "adcc-rules",
   "bjj-competition-anxiety-guide",
   "bjj-belt-system",
-  "bjj-bottom-game-mastery",
-  "bjj-post-match-analysis",
-  "bjj-video-analysis-guide",
-  "bjj-post-training-nutrition"
+  "bjj-bottom-game-mastery"
  ],
  "notes": {},
- "source_sha1": "bf28ea00ebbf243e5a98a664293551ce780bcc34"
+ "source_sha1": "2e59aa30b331aacd9d795fe3fe2ea5ec2d2beff8"
 }

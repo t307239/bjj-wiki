@@ -41,20 +41,6 @@
     "<table><tr><th>Pass</th><th>Setup</th><th>Key Detail</th></tr><tr><td>Over-Under Pass</td><td>One arm over their leg, one under</td><td>Drop hip to mat, slide through</td></tr><tr><td>Smash Pass (Half Guard)</td><td>Flatten them from half guard</td><td>Hip to hip, kill the underhook</td></tr><tr><td>Headquarters Position</td><td>Knee in middle, control nearside hip</td><td>Transition to knee cut or torreando</td></tr></table>",
     "<p><strong>💡 Elite secret:</strong> The goal isn't to pass quickly — it's to make them quit defending. Pressure passers want their opponent exhausted before the pass completes.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Top Game Pressure",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -91,14 +77,8 @@
   "bjj-folding-pass-guide",
   "bjj-knee-cut-details",
   "bjj-knee-slice-pass-system",
-  "bjj-long-step-pass-guide",
-  "bjj-pressure-top-game",
-  "bjj-top-game-guide",
-  "bjj-pressure-pressure-game-guide",
-  "bjj-top-game-system",
-  "bjj-top-game-plan",
-  "bjj-top-game-fundamentals"
+  "bjj-long-step-pass-guide"
  ],
  "notes": {},
- "source_sha1": "1c6282b303bcdf2bada27e617c7d7f7195f254b7"
+ "source_sha1": "fd582ca5f0501e65b934206c3faa68a398fba07e"
 }

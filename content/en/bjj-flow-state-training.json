@@ -58,22 +58,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Flow State Training?",
-   "a": "Most practitioners develop functional competency with Flow State Training within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Flow State Training effective for beginners?",
-   "a": "Yes. Flow State Training is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Flow State Training?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Flow State Training?",
-   "a": "BJJ is a linked system. Flow State Training flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "I'm struggling to maintain a consistent flow during BJJ flow state training, my movements feel jerky and disconnected, what specific body mechanics can I focus on to create smoother transitions?",
    "a": "Focus on initiating transitions from your core and hips, not just your limbs. Engage your posterior chain by driving your hips into the mat for guard retention or exploding them upwards for escapes, ensuring a continuous transfer of energy through your body."
   },
@@ -106,14 +90,8 @@
   "bjj-drilling-methodology",
   "bjj-drilling-vs-rolling",
   "bjj-injury-prevention-training",
-  "bjj-injury-prevention-guide",
-  "bjj-flow-state-bjj",
-  "bjj-travel-training",
-  "bjj-transfer-of-training",
-  "bjj-training-with-beginners",
-  "bjj-training-with-advanced",
-  "bjj-training-tips"
+  "bjj-injury-prevention-guide"
  ],
  "notes": {},
- "source_sha1": "5d8e3187d521b2bbd6b5183306136fc2e15c4ddd"
+ "source_sha1": "31cea4cc0fabc90f7b4afad60cd7a77a43740a63"
 }

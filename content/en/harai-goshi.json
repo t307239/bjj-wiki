@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Incorrect Knee Extension:</strong> Extending your right knee straight up instead of sweeping behind the opponent's thigh can hyperextend your knee joint, potentially tearing the ACL or MCL.</li><li><strong>Over-Reliance on Arm Strength:</strong> Pulling solely with your arms without proper hip engagement and weight transfer can strain your shoulders and elbows, leading to rotator cuff tears or epicondylitis.</li><li><strong>Stiff Leg Sweep:</strong> Attempting to sweep with a stiff, unbent right leg can lead to a posterior cruciate ligament (PCL) injury if the opponent resists by pushing forward, or a calf muscle tear from an awkward angle.</li><li><strong>Poor Base During Entry:</strong> Stepping too close or too far, or not maintaining a stable staggered stance, can result in you losing balance and falling awkwardly, risking ankle sprains or knee ligament damage.</li></ul>"
@@ -71,9 +71,8 @@
   "single-leg-takedown",
   "osoto-gari",
   "ankle-pick",
-  "ippon-seoi-nage",
-  "snap-down"
+  "ippon-seoi-nage"
  ],
  "notes": {},
- "source_sha1": "487aaa15e3038cd6d2e167d6c5ec8f7eec25112d"
+ "source_sha1": "ab65441e25bc9a11928e705694ea5fc8630f6376"
 }

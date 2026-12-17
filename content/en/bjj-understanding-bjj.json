@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Understanding Bjj?",
-   "a": "Most practitioners develop functional competency with Understanding Bjj within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Understanding Bjj effective for beginners?",
-   "a": "Yes. Understanding Bjj is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Understanding Bjj?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Understanding Bjj?",
-   "a": "BJJ is a linked system. Understanding Bjj flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "How do I truly understand the 'why' behind BJJ techniques, not just the 'how'?",
    "a": "This involves constant self-analysis and questioning. Ask yourself why a certain grip is used, why a specific angle is important, and what your opponent's likely reactions are at each stage. Study the principles of leverage, body mechanics, and pressure, not just the isolated movements."
   },
@@ -106,13 +90,8 @@
  ],
  "videos": [],
  "related": [
-  "bjj-referee-understanding",
-  "bjj-underhook-to-back",
-  "bjj-upa-escape-guide",
-  "bjj-underhook-system-bjj",
-  "bjj-upa-variations-guide",
-  "bjj-underhook-pass-guide"
+  "bjj-referee-understanding"
  ],
  "notes": {},
- "source_sha1": "2dd701cd18239fda08e852e4b099a896447113fd"
+ "source_sha1": "f9484eaf4a2019420a6bfec7996ccb72f20e15a8"
 }

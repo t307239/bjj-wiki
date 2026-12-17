@@ -65,22 +65,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Periodization Training?",
-   "a": "Most practitioners develop functional competency with Periodization Training within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Periodization Training effective for beginners?",
-   "a": "Yes. Periodization Training is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Periodization Training?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Periodization Training?",
-   "a": "BJJ is a linked system. Periodization Training flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What is BJJ periodization training and why is it important for advanced practitioners?",
    "a": "BJJ periodization is a structured approach to training that divides your Jiu-Jitsu journey into distinct phases, each with specific goals. It's crucial for advanced practitioners to avoid plateaus, optimize performance for competitions, and prevent overtraining by strategically managing training intensity and focus."
   },
@@ -113,14 +97,8 @@
   "bjj-drilling-methodology",
   "bjj-drilling-vs-rolling",
   "bjj-flow-state-training",
-  "bjj-injury-prevention-training",
-  "bjj-periodization-guide",
-  "bjj-periodization-bjj",
-  "bjj-periodization",
-  "bjj-travel-training",
-  "bjj-transfer-of-training",
-  "bjj-training-with-beginners"
+  "bjj-injury-prevention-training"
  ],
  "notes": {},
- "source_sha1": "9f4cb8f9f1168ebd440a01cdb1135c4190936bf3"
+ "source_sha1": "c17b928de429c9c4e6585b574d44228f10098167"
 }

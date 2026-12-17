@@ -47,20 +47,6 @@
    "blocks": [
     "<p>When winning: keep moving, don't stall. Stalling leads to advantages for the opponent and can change the match outcome. The best way to protect a lead is to keep pursuing submissions — an opponent defending a sub can't <strong>attack</strong>.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Competition Strategy",
-   "id": null,
-   "blocks": [
-    "<h3>Losing Hip Position</h3>",
-    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
-    "<h3>Neglecting <strong>Grip</strong> Fighting</h3>",
-    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any <strong>technique</strong> begins.</p>",
-    "<h3>Telegraphing Attacks</h3>",
-    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
-    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
-    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
-   ]
   }
  ],
  "faq": [
@@ -97,12 +83,8 @@
   "bjj-bracket-strategy-guide",
   "bjj-tournament-bracket-strategy",
   "bjj-tournament-strategy",
-  "bjj-guard-pull-system",
-  "bjj-points-strategy-guide",
-  "bjj-points-strategy",
-  "bjj-overtime-strategy-bjj",
-  "bjj-nogi-strategy"
+  "bjj-guard-pull-system"
  ],
  "notes": {},
- "source_sha1": "34333a52eb53bb6c1d4b1261dd2f42840acf598b"
+ "source_sha1": "2538fd12889da5074a450cf9fd83c8c23b1279f9"
 }

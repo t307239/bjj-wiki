@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Snap Down Details?",
-   "a": "Most practitioners develop functional competency with Snap Down Details within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Snap Down Details effective for beginners?",
-   "a": "Yes. Snap Down Details is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Snap Down Details?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Snap Down Details?",
-   "a": "BJJ is a linked system. Snap Down Details flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "How do I get a strong snap down without hurting my own arms?",
    "a": "Focus on using your lats and back muscles to pull their head down, not just your biceps. Keep your elbows tucked in and maintain a strong grip on their head or collar."
   },
@@ -110,14 +94,8 @@
   "bjj-takedown-entry-systems",
   "bjj-takedown-mastery-guide",
   "bjj-takedowns-guide",
-  "bjj-clinch-work-bjj",
-  "snap-down",
-  "bjj-snap-down-guide",
-  "bjj-shrimping-details",
-  "bjj-omoplata-details",
-  "bjj-kimura-details-bjj",
-  "bjj-guillotine-details"
+  "bjj-clinch-work-bjj"
  ],
  "notes": {},
- "source_sha1": "c1eb084f2c0a2ed54f8fcc9727c72ce4a3636046"
+ "source_sha1": "dc25b994e90842d66cb88107f195f7e5eda28fbb"
 }

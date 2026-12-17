@@ -59,22 +59,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Game Plan?",
-   "a": "Most practitioners develop functional competency with Game Plan within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Game Plan effective for beginners?",
-   "a": "Yes. Game Plan is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Game Plan?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Game Plan?",
-   "a": "BJJ is a linked system. Game Plan flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "As a complete beginner in BJJ, how can I start developing a simple game plan for my rolling sessions without getting overwhelmed by all the techniques?",
    "a": "Focus on establishing dominant positions like side control or mount, and then work towards a specific submission from that position, such as an armbar or cross-collar choke. To achieve side control, drive your chest into your opponent's torso while keeping your hips low and your shoulder pressed into their neck, preventing them from bridging or shrimping away."
   },
@@ -107,11 +91,8 @@
   "bjj-game-plan-building",
   "bjj-defensive-game-plan",
   "bjj-advanced-game-plan",
-  "bjj-beginner-game-plan",
-  "bjj-top-game-plan",
-  "bjj-intermediate-game-plan",
-  "bjj-guard-game-plan"
+  "bjj-beginner-game-plan"
  ],
  "notes": {},
- "source_sha1": "1f53411bfdb29043170e7e2a6d32fcefe89054b9"
+ "source_sha1": "250bb5e164b147dd24ea6382250df4a93f0c3e4f"
 }

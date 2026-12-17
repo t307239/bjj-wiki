@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Incorrect Hooking Leg Placement:</strong> Placing the instep too high on the thigh or too low on the calf can lead to the hook slipping or your opponent easily stepping over it, risking a knee hyperextension injury.</li><li><strong>Over-Extending the Back:</strong> Leaning back too far without proper hip engagement to absorb weight can strain the lower back, especially when the opponent applies pressure forward.</li><li><strong>Gripping Too Tightly on the Shin:</strong> Gripping only the shin without controlling the ankle can allow your opponent to spin out of the position, potentially causing shoulder joint damage from an uncontrolled rotation.</li></ul>"
@@ -75,9 +75,8 @@
   "open-guard",
   "half-guard",
   "spider-guard",
-  "de-la-riva-guard",
-  "guard-pass"
+  "de-la-riva-guard"
  ],
  "notes": {},
- "source_sha1": "7617a39face864ef143f982c1cbad9e6dd32b13c"
+ "source_sha1": "201fe2b3f5af2c434d7a99a06e100533f91f6372"
 }

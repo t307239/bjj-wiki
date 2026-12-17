@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Knee Hyperextension:</strong> A white belt might try to \"kick\" their leg out to entangle, leading to their knee buckling outwards. This can cause ACL or MCL tears as the medial or lateral collateral ligaments are stretched beyond their capacity. The correct movement is a controlled circling motion of the leg, using the hip and core to guide it.</li><li><strong>Ankle and Foot Sprains:</strong> Attempting to force the leg entanglement by twisting the ankle inwards or outwards can lead to severe ankle sprains or even fractures. The correct technique involves aligning the leg and foot naturally with the opponent's limb, not forcing it.</li><li><strong>Hip Flexor Strain:</strong> A white belt might overextend their hips trying to create leverage without proper core engagement, resulting in a painful hip flexor strain. The correct approach is to drive the hips *into* the opponent's thigh with a braced core, not to simply push outwards.</li></ul>"
@@ -75,10 +75,8 @@
   "open-guard",
   "half-guard",
   "spider-guard",
-  "de-la-riva-guard",
-  "x-guard",
-  "ankle-lock"
+  "de-la-riva-guard"
  ],
  "notes": {},
- "source_sha1": "a8881404396dc7354eab9c32b11effec2ff41f8b"
+ "source_sha1": "e37ecb2b9f1ca65e49d385871dc70a68686bd316"
 }

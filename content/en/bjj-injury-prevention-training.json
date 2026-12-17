@@ -47,39 +47,9 @@
    "blocks": [
     "<p>Incorporate this material into your weekly training plan. Set specific goals for each session and track your progress over 4-6 week blocks to measure genuine improvement.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Injury Prevention Training",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Injury Prevention Training?",
-   "a": "Most practitioners develop functional competency with Injury Prevention Training within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Injury Prevention Training effective for beginners?",
-   "a": "Yes. Injury Prevention Training is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Injury Prevention Training?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Injury Prevention Training?",
-   "a": "BJJ is a linked system. Injury Prevention Training flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why does my neck feel sore and stiff after my first few Brazilian Jiu-Jitsu classes, and how can I prevent this pain when learning BJJ?",
    "a": "Neck soreness often results from passively resisting grips or allowing your head to be pulled into awkward positions. To prevent this, actively use your shoulders and upper back muscles to maintain a strong neck posture, keeping your chin tucked slightly and avoiding letting your opponent isolate your head. Think of your neck as a column, not a flexible straw, and engage your posterior chain to support it."
@@ -113,13 +83,8 @@
   "bjj-drilling-methodology",
   "bjj-drilling-vs-rolling",
   "bjj-flow-state-training",
-  "bjj-injury-prevention-guide",
-  "bjj-injury-prevention",
-  "bjj-knee-injury-prevention",
-  "bjj-travel-training",
-  "bjj-transfer-of-training",
-  "bjj-training-with-beginners"
+  "bjj-injury-prevention-guide"
  ],
  "notes": {},
- "source_sha1": "48e5ce97f731c1c23ecb98f863480df9b0a3ac67"
+ "source_sha1": "87aea07b38f4d5e11c6c2029c59edd3c5e84d8da"
 }

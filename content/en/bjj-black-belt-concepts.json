@@ -65,22 +65,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Black Belt Concepts?",
-   "a": "Most practitioners develop functional competency with Black Belt Concepts within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Black Belt Concepts effective for beginners?",
-   "a": "Yes. Black Belt Concepts is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Black Belt Concepts?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Black Belt Concepts?",
-   "a": "BJJ is a linked system. Black Belt Concepts flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Why do I feel like I'm constantly getting my guard passed when trying to implement Black Belt Concepts in BJJ, especially when my opponent is much bigger than me?",
    "a": "When facing a larger opponent, your guard retention with Black Belt Concepts is likely failing because you're not effectively using your hips and legs to create frames and distance. Instead of pushing directly against their mass, focus on creating off-angles with your hips to break their posture and prevent them from establishing a strong base, forcing them to re-adjust their weight distribution."
   },
@@ -105,14 +89,8 @@
   "bjj-guard-concepts-advanced",
   "bjj-guard-pull-strategy-advanced",
   "bjj-absolute-division-bjj",
-  "bjj-absolute-division-strategy",
-  "bjj-black-belt-guide",
-  "bjj-black-belt-requirements",
-  "bjj-black-belt-mindset",
-  "how-long-to-black-belt-bjj",
-  "white-belt-bjj-guide",
-  "purple-belt-bjj-guide"
+  "bjj-absolute-division-strategy"
  ],
  "notes": {},
- "source_sha1": "f38bbba6482c006458666cb4aa5ef63a1cbeaaa3"
+ "source_sha1": "4663202e1bfaac32f8029a502ba98ec9f3e776e9"
 }

@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Foam Rolling Bjj?",
-   "a": "Most practitioners develop functional competency with Foam Rolling Bjj within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Foam Rolling Bjj effective for beginners?",
-   "a": "Yes. Foam Rolling Bjj is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Foam Rolling Bjj?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Foam Rolling Bjj?",
-   "a": "BJJ is a linked system. Foam Rolling Bjj flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Why does my neck feel stiff and sore after foam rolling my upper back for BJJ?",
    "a": "When foam rolling your upper back, avoid directly rolling over your cervical spine (neck). Instead, focus on the musculature of your thoracic spine and shoulder blades, keeping your neck relaxed and supported by your hands or the floor to prevent hyperextension and strain."
   },
@@ -112,10 +96,8 @@
   "bjj-rolling-kneebar-guide",
   "bjj-flow-rolling",
   "bjj-rolling-tips",
-  "bjj-flow-rolling-advanced",
-  "bjj-live-rolling-progression",
-  "bjj-flow-rolling-benefits"
+  "bjj-flow-rolling-advanced"
  ],
  "notes": {},
- "source_sha1": "ba8b038d81c12244688a26c703d6a948ce275fd2"
+ "source_sha1": "2ef59c9e644fc342bacd07d28fbc3048363cb3d4"
 }

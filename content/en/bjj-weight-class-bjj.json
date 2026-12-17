@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Weight Class Bjj?",
-   "a": "Most practitioners develop functional competency with Weight Class Bjj within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Weight Class Bjj effective for beginners?",
-   "a": "Yes. Weight Class Bjj is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Weight Class Bjj?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Weight Class Bjj?",
-   "a": "BJJ is a linked system. Weight Class Bjj flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What is a weight class in BJJ?",
    "a": "A weight class is a division in BJJ competitions that groups competitors of similar body weight. This ensures fairer matches by preventing larger, heavier individuals from competing against significantly smaller opponents."
   },
@@ -112,14 +96,8 @@
   "adcc-rules",
   "bjj-competition-anxiety-guide",
   "bjj-belt-system",
-  "bjj-bottom-game-mastery",
-  "bjj-weight-distribution-guide",
-  "bjj-weight-cutting",
-  "bjj-weight-classes-guide",
-  "bjj-weight-advantage-bjj",
-  "bjj-cutting-weight-bjj",
-  "bjj-competition-weight-cutting"
+  "bjj-bottom-game-mastery"
  ],
  "notes": {},
- "source_sha1": "9ffe609d6a975b820b533b178b92d761ef0c3638"
+ "source_sha1": "084fc804a3cca47ca073eb2424e0a0cb3e727c6d"
 }

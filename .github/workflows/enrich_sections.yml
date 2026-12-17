@@ -62,6 +62,9 @@ jobs:
           fi
 
       # enrich_sections.py は </footer> の手前に節を足すため、共通レイアウトの枠へ戻してから検査する
+      - name: Simplify pages (white one-column template)
+        run: python scripts/simplify_pages.py --apply --lang "${{ steps.lang.outputs.lang }}"
+
       - name: Normalize page layout (common template frame)
         run: python scripts/normalize_layout.py --apply --lang "${{ steps.lang.outputs.lang }}"
 

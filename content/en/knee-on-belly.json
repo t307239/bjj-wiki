@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Placing the knee directly on the opponent's hip bone and applying downward pressure: This can cause direct impact trauma to the hip joint and surrounding ligaments, potentially leading to contusions or sprains. The correct alternative is to place the knee on the sternum or upper abdomen, distributing weight across the torso.</li><li>Resting the entire body weight on the knee without a stable base: This can lead to hyperextension of the knee joint or direct pressure on the patella, risking cartilage damage or ligament strain. The correct alternative is to maintain a tripod base with the supporting foot and hand, driving hips forward.</li><li>Forcing the knee into the opponent's groin area: This is a dangerous and potentially injurious move that can cause severe pain and internal damage. The correct alternative is to keep the knee placement on the sternum or upper abdomen.</li></ul>"
@@ -75,10 +75,8 @@
   "back-mount",
   "side-control",
   "north-south",
-  "s-mount",
-  "guard-pass",
-  "pressure-pass"
+  "s-mount"
  ],
  "notes": {},
- "source_sha1": "7524622ce307c4578697aa23cf2db05e52935304"
+ "source_sha1": "cb1e269bc83c3e84a87361a89dc595987e5ec1ca"
 }

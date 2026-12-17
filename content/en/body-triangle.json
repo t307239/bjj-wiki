@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Extending your legs straight and attempting to \"lock\" with minimal hip pressure: This strains your knee ligaments (ACL/MCL) as they are forced into hyperextension, and allows the opponent to easily \"stack\" you.</li><li>Gripping your own shin with your foot instead of pressing it into your own calf: This creates a loose connection, allowing the opponent to create space by shrugging their shoulders, potentially leading to a neck crank if your head is not controlled.</li><li>Trying to \"pull\" the opponent down with arm grips without hip engagement: This compromises your base and can lead to your hips being lifted or your guard being passed, risking shoulder impingement from awkward arm positioning.</li></ul>"
@@ -73,11 +73,8 @@
   "back-mount",
   "side-control",
   "north-south",
-  "knee-on-belly",
-  "closed-guard",
-  "triangle-choke",
-  "guard-pass"
+  "knee-on-belly"
  ],
  "notes": {},
- "source_sha1": "aa16207b1255633dc9e9fac61d15fc4470d4e6b3"
+ "source_sha1": "3f6f9f12ef92a807fc7ebc1de74e1353929694c2"
 }

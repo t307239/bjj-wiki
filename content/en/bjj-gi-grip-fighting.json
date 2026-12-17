@@ -29,53 +29,9 @@
    "blocks": [
     "<p><strong>💡 Pro Tip:</strong> Master the fundamentals first before attempting advanced variations.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Gi Grip Fighting",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
-  },
-  {
-   "heading": "Training Tips for Gi Grip Fighting",
-   "id": null,
-   "blocks": [
-    "<h3>Shadow Drill at Full Speed</h3>",
-    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
-    "<h3>Use a Skilled Partner</h3>",
-    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
-    "<h3>Isolate Weak Phases</h3>",
-    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
-    "<h3>Compete in Tournaments</h3>",
-    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Gi Grip Fighting?",
-   "a": "Most practitioners develop functional competency with Gi Grip Fighting within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Gi Grip Fighting effective for beginners?",
-   "a": "Yes. Gi Grip Fighting is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Gi Grip Fighting?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Gi Grip Fighting?",
-   "a": "BJJ is a linked system. Gi Grip Fighting flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "As a new white belt, why do I feel like I'm constantly losing my grips during Gi grip fighting, and what specific arm and wrist movements should I focus on to maintain control?",
    "a": "To maintain grips, focus on creating a 'hook' with your fingers and thumb, wrapping around the opponent's gi. Engage your forearm muscles to create a stable, bent elbow position, preventing your opponent from straightening your arm and breaking your grip by pulling."
@@ -109,12 +65,8 @@
   "bjj-grip-fighting-guide",
   "bjj-grip-strip-guide",
   "bjj-two-on-one-guide",
-  "bjj-collar-grip-guide",
-  "bjj-no-gi-grip-fighting",
-  "bjj-grip-fighting",
-  "bjj-grip-fighting-advanced",
-  "bjj-gi-grip-fundamentals"
+  "bjj-collar-grip-guide"
  ],
  "notes": {},
- "source_sha1": "f350385ec5c231a0e5a3e98df31ed8b3aa13a0a8"
+ "source_sha1": "02092c9b430e141360fac2a09b6a7d4879b91178"
 }

@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Incorrectly extending your hooking leg: This can place excessive torque on your opponent's knee joint, leading to ACL or MCL tears for them, and potential strain on your own hamstring if not controlled.</li><li>Gripping too low on the opponent's leg: If you grip their ankle or lower shin, you lose leverage and create an opening for them to pass; the correct grip is high on the thigh.</li><li>Allowing the opponent to establish heavy pressure on your hips: This closes the distance and negates your frame, potentially leading to your guard being passed and your hip flexors being strained from overextension.</li></ul>"
@@ -69,9 +69,8 @@
   "open-guard",
   "half-guard",
   "spider-guard",
-  "de-la-riva-guard",
-  "guard-pass"
+  "de-la-riva-guard"
  ],
  "notes": {},
- "source_sha1": "f80fb776b9deab213f9665f77364e61bc179028b"
+ "source_sha1": "0f2dbf56dc055c74180099ce92b14a7bfdccfea4"
 }

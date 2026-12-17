@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Attempting to lift the opponent by their legs without driving your hips forward can strain your lower back and shoulders, as the lifting force is applied incorrectly through the spine.</li><li>Driving your head directly into the opponent's chest without a strong base can lead to neck hyperextension and potential injury; always maintain head-up posture with your gaze forward.</li><li>Grabbing the opponent's ankles instead of the pant legs above the knee reduces leverage and can lead to your hands slipping, resulting in a loss of control and potential wrist sprains from uncontrolled movements.</li></ul>"
@@ -73,10 +73,8 @@
   "torreando-pass",
   "knee-slice-pass",
   "leg-drag-pass",
-  "headquarters-pass",
-  "closed-guard",
-  "pressure-pass"
+  "headquarters-pass"
  ],
  "notes": {},
- "source_sha1": "22f64f6cc640e3816ca7a693599db5300b2a0f39"
+ "source_sha1": "de8d5f56962b298641d55402fe32628335c42407"
 }

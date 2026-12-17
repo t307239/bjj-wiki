@@ -47,39 +47,9 @@
    "blocks": [
     "<p>Use KOB as a hub for transitions: to mount by stepping over, to north-south by walking around the head, to back by following their roll, and to the opposite side by swimming through. The <strong>kimura</strong> trap is particularly effective from KOB, as the opponent's instinct to push the knee exposes the arm.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Knee On Belly Advanced",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping <strong>Drilling</strong></h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Knee On Belly Advanced?",
-   "a": "Most practitioners develop functional competency with Knee On Belly Advanced within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Knee On Belly Advanced effective for beginners?",
-   "a": "Yes. Knee On Belly Advanced is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Knee On Belly Advanced?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Knee On Belly Advanced?",
-   "a": "BJJ is a linked system. Knee On Belly Advanced flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "How do I prevent my opponent from bridging out of knee on belly?",
    "a": "To counter the bridge, focus on maintaining a strong base and hip pressure. Shift your weight forward and slightly to the side of their bridging hip, using your shin to control their hip line and your free leg to create a barrier."
@@ -113,14 +83,8 @@
   "bjj-flow-rolling-advanced",
   "bjj-transition-game-advanced",
   "bjj-back-attacks-advanced",
-  "bjj-advanced-transitions-guide",
-  "knee-on-belly",
-  "bjj-knee-on-belly-guide",
-  "bjj-knee-on-belly",
-  "bjj-knee-on-belly-transitions",
-  "bjj-knee-on-belly-system",
-  "bjj-knee-on-belly-escape"
+  "bjj-advanced-transitions-guide"
  ],
  "notes": {},
- "source_sha1": "2913d8a0ebf093cedf34858136bdab202204c91e"
+ "source_sha1": "2d1bdd1c2964d7af1a15eaeddf9c430171395161"
 }

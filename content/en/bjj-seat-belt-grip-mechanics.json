@@ -51,22 +51,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Seat Belt Grip Mechanics?",
-   "a": "Most practitioners develop functional competency with Seat Belt Grip Mechanics within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Seat Belt Grip Mechanics effective for beginners?",
-   "a": "Yes. Seat Belt Grip Mechanics is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Seat Belt Grip Mechanics?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Seat Belt Grip Mechanics?",
-   "a": "BJJ is a linked system. Seat Belt Grip Mechanics flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What is the seat belt grip in BJJ?",
    "a": "The seat belt grip is a fundamental control position from the back where one arm is over the opponent's shoulder and the other is under their armpit, creating a secure \"seat belt\" around their torso. It's a foundational control for many offensive attacks."
   },
@@ -97,14 +81,8 @@
   "bjj-grip-breaks-system",
   "bjj-back-control-body-triangle",
   "bjj-back-control-mastery",
-  "bjj-back-control-pressure",
-  "seat-belt-control",
-  "bjj-seat-belt-control-guide",
-  "bjj-back-escape-seat-belt-guide",
-  "white-belt-bjj-guide",
-  "purple-belt-bjj-guide",
-  "blue-belt-bjj-guide"
+  "bjj-back-control-pressure"
  ],
  "notes": {},
- "source_sha1": "1027327dd772f823dab1840107b1fc7dc880d1f6"
+ "source_sha1": "b1851877f5741d6f9c1d222547bfd0ab51e97305"
 }

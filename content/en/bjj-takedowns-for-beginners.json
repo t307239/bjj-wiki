@@ -57,7 +57,7 @@
    ]
   },
   {
-   "heading": "❓ FAQ",
+   "heading": "FAQ",
    "id": null,
    "blocks": [
     "<p>Do I need to learn takedowns for BJJ?</p>",
@@ -88,14 +88,8 @@
   "double-leg-takedown",
   "single-leg-takedown",
   "hip-throw",
-  "bjj-competition-guide",
-  "bjj-arm-drag-takedown",
-  "bjj-clinch-to-takedown",
-  "bjj-collar-tie-takedowns",
-  "bjj-double-leg-takedown-system",
-  "bjj-double-leg-takedown",
-  "bjj-high-crotch-takedown"
+  "bjj-competition-guide"
  ],
  "notes": {},
- "source_sha1": "c1401901798e37516c0bd40e3202c4e46b955b65"
+ "source_sha1": "586e30d405fc12771b24a234a339abde3ab84ccf"
 }

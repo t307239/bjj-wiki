@@ -276,11 +276,11 @@ function showFinal(){
   document.getElementById('final-rounds').textContent=TOTAL_ROUNDS;
   const pct=state.wins/TOTAL_ROUNDS;
   let belt,beltStyle,msg;
-  if(pct>=0.9){belt='🖤 Desempenho Faixa-Preta';beltStyle='background:#222;color:#fff;border:2px solid #ffd700;';msg='Tomada de decisão de elite. Seu QI de BJJ é nível campeonato.';}
+  if(pct>=0.9){belt='🖤 Desempenho Faixa-Preta';beltStyle='background:#1d1d1f;color:#fff;border:2px solid #ffd700;';msg='Tomada de decisão de elite. Seu QI de BJJ é nível campeonato.';}
   else if(pct>=0.7){belt='🤎 Desempenho Faixa-Marrom';beltStyle='background:#8b4513;color:#fff;';msg='Fundamentos sólidos e bons instintos. Jogo completo com algumas lacunas.';}
   else if(pct>=0.5){belt='💜 Desempenho Faixa-Roxa';beltStyle='background:#7b2fbe;color:#fff;';msg='Acima da média. Você conhece as técnicas, mas timing e setups precisam de trabalho.';}
   else if(pct>=0.3){belt='💙 Desempenho Faixa-Azul';beltStyle='background:#1a6bcc;color:#fff;';msg='Chegando lá! Você tem o vocabulário, agora drille os combos até ficarem automáticos.';}
-  else{belt='🤍 Desempenho Faixa-Branca';beltStyle='background:#ddd;color:#111;';msg='Todo mundo começa aqui. Estude as técnicas abaixo e volte amanhã.';}
+  else{belt='🤍 Desempenho Faixa-Branca';beltStyle='background:#ddd;color:#1d1d1f;';msg='Todo mundo começa aqui. Estude as técnicas abaixo e volte amanhã.';}
   const beltEl=document.getElementById('belt-earned');beltEl.textContent=belt;
   beltEl.style.cssText=beltStyle+'padding:.4rem 1.2rem;border-radius:6px;font-weight:800;font-size:1rem;';
   document.getElementById('final-message').textContent=msg;
@@ -291,9 +291,9 @@ function showFinal(){
 function restartGame(){state={round:0,wins:0,losses:0,draws:0};document.getElementById('final-screen').style.display='none';renderScenario();}
 updateHeader();renderScenario();
 </script>
-  <p style="font-size:.8rem;color:#c8e6c9;margin:0 0 12px">Sessões, técnicas e sequências. Grátis.</p>
+  <p style="font-size:.8rem;color:#1d1d1f;margin:0 0 12px">Sessões, técnicas e sequências. Grátis.</p>
   <a href="https://bjj-app.net/login?ref=wiki&page=sparring-simulator" style="display:block;background:#10B981;color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.85rem;text-align:center" onclick="gtag&&gtag('event','float_cta_click',{lang:'pt'})">Começar Grátis →</a>
-  <p style="font-size:.8rem;color:#c8e6c9;margin:0 0 12px">Sessões, técnicas e sequências. Grátis.</p>
+  <p style="font-size:.8rem;color:#1d1d1f;margin:0 0 12px">Sessões, técnicas e sequências. Grátis.</p>
   <a href="https://bjj-app.net/login?ref=wiki&page=sparring-simulator"
      style="display:block;background:#10B981;color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.85rem;text-align:center"
      onclick="gtag('event','float_cta_click',{lang:'pt'})">
@@ -370,8 +370,8 @@ updateHeader();renderScenario();
     <details><summary>Posso usar o 'Sparring Simulator' para treinar contra diferentes estilos de jogo?</summary><p>Sim, você pode simular diferentes tipos de oponentes e estilos de jogo, como um oponente que prefere <a href="../pt/closed-guard.html" style="color:var(--accent,#7c3aed);text-decoration:underline">Guarda Fechada</a>, um que busca o controle de joelho no peito, ou um que tenta muitas raspagens. Isso prepara você para uma variedade maior de situações que encontrará no tatame.</p></details>
 </section>
 
-<!-- z243-bottom-cta --><div class="z243-bottom-cta" style="margin:2rem 0;padding:24px 24px;background:linear-gradient(135deg,#0d2010 0%,#0a1a0d 100%);border:2px solid #2e7d32;border-radius:14px;text-align:center"><div style="font-weight:700;color:#a5d6a7;font-size:1.1rem;margin-bottom:6px">📱 Veja seu treino como um mapa de calor</div><div style="font-size:.9rem;color:#c8e6c9;margin-bottom:16px">Mapeie posições fracas. Acompanhe domínio de técnicas. Grátis.</div><a href="https://bjj-app.net/login?ref=wiki&page=bottom" style="display:inline-block;background:#10B981;color:#fff;padding:12px 28px;border-radius:10px;text-decoration:none;font-weight:700;font-size:1rem" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'bottom',lang:'pt'})">Abrir BJJ App — Grátis →</a></div>
-<footer style="margin:40px 0 0;padding:20px 16px;border-top:1px solid #1a2a3a;text-align:center"><p style="color:#546e7a;font-size:.72rem;line-height:1.6;max-width:600px;margin:0 auto">O conteúdo do BJJ Wiki é apenas para fins educacionais e não constitui instrução profissional. O Jiu-Jitsu Brasileiro envolve riscos inerentes de lesão. Sempre treine sob a supervisão de um instrutor qualificado. O BJJ App Inc. não assume responsabilidade por lesões resultantes da aplicação das técnicas aqui descritas. Pratique técnicas adequadas ao seu nível de experiência. Iniciantes devem focar nos fundamentos e evitar finalizações avançadas (<a href="../pt/heel-hook.html" style="color:var(--accent,#7c3aed);text-decoration:underline"><strong>Heel Hook</strong></a>s, kneebars) sem orientação de um instrutor.</p><p style="margin-top:12px;font-size:.85rem"><a href="../privacy.html" style="color:var(--muted);margin:0 8px">Política de Privacidade</a> · <a href="../about.html" style="color:var(--muted);margin:0 8px">Sobre</a></p></footer>
+<!-- z243-bottom-cta --><div class="z243-bottom-cta wb-cta"><div>Veja seu treino como um mapa de calor</div><div>Mapeie posições fracas. Acompanhe domínio de técnicas. Grátis.</div><a href="https://bjj-app.net/login?ref=wiki&page=bottom" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'bottom',lang:'pt'})">Abrir BJJ App — Grátis →</a></div>
+<footer style="margin:40px 0 0;padding:20px 16px;border-top:1px solid #e5e5ea;text-align:center"><p style="color:#6e6e73;font-size:.72rem;line-height:1.6;max-width:600px;margin:0 auto">O conteúdo do BJJ Wiki é apenas para fins educacionais e não constitui instrução profissional. O Jiu-Jitsu Brasileiro envolve riscos inerentes de lesão. Sempre treine sob a supervisão de um instrutor qualificado. O BJJ App Inc. não assume responsabilidade por lesões resultantes da aplicação das técnicas aqui descritas. Pratique técnicas adequadas ao seu nível de experiência. Iniciantes devem focar nos fundamentos e evitar finalizações avançadas (<a href="../pt/heel-hook.html" style="color:var(--accent,#7c3aed);text-decoration:underline"><strong>Heel Hook</strong></a>s, kneebars) sem orientação de um instrutor.</p><p style="margin-top:12px;font-size:.85rem"><a href="../privacy.html" style="color:var(--muted);margin:0 8px">Política de Privacidade</a> · <a href="../about.html" style="color:var(--muted);margin:0 8px">Sobre</a></p></footer>
 <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 <script>
 (function(){
@@ -409,10 +409,10 @@ updateHeader();renderScenario();
 })();
 </script>
 <!-- z243-float-cta -->
-<div id="z243-float" style="position:fixed;bottom:20px;right:20px;max-width:280px;background:#0d2010;border:1px solid #2e7d32;border-radius:14px;padding:16px 18px;box-shadow:0 4px 20px rgba(0,200,83,.15);z-index:999;display:none;animation:slideUp .3s ease">
-<button type="button" onclick="document.getElementById('z243-float').style.display='none';try{localStorage.setItem('z243_float_dismissed',Date.now())}catch(e){}" style="position:absolute;top:8px;right:12px;background:none;border:none;color:#546e7a;font-size:1rem;cursor:pointer;line-height:1" aria-label="Close">✕</button>
+<div id="z243-float" style="position:fixed;bottom:20px;right:20px;max-width:280px;background:#f5f5f7;border:1px solid #2e7d32;border-radius:14px;padding:16px 18px;box-shadow:0 4px 20px rgba(0,200,83,.15);z-index:999;display:none;animation:slideUp .3s ease">
+<button type="button" onclick="document.getElementById('z243-float').style.display='none';try{localStorage.setItem('z243_float_dismissed',Date.now())}catch(e){}" style="position:absolute;top:8px;right:12px;background:none;border:none;color:#6e6e73;font-size:1rem;cursor:pointer;line-height:1" aria-label="Close">✕</button>
 <div style="font-weight:700;color:#a5d6a7;margin-bottom:6px;font-size:.9rem">📱 Registre sua rola</div>
-<p style="font-size:.8rem;color:#c8e6c9;margin:0 0 12px">Mapa de calor, skill map, sequências. Grátis.</p>
+<p style="font-size:.8rem;color:#1d1d1f;margin:0 0 12px">Mapa de calor, skill map, sequências. Grátis.</p>
 <a href="https://bjj-app.net/login?ref=wiki&page=float" style="display:block;background:#10B981;color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.85rem;text-align:center" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'float',lang:'pt'})">Abrir Grátis →</a>
 </div>
 <style>@keyframes slideUp{from{transform:translateY(20px);opacity:0}to{transform:translateY(0);opacity:1}}</style>

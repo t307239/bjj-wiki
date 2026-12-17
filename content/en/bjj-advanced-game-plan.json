@@ -45,39 +45,9 @@
     "<ul><li>Trying too hard too soon (progress at your level)</li><li>Not drilling fundamentals enough</li><li>Expecting instant mastery</li><li>Not asking for feedback from experienced partners</li></ul>",
     "<p>Master this technique through dedication and consistent practice. Your BJJ will improve dramatically.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Advanced Game Plan",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Advanced Game Plan?",
-   "a": "Most practitioners develop functional competency with Advanced Game Plan within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Advanced Game Plan effective for beginners?",
-   "a": "Yes. Advanced Game Plan is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Advanced Game Plan?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Advanced Game Plan?",
-   "a": "BJJ is a linked system. Advanced Game Plan flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "When I try to set up the Game Plan for Advanced from guard, why does my opponent always seem to be able to post their arm and prevent me from getting the angle?",
    "a": "This often happens when you're not effectively using your hips to create space. Instead of just pulling your opponent's arm, focus on hip escaping to the side, creating a slight gap, and then driving your shoulder into their bicep to break their posture and secure the angle."
@@ -107,13 +77,8 @@
   "bjj-flow-rolling-advanced",
   "bjj-transition-game-advanced",
   "bjj-back-attacks-advanced",
-  "bjj-advanced-transitions-guide",
-  "bjj-game-plan",
-  "bjj-top-game-plan",
-  "bjj-intermediate-game-plan",
-  "bjj-guard-game-plan",
-  "bjj-game-plan-development"
+  "bjj-advanced-transitions-guide"
  ],
  "notes": {},
- "source_sha1": "8d1d43ee98923f95fba469f51f0ab210275bc75d"
+ "source_sha1": "fccf805f5dd40f4714044fe76c07d19df07eaccc"
 }

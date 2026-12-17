@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Error:</strong> Yanking the opponent's arm with straight arms and locked elbows. **Injury:** This can hyper-extend the elbow joint or cause shoulder impingement due to the excessive, uncontrolled force applied to the humerus and rotator cuff.</li><li><strong>Correction:</strong> Maintain a slight bend in your elbows and use a snapping motion originating from your shoulder and core, keeping the movement fluid and controlled.</li><li><strong>Error:</strong> Attempting the Arm Drag while flat on your back with no hip angle. **Injury:** This leaves your base unstable, making you vulnerable to sweeps and potentially straining your lower back as you try to generate force without proper leverage.</li><li><strong>Correction:</strong> Always establish a strong hip angle to your side before initiating the pull, ensuring your weight is distributed over your hip and not your spine.</li><li><strong>Error:</strong> Releasing the collar grip too early or not establishing a strong sleeve grip. **Injury:** This leads to a loss of control and can result in your arm being trapped or your opponent easily re-establishing posture, potentially causing wrist or elbow strain if you try to force the grip back.</li></ul>"
@@ -72,11 +72,8 @@
   "granby-roll",
   "backtake",
   "technical-standup",
-  "stand-in-base",
-  "closed-guard",
-  "guard-pass",
-  "side-control"
+  "stand-in-base"
  ],
  "notes": {},
- "source_sha1": "0597abf5e7b78fee6662be93d4872ce8e3afeda2"
+ "source_sha1": "e3bac4c9348885fe8f1c0cdb62a2e127cf22c326"
 }

@@ -21,7 +21,7 @@
    ]
   },
   {
-   "heading": "🏆 Top Picks",
+   "heading": "Top Picks",
    "id": null,
    "blocks": [
     "<h4>Top Pick</h4>",
@@ -54,7 +54,7 @@
    ]
   },
   {
-   "heading": "❓ FAQ",
+   "heading": "FAQ",
    "id": null,
    "blocks": [
     "<p>Does BJJ always cause cauliflower ear?</p>",
@@ -63,20 +63,6 @@
     "<p>It's possible but not recommended. See a doctor — improper drainage can cause infection. Prevention via ear guards is far better.</p>",
     "<p>Are ear guards allowed in BJJ competition?</p>",
     "<p>IBJJF tournaments generally don't allow headgear. Check specific event rules. For training, they're always fine.</p>"
-   ]
-  },
-  {
-   "heading": "Common Mistakes in Best Ear Guards",
-   "id": null,
-   "blocks": [
-    "<h3>Losing Hip <strong>Position</strong></h3>",
-    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
-    "<h3>Neglecting <strong>Grip</strong> Fighting</h3>",
-    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
-    "<h3>Telegraphing Attacks</h3>",
-    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
-    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
-    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
    ]
   },
   {
@@ -91,13 +77,6 @@
     "<p>Understanding how opponents <strong>escape</strong> strengthens your guard. Deliberately practice the top position to identify and close the holes in your game.</p>",
     "<h3>Train Both Sides Equally</h3>",
     "<p>Developing guard attacks from both sides doubles your options and prevents opponents from predicting your go-to moves.</p>"
-   ]
-  },
-  {
-   "heading": "Learning Progression for Best Ear Guards",
-   "id": null,
-   "blocks": [
-    "<ol><li>Start with controlled <strong>drilling</strong> of the core mechanics at 30% resistance.</li><li>Progress to positional <strong>sparring</strong>: your partner starts in the relevant position and you practice Best Ear Guards with moderate resistance.</li><li>Integrate into flow rolling — actively hunt for Best Ear Guards opportunities without forcing.</li><li>Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li>Record and review footage to identify timing gaps and mechanical errors.</li></ol>"
    ]
   }
  ],
@@ -127,5 +106,5 @@
   "bjj-50-50-guard-strategy"
  ],
  "notes": {},
- "source_sha1": "9b99ef19b0a5c9b00f4cbde6557355f49dd225ed"
+ "source_sha1": "d7ae18823549a68162c5fbe7ea54f9a7eacbdd9b"
 }

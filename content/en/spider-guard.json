@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Gripping the opponent's gi too low on the forearm or wrist can lead to accidental wrist hyperextension if they posture up suddenly, damaging the wrist ligaments (ulnar collateral ligament).</li><li>Correct: Grip the sleeve firmly just above the wrist bone, maintaining a stable frame.</li><li>Allowing your knees to collapse inwards while in Spider Guard puts excessive strain on your knee joints (ACL, MCL) when the opponent applies pressure or attempts a pass.</li><li>Correct: Keep your knees slightly bent and angled outwards, maintaining a wide base.</li><li>Overextending your legs and pushing too hard against the opponent's biceps without proper hip positioning can lead to shoulder impingement or rotator cuff tears if they force their arm through.</li><li>Correct: Use controlled extension and leverage from your hips to dictate their posture, not brute force.</li></ul>"
@@ -75,9 +75,8 @@
   "open-guard",
   "half-guard",
   "de-la-riva-guard",
-  "berimbolo",
-  "guard-pass"
+  "berimbolo"
  ],
  "notes": {},
- "source_sha1": "4c12051f77c01019c28a06a391d89c62b981b107"
+ "source_sha1": "c81d31fc95599b469257a60f84fb39e7f63e4621"
 }

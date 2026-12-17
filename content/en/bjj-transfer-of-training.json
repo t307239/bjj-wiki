@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Transfer Of Training?",
-   "a": "Most practitioners develop functional competency with Transfer Of Training within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Transfer Of Training effective for beginners?",
-   "a": "Yes. Transfer Of Training is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Transfer Of Training?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Transfer Of Training?",
-   "a": "BJJ is a linked system. Transfer Of Training flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "How does the transfer of training concept apply to BJJ?",
    "a": "It's about applying principles learned in one BJJ situation or technique to another, even if they seem unrelated. For example, understanding pressure in side control can inform how you apply weight in a guard pass."
   },
@@ -112,14 +96,8 @@
   "bjj-absolute-division-bjj",
   "bjj-absolute-division-strategy",
   "bjj-adaptation-bjj",
-  "bjj-adcc-rules-strategy",
-  "bjj-travel-training",
-  "bjj-training-with-beginners",
-  "bjj-training-with-advanced",
-  "bjj-training-tips",
-  "bjj-training-schedule",
-  "bjj-training-philosophy"
+  "bjj-adcc-rules-strategy"
  ],
  "notes": {},
- "source_sha1": "3b9d6b736d7fdcad121ccdc5a03aafb20acf8b3f"
+ "source_sha1": "ad61d65f007831fc44c3098a76019427b79487c2"
 }

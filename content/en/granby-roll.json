@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>**Hyperextending Neck**: Tucking the chin too far or rolling with the head at an awkward angle can lead to cervical spine hyperextension or compression, damaging discs and ligaments.</li><li>**Knee Impact**: Landing with knees directly on the mat without proper hip extension can cause patellar tendonitis or direct knee joint impact injuries.</li><li>**Shoulder Rotation Injury**: Forcing a roll without sufficient hip drive can result in excessive internal shoulder rotation, tearing the rotator cuff or labrum.</li></ul>"
@@ -64,11 +64,8 @@
   "arm-drag",
   "backtake",
   "technical-standup",
-  "stand-in-base",
-  "closed-guard",
-  "half-guard",
-  "guard-pass"
+  "stand-in-base"
  ],
  "notes": {},
- "source_sha1": "37adeb5ca9c1dd4ea1300bcc6adab37897a5d7ae"
+ "source_sha1": "b6c8b888c20dc763e722534d799cd864e36404fd"
 }

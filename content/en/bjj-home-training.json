@@ -47,20 +47,6 @@
    "blocks": [
     "<p>You need approximately 3m × 2m of clear space for most solo drills. A folding crash mat or yoga mat helps but isn't required. Shrimp and bridge drills work on hardwood with exercise shorts — just avoid knee contact on hard surfaces.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Home Training",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before submission.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -97,14 +83,8 @@
   "bjj-drilling-methodology",
   "bjj-drilling-vs-rolling",
   "bjj-flow-state-training",
-  "bjj-injury-prevention-training",
-  "bjj-travel-training",
-  "bjj-transfer-of-training",
-  "bjj-training-with-beginners",
-  "bjj-training-with-advanced",
-  "bjj-training-tips",
-  "bjj-training-schedule"
+  "bjj-injury-prevention-training"
  ],
  "notes": {},
- "source_sha1": "942632eed10ef8ac79fefe0b6e2135ed1e2a9314"
+ "source_sha1": "9efd97901190e6334298228c806d802874c269f3"
 }

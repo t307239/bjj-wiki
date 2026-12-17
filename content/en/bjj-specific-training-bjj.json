@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Specific Training Bjj?",
-   "a": "Most practitioners develop functional competency with Specific Training Bjj within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Specific Training Bjj effective for beginners?",
-   "a": "Yes. Specific Training Bjj is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Specific Training Bjj?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Specific Training Bjj?",
-   "a": "BJJ is a linked system. Specific Training Bjj flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "How does specificity apply to BJJ if we're supposed to learn all positions?",
    "a": "Specificity doesn't mean only drilling one position forever. It means focusing your training on the techniques and scenarios that are most relevant to your personal game, goals, and even your physical attributes, rather than trying to become a master of everything at once."
   },
@@ -110,14 +94,8 @@
   "bjj-drilling-methodology",
   "bjj-drilling-vs-rolling",
   "bjj-flow-state-training",
-  "bjj-injury-prevention-training",
-  "bjj-travel-training",
-  "bjj-transfer-of-training",
-  "bjj-training-with-beginners",
-  "bjj-training-with-advanced",
-  "bjj-training-tips",
-  "bjj-training-schedule"
+  "bjj-injury-prevention-training"
  ],
  "notes": {},
- "source_sha1": "ce45fcac5cac5f567d126b9403a05899bdff5c48"
+ "source_sha1": "5d05fb641a855f8d72abf80cf3e9c0fc458f31ec"
 }

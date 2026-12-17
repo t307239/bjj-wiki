@@ -63,7 +63,7 @@
    ]
   },
   {
-   "heading": "💡 Key Takeaways",
+   "heading": "Key Takeaways",
    "id": null,
    "blocks": [
     "<ul><li>Drill basic inversion movement daily — make it reflexive before applying in sparring</li><li>Learn berimbolo with a cooperative partner before adding resistance</li><li>Strengthen your neck and core specifically for inverted positions</li><li>Start inversions from De La Riva guard where the movement feels most natural</li></ul>"
@@ -71,22 +71,6 @@
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Inversion System?",
-   "a": "Most practitioners develop functional competency with Inversion System within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Inversion System effective for beginners?",
-   "a": "Yes. Inversion System is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Inversion System?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Inversion System?",
-   "a": "BJJ is a linked system. Inversion System flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What are the fundamental principles of a BJJ inversion system?",
    "a": "A BJJ inversion system is built on the principle of using your hips and legs to create angles and momentum, allowing you to escape bad positions or transition to dominant ones. Key elements include hip escape, bridging, and shrimping to generate the necessary space and leverage."
@@ -120,13 +104,8 @@
   "bjj-berimbolo-guide",
   "bjj-dlr-berimbolo-guide",
   "bjj-inversion-mechanics-guide",
-  "bjj-inversion-guide-bjj",
-  "bjj-underhook-system-bjj",
-  "bjj-twister-system",
-  "bjj-stripes-system-bjj",
-  "bjj-sprawl-system-guide",
-  "bjj-scoring-system"
+  "bjj-inversion-guide-bjj"
  ],
  "notes": {},
- "source_sha1": "2ca670dee260c043937b2818644e106035be3ed1"
+ "source_sha1": "72216db5b2d3d39e0e9365ac306069e326e0ce0a"
 }

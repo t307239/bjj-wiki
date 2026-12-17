@@ -47,20 +47,6 @@
    "blocks": [
     "<p>Leg locks are significantly more available in no-gi because there are no gi pants to defend foot positioning. Heel hook, kneebar, and straight ankle lock have higher finish rates in no-gi. Understanding the leg lock hierarchy — inside heel hook priority — is essential for competitive no-gi.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in No Gi Concepts",
-   "id": null,
-   "blocks": [
-    "<h3>Losing Hip Position</h3>",
-    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
-    "<h3>Neglecting Grip Fighting</h3>",
-    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
-    "<h3>Telegraphing Attacks</h3>",
-    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
-    "<h3>Ignoring Posture Breaking</h3>",
-    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
-   ]
   }
  ],
  "faq": [
@@ -96,17 +82,8 @@
   "bjj-no-gi-guide",
   "bjj-leg-lock-concepts",
   "bjj-butterfly-guard-guide",
-  "bjj-50-50-guard-guide",
-  "bjj-ibjjf-nogi-strategy",
-  "bjj-no-gi-strategy-guide",
-  "bjj-absolute-division-bjj",
-  "bjj-absolute-division-strategy",
-  "bjj-adcc-rules-strategy",
-  "bjj-no-gi-wrestling",
-  "bjj-no-gi-takedowns-guide",
-  "bjj-no-gi-submissions-guide",
-  "bjj-no-gi-passing-guide"
+  "bjj-50-50-guard-guide"
  ],
  "notes": {},
- "source_sha1": "02cb599d4d018ddf6cfc56121c7aab609adb1371"
+ "source_sha1": "f3954e839aad936507eec86b7ee44e49c4a9fdcc"
 }

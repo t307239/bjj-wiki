@@ -65,22 +65,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Competition Game Planning?",
-   "a": "Most practitioners develop functional competency with Competition Game Planning within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Competition Game Planning effective for beginners?",
-   "a": "Yes. Competition Game Planning is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Competition Game Planning?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Competition Game Planning?",
-   "a": "BJJ is a linked system. Competition Game Planning flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "As a brand new white belt, I'm struggling to understand how to even start thinking about a game plan for my first BJJ competition, especially if I get nervous and forget everything I learned in class?",
    "a": "For white belts, a simple competition game plan focuses on establishing dominant positions. Prioritize securing a takedown to top position, or if you start on the bottom, focus on achieving a sweep to get on top, always aiming to maintain a stable base with hips low and chest pressure to control your opponent's center of gravity."
   },
@@ -113,14 +97,8 @@
   "adcc-rules",
   "bjj-competition-anxiety-guide",
   "bjj-belt-system",
-  "bjj-bottom-game-mastery",
-  "bjj-game-planning-guide",
-  "bjj-game-planning-bjj",
-  "bjj-top-game-guide",
-  "bjj-technical-bjj-game",
-  "bjj-pressure-pressure-game-guide",
-  "bjj-mental-game"
+  "bjj-bottom-game-mastery"
  ],
  "notes": {},
- "source_sha1": "4d0d6f005c5f09e535e8bb7a969716d7e87e85f6"
+ "source_sha1": "0eeb5c336e8976e05655e65a6bca780799ddaad2"
 }

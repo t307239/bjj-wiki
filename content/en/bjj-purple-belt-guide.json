@@ -47,39 +47,9 @@
    "blocks": [
     "<p>Avoid rushing through the learning process. The most common mistake is attempting advanced variations before mastering fundamental mechanics. Build a strong foundation first.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Purple Belt Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Purple Belt Guide?",
-   "a": "Most practitioners develop functional competency with Purple Belt Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Purple Belt Guide effective for beginners?",
-   "a": "Yes. Purple Belt Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Purple Belt Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Purple Belt Guide?",
-   "a": "BJJ is a linked system. Purple Belt Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What are the common mistakes when transitioning from side control to mount in BJJ?",
    "a": "A frequent error is not maintaining hip pressure, allowing your opponent to create space and bridge. Another mistake is 'chasing' your opponent's hips instead of driving your own forward to secure the <a href=\"../en/mount.html\">Mount</a>."
@@ -113,14 +83,8 @@
   "bjj-belt-promotion-tips",
   "bjj-black-belt-guide",
   "bjj-black-belt-mindset",
-  "bjj-blue-belt-game",
-  "purple-belt-bjj-guide",
-  "bjj-purple-belt-requirements",
-  "bjj-purple-belt-refinement",
-  "bjj-purple-belt-curriculum",
-  "white-belt-bjj-guide",
-  "blue-belt-bjj-guide"
+  "bjj-blue-belt-game"
  ],
  "notes": {},
- "source_sha1": "32c86a4998d3f55b03677883d7bdce2456f34f57"
+ "source_sha1": "71db0ef11bb8826e55cb3ba7d5b573f959ea41ad"
 }

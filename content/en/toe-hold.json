@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Incorrect Isolation:</strong> Trying to grip the opponent's foot with only one hand, leading to slippage and the opponent easily escaping. This can cause the ankle to roll unnaturally, potentially tearing the anterior talofibular ligament (ATFL) of the ankle.</li><li><strong>Excessive Torquing:</strong> Applying rotational force directly to the opponent's foot or knee instead of isolating the ankle joint. This can cause ligamentous damage in the knee (MCL/LCL) or severe sprains in the ankle.</li><li><strong>Overextension of Body:</strong> Using your back to generate power by hyperextending, rather than using your hips as the primary lever. This can lead to lumbar spine strain or disc injury.</li><li><strong>Not Controlling Opponent's Knee:</strong> Allowing the opponent to bend their knee significantly during the submission attempt. This dissipates the force and can lead to the attacker's own hip or knee being stressed if they try to compensate with excessive pulling.</li></ul>"
@@ -73,11 +73,8 @@
   "inside-heel-hook",
   "outside-heel-hook",
   "knee-bar",
-  "calf-slicer",
-  "50-50-guard",
-  "ankle-lock",
-  "leg-drag-pass"
+  "calf-slicer"
  ],
  "notes": {},
- "source_sha1": "923bd6e1526488a1486aea5e6f709963c5defe75"
+ "source_sha1": "626ba2432a5ead0687b8d70baa138945d84acc0e"
 }

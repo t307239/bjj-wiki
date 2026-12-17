@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Incorrect Hip Rotation:</strong> Attempting to throw by only using arm strength, leading to a rounded back and potential lumbar strain. The spine is flexed incorrectly under load. **Correct:** Drive with your hips, keeping your back straight and engaging your core.</li><li><strong>Over-extension of the Throwing Arm:</strong> Reaching too far with the right arm during the insertion phase, causing shoulder impingement or rotator cuff strain. The humerus is forced into an unnatural abduction and external rotation. **Correct:** Keep your elbow bent and your arm close to your body as you insert.</li><li><strong>Stiff-legged Entry:</strong> Failing to bend your knees and hips, resulting in a direct impact to your own lower back and knees when the opponent lands or resists. The axial load travels directly to the spine and knee joints. **Correct:** Maintain bent knees throughout the entry and rotation.</li></ul>"
@@ -71,9 +71,8 @@
   "single-leg-takedown",
   "osoto-gari",
   "ankle-pick",
-  "harai-goshi",
-  "snap-down"
+  "harai-goshi"
  ],
  "notes": {},
- "source_sha1": "092fd2e7cf21d8a181d1955b4970744cc85a9915"
+ "source_sha1": "03d7b39cdf979b2bde232bb0fc5d4f9361afa64c"
 }

@@ -80,22 +80,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Nogi Gear Guide?",
-   "a": "Most practitioners develop functional competency with Nogi Gear Guide within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Nogi Gear Guide effective for beginners?",
-   "a": "Yes. Nogi Gear Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Nogi Gear Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Nogi Gear Guide?",
-   "a": "BJJ is a linked system. Nogi Gear Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What's the difference between rashguards and t-shirts for BJJ?",
    "a": "Rashguards are designed to be tight-fitting and moisture-wicking, preventing chafing and providing a smoother surface for grips. Regular t-shirts can become heavy when wet and may hinder movement or get caught on opponents."
   },
@@ -128,13 +112,8 @@
   "bjj-no-gi-guard-game",
   "bjj-no-gi-guard-guide",
   "bjj-nogi-guard-systems",
-  "bjj-nogi-guard-guide",
-  "gi-vs-nogi-bjj",
-  "bjj-nogi-wrestling-guide",
-  "bjj-nogi-submissions",
-  "bjj-nogi-strategy",
-  "bjj-nogi-passing-guide"
+  "bjj-nogi-guard-guide"
  ],
  "notes": {},
- "source_sha1": "5c6d3f1f5b00bfe17fdda78c7719f1d410ce1815"
+ "source_sha1": "2d976ae3d6bada952a5c0679b0c12cdb839ae027"
 }

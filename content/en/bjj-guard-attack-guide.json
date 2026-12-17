@@ -40,39 +40,9 @@
    "blocks": [
     "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Guard Attack Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Losing Hip <strong>Position</strong></h3>",
-    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
-    "<h3>Neglecting <strong>Grip</strong> Fighting</h3>",
-    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any <strong>technique</strong> begins.</p>",
-    "<h3>Telegraphing Attacks</h3>",
-    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
-    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
-    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Guard Attack Guide?",
-   "a": "Most practitioners develop functional competency with Guard Attack Guide within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Guard Attack Guide effective for beginners?",
-   "a": "Yes. Guard Attack Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Guard Attack Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Guard Attack Guide?",
-   "a": "BJJ is a linked system. Guard Attack Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "When I try to attack from closed guard, my opponent keeps posturing up and I can't get my submissions to work, what am I doing wrong biomechanically?",
    "a": "To prevent posture, ensure your hips are actively pressing into your opponent's hips, creating a strong connection. Simultaneously, use your shins to control their upper body by driving them down towards your chest, collapsing their structure and limiting their ability to straighten up."
@@ -110,5 +80,5 @@
   "bjj-50-50-guard-guide"
  ],
  "notes": {},
- "source_sha1": "778e34da07a8ca84c6d395c1d0da716ca55f0a0e"
+ "source_sha1": "4d41e94a12cc0b46ad3132cedc9b4072c0212837"
 }

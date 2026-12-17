@@ -47,20 +47,6 @@
    "blocks": [
     "<p>Arm drag → back take, single leg <strong>takedown</strong>, double leg, body lock to rear throw, guillotine choke, D'Arce choke, Anaconda, <strong>kimura</strong> trap, RNC from back, heel hook from ashi garami. Build your no-gi game around 2-3 of these as your primary system.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Nogi Strategy",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping <strong>Drilling</strong></h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -97,14 +83,8 @@
   "bjj-ibjjf-nogi-strategy",
   "bjj-no-gi-concepts",
   "bjj-no-gi-grip-fighting",
-  "bjj-nogi-leg-locks-guide",
-  "bjj-tournament-strategy",
-  "bjj-competition-strategy",
-  "gi-vs-nogi-bjj",
-  "bjj-tournament-bracket-strategy",
-  "bjj-points-strategy-guide",
-  "bjj-points-strategy"
+  "bjj-nogi-leg-locks-guide"
  ],
  "notes": {},
- "source_sha1": "fb8c618ca24a309fe7c565d2f1aa275701f6417e"
+ "source_sha1": "41ab245b57371364e0d5787d6eb82cc32d1df876"
 }

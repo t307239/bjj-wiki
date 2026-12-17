@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Bent Arm Collapse:</strong> A white belt might keep their framing arm bent and push with bicep strength. This risks elbow hyperextension (valgus stress) if the opponent drives forward, damaging the ulnar collateral ligament (UCL).</li><li><strong>Wrist Flexion Failure:</strong> Grasping with a loose wrist and trying to push. This can lead to wrist sprains (radiocarpal or midcarpal joints) from sudden impact or torque, as the carpal bones are not properly aligned.</li><li><strong>Lack of Core Engagement:</strong> Relying solely on arm push without engaging the core. This allows the opponent to easily break the frame by driving their hips through, potentially leading to knee or hip hyperextension for the defender.</li></ul>"
@@ -74,11 +74,8 @@
   "guard-retention",
   "hip-escape",
   "sprawl",
-  "back-defense",
-  "closed-guard",
-  "guard-pass",
-  "armbar"
+  "back-defense"
  ],
  "notes": {},
- "source_sha1": "600917a4235f7e3bba5ccd891814eb71da4c0f8e"
+ "source_sha1": "f6647f89bb0fc2ad2e86a213e37e33ee2538435e"
 }

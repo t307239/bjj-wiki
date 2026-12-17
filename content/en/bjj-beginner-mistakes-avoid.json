@@ -58,22 +58,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Beginner Mistakes Avoid?",
-   "a": "Most practitioners develop functional competency with Beginner Mistakes Avoid within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Beginner Mistakes Avoid effective for beginners?",
-   "a": "Yes. Beginner Mistakes Avoid is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Beginner Mistakes Avoid?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Beginner Mistakes Avoid?",
-   "a": "BJJ is a linked system. Beginner Mistakes Avoid flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Why do I feel like I'm always getting my hips stuck and can't create space when I'm trying to escape side control in BJJ?",
    "a": "Your hips are likely stuck because you're trying to push straight up with your back, which puts your spine in a vulnerable position and doesn't leverage your body's power. Instead, focus on creating a 'frame' with your forearm and elbow against your opponent's hip or shoulder, and then use your hip to 'bridge' or 'shuck' away, creating a small pocket of space to bring your knee inside."
   },
@@ -106,11 +90,8 @@
   "bjj-beginners-guide",
   "bjj-fundamentals-guide",
   "bjj-beginner-mind-bjj",
-  "bjj-for-beginners-guide",
-  "bjj-beginner-mistakes",
-  "bjj-capitalizing-mistakes",
-  "bjj-beginner-game-plan"
+  "bjj-for-beginners-guide"
  ],
  "notes": {},
- "source_sha1": "e318e0cf01907dd4981f24e2472e913e63d5ef11"
+ "source_sha1": "1e442bcf49c74ce191e6c524ee7f98c4ffb9a51e"
 }

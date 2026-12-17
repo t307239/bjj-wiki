@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>**Incorrect Knee Angle**: Attempting the heel hook when the opponent's knee is not pointed upwards. This can lead to a dangerous twisting force on the ACL and MCL ligaments, causing tears.</li><li>**Slipping the Grip**: Releasing the figure-four grip prematurely while applying pressure. This can cause the opponent's foot to slip out, potentially resulting in a hyperextended knee or ankle sprain if you fall awkwardly.</li><li>**Over-Extending Hips Too Soon**: Driving hips forward with excessive force before securing the ankle and knee alignment. This can wrench the opponent's knee in an uncontrolled manner, risking ligament damage.</li></ul>"
@@ -75,10 +75,8 @@
   "outside-heel-hook",
   "knee-bar",
   "toe-hold",
-  "calf-slicer",
-  "50-50-guard",
-  "leg-drag-pass"
+  "calf-slicer"
  ],
  "notes": {},
- "source_sha1": "98bb79813e62b487f963e157b4be050e633bcc96"
+ "source_sha1": "afe55d3b88271f1b0663b2c98f0f376684db9465"
 }

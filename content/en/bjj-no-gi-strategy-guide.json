@@ -29,53 +29,9 @@
    "blocks": [
     "<p><strong>💡 Pro Tip:</strong> Master the fundamentals first before attempting advanced variations.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in No Gi Strategy Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
-  },
-  {
-   "heading": "Training Tips for No Gi Strategy Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Shadow Drill at Full Speed</h3>",
-    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
-    "<h3>Use a Skilled Partner</h3>",
-    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
-    "<h3>Isolate Weak Phases</h3>",
-    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
-    "<h3>Compete in Tournaments</h3>",
-    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn No Gi Strategy Guide?",
-   "a": "Most practitioners develop functional competency with No Gi Strategy Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is No Gi Strategy Guide effective for beginners?",
-   "a": "Yes. No Gi Strategy Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill No Gi Strategy Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to No Gi Strategy Guide?",
-   "a": "BJJ is a linked system. No Gi Strategy Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "How does grip fighting differ in no-gi compared to gi?",
    "a": "In no-gi, grip fighting relies more on skin-to-skin contact, wrist control, and body positioning rather than traditional gi grips. Expect a lot of hand fighting for wrist, forearm, and bicep control, as well as using your body to deny grips."
@@ -105,13 +61,8 @@
   "bjj-no-gi-guide",
   "bjj-bracket-strategy-guide",
   "bjj-gi-vs-nogi-comparison",
-  "bjj-ibjjf-nogi-strategy",
-  "bjj-no-gi-wrestling",
-  "bjj-no-gi-takedowns-guide",
-  "bjj-no-gi-submissions-guide",
-  "bjj-no-gi-passing-guide",
-  "bjj-no-gi-guard-guide"
+  "bjj-ibjjf-nogi-strategy"
  ],
  "notes": {},
- "source_sha1": "73b63ffeaad54442da9a45a808bb8fcc068b56a9"
+ "source_sha1": "9096ebfe90b6fce6beb8a68735efed990923a826"
 }

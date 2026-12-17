@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Incorrectly extending your hips too far forward while your knees are too close together can lead to knee hyperextension, damaging the ACL or PCL.</li><li>Gripping too tightly around the opponent's neck with your cross-face arm without proper weight distribution can strain your own shoulder joint.</li><li>Allowing your hips to sag and your base to become too wide can enable the opponent to shrimp and regain guard, increasing the risk of a sweep or submission attempt against you.</li></ul>"
@@ -73,9 +73,8 @@
   "back-mount",
   "north-south",
   "knee-on-belly",
-  "s-mount",
-  "guard-pass"
+  "s-mount"
  ],
  "notes": {},
- "source_sha1": "cb8018a51ca7e81f71eee3ad3770e2392c8b93c0"
+ "source_sha1": "60564df011164248c0cc5ac3d02fd0902e63d833"
 }

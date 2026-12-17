@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Incorrect Knee Angle:</strong> Extending your trapped leg's knee directly towards your opponent's face without hip rotation can hyperextend your own knee joint, risking ACL/MCL tears.</li><li><strong>Excessive Spinal Flexion:</strong> Trying to 'hug' your opponent's head with your trapped leg while maintaining a flat back puts immense strain on your lumbar spine, risking disc compression injuries.</li><li><strong>Gripping Too Low:</strong> Grabbing the opponent's pants too low on the thigh allows them to easily break your leg grip and pass your guard, leading to uncontrolled scrambles and potential ankle/knee injuries for you.</li></ul>"
@@ -75,10 +75,8 @@
   "open-guard",
   "half-guard",
   "spider-guard",
-  "de-la-riva-guard",
-  "triangle-choke",
-  "guard-pass"
+  "de-la-riva-guard"
  ],
  "notes": {},
- "source_sha1": "bf43439a5fb5ec8b625e23f8c455fe74d687ad1a"
+ "source_sha1": "95c9e61f9eda768e007934db38200cd31723d835"
 }

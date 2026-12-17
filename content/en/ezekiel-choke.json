@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Incorrect Grip &amp; Force:</strong> Grabbing the gi sleeve too loosely with the non-choking hand and attempting to 'pull hard' can lead to ulnar collateral ligament (elbow) strain or hyperextension.</li><li><strong>Over-Arching Back:</strong> Arching your lower back excessively to generate power puts undue stress on the lumbar spine, risking disc compression or facet joint injury.</li><li><strong>Neck Crank Attempt:</strong> Trying to force the choke by driving your head into their neck instead of focusing on the forearm pressure can lead to cervical spine hyperextension or facet joint impingement.</li></ul>"
@@ -75,11 +75,8 @@
   "triangle-choke",
   "guillotine-choke",
   "bow-and-arrow-choke",
-  "darce-choke",
-  "closed-guard",
-  "lapel-choke",
-  "armbar"
+  "darce-choke"
  ],
  "notes": {},
- "source_sha1": "31c0706ca8a56981c85ff477536e1771aad74fc8"
+ "source_sha1": "bd053650f2d4ff74ebf76f1cd4fe9463e1de3a92"
 }

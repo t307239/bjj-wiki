@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Lunging forward with your hips and neck: This can hyperextend your lumbar spine, risking disc injury or muscle strain. Instead, maintain a neutral spine and focus on hip extension.</li><li>Gripping too loosely on the pants: This allows your opponent to easily pull their leg free, negating the sweep and potentially leading to a guard pass. Always maintain a firm grip on the pant cuff or thigh.</li><li>Not extending the leg fully: A weak leg extension fails to create sufficient distance and leverage, making the sweep ineffective and leaving you vulnerable to pressure. Extend your leg with full force, creating a solid base.</li></ul>"
@@ -73,9 +73,8 @@
   "hip-bump-sweep",
   "pendulum-sweep",
   "tripod-sweep",
-  "elevator-sweep",
-  "closed-guard"
+  "elevator-sweep"
  ],
  "notes": {},
- "source_sha1": "52073fcdc4bbfa90c9bf53118dfbb86989bdd229"
+ "source_sha1": "882f2524555d145c0a47d447c1eab03970d6abf9"
 }

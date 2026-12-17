@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Training With Advanced?",
-   "a": "Most practitioners develop functional competency with Training With Advanced within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Training With Advanced effective for beginners?",
-   "a": "Yes. Training With Advanced is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Training With Advanced?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Training With Advanced?",
-   "a": "BJJ is a linked system. Training With Advanced flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "How do I avoid getting completely dominated by a higher belt?",
    "a": "Focus on defense and positional control rather than trying to force submissions. Learn to recognize and escape bad positions efficiently, and use your opponent's weight and momentum to your advantage."
   },
@@ -112,14 +96,8 @@
   "bjj-back-system-advanced",
   "bjj-flow-rolling-advanced",
   "bjj-transition-game-advanced",
-  "bjj-back-attacks-advanced",
-  "bjj-travel-training",
-  "bjj-transfer-of-training",
-  "bjj-training-with-beginners",
-  "bjj-training-tips",
-  "bjj-training-schedule",
-  "bjj-training-philosophy"
+  "bjj-back-attacks-advanced"
  ],
  "notes": {},
- "source_sha1": "e21b09ea7c629502ac75a25d05e0c51dcd3ce6cd"
+ "source_sha1": "170e3934d996b186a1564be5480db7d1daee3186"
 }

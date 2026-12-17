@@ -14,7 +14,7 @@
  },
  "sections": [
   {
-   "heading": "📊 Comparison",
+   "heading": "Comparison",
    "id": null,
    "blocks": [
     "<table><tr><th>Aspect</th><th>🥋 BJJ</th><th>🎯 Judo</th></tr><tr><td>Origin</td><td>Brazil (from judo)</td><td>Japan</td></tr><tr><td>Primary Focus</td><td>Ground fighting, submissions</td><td>Throws, pins (groundwork is secondary)</td></tr><tr><td>Competition Goal</td><td>Submission or points</td><td>Ippon (clean throw/pin) or waza-ari</td></tr><tr><td>Ground Time</td><td>Extensive — majority of match</td><td>Limited — stand-up restart if no progress</td></tr><tr><td>Belt System</td><td>White/Blue/Purple/Brown/Black</td><td>White/Yellow/Orange/Green/Blue/Brown/Black</td></tr><tr><td>Time to Black Belt</td><td>10–15 years</td><td>5–7 years (but degrees go higher)</td></tr><tr><td>Olympic Sport</td><td>No</td><td>Yes — since 1964</td></tr><tr><td>For MMA</td><td>Very high</td><td>High (throws are directly useful)</td></tr></table>"
@@ -107,9 +107,8 @@
  "videos": [],
  "related": [
   "bjj-judo-for-bjj",
-  "bjj-judo-throws-for-bjj",
-  "bjj-vs-wrestling"
+  "bjj-judo-throws-for-bjj"
  ],
  "notes": {},
- "source_sha1": "77aad164115f08d1db2d59fab44588b11fff5e4a"
+ "source_sha1": "524866208f03f3bc2363ba53a44dc71863a821aa"
 }

@@ -74,22 +74,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Pressure Game Mastery?",
-   "a": "Most practitioners develop functional competency with Pressure Game Mastery within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Pressure Game Mastery effective for beginners?",
-   "a": "Yes. Pressure Game Mastery is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Pressure Game Mastery?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Pressure Game Mastery?",
-   "a": "BJJ is a linked system. Pressure Game Mastery flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What's the difference between pressure passing and regular passing?",
    "a": "Pressure passing focuses on using your body weight and control to systematically dismantle your opponent's defenses, rather than relying on speed or athleticism. It's about making them uncomfortable and forcing them to react, creating openings."
   },
@@ -122,10 +106,8 @@
   "bjj-pressure-pressure-game-guide",
   "bjj-pressure-top-game",
   "bjj-top-game-pressure",
-  "bjj-transition-game-advanced",
-  "pressure-pass",
-  "bjj-top-game-guide"
+  "bjj-transition-game-advanced"
  ],
  "notes": {},
- "source_sha1": "bc7872a7f486aae780bd4eba46bd9671f369a7fd"
+ "source_sha1": "395af7c49defbcc1e683d399d7540523fe9811db"
 }

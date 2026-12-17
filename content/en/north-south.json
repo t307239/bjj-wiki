@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Incorrectly placing your knee too far forward, near their head: This can hyper-extend the opponent's neck if you apply downward pressure, risking cervical spine injury. Always keep your knee aligned with their hip or further back.</li><li>Allowing your hips to rise too high, creating a gap: This enables the opponent to bridge effectively, potentially causing knee or ankle sprains if they roll over you. Keep your hips low and maintain chest-to-chest contact.</li><li>Gripping too loosely on the collar or hip: This allows the opponent to escape frames or create space for a turn, increasing the risk of shoulder dislocation or elbow hyperextension during their escape attempts. Always maintain a firm, controlling grip.</li></ul>"
@@ -73,10 +73,8 @@
   "back-mount",
   "side-control",
   "knee-on-belly",
-  "s-mount",
-  "north-south-choke",
-  "guard-pass"
+  "s-mount"
  ],
  "notes": {},
- "source_sha1": "c3c97780ade764ee5e78685461cacf795e689959"
+ "source_sha1": "676541be39bdabb85d6aa6185a5c1d084518d9dd"
 }

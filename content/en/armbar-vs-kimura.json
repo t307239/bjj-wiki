@@ -14,7 +14,7 @@
  },
  "sections": [
   {
-   "heading": "📊 Head-to-Head",
+   "heading": "Head-to-Head",
    "id": null,
    "blocks": [
     "<table><tr><th>Aspect</th><th>💪 Armbar</th><th>🔄 Kimura</th></tr><tr><td>Target</td><td>Elbow joint (hyperextension)</td><td>Shoulder joint (rotation)</td></tr><tr><td><strong>Position</strong> Setup</td><td><strong>Mount</strong>, <strong>guard</strong>, back, <strong>side control</strong></td><td>Guard, north-south, turtle, side control</td></tr><tr><td><strong>Grip</strong> Required</td><td>Hip clamp + arm isolation</td><td>Figure-4 grip (two-on-one)</td></tr><tr><td>Difficulty</td><td>Intermediate (Blue <strong>Belt</strong>)</td><td>Intermediate (Blue Belt)</td></tr><tr><td>Gi vs <strong>No-Gi</strong></td><td>Excellent in both</td><td>More common in Gi, works No-Gi</td></tr><tr><td><strong>Escape</strong> Risk</td><td>Moderate — can pull arm out if early</td><td>Moderate — can roll/flip to escape</td></tr><tr><td>Chain Attacks</td><td>→ Omoplata, <strong>triangle</strong>, back take</td><td>→ <strong>Guillotine</strong>, take-down, <strong>back control</strong></td></tr><tr><td>Best When</td><td>Opponent extends their arm</td><td>Opponent's arm is bent behind body</td></tr></table>",
@@ -131,5 +131,5 @@
   "bjj-mounted-armbar-guide"
  ],
  "notes": {},
- "source_sha1": "cc53a9d16616f1e63d7433bd6171348dfcb9acb6"
+ "source_sha1": "8b925217988f86708327021f19f34d96ad10d504"
 }

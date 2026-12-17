@@ -40,39 +40,9 @@
    "blocks": [
     "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Triangle Kimura Chain",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping <strong>Drilling</strong></h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Triangle Kimura Chain?",
-   "a": "Most practitioners develop functional competency with Triangle Kimura Chain within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Triangle Kimura Chain effective for beginners?",
-   "a": "Yes. Triangle Kimura Chain is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Triangle Kimura Chain?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Triangle Kimura Chain?",
-   "a": "BJJ is a linked system. Triangle Kimura Chain flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "When is the best time to transition from a triangle to a kimura in the Triangle Kimura chain?",
    "a": "The optimal time to transition is when your opponent defends the triangle by posturing up or attempting to stack you. This posture change often opens up the arm for the kimura grip and allows you to shift your hips to secure it."
@@ -108,5 +78,5 @@
   "bjj-omoplata-to-triangle"
  ],
  "notes": {},
- "source_sha1": "718d018f46cfa9901a8ee4cbda3cd8085db64f0a"
+ "source_sha1": "8d630b3b38d148e5f8d92e4ed7688bc25f475251"
 }

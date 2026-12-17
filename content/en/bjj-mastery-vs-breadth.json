@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Mastery Vs Breadth?",
-   "a": "Most practitioners develop functional competency with Mastery Vs Breadth within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Mastery Vs Breadth effective for beginners?",
-   "a": "Yes. Mastery Vs Breadth is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Mastery Vs Breadth?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Mastery Vs Breadth?",
-   "a": "BJJ is a linked system. Mastery Vs Breadth flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Should I focus on mastering a few techniques or learn many BJJ techniques?",
    "a": "As you progress, the debate between mastery and breadth becomes crucial. Focusing on mastering a few techniques allows for deeper understanding and execution, making them reliable in high-pressure situations. However, neglecting breadth can lead to predictable gameplay and vulnerabilities against opponents with a wider skillset."
   },
@@ -112,9 +96,8 @@
   "bjj-guard-mastery-guide",
   "bjj-mastery-concepts",
   "bjj-mount-mastery-guide",
-  "bjj-passing-mastery-guide",
-  "bjj-takedown-mastery-guide"
+  "bjj-passing-mastery-guide"
  ],
  "notes": {},
- "source_sha1": "9d42a1fd31a8b7a83caa172d98ce3fd86e0cdd8c"
+ "source_sha1": "bdeca00b63d129893acbd864087e56e3da8e9740"
 }

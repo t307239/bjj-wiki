@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Incorrectly trying to 'pull' their leg towards you with your hands without establishing proper hip control. This can cause hyperextension or a twisting injury to the opponent's knee ligament (ACL, MCL) or ankle.</li><li>Failing to keep your own hips elevated and instead leaning back too far, allowing the opponent to stack you. This can lead to a direct knee injury to yourself from the pressure.</li><li>Not isolating the leg, allowing the opponent to roll or spin out, potentially causing a knee injury to yourself from uncontrolled limb movement.</li></ul>"
@@ -69,11 +69,8 @@
   "inside-heel-hook",
   "outside-heel-hook",
   "toe-hold",
-  "calf-slicer",
-  "closed-guard",
-  "side-control",
-  "leg-drag-pass"
+  "calf-slicer"
  ],
  "notes": {},
- "source_sha1": "a684dab543e0439e7c4c2830d798947b20f59031"
+ "source_sha1": "e97cd8aea87c65354317687ecf0d52fafd9ed698"
 }

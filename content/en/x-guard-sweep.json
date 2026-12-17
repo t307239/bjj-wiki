@@ -31,7 +31,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Lunging forward with your head: This can strain your neck and cervical spine if your opponent sprawls or counters with pressure. Maintain a strong base and controlled head position.</li><li>Overextending your knee joint: Trying to \"kick\" your opponent's leg up can hyperextend your knee, risking ACL or meniscus tears. Focus on driving your heel towards their hip and lifting.</li><li>Gripping too wide on the ankles: This can lead to wrist and forearm strain or joint hyperextension if your opponent applies pressure. Maintain a firm, controlled grip with your thumbs inside their ankles.</li></ul>"
@@ -72,11 +72,8 @@
   "flower-sweep",
   "hip-bump-sweep",
   "pendulum-sweep",
-  "tripod-sweep",
-  "x-guard",
-  "closed-guard",
-  "open-guard"
+  "tripod-sweep"
  ],
  "notes": {},
- "source_sha1": "852433149829f80d044ebe3c3f81332d9cbf5f0f"
+ "source_sha1": "1e1f6cce051893f1f50dbfb46ca14b56a12ce110"
 }

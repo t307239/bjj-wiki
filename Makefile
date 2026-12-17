@@ -10,6 +10,7 @@
 verify:
 	@python3 scripts/verify_single_pass.py --ci
 	@python3 scripts/normalize_layout.py --check
+	@python3 scripts/simplify_pages.py --check
 
 # 共通レイアウトにそろえる（生成・パッチの後に実行。何度流しても同じ結果）
 layout:

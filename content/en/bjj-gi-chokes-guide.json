@@ -40,39 +40,9 @@
    "blocks": [
     "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Gi Chokes Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping <strong>Drilling</strong></h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Gi Chokes Guide?",
-   "a": "Most practitioners develop functional competency with Gi Chokes Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Gi Chokes Guide effective for beginners?",
-   "a": "Yes. Gi Chokes Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Gi Chokes Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Gi Chokes Guide?",
-   "a": "BJJ is a linked system. Gi Chokes Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why do my neck and shoulders feel really strained and sore after trying to apply a Gi choke, even if I don't finish it?",
    "a": "This often happens when you're using excessive bicep and shoulder strength rather than proper leverage. Instead of muscling it, focus on using your hips and core to drive forward, creating a shearing force by pulling your opponent's collar across their carotid artery with your forearm."
@@ -110,5 +80,5 @@
   "bjj-baseball-bat-choke-guide"
  ],
  "notes": {},
- "source_sha1": "c4d150e99409ce6c5b8a0bf2e5741a6e23c006a6"
+ "source_sha1": "369eb731350412c00df71bc541864c60533748b0"
 }

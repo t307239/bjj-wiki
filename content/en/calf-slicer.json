@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Incorrect Shin Placement:</strong> Applying the shin too high on the thigh or too low on the shin. This can lead to a knee-bar or ankle-lock type of pressure instead of a calf slicer, potentially hyperextending the knee or spraining the ankle.</li><li><strong>Excessive Hip Extension:</strong> Driving hips too aggressively forward without proper calf pressure. This can cause a hyperextension of the opponent's knee, leading to ACL or MCL tears.</li><li><strong>Lack of Ankle Control:</strong> Not securing a firm grip on the opponent's ankle. This allows them to pull their leg out, negating the pressure and potentially causing your own knee or hip to be exposed to an attack.</li></ul>"
@@ -73,11 +73,8 @@
   "inside-heel-hook",
   "outside-heel-hook",
   "knee-bar",
-  "toe-hold",
-  "closed-guard",
-  "bjj-advanced-leg-lock-systems",
-  "ankle-lock"
+  "toe-hold"
  ],
  "notes": {},
- "source_sha1": "9a685089c6c15cd2aab153956a2a95830f0842cf"
+ "source_sha1": "9a5b98845ea6f4a62ea2229171c300b70ad343f6"
 }

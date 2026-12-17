@@ -62,20 +62,6 @@
     "<h3>What is the most important part of a BJJ warm up?</h3>",
     "<p>Hip escape (shrimping) and neck mobility work are the most important elements. The hip escape is the foundation of BJJ defence, and the neck is the most injury-prone area in grappling.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Warm Up Routine",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -112,11 +98,8 @@
   "adcc-rules",
   "bjj-competition-anxiety-guide",
   "bjj-belt-system",
-  "bjj-bottom-game-mastery",
-  "bjj-warm-up-importance",
-  "bjj-warm-up-drills",
-  "bjj-pre-tournament-routine"
+  "bjj-bottom-game-mastery"
  ],
  "notes": {},
- "source_sha1": "964de8666bfe100e020104edd48255090111199c"
+ "source_sha1": "5f0a20c73d5c37383e230199b2d3e7c7b669ab4f"
 }

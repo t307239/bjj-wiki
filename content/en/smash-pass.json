@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Incorrectly driving forward with a square base: This can hyper-extend the opponent's knee or ankle, causing ligament tears in the knee (ACL/MCL) or ankle sprain due to uncontrolled external rotation.</li><li>Relying on lifting the opponent's legs instead of smashing them: This puts immense strain on your own lower back, potentially leading to disc compression or muscle strains.</li><li>Allowing the opponent to reguard by not maintaining head and arm control: This can result in your opponent securing a sweep or submission, often by trapping your arm and causing shoulder impingement or rotator cuff tears.</li><li>Gripping too high on the collar or too loosely on the arm: This allows the opponent to create space and break your structure, leading to loss of position and potential limb entrapment injuries.</li></ul>"
@@ -71,10 +71,8 @@
   "torreando-pass",
   "knee-slice-pass",
   "leg-drag-pass",
-  "headquarters-pass",
-  "closed-guard",
-  "pressure-pass"
+  "headquarters-pass"
  ],
  "notes": {},
- "source_sha1": "ed87cf332ca04d3406269dab186c6a518db42edc"
+ "source_sha1": "fc40d9bae40843daeb24c3974955c5cc32bb267b"
 }

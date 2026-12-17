@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Incorrect Ankle Crossing:</strong> Crossing ankles too high on the back can lead to hyperextension of the opponent's knees or your own ankles if they shift weight incorrectly. The correct position is crossing ankles at the lower lumbar/sacrum region.</li><li><strong>Over-Extension of Knees:</strong> Pushing knees outwards to create space or force submission attempts can strain your MCL and ACL. Maintain a slight inward bend and focus on hip pressure.</li><li><strong>Allowing Hip Separation:</strong> Letting your hips fall away from your opponent's to \"look\" for a submission opens a direct path for a guard pass. Keep your hips tightly connected and drive them forward into your opponent.</li></ul>"
@@ -71,11 +71,8 @@
   "half-guard",
   "spider-guard",
   "de-la-riva-guard",
-  "berimbolo",
-  "guard-pass",
-  "scissor-sweep",
-  "triangle-choke"
+  "berimbolo"
  ],
  "notes": {},
- "source_sha1": "42457961c4f8b411592ed1bfa3185580756bde24"
+ "source_sha1": "1801fcd05e61a71cfc8ccdfe95a206574a4a8e57"
 }

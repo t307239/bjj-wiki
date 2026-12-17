@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Extending your legs straight out to 'push' the opponent: This hyperextends your knee joint, risking ACL or meniscus tears. Instead, keep your knees bent and use your hips to drive.</li><li>Arching your back excessively to create space: This can strain your lumbar spine and make you vulnerable to stack passes. Instead, use your hip drive and shoulder pressure to create the wedge.</li><li>Releasing your ankle grip prematurely: This allows the opponent to easily step out or maintain control. Instead, maintain a strong grip until your leg is securely inside their thigh.</li></ul>"
@@ -73,10 +73,8 @@
   "open-guard",
   "half-guard",
   "spider-guard",
-  "de-la-riva-guard",
-  "guard-pass",
-  "ankle-lock"
+  "de-la-riva-guard"
  ],
  "notes": {},
- "source_sha1": "7fccaeeace490ce7fea209ef5e62ea8261e3f635"
+ "source_sha1": "79ae857453ceb89ea8cdacdea9cbe02863667ec0"
 }

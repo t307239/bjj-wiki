@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Incorrectly applying pressure by \"pulling hard\" with your arms can strain your own shoulder and elbow joints, and it allows the opponent to resist effectively. The correct movement involves hip extension and controlled arm extension, not brute force.</li><li>Failing to maintain a tight connection with your chest and hips allows the opponent to create space and escape the control, often resulting in them turning into you or posturing up, risking shoulder or knee injury for both parties. Always keep your base wide and your body heavy.</li><li>Gripping the opponent's wrist instead of their bicep during the figure-four setup can lead to wrist or elbow hyperextension if the opponent forcefully rotates their arm. Secure your grip on your own bicep to maintain control of their elbow.</li></ul>"
@@ -75,10 +75,8 @@
   "kimura",
   "omoplata",
   "wrist-lock",
-  "straight-armbar",
-  "side-control",
-  "mount"
+  "straight-armbar"
  ],
  "notes": {},
- "source_sha1": "e59b30d5f9b1fbb407b931bcef4cc90a9cb3c5cd"
+ "source_sha1": "d22348bd5acaf868ee2b48594d7e6cc8a0c13b63"
 }

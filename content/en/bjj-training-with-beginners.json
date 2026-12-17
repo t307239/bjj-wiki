@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Training With Beginners?",
-   "a": "Most practitioners develop functional competency with Training With Beginners within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Training With Beginners effective for beginners?",
-   "a": "Yes. Training With Beginners is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Training With Beginners?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Training With Beginners?",
-   "a": "BJJ is a linked system. Training With Beginners flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "How do I roll with a complete beginner who doesn't know any techniques?",
    "a": "Focus on fundamental positional control and maintaining a safe, stable base. Let them explore and try things, but gently guide them away from dangerous positions and towards learning basic escapes or maintaining top position. Your primary goal is their safety and a positive first experience."
   },
@@ -110,13 +94,8 @@
   "bjj-base-and-balance",
   "bjj-beginners-guide",
   "bjj-drilling-methodology",
-  "bjj-drilling-vs-rolling",
-  "bjj-for-beginners-guide",
-  "bjj-travel-training",
-  "bjj-transfer-of-training",
-  "bjj-training-with-advanced",
-  "bjj-training-tips"
+  "bjj-drilling-vs-rolling"
  ],
  "notes": {},
- "source_sha1": "89bb37f3024023a2fa30342e7302edc86411cafe"
+ "source_sha1": "7f162e8ba3a3da669782eb09e0efdd199acf436e"
 }

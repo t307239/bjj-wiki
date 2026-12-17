@@ -47,39 +47,9 @@
    "blocks": [
     "<p>Avoid rushing through the learning process. The most common mistake is attempting advanced variations before mastering fundamental mechanics. Build a strong foundation first.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Blue Belt Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Blue Belt Guide?",
-   "a": "Most practitioners develop functional competency with Blue Belt Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Blue Belt Guide effective for beginners?",
-   "a": "Yes. Blue Belt Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Blue Belt Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Blue Belt Guide?",
-   "a": "BJJ is a linked system. Blue Belt Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why do I feel so much pressure on my neck when I'm trying to escape side control in BJJ for beginners?",
    "a": "This often happens when your head is too close to your opponent's hip, allowing them to drive their shoulder into your neck. To escape, focus on creating space by driving your hips away and framing your forearm between your neck and their shoulder, creating a wedge with your elbow anchored to the mat."
@@ -113,13 +83,8 @@
   "bjj-belt-promotion-tips",
   "bjj-black-belt-guide",
   "bjj-black-belt-mindset",
-  "bjj-blue-belt-game",
-  "blue-belt-bjj-guide",
-  "bjj-blue-belt-requirements",
-  "bjj-blue-belt-curriculum",
-  "white-belt-bjj-guide",
-  "purple-belt-bjj-guide"
+  "bjj-blue-belt-game"
  ],
  "notes": {},
- "source_sha1": "3b47a706e5dd9ccb18e29994865686d2f5d2b74b"
+ "source_sha1": "7fcf42379ff2a55479b3f8cb3063096919db075a"
 }

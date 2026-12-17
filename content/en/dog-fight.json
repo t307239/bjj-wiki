@@ -7,7 +7,11 @@
  "noindex": false,
  "h1": "Dog Fight Position — Complete BJJ Guide",
  "category": [],
- "difficulty": null,
+ "difficulty": {
+  "belt": null,
+  "stars": 3,
+  "label": "Intermediate"
+ },
  "sections": [
   {
    "heading": null,
@@ -18,7 +22,7 @@
    ]
   },
   {
-   "heading": "⚙️ Step-by-Step Guide",
+   "heading": "Step-by-Step Guide",
    "id": null,
    "blocks": [
     "<h4>1<strong>Enter from Knee Shield Half Guard</strong></h4>",
@@ -34,7 +38,7 @@
    ]
   },
   {
-   "heading": "🔑 Key Concepts",
+   "heading": "Key Concepts",
    "id": null,
    "blocks": [
     "<p><strong>The underhook is everything:</strong> In the dog fight, whoever has the underhook calls the shots. If you lose the underhook, immediately fight for the whizzer and look to re-establish or drop back to a guard.</p>",
@@ -42,53 +46,9 @@
     "<p><strong>Lower your level on the sweep:</strong> When executing the trip sweep, dip your level — bend your knees and drop your hips. This creates the driving force that takes them off their feet.</p>",
     "<p><strong>Don't rush to stand up:</strong> Many grapplers rush to stand up from the dog fight, which exposes their back. Stay patient, maintain the underhook pressure, and let the sweep or back take develop naturally.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Dog Fight",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
-  },
-  {
-   "heading": "Training Tips for Dog Fight",
-   "id": null,
-   "blocks": [
-    "<h3>Shadow Drill at Full Speed</h3>",
-    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
-    "<h3>Use a Skilled Partner</h3>",
-    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
-    "<h3>Isolate Weak Phases</h3>",
-    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
-    "<h3>Compete in Tournaments</h3>",
-    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Dog Fight?",
-   "a": "Most practitioners develop functional competency with Dog Fight within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Dog Fight effective for beginners?",
-   "a": "Yes. Dog Fight is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Dog Fight?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Dog Fight?",
-   "a": "BJJ is a linked system. Dog Fight flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What is the main goal when I'm in the dog fight position?",
    "a": "The primary goal in dog fight is to control your opponent's hips and prevent them from establishing a dominant position like side control or mount. You also want to use this control to set up sweeps or transitions."
@@ -122,14 +82,8 @@
   "bjj-breath-control-bjj",
   "seat-belt-control",
   "bjj-attacking-from-turtle",
-  "bjj-back-attacks-system",
-  "bjj-fight-iq-development",
-  "bjj-dog-bar-position",
-  "deep-half-guard",
-  "double-leg-takedown",
-  "de-la-riva-guard",
-  "double-leg-vs-single-leg"
+  "bjj-back-attacks-system"
  ],
  "notes": {},
- "source_sha1": "8e325ecce5db5787be462230fad69bd59bb264b1"
+ "source_sha1": "0ddcfd4fc2dac7831a5e4c86183abc81f42fe2dc"
 }

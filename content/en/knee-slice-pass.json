@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Incorrect Knee Placement:</strong> Driving your knee directly into the opponent's shin or ankle can hyperextend their knee or cause a direct ligament tear (ACL/MCL) if they resist forcefully. The correct placement is to slice *between* their thigh and torso.</li><li><strong>Standing Up Too Early:</strong> Attempting to stand up with your opponent still in a strong guard position can lead to your lower back being strained or injured if they execute a sweep. Maintain a low base and drive forward through the pass.</li><li><strong>Over-Extending the Neck:</strong> When maintaining the collar grip, if you pull your opponent's head too far towards you while they are resisting with their legs, you can strain your neck muscles or even injure your cervical spine. Keep your head neutral and focus on driving with your hips and legs.</li></ul>"
@@ -75,10 +75,8 @@
   "torreando-pass",
   "leg-drag-pass",
   "headquarters-pass",
-  "stack-pass",
-  "half-guard",
-  "pressure-pass"
+  "stack-pass"
  ],
  "notes": {},
- "source_sha1": "72e3b8f1c73d018f9743a2f669d4b74add6d37d1"
+ "source_sha1": "f9fa3aa0f3227e01ed4d84fdadb07783db32c948"
 }

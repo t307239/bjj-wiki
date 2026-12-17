@@ -47,20 +47,6 @@
    "blocks": [
     "<p>Top position doesn't guarantee winning. With strong bottom game, you control the match despite position disadvantage. Force opponent to defend constantly, wear them down, create openings.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Bottom Game Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Losing Hip Position</h3>",
-    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
-    "<h3>Neglecting Grip Fighting</h3>",
-    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
-    "<h3>Telegraphing Attacks</h3>",
-    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
-    "<h3>Ignoring Posture Breaking</h3>",
-    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
-   ]
   }
  ],
  "faq": [
@@ -113,12 +99,8 @@
   "bjj-bottom-game-system",
   "bjj-athletic-bjj-game",
   "bjj-game-plan",
-  "bjj-game-planning-guide",
-  "bjj-top-game-guide",
-  "bjj-technical-bjj-game",
-  "bjj-pressure-pressure-game-guide",
-  "bjj-mental-game"
+  "bjj-game-planning-guide"
  ],
  "notes": {},
- "source_sha1": "bc471e54f055d024c43f5ae72cee60b228507392"
+ "source_sha1": "e39304cba66ab61a15738d1d42d8360eee84b4f7"
 }

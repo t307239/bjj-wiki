@@ -76,22 +76,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Advanced Transitions Guide?",
-   "a": "Most practitioners develop functional competency with Advanced Transitions Guide within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Advanced Transitions Guide effective for beginners?",
-   "a": "Yes. Advanced Transitions Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Advanced Transitions Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Advanced Transitions Guide?",
-   "a": "BJJ is a linked system. Advanced Transitions Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "When I'm trying to transition to a better position in Brazilian Jiu-Jitsu, like from side control to mount, why do I feel like I'm losing all my weight and balance, and how can I improve my weight distribution during these Advanced Transitions?",
    "a": "To maintain balance during side control to mount transitions, focus on driving your hips forward and down into your opponent's center of gravity while simultaneously using your shoulder to create a fulcrum. Keep your base wide with your knees and feet spread, and actively pull your opponent's far arm across their body to prevent them from framing and creating space."
   },
@@ -124,13 +108,8 @@
   "bjj-flow-rolling-advanced",
   "bjj-transition-game-advanced",
   "bjj-back-attacks-advanced",
-  "bjj-black-belt-guide",
-  "bjj-training-with-advanced",
-  "bjj-competition-tactics-advanced",
-  "bjj-competition-prep-advanced",
-  "bjj-advanced-concepts-guide",
-  "bjj-submission-hunting-advanced"
+  "bjj-black-belt-guide"
  ],
  "notes": {},
- "source_sha1": "732a2f5b141484e69f0c698f540185eba8064254"
+ "source_sha1": "c532f33d22938e815ab1ab185a114a185e687ab9"
 }

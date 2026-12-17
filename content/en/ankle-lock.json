@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Applying the ankle lock by \"pulling hard\" with your arms alone: This can lead to shoulder or elbow hyperextension for the attacker and ineffective pressure on the ankle, potentially causing ligament damage in the opponent's knee if they twist uncontrollably.</li><li>Trying to \"crank\" the ankle by twisting your body: This uncontrolled rotation can tear the ankle ligaments (anterior talofibular ligament) or cause fractures in the talus bone.</li><li>Allowing the opponent to turn their hips into you: This negates the leverage and can cause your own knee or hip to be pressured, risking ligament tears (ACL/MCL) if they stack you forcefully.</li></ul>"
@@ -75,10 +75,8 @@
   "inside-heel-hook",
   "outside-heel-hook",
   "knee-bar",
-  "toe-hold",
-  "50-50-guard",
-  "guard-pass"
+  "toe-hold"
  ],
  "notes": {},
- "source_sha1": "0139f4ff626c4552020ff626a64bf2a41fc866a2"
+ "source_sha1": "8c7525abaec1dccbb543913232edd2d14a5c999e"
 }

@@ -55,22 +55,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Outside Ashi Guide?",
-   "a": "Most practitioners develop functional competency with Outside Ashi Guide within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Outside Ashi Guide effective for beginners?",
-   "a": "Yes. Outside Ashi Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Outside Ashi Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Outside Ashi Guide?",
-   "a": "BJJ is a linked system. Outside Ashi Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "How do I prevent my opponent from turning into me during Outside Ashi Garami?",
    "a": "To prevent them from turning in, maintain tight hip control and keep your chest connected to their hip. Use your free leg to push into their hip or thigh, creating a wedge that limits their rotation."
   },
@@ -103,14 +87,8 @@
   "bjj-ankle-pick-setup",
   "bjj-attacking-from-turtle-advanced",
   "bjj-s-mount-guide",
-  "bjj-s-mount-system",
-  "bjj-outside-ashi-garami",
-  "bjj-outside-ashi-defense",
-  "bjj-outside-trip-guide",
-  "bjj-inside-ashi-guide",
-  "bjj-ashi-garami-guide",
-  "bjj-ashi-from-passing"
+  "bjj-s-mount-system"
  ],
  "notes": {},
- "source_sha1": "7dceda1ea4268339cbfaaea3013360edb87c3a36"
+ "source_sha1": "c13acf8c6b592ada0c3129c0a2fef55677d0d5f3"
 }

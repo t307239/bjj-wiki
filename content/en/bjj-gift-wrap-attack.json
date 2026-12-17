@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Gift Wrap Attack?",
-   "a": "Most practitioners develop functional competency with Gift Wrap Attack within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Gift Wrap Attack effective for beginners?",
-   "a": "Yes. Gift Wrap Attack is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Gift Wrap Attack?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Gift Wrap Attack?",
-   "a": "BJJ is a linked system. Gift Wrap Attack flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Why does my opponent's arm seem to get stuck and not allow me to finish the Gift Wrap attack from side control?",
    "a": "This often happens when your shoulder is not deep enough into their armpit, preventing you from controlling their scapula. Ensure your shoulder is pressed firmly against their back, creating a strong frame that isolates their arm and limits their ability to pull it free."
   },
@@ -112,11 +96,8 @@
   "bjj-counter-attack-system",
   "bjj-counter-attack-bjj",
   "bjj-gift-wrapping-bjj",
-  "bjj-guard-attack-systems",
-  "bjj-guard-attack-guide",
-  "bjj-turtle-attack-system",
-  "bjj-mount-attack-system"
+  "bjj-guard-attack-systems"
  ],
  "notes": {},
- "source_sha1": "fad1778cc398dad26c83657995b3de5b1c228149"
+ "source_sha1": "e38d2a3670b09fde158469605f8b9844ba1c0659"
 }

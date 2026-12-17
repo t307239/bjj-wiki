@@ -21,7 +21,7 @@
    ]
   },
   {
-   "heading": "🥊 Why BJJ Works for Self-Defense",
+   "heading": "Why BJJ Works for Self-Defense",
    "id": null,
    "blocks": [
     "<p><strong>Most fights end up on the ground.</strong> Studies of real altercations consistently show 70–80% go to the ground. BJJ is the only mainstream martial art that specifically trains ground fighting as its core.</p>",
@@ -29,14 +29,14 @@
    ]
   },
   {
-   "heading": "🛡️ Best Techniques for Self-Defense",
+   "heading": "Best Techniques for Self-Defense",
    "id": null,
    "blocks": [
     "<ul><li><a href=\"rear-naked-choke.html\">Rear Naked Choke</a> — the most effective finishing technique</li><li><a href=\"double-leg-takedown.html\">Double Leg Takedown</a> — take control of the fight immediately</li><li><a href=\"mount.html\">Mount Position</a> — dominant control on the ground</li><li><a href=\"guard-retention.html\">Guard Retention</a> — prevent the opponent from standing back up</li><li><a href=\"hip-escape.html\">Hip Escape</a> — get up safely from the bottom</li></ul>"
    ]
   },
   {
-   "heading": "⚠️ What BJJ Doesn't Cover",
+   "heading": "What BJJ Doesn't Cover",
    "id": null,
    "blocks": [
     "<p>BJJ doesn't train against weapons or multiple attackers. For complete self-defense, supplement with awareness training and striking (boxing, Muay Thai). But for the most likely real-world scenario — one attacker, no weapons — BJJ is unmatched.</p>",
@@ -44,7 +44,7 @@
    ]
   },
   {
-   "heading": "❓ FAQ",
+   "heading": "FAQ",
    "id": null,
    "blocks": [
     "<p>Is BJJ good for self-defense?</p>",
@@ -53,20 +53,6 @@
     "<p>6–12 months of consistent training gives you a strong foundation for self-defense: takedowns, position control, and basic chokes. You don't need a black belt to defend yourself effectively.</p>",
     "<p>BJJ vs other martial arts for self-defense?</p>",
     "<p>BJJ specifically addresses ground fighting, which other arts largely ignore. Combined with basic striking awareness, BJJ provides the most complete self-defense foundation of any single martial art.</p>"
-   ]
-  },
-  {
-   "heading": "Common Mistakes in For Self Defense",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
    ]
   }
  ],
@@ -96,5 +82,5 @@
   "bjj-breaking-leg-defense"
  ],
  "notes": {},
- "source_sha1": "170a8565ae1975e30215d5ece5c3d374f7ecedf4"
+ "source_sha1": "cbdb720d0c6546e1eec812f80ed7018c10c70641"
 }

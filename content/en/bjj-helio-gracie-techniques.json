@@ -73,22 +73,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Helio Gracie Techniques?",
-   "a": "Most practitioners develop functional competency with Helio Gracie Techniques within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Helio Gracie Techniques effective for beginners?",
-   "a": "Yes. Helio Gracie Techniques is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Helio Gracie Techniques?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Helio Gracie Techniques?",
-   "a": "BJJ is a linked system. Helio Gracie Techniques flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Why do my shoulders feel strained when I try to perform Helio Gracie Techniques like the cross collar choke from guard?",
    "a": "Shoulder strain often occurs when you're trying to generate choke pressure solely through arm strength. Instead, focus on using your hips to drive your opponent's head into the choke; this involves tilting your hips up and forward, creating a fulcrum with your body to maximize leverage and minimize arm fatigue."
   },
@@ -121,10 +105,8 @@
   "bjj-carlos-gracie-legacy",
   "bjj-feint-techniques-bjj",
   "bjj-focus-techniques-bjj",
-  "bjj-re-guard-techniques",
-  "bjj-breathing-techniques",
-  "best-bjj-techniques-beginners"
+  "bjj-re-guard-techniques"
  ],
  "notes": {},
- "source_sha1": "a04e938bad1709f52cc3cd64698dab7826f85253"
+ "source_sha1": "8949640970695eab9224893e26e65c629a38c9f2"
 }

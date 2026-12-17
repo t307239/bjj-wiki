@@ -47,39 +47,9 @@
    "blocks": [
     "<p>Avoid rushing through the learning process. The most common mistake is attempting advanced variations before mastering fundamental mechanics. Build a strong foundation first.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Biomechanics Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Biomechanics Guide?",
-   "a": "Most practitioners develop functional competency with Biomechanics Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Biomechanics Guide effective for beginners?",
-   "a": "Yes. Biomechanics Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Biomechanics Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Biomechanics Guide?",
-   "a": "BJJ is a linked system. Biomechanics Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why do I feel like I'm using all my strength and getting tired so fast when I try to apply an armbar in BJJ, and what biomechanical adjustments can I make?",
    "a": "You're likely engaging your biceps and triceps excessively, which fatigues quickly. Instead, focus on using your hips and legs to create leverage. By driving your hips forward and squeezing your thighs together, you can create a powerful fulcrum with your hips to extend their arm, minimizing the need for upper body strength."
@@ -117,5 +87,5 @@
   "bjj-bjj-community"
  ],
  "notes": {},
- "source_sha1": "3168a3da35cda3a502a90a70254b377f95a0aada"
+ "source_sha1": "428ba4576c5082b62f05564a7e016b9e8a8830f8"
 }

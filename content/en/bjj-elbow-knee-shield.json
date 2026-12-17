@@ -45,39 +45,9 @@
     "<ul><li>Trying too hard too soon (progress at your level)</li><li>Not drilling fundamentals enough</li><li>Expecting instant mastery</li><li>Not asking for feedback from experienced partners</li></ul>",
     "<p>Master this technique through dedication and consistent practice. Your BJJ will improve dramatically.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Elbow Knee Shield",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Elbow Knee Shield?",
-   "a": "Most practitioners develop functional competency with Elbow Knee Shield within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Elbow Knee Shield effective for beginners?",
-   "a": "Yes. Elbow Knee Shield is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Elbow Knee Shield?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Elbow Knee Shield?",
-   "a": "BJJ is a linked system. Elbow Knee Shield flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why does my knee feel like it's getting crushed when I try to use the Elbow-Knee Shield Defense from bottom half guard?",
    "a": "This often happens when your knee is directly absorbing the pressure of your opponent's weight. To prevent this, ensure your knee is angled slightly inward, creating a \"shelf\" with your shin and thigh to distribute their weight across your hip and hamstring, not just your kneecap."
@@ -111,14 +81,8 @@
   "bjj-escapes-masterclass",
   "bjj-headlock-escapes",
   "bjj-hip-escape-mechanics",
-  "bjj-hip-escape-system",
-  "knee-shield",
-  "elbow-knee-escape",
-  "bjj-knee-shield-details",
-  "bjj-mount-escape-elbow-knee",
-  "knee-on-belly",
-  "knee-bar"
+  "bjj-hip-escape-system"
  ],
  "notes": {},
- "source_sha1": "eb62db19f490ec26e0a4322431a626b9b649d2dc"
+ "source_sha1": "b1f3189cdabfd385523512ac86706f2a8998d34e"
 }

@@ -58,7 +58,7 @@
    ]
   },
   {
-   "heading": "💡 Quick Tips",
+   "heading": "Quick Tips",
    "id": null,
    "blocks": [
     "<ul><li>After each roll, identify one thing you could have done better — just one.</li><li>Drill against resistance rather than cooperative partners to build real-time decision making.</li><li>Study opponents' tendencies during warmup before sparring begins.</li><li>Learn to slow your breathing to slow your perception — panic kills fight IQ.</li><li>Embrace losing positions in training so you develop problem-solving under <strong>pressure</strong>.</li></ul>"
@@ -66,22 +66,6 @@
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Fight Iq Development?",
-   "a": "Most practitioners develop functional competency with Fight Iq Development within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Fight Iq Development effective for beginners?",
-   "a": "Yes. Fight Iq Development is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Fight Iq Development?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Fight Iq Development?",
-   "a": "BJJ is a linked system. Fight Iq Development flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "As a complete beginner in BJJ, how can I start developing my 'fight IQ' to understand what moves to do next in a sparring situation?",
    "a": "Focus on recognizing dominant body positions like side control or mount, and then understanding the common submission or positional advancement options available from those positions. For example, from side control, your hips should be heavy and aligned with your opponent's ribs, allowing you to control their posture and create space for <a href=\"../en/armbar.html\">Armbar</a> attempts."
@@ -115,10 +99,8 @@
   "bjj-attribute-development",
   "dog-fight",
   "bjj-game-plan-development",
-  "bjj-guard-development-system",
-  "bjj-long-game-development",
-  "bjj-grip-strength-development"
+  "bjj-guard-development-system"
  ],
  "notes": {},
- "source_sha1": "d532f9af2a6735f0716158514edca169aaf4467c"
+ "source_sha1": "cc81ab92aac354721536b0a07e4e2f90a1b88601"
 }

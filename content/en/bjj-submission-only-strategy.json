@@ -63,7 +63,7 @@
    ]
   },
   {
-   "heading": "💡 Key Takeaways",
+   "heading": "Key Takeaways",
    "id": null,
    "blocks": [
     "<ul><li>Pull guard strategically — use it to access your best submission positions</li><li>Develop 3-step submission chains from every major position</li><li>Study your event's overtime rules and practice them weekly</li><li>Condition specifically for late-match submission finishes</li></ul>"
@@ -71,22 +71,6 @@
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Submission Only Strategy?",
-   "a": "Most practitioners develop functional competency with Submission Only Strategy within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Submission Only Strategy effective for beginners?",
-   "a": "Yes. Submission Only Strategy is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Submission Only Strategy?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Submission Only Strategy?",
-   "a": "BJJ is a linked system. Submission Only Strategy flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What is the core philosophy behind submission-only BJJ strategy?",
    "a": "The core philosophy is to prioritize achieving a submission above all else, often disregarding traditional points or positional control. This means actively seeking advantageous positions that lead directly to submissions, even if it means taking calculated risks."
@@ -122,5 +106,5 @@
   "bjj-position-before-submission"
  ],
  "notes": {},
- "source_sha1": "ef0bda7237da98e2e2dcaf3feb479f32db780302"
+ "source_sha1": "c6999e64d421ae7910aa31d7357e00ab6d6fddd8"
 }

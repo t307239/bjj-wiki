@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Neck Strain:</strong> Incorrectly applying pressure with your head and neck to the opponent's collarbone can lead to cervical strain or whiplash. The pressure should be applied through your torso and shoulders, not just your neck.</li><li><strong>Knee Valgus Collapse:</strong> Driving forward with your lead leg while your knee is not tracking over your foot can cause your knee to collapse inward, damaging the ACL or MCL. Ensure your lead knee tracks over your foot during the drive.</li><li><strong>Lower Back Hyperextension:</strong> Bending your lower back excessively when pulling your opponent's collar can lead to lumbar strain. Maintain a neutral spine and use your legs and hips to generate the pulling power.</li></ul>"
@@ -75,10 +75,8 @@
   "single-leg-takedown",
   "osoto-gari",
   "ankle-pick",
-  "harai-goshi",
-  "snap-down",
-  "guard-pass"
+  "harai-goshi"
  ],
  "notes": {},
- "source_sha1": "c764e2d484d9af506c74be09fd635663c3dff7c2"
+ "source_sha1": "26cff14c4e114ddd792a84d2ab9c95dd09084107"
 }

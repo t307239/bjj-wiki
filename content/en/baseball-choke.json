@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Grasping the opponent's collar with your knuckles facing outwards (reverse grip) can strain your wrist ligaments, especially the radiocarpal joint, causing hyperextension. Always maintain a standard Gi grip with your thumb inside.</li><li>Over-rotating your neck to 'help' the choke can lead to cervical spine strain or disc injury. The choke comes from the arms and hips, not excessive neck movement.</li><li>Pushing off the opponent's hips with your feet to 'create space' can compromise your guard and allow them to pass, leading to a loss of control and potential injury from a dominant position. Keep your legs locked and hips tight.</li><li>Using your biceps to pull the collar instead of your forearms can lead to bicep tears. Engage your entire arm from shoulder to wrist for efficient force transfer.</li></ul>"
@@ -73,11 +73,8 @@
   "triangle-choke",
   "guillotine-choke",
   "bow-and-arrow-choke",
-  "ezekiel-choke",
-  "closed-guard",
-  "lapel-choke",
-  "guard-pass"
+  "ezekiel-choke"
  ],
  "notes": {},
- "source_sha1": "e3b4f8848e9bfa564a25411becff6f09fb24002c"
+ "source_sha1": "a37ec32a1e5e1e27ae2f3e5720933e43568271da"
 }
