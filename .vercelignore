@@ -1,0 +1,26 @@
+# Vercel で公開しないもの（作業用のスクリプト・元データ・記録）。GitHub Pages には影響しない。
+.github/
+build/
+cache/
+content/
+data/
+docs/
+e2e/
+logs/
+node_modules/
+reports/
+scripts/
+sns/
+supabase/
+templates/
+tools/
+*.md
+*.csv
+*.py
+*.ts
+Makefile
+package.json
+package-lock.json
+already_posted_*.txt
+garbage_slugs.txt
+hidden_bugs_report.txt
