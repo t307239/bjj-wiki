@@ -21,7 +21,7 @@ ATHLETES = [
         "nickname": "The King",
         "country": "us",
         "belt": "black",
-        "team": "New Wave Jiu-Jitsu",
+        "team": "New Wave Jiu Jitsu",
         "known_for": ["rear-naked-choke","heel-hook","inside-heel-hook","darce-choke","back-mount","leg-entanglement"],        "fanatics_title": "Systematically Attacking the Legs",
         "weight": "Heavyweight",
         "titles": ["ADCC Champion 2017, 2019, 2022", "EBI Champion", "Who's Number One Champion"],
@@ -32,7 +32,7 @@ ATHLETES = [
         "nickname": "Darth Rigatoni",
         "country": "us",
         "belt": "black",
-        "team": "New Wave Jiu-Jitsu",
+        "team": "Cobrinha BJJ",
         "known_for": ["triangle-choke","omoplata","lasso-guard","rubber-guard","spider-guard","berimbolo"],        "fanatics_title": "My Leg Attack and Defense System",
         "weight": "Flyweight / Strawweight",
         "titles": ["ADCC Champion 2022", "Multiple IBJJF World Champion", "ONE Championship MMA"],
@@ -40,10 +40,10 @@ ATHLETES = [
     {
         "slug": "craig-jones",
         "name": "Craig Jones",
-        "nickname": "El Monstro",
+        "nickname": "",
         "country": "au",
         "belt": "black",
-        "team": "B-Team",
+        "team": "",
         "known_for": ["heel-hook","outside-heel-hook","knee-bar","50-50-guard","triangle-choke","leg-entanglement"],        "fanatics_title": "Down Under Leg Locks",
         "weight": "Middleweight",
         "titles": ["ADCC 2017 Superfight", "Multiple WNO Championships"],
@@ -51,10 +51,10 @@ ATHLETES = [
     {
         "slug": "john-danaher",
         "name": "John Danaher",
-        "nickname": "The Professor",
+        "nickname": "",
         "country": "nz",
         "belt": "black",
-        "team": "New Wave Jiu-Jitsu",
+        "team": "New Wave Jiu Jitsu",
         "known_for": ["heel-hook","rear-naked-choke","back-mount","leg-entanglement","arm-triangle-choke"],        "fanatics_title": "Enter The System: Rear Naked Choke",
         "weight": "N/A (Coach)",
         "titles": ["Head coach of multiple ADCC Champions", "Most influential BJJ coach"],
@@ -62,10 +62,10 @@ ATHLETES = [
     {
         "slug": "marcelo-garcia",
         "name": "Marcelo Garcia",
-        "nickname": "MG",
+        "nickname": "Marcelinho",
         "country": "br",
         "belt": "black",
-        "team": "Marcelo Garcia Academy",
+        "team": "Alliance",
         "known_for": ["guillotine-choke","rear-naked-choke","butterfly-guard","x-guard","anaconda-choke","arm-drag"],        "fanatics_title": "High Percentage Chokes: No Gi",
         "weight": "Lightweight / Middleweight",
         "titles": ["ADCC Champion 2003, 2005, 2007, 2009", "5x IBJJF World Champion"],
@@ -73,7 +73,7 @@ ATHLETES = [
     {
         "slug": "bernardo-faria",
         "name": "Bernardo Faria",
-        "nickname": "The Half Guard King",
+        "nickname": "",
         "country": "br",
         "belt": "black",
         "team": "Alliance",
@@ -84,10 +84,10 @@ ATHLETES = [
     {
         "slug": "andre-galvao",
         "name": "André Galvão",
-        "nickname": "Buchecha",
+        "nickname": "Deco",
         "country": "br",
         "belt": "black",
-        "team": "Atos",
+        "team": "",
         "known_for": ["back-mount","bow-and-arrow-choke","guard-pass","arm-drag","double-leg-takedown"],        "fanatics_title": "Back Attacks",
         "weight": "Absolute",
         "titles": ["ADCC Champion 2011, 2013", "Multiple IBJJF World Champion"],
@@ -95,7 +95,7 @@ ATHLETES = [
     {
         "slug": "caio-terra",
         "name": "Caio Terra",
-        "nickname": "The Technician",
+        "nickname": "",
         "country": "br",
         "belt": "black",
         "team": "Caio Terra Association",
@@ -106,7 +106,7 @@ ATHLETES = [
     {
         "slug": "keenan-cornelius",
         "name": "Keenan Cornelius",
-        "nickname": "Lapel Master",
+        "nickname": "",
         "country": "us",
         "belt": "black",
         "team": "Legion AJJ",
@@ -117,10 +117,10 @@ ATHLETES = [
     {
         "slug": "xande-ribeiro",
         "name": "Xande Ribeiro",
-        "nickname": "The Foundation",
+        "nickname": "",
         "country": "br",
         "belt": "black",
-        "team": "SBG",
+        "team": "Six Blades Jiu-Jitsu",
         "known_for": ["closed-guard","side-control","mount","armbar","kimura","guard-pass"],        "fanatics_title": "Secrets of the Closed Guard",
         "weight": "Superheavy / Absolute",
         "titles": ["2x ADCC Champion", "6x IBJJF World Champion"],
@@ -131,7 +131,7 @@ ATHLETES = [
         "nickname": "The Lion Killer",
         "country": "us",
         "belt": "black",
-        "team": "Danaher Death Squad / Renzo Gracie",
+        "team": "",
         "known_for": ["heel-hook","kneebar","back-take","arm-drag","rear-naked-choke"],        "fanatics_title": "Leg Lock Systems by Garry Tonon",
         "weight": "Lightweight",
         "titles": ["3x ADCC Medalist", "EBI Champion", "ONE Championship MMA (12-1)"],
@@ -139,10 +139,10 @@ ATHLETES = [
     {
         "slug": "mackenzie-dern",
         "name": "Mackenzie Dern",
-        "nickname": "The Brazilian Beauty",
+        "nickname": "",
         "country": "us",
         "belt": "black",
-        "team": "Gracie Barra",
+        "team": "",
         "known_for": ["triangle-choke","armbar","omoplata","closed-guard","kimura"],        "fanatics_title": "Guard Attacks by Mackenzie Dern",
         "weight": "Strawweight",
         "titles": ["3x IBJJF World Champion", "Absolute World Champion", "UFC Strawweight Top 5"],
@@ -150,10 +150,10 @@ ATHLETES = [
     {
         "slug": "ffion-davies",
         "name": "Ffion Davies",
-        "nickname": "The Welsh Dragon",
+        "nickname": "",
         "country": "gb",
         "belt": "black",
-        "team": "Checkmat BJJ",
+        "team": "",
         "known_for": ["leg-drag-pass","heel-hook","back-take","single-leg-takedown","x-pass"],        "fanatics_title": "Leg Drag System by Ffion Davies",
         "weight": "Featherweight (-60kg)",
         "titles": ["ADCC World Champion 2022", "ADCC Silver 2019", "EBI Champion", "5x British Champion"],
@@ -161,10 +161,10 @@ ATHLETES = [
     {
         "slug": "rafael-lovato-jr",
         "name": "Rafael Lovato Jr.",
-        "nickname": "The American",
+        "nickname": "",
         "country": "us",
         "belt": "black",
-        "team": "Lovato BJJ",
+        "team": "Lovato Jiu-Jitsu Association",
         "known_for": ["closed-guard","kimura","armbar","mount","triangle-choke"],        "fanatics_title": "Closed Guard Masterclass by Rafael Lovato Jr.",
         "weight": "Middleweight",
         "titles": ["IBJJF World Champion", "3x Pan American Champion", "First American Bellator Middleweight Champion"],
@@ -172,7 +172,7 @@ ATHLETES = [
     {
         "slug": "romulo-barral",
         "name": "Romulo Barral",
-        "nickname": "The Terminator",
+        "nickname": "",
         "country": "br",
         "belt": "black",
         "team": "Gracie Barra",
@@ -183,21 +183,21 @@ ATHLETES = [
     {
         "slug": "claudio-calasans",
         "name": "Claudio Calasans",
-        "nickname": "Calasinhas",
+        "nickname": "",
         "country": "br",
         "belt": "black",
-        "team": "Atos BJJ",
+        "team": "Atos",
         "known_for": ["heel-hook","ankle-lock","leg-drag-pass","50-50-guard","toe-hold"],        "fanatics_title": "Leg Lock System by Claudio Calasans",
         "weight": "Medium Heavy",
         "titles": ["ADCC Champion", "IBJJF World Champion", "Pan American Champion"],
     },
     {
         "slug": "xande-ribeiro-2",
-        "name": "Pablo Popovitch",
-        "nickname": "The Brazilian Tank",
+        "name": "Saulo Ribeiro",
+        "nickname": "",
         "country": "br",
         "belt": "black",
-        "team": "Alliance",
+        "team": "Ribeiro Jiu-Jitsu",
         "known_for": ["closed-guard","kimura","armbar","mount","double-under-pass"],        "fanatics_title": "Closed Guard & Passing by Pablo Popovitch",
         "weight": "Super Heavy",
         "titles": ["ADCC Champion", "Multiple IBJJF World Champion", "No-Gi World Champion"],
@@ -205,10 +205,10 @@ ATHLETES = [
     {
         "slug": "nicky-ryan",
         "name": "Nicky Ryan",
-        "nickname": "The Prodigy",
+        "nickname": "",
         "country": "us",
         "belt": "brown",
-        "team": "Danaher Death Squad",
+        "team": "",
         "known_for": ["heel-hook","inside-heel-hook","butterfly-guard","x-guard","leg-drag-pass"],        "fanatics_title": "Leg Lock System by Nicky Ryan",
         "weight": "Lightweight",
         "titles": ["ADCC Medalist", "WNO Champion", "IBJJF No-Gi World Champion"],
@@ -216,10 +216,10 @@ ATHLETES = [
     {
         "slug": "bia-mesquita",
         "name": "Bia Mesquita",
-        "nickname": "Cyborg",
+        "nickname": "",
         "country": "br",
         "belt": "black",
-        "team": "Gracie Humaita",
+        "team": "Gracie Humaitá",
         "known_for": ["triangle-choke","armbar","spider-guard","closed-guard","omoplata"],        "fanatics_title": "Guard Game by Bia Mesquita",
         "weight": "Lightweight",
         "titles": ["6x IBJJF World Champion", "ADCC Silver Medalist", "Pan American Champion"],
@@ -483,11 +483,11 @@ def build_athletes_index(athletes_data, lang):
             f'<a href="{lang}/{t}.html" style="font-size:0.75rem;color:var(--muted)">{t.replace("-"," ").title()}</a>'
             for t in a["known_for"][:3]
         )
+        # 愛称・所属は確かめられたものだけ。得意技の一覧は出典がないので出さない
+        nick_html = f'\n  <div class="ac-nick" style="color:var(--muted);font-size:0.85rem">"{a["nickname"]}"</div>' if a.get('nickname') else ''
+        team_html = f'\n  <div style="margin:8px 0;font-size:0.78rem;color:var(--accent2)">{a["team"]}</div>' if a.get('team') else ''
         cards.append(f'''<a href="{lang}/athlete-{a['slug']}.html" class="athlete-card">
-  <div class="ac-name">{a['name']}</div>
-  <div class="ac-nick" style="color:var(--muted);font-size:0.85rem">"{a.get('nickname','')}"</div>
-  <div style="margin:8px 0;font-size:0.78rem;color:var(--accent2)">{a.get('team','')}</div>
-  <div style="font-size:0.75rem;color:var(--muted)">{L['known']}: {', '.join(t.replace('-',' ').title() for t in a['known_for'][:3])}</div>
+  <div class="ac-name">{a['name']}</div>{nick_html}{team_html}
   <div class="ac-cta">{L['view']}</div>
 </a>''')
     
