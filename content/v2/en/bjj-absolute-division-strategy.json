@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "BJJ Absolute Division: How to Compete Open Weight",
+  "description": "The absolute division is open to all weights, so you may face someone much bigger or smaller. How to plan grips, guard, pace and energy for it.",
+  "h1": "Absolute Division Strategy",
+  "lede": "The absolute division is open to all weights, so you may face someone much bigger or smaller. Size changes what works, so the plan matters more than in your own weight class. The goal is to stay in positions where weight helps you, or at least does not hurt you.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Check the event rules first. Who can enter the absolute, and when it runs, differ from event to event.",
+        "If you are smaller, avoid ending up flat on your back under a heavier opponent. Keep your frames, keep moving and work from angles.",
+        "If you are bigger, slow the match down. Close the space, use steady pressure and avoid wild scrambles with a faster opponent.",
+        "Win the grip fight before you commit. A bad grip against a bigger person is hard to break later.",
+        "Save energy. The absolute often comes on top of your weight-class matches."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Decide before the event how you want each match to start. A smaller competitor often does better pulling to a guard they trust, such as [butterfly](butterfly-guard) or open guard, than wrestling for a takedown against a heavier person. A bigger competitor often does better taking top position and passing with pressure.",
+        "From the bottom, [guard retention](guard-retention) is the main job. Keep your knees between you and them, use [frames](frame) on the hips and shoulders, and hip escape before their weight settles. From the top against a smaller person, stay connected and do not give space for them to slip out the back or come up on a leg.",
+        "Between matches, eat a little, drink water and stay warm. Keep your game simple and use the techniques you rely on most."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Trying to match the strength of a much bigger opponent instead of using angles and timing.",
+        "Forcing a plan that does not fit the person in front of you. Adjust after the first exchange.",
+        "Burning out in the first match and having nothing left for the next one."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should a lighter competitor enter the absolute?",
+      "a": "It can be a good test and good experience. Go in with a clear plan, a strong guard and the readiness to tap early if you are caught. Your safety matters more than the result."
+    }
+  ],
+  "related": [
+    "bjj-competition-guide",
+    "ibjjf-rules",
+    "guard-retention",
+    "frame"
+  ]
+}

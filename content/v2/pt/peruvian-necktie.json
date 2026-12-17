@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Peruvian Necktie: estrangulamento do front headlock",
+  "description": "A Peruvian necktie é um estrangulamento do front headlock: você prende a cabeça e um braço, senta de lado e coloca as pernas sobre as costas dele.",
+  "h1": "Peruvian Necktie (gravata peruana)",
+  "lede": "A Peruvian necktie é um estrangulamento do front headlock: você prende a cabeça e um braço, senta de lado e coloca as pernas sobre as costas dele. As pernas empurram o tronco dele para baixo enquanto os braços apertam, então também força o pescoço e a coluna. Confira as regras, vá devagar e bata cedo.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Normalmente começa no [front headlock](front-headlock), muitas vezes depois de você dar um [sprawl](sprawl) numa queda ou quando ele está na [tartaruga](turtle-position). A pegada é a mesma da [anaconda](anaconda-choke): seu braço passa por baixo do pescoço dele e sobe por baixo de um dos braços, e você fecha as mãos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Do front headlock, passe o braço por baixo do pescoço dele e por baixo de um dos braços, e feche as mãos.",
+        "Aperte bem a pegada e mantenha a cabeça dele colada no seu peito.",
+        "Sente de lado, ao lado da cabeça dele, sem soltar a pegada.",
+        "Passe uma perna por cima das costas dele, perto dos ombros, e depois traga a outra perna sobre as costas também.",
+        "Empurre para baixo com as pernas enquanto fecha os cotovelos. Aplique devagar, porque o pescoço se machuca rápido, e dê tempo para o parceiro bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sentar antes de a pegada estar firme. A cabeça escapa enquanto você se move.",
+        "Deixar as pernas fora das costas dele. Sem as pernas empurrando, vira só uma gravata fraca.",
+        "Torcer forte e rápido. A pressão no pescoço cresce rápido e pode machucar o parceiro."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele tirar o braço preso, mantenha a cabeça e troque para a [guilhotina](guillotine-choke). Se ele apoiar a mão e levantar a cabeça, volte ao front headlock e tente o [D'Arce](darce-choke) com o mesmo controle de cabeça e braço."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A Peruvian necktie é permitida em competição?",
+      "a": "Depende do regulamento. Como também pressiona o pescoço e a coluna, alguns regulamentos restringem a posição, principalmente nas faixas mais baixas. Confira as regras do seu evento."
+    },
+    {
+      "q": "Qual a diferença para a anaconda?",
+      "a": "As duas prendem a cabeça e um braço a partir do front headlock. A anaconda finaliza com um rolamento; a Peruvian necktie finaliza sentando de lado e pressionando as costas dele com as pernas."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "anaconda-choke",
+    "darce-choke",
+    "guillotine-choke"
+  ]
+}

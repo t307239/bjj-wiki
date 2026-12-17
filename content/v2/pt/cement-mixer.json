@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Cement Mixer no Jiu-Jitsu: torção de pescoço da tartaruga",
+  "description": "O cement mixer é uma torção de pescoço a partir da tartaruga: você trava os braços em volta da cabeça dele e rola por cima, e o rolamento torce o pescoço.",
+  "h1": "Cement Mixer",
+  "lede": "O cement mixer é uma torção de pescoço a partir da tartaruga: você trava os braços em volta da cabeça dele e rola por cima, e o rolamento torce o pescoço. Torções de pescoço são proibidas em muitos regulamentos e nas faixas mais baixas. Confira as regras, aplique devagar e bata cedo.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Comece por cima de um adversário na [tartaruga](turtle-position). Fique de joelhos ao lado do ombro dele, com o peito sobre as costas, para ele não conseguir virar para você.",
+        "Antes de atacar, assente o peso e controle a tartaruga. O golpe só funciona quando a cabeça dele está perto do seu peito."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Do lado do ombro dele, envolva a cabeça com os dois braços e feche as mãos. Em muitas versões, um dos braços dele também fica preso na pegada.",
+        "Mantenha o peito colado na cabeça e nas costas dele.",
+        "Encolha a cabeça e role por cima dele sobre o seu ombro, sem soltar a pegada.",
+        "Ao rolar, a cabeça dele gira junto com a sua pegada e o corpo fica para trás. Essa torção é o que finaliza.",
+        "Termine o rolamento e pare assim que sentir resistência. Solte devagar quando ele bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rolar antes de a pegada estar travada. Ele tira a cabeça e você termina por baixo.",
+        "Girar rápido no treino. O pescoço pode se machucar antes de o parceiro ter tempo de bater.",
+        "Atacar sem controlar a tartaruga. Assente a posição primeiro."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele mantiver os cotovelos fechados e rolar junto, solte a cabeça e volte por cima. Dali, pegue as costas com uma [pegada nas costas](backtake), prenda um braço para o [crucifixo](bjj-crucifix-position) ou ataque a [anaconda](anaconda-choke) quando a cabeça dele vier para a frente."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O cement mixer é permitido em competição?",
+      "a": "Em muitos regulamentos, não. Torções de pescoço são proibidas em muitos eventos e nas faixas mais baixas. Confira as regras antes de usar e só treine com parceiros que sabem bater cedo."
+    },
+    {
+      "q": "Como defender o cement mixer?",
+      "a": "Na tartaruga, mantenha os cotovelos colados ao corpo e a cabeça baixa. Se sentir o rolamento começar, acompanhe o movimento para tirar a pressão do pescoço e bata cedo se o pescoço torcer."
+    }
+  ],
+  "related": [
+    "turtle-position",
+    "bjj-crucifix-position",
+    "backtake",
+    "anaconda-choke"
+  ]
+}

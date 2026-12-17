@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Regras da IBJJF: como a luta é pontuada e vencida",
+  "description": "As regras da IBJJF estão entre as mais usadas nas competições de jiu-jitsu. Como funcionam pontos, vantagens, punições e golpes proibidos.",
+  "h1": "Regras da IBJJF",
+  "lede": "As regras da IBJJF estão entre as mais usadas nas competições de jiu-jitsu. A luta é vencida por finalização ou, se não houver, por pontos, depois vantagens e depois punições. Aqui está o básico. Antes de competir, leia a versão atual do livro de regras oficial da IBJJF.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "A finalização vence a luta a qualquer momento, seja qual for o placar.",
+        "Pontos: queda 2, raspagem 2, joelho na barriga 2, passagem de guarda 3, montada 4, pegada das costas 4.",
+        "A posição precisa ser mantida por 3 segundos para pontuar.",
+        "Com empate nos pontos, vence quem tem mais vantagens. Se continuar empatado, vence quem tem menos punições, e depois o árbitro decide.",
+        "Bater o adversário no chão (slam) é proibido para todos. Chaves de perna e algumas torções têm restrições por faixa e idade."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Os pontos premiam o controle. Você pontua quando chega a uma posição melhor e a mantém estável por 3 segundos, como passar a guarda para os cem quilos ou pegar as costas com os ganchos. A [vantagem](bjj-advantage-system) é dada quando você quase pontua: uma raspagem, passagem ou finalização que quase entra.",
+        "As punições vêm de coisas como amarrar a luta, sair da área para fugir ou ignorar o árbitro. Elas se acumulam, e punições repetidas ou uma falta grave podem levar à desclassificação. Bater o adversário no chão ou usar um golpe proibido na sua categoria são faltas graves.",
+        "O que é permitido depende da sua faixa, da sua idade e de lutar de kimono ou sem kimono. Muitas chaves de perna, como o heel hook, e algumas torções têm restrições, e as regras para crianças e faixas iniciais são mais rígidas. O tempo de luta, as categorias de peso e a checagem do kimono também estão no livro de regras, e os detalhes mudam com o tempo, então leia a versão atual para a sua categoria."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Achar que pontuou no instante em que chegou na posição. Sem 3 segundos de controle estável, não há pontos.",
+        "Aprender as regras por vídeos antigos ou pelos amigos. Confira no livro de regras oficial atual.",
+        "Amarrar a luta depois de passar à frente. Punições por falta de combatividade podem custar a luta."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O heel hook é permitido na IBJJF?",
+      "a": "É proibido na maioria das categorias. Depende da faixa, da idade e de ser com ou sem kimono, então confira o livro de regras atual para a sua categoria."
+    },
+    {
+      "q": "As regras da IBJJF e do ADCC são iguais?",
+      "a": "Não. O ADCC tem regras próprias, usadas no sem kimono. Ele dá muito peso à finalização e pune puxar para a guarda e o jogo passivo. Leia as [regras do ADCC](adcc-rules) à parte."
+    }
+  ],
+  "related": [
+    "bjj-ibjjf-scoring-guide",
+    "bjj-advantage-system",
+    "adcc-rules",
+    "bjj-competition-guide"
+  ]
+}

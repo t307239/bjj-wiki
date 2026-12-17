@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Ângulos e controle no jiu-jitsu: por que não ficar de frente",
+  "description": "Pegar o ângulo é ficar de frente para o parceiro enquanto ele não consegue ficar de frente para você. Como usar ângulos da guarda e por cima.",
+  "h1": "Ângulos e controle no jiu-jitsu",
+  "lede": "Pegar o ângulo é ficar de frente para o parceiro enquanto ele não consegue ficar de frente para você. Quando os dois estão alinhados, a força decide muito. Quando você sai para um ângulo, o seu corpo inteiro trabalha contra uma parte pequena do dele.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Mova o quadril, não só os ombros. O ângulo vem da direção para onde o quadril aponta.",
+        "Da guarda, a maioria dos ataques começa girando o quadril para um lado. A [chave de braço](armbar), o [triângulo](triangle-choke) e a [raspagem de tesoura](scissor-sweep) precisam disso.",
+        "Por cima, ficar atravessado no corpo dele é mais forte do que ficar alinhado. No [cem-quilos](side-control), o seu peito cruzando o dele impede que ele vire para dentro.",
+        "Desequilibre para o lado em que ele não tem mão ou pé para apoiar. É ali que o ângulo faz diferença.",
+        "Mantenha uma pegada ou contato com o corpo enquanto se move. Ângulo sem conexão só dá espaço para ele."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Na [guarda fechada](closed-guard), controle um braço, apoie um pé no tatame e use esse pé para levar o quadril para o lado. Agora o seu corpo está em ângulo com o dele, e o braço e o pescoço dele ficam na linha das suas pernas. Se ele levantar a postura, o mesmo movimento de quadril prepara uma raspagem.",
+        "Na passagem, evite entrar reto nas pernas dele. Saia para um lado, como na [passagem de joelho](knee-slice-pass) ou na [toreada](torreando-pass), para que as pernas dele apontem para longe de você. Depois de passar, atravesse o peito sobre ele e baixe o quadril para segurar a posição.",
+        "Para treinar, comece rounds numa posição com um objetivo, como pegar o ângulo na guarda antes de atacar. Vá devagar no começo e perceba quanta força a menos cada ataque precisa quando o quadril está virado."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Atacar ainda de frente. O parceiro consegue te encarar e empurrar com os dois braços.",
+        "Subir o quadril e estreitar a base por cima. Você fica fácil de raspar enquanto se move.",
+        "Girar só a parte de cima do corpo. O quadril continua na frente dele e o ângulo se perde."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como pegar o ângulo contra um parceiro maior?",
+      "a": "Use um enquadramento ou uma pegada para segurá-lo no lugar e mova você, em vez de tentar movê-lo. Um pequeno deslocamento do quadril muitas vezes basta para sair da frente dele."
+    }
+  ],
+  "related": [
+    "bjj-pressure-fundamentals",
+    "closed-guard",
+    "side-control",
+    "guard-pass"
+  ]
+}

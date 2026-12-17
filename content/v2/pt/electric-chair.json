@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Cadeira elétrica no Jiu-Jitsu: finalização e raspagem",
+  "description": "A cadeira elétrica abre o quadril a partir do lockdown na meia-guarda: você mantém uma perna dele presa e levanta a outra para cima e para fora.",
+  "h1": "Cadeira elétrica (Electric Chair)",
+  "lede": "A cadeira elétrica abre o quadril a partir do lockdown na meia-guarda: você mantém uma perna dele presa e levanta a outra para cima e para fora. Ela força o quadril e o joelho, então confira as regras, levante devagar e bata cedo.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Comece por baixo na [meia-guarda](half-guard) com o [lockdown](lockdown) na perna presa dele: suas pernas envolvem a perna dele em figura de quatro. A outra perna dele está livre e apoiada no tatame.",
+        "Vire de lado e tire o quadril para fora, até o seu corpo ficar quase em ângulo reto com o dele. É esse ângulo que faz a abertura funcionar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantenha o lockdown firme na perna presa dele.",
+        "Vire de lado e tire o quadril para fora até ficar de frente para as pernas dele.",
+        "Passe o braço por baixo da perna livre dele e enganche atrás do joelho.",
+        "Suba no cotovelo e levante essa perna para cima e para fora, enquanto o lockdown estica a perna presa para o outro lado.",
+        "Levante devagar. A pressão no quadril e na parte interna da coxa vem rápido, então dê tempo para o parceiro bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Lockdown frouxo. Se a perna presa escapar, não há contra o que abrir.",
+        "Puxar a perna livre reto para cima em vez de para cima e para fora. A abertura fica muito mais fraca.",
+        "Ficar deitado de costas. Sem virar de lado, você não tem ângulo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele inclinar para a frente e fizer base para segurar a abertura, continue levantando a perna livre e suba para raspar por cima da perna presa. Essa é a raspagem da cadeira elétrica. Se ele rolar para escapar, acompanhe e pegue as costas com uma [pegada nas costas](backtake)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A cadeira elétrica é permitida em competição?",
+      "a": "As regras para golpes que abrem ou torcem o quadril e o joelho mudam conforme o regulamento e a faixa. Confira as regras do seu evento antes de usar."
+    },
+    {
+      "q": "É raspagem ou finalização?",
+      "a": "As duas coisas. O mesmo movimento que abre o quadril pode virar o adversário, então, se ele defender a abertura, você termina com a raspagem."
+    }
+  ],
+  "related": [
+    "lockdown",
+    "half-guard",
+    "deep-half-guard",
+    "backtake"
+  ]
+}

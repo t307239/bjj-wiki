@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Flow Rolling and Flow State in BJJ Training",
+  "description": "Flow is the feeling of moving without forcing, fully focused on the roll. How flow rolling works, how to set it up with a partner and what to avoid.",
+  "h1": "Flow Rolling and Training for Flow",
+  "lede": "Flow is the feeling of moving without forcing, fully focused on the roll. Flow rolling is a light, cooperative way of training that makes this easier to reach. Both partners move, give and take positions, and keep the pace calm.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Keep the resistance low. Both partners let techniques start and react the way a real opponent would, but without fighting hard.",
+        "Keep moving. When a position stalls, change it instead of holding on.",
+        "Show submissions, do not finish them. Touch the position and move on.",
+        "Breathe slowly and relax your grip. Tension makes your movements jerky and tires you out.",
+        "Give yourself one focus, such as transitions from half guard, so your mind has something simple to follow."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Agree on the rules before you start: the pace, whether you show or skip submissions, and when to stop. Three to five minutes is plenty. A good warm-up, like the [granby roll](granby-roll) and [hip escape](hip-escape), helps you start loose.",
+        "During the roll, follow your partner's movement instead of planning far ahead. If they post a hand, look for the sweep or the arm. If they pass, recover guard and keep going. Moving from one idea to the next is the point.",
+        "Afterward, take a minute to note one transition that felt smooth and one that felt stuck. Drill the stuck one in your next class, then bring it back into flow rolling."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Turning the flow roll into a hard roll. If one person speeds up, the other has to fight and the flow is lost.",
+        "Holding positions to win them. Flow rolling is about moving, not scoring.",
+        "Judging yourself during the roll. Save the review for afterward."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How is flow rolling different from drilling?",
+      "a": "Drilling repeats one technique the same way many times. Flow rolling links many techniques together in a free order, at low resistance, with both partners reacting."
+    },
+    {
+      "q": "Who should I flow roll with?",
+      "a": "A partner you trust to keep the pace light. Experienced partners are often good at it because they can control the speed."
+    }
+  ],
+  "related": [
+    "bjj-drilling-vs-rolling",
+    "bjj-adaptation-bjj",
+    "bjj-breath-control-bjj",
+    "bjj-warm-up-routine"
+  ]
+}

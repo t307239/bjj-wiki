@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Bottom Game: Frames, Guard Recovery and Attacks",
+  "description": "Your bottom game is everything you do when your partner is on top. How to frame, recover guard and turn defence into sweeps and submissions.",
+  "h1": "Building Your Bottom Game",
+  "lede": "Your bottom game is everything you do when your partner is on top. It covers escaping bad positions, keeping your guard and attacking from it. A good bottom game means you are not stuck when you end up underneath.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Not all bottom positions are equal. Under the back or [mount](mount) is the most urgent; under [side control](side-control) comes next; inside your own guard you can attack.",
+        "Frame first, then move. Forearms and knees hold their weight off you so your hips have room to escape.",
+        "Get back to guard before you try to win. A sweep from a broken position rarely works.",
+        "Defend and threaten at the same time. When they have to worry about a sweep, they cannot put all their weight into passing.",
+        "Keep your elbows close and do not lie flat. On your side you can move; flat on your back you are easy to hold."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "When you are pinned, start with what to protect: your neck and your arms. Then build a [frame](frame), make a small gap with a [hip escape](hip-escape), and put a knee or a foot back in front of them. From mount, the [elbow-knee escape](elbow-knee-escape) follows the same order.",
+        "Once you are back in [closed guard](closed-guard) or [half guard](half-guard), break their posture with grips and keep them busy. The moment after you recover guard is a good time to attack, because they are still adjusting their base.",
+        "Pick a few sweeps and submissions that connect. A common pair is the [scissor sweep](scissor-sweep) and the [armbar](armbar), or the [triangle choke](triangle-choke) when they pull an arm out. Drill each chain until it feels automatic, then test it in positional rounds."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pushing with straight arms. Extended arms tire fast and are easy to attack.",
+        "Only surviving. If you never threaten anything, the top person can take their time.",
+        "Moving before you have frames. You create space for them, not for you."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should beginners start with closed guard?",
+      "a": "Closed guard is a common place to start because it gives you a lot of control. Learn to keep it and recover it before you rely on more open guards."
+    },
+    {
+      "q": "How do I keep my guard against heavy pressure?",
+      "a": "Stay on your side, keep a knee or a foot between you and them, and keep moving your hips. Once they flatten you, go back to frames and recover guard step by step."
+    }
+  ],
+  "related": [
+    "guard-retention",
+    "frame",
+    "hip-escape",
+    "closed-guard"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Condicionamento para jiu-jitsu: aguentar mais no rola",
+  "description": "Condicionamento para jiu-jitsu é conseguir continuar se movendo, segurando a pegada e pensando em rounds duros.",
+  "h1": "Condicionamento para jiu-jitsu",
+  "lede": "Condicionamento para jiu-jitsu é conseguir continuar se movendo, segurando a pegada e pensando em rounds duros. A maior parte vem do próprio rola. Um pouco de trabalho extra fora da aula pode ajudar, principalmente antes de um campeonato.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "O rola é o seu principal condicionamento. O trabalho extra apoia o treino; não substitui.",
+        "Misture dois tipos de trabalho: exercício leve e constante, que constrói a base, e esforços curtos e fortes, que preparam para as trocas de posição rápidas.",
+        "Escolha movimentos parecidos com a luta, como o [sprawl](sprawl), a [fuga de quadril](hip-escape), o [levantar técnico](technical-standup), o andar de urso e carregar algo pesado.",
+        "Mantenha as sessões extras curtas e poucas, para chegar descansado à aula."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Para a base, pedale, corra, reme ou caminhe rápido num ritmo em que ainda dá para conversar. Uma ou duas vezes por semana, em dias sem treino, é suficiente para a maioria.",
+        "Para os esforços fortes, trabalhe num tiro curto, descanse até a respiração acalmar e repita algumas vezes. Use drills de luta, bicicleta ou remo. Comece com poucos tiros e aumente aos poucos ao longo das semanas. Antes de um campeonato, dá para ajustar os tiros ao tempo das suas lutas.",
+        "Aqueça antes de cada sessão e desacelere no final. Se você está começando a se exercitar, tem algum problema de saúde ou sente dor no peito, tontura ou dor nas articulações, pare e procure um médico antes de continuar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Fazer condicionamento pesado logo antes da aula e depois treinar cansado e de qualquer jeito.",
+        "Ir no máximo em toda sessão. É nos dias leves que o corpo se recupera e se adapta.",
+        "Culpar o fôlego por tudo. Boa parte do cansaço no rola vem de prender a respiração e de movimentos tensos e desperdiçados. Relaxe e respire."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "É melhor fazer condicionamento antes ou depois da aula?",
+      "a": "Depois da aula ou em outro dia. O cansaço piora a técnica no rola, e é aí que aparecem maus hábitos e lesões."
+    },
+    {
+      "q": "Correr ajuda no jiu-jitsu?",
+      "a": "Correr em ritmo leve é uma boa forma de construir a base. Acrescente também drills de luta, porque o rola usa o corpo todo e tem muitos esforços curtos."
+    }
+  ],
+  "related": [
+    "bjj-strength-program",
+    "bjj-warm-up-routine",
+    "bjj-active-recovery-bjj",
+    "bjj-injury-prevention"
+  ]
+}

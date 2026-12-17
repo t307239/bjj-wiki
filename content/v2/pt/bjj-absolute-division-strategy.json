@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Categoria absoluto no Jiu-Jitsu: como lutar",
+  "description": "O absoluto é aberto a todos os pesos, então você pode enfrentar alguém bem maior ou menor. Como planejar pegadas, guarda, ritmo e energia.",
+  "h1": "Estratégia para o absoluto",
+  "lede": "O absoluto é aberto a todos os pesos, então você pode enfrentar alguém bem maior ou menor. O tamanho muda o que funciona, por isso o plano pesa mais do que na sua categoria. A meta é ficar em posições em que o peso ajude você, ou pelo menos não atrapalhe.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Confira antes as regras do evento. Quem pode entrar no absoluto e quando ele acontece mudam de campeonato para campeonato.",
+        "Se você for o menor, evite ficar de costas no chão, achatado por alguém mais pesado. Mantenha os enquadramentos, continue se mexendo e trabalhe com ângulos.",
+        "Se você for o maior, diminua o ritmo. Feche os espaços, use pressão constante e evite trocas agitadas com um adversário mais rápido.",
+        "Ganhe a briga de pegada antes de se comprometer. Uma pegada ruim contra alguém maior é difícil de quebrar depois.",
+        "Guarde energia. O absoluto costuma vir depois das lutas da sua categoria."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Decida antes do evento como quer começar cada luta. O lutador menor costuma se dar melhor puxando para uma guarda em que confia, como a [borboleta](butterfly-guard) ou a guarda aberta, do que tentando quedar alguém mais pesado. O maior costuma se dar melhor ficando por cima e passando com pressão.",
+        "Por baixo, a [retenção de guarda](guard-retention) é o trabalho principal. Mantenha os joelhos entre você e ele, faça [enquadramentos](frame) no quadril e nos ombros e fuja o quadril antes que o peso dele se acomode. Por cima de alguém menor, fique conectado e não dê espaço para ele escapar pelas costas ou entrar numa perna.",
+        "Entre as lutas, coma um pouco, beba água e mantenha o corpo aquecido. Deixe o jogo simples e use as técnicas em que você mais confia."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Tentar igualar a força de um adversário muito maior em vez de usar ângulos e timing.",
+        "Forçar um plano que não combina com quem está na sua frente. Ajuste depois da primeira troca.",
+        "Gastar tudo na primeira luta e não ter mais nada para a próxima."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Um lutador mais leve deve entrar no absoluto?",
+      "a": "Pode ser um bom teste e uma boa experiência. Entre com um plano claro, uma guarda forte e disposto a bater cedo se for pego. Sua segurança importa mais que o resultado."
+    }
+  ],
+  "related": [
+    "bjj-competition-guide",
+    "ibjjf-rules",
+    "guard-retention",
+    "frame"
+  ]
+}

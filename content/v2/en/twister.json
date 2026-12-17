@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Twister in BJJ: How the Spine Lock Works",
+  "description": "The twister is a spine lock: your legs hold one of their legs while your arms turn their head and shoulders the other way.",
+  "h1": "Twister",
+  "lede": "The twister is a spine lock: your legs hold one of their legs while your arms turn their head and shoulders the other way. Spine locks are illegal in many rulesets and at lower belts. Check your ruleset, use slow pressure and tap early.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "It usually comes from the truck: a position behind and to the side of an opponent in [turtle](turtle-position), with your legs trapping one of their legs much like a [lockdown](lockdown). You can also reach it from the back when your leg already controls one of theirs.",
+        "Keep your chest on their back so they cannot turn toward you while you set up the grip."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Lock your legs around one of their legs so their hips cannot turn.",
+        "Keep your chest heavy on their back.",
+        "Slide one arm under their near arm and reach the other arm around their head. Lock your hands.",
+        "Pull their head and shoulders away from the trapped leg, so the upper body turns while the hips stay fixed.",
+        "Apply it very slowly. The spine can be badly hurt, so stop the moment your partner taps."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Going for the head before the leg is locked. Their hips turn with the twist and there is no lock.",
+        "Twisting fast or hard in training. The pressure builds quickly and there is little time to tap.",
+        "Leaving space between your chest and their back. They turn in and escape the position."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they tuck their chin and keep the arm tight, keep the leg trapped and switch to the [calf slicer](calf-slicer) on that leg. Or let go of the leg, take the back with a [back take](backtake) and go for the [rear-naked choke](rear-naked-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the twister legal in competition?",
+      "a": "Not in many rulesets. Spine locks are illegal in many events and at lower belts. Check the rules of your event before you use it."
+    },
+    {
+      "q": "What is the truck position?",
+      "a": "It is a position behind and to the side of the opponent, with your legs trapping one of their legs. It leads to the twister, the calf slicer and back takes."
+    }
+  ],
+  "related": [
+    "turtle-position",
+    "lockdown",
+    "calf-slicer",
+    "backtake"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Cement Mixer in BJJ: Neck Crank from the Turtle",
+  "description": "The cement mixer is a neck crank from the turtle: you lock your arms around their head and roll across them, so the roll twists their neck.",
+  "h1": "Cement Mixer",
+  "lede": "The cement mixer is a neck crank from the turtle: you lock your arms around their head and roll across them, so the roll twists their neck. Neck cranks are illegal in many rulesets and at lower belts. Check your ruleset, use slow pressure and tap early.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Start on top of an opponent in [turtle](turtle-position). Kneel beside their shoulder with your chest on their upper back, so they cannot turn toward you.",
+        "Before you attack, settle your weight and control the turtle. The move only works when their head is close to your chest."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "From beside their shoulder, wrap your arms around their head and lock your hands. In many versions one of their arms is trapped inside the grip too.",
+        "Keep your chest tight to their head and upper back.",
+        "Tuck your head and roll across them over your shoulder, keeping the grip.",
+        "As you roll, their head turns with your grip while their body is left behind. That twist is the crank.",
+        "Finish the roll and stop as soon as you feel resistance. Release slowly when they tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rolling before the grip is locked. They pull their head out and you end up underneath.",
+        "Spinning fast in training. The neck can be injured before your partner has time to tap.",
+        "Attacking without control of the turtle. Settle your position first."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they keep their elbows tight and roll with you, let go of the head and come back on top. From there, take the back with a [back take](backtake), trap an arm for the [crucifix](bjj-crucifix-position), or go for the [anaconda choke](anaconda-choke) when their head comes forward."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the cement mixer legal in competition?",
+      "a": "Not in many rulesets. Neck cranks are illegal in many events and at lower belts. Check your ruleset before you use it, and only drill it with partners who know to tap early."
+    },
+    {
+      "q": "How do I defend the cement mixer?",
+      "a": "In turtle, keep your elbows tight to your body and your head low. If you feel the roll start, move with it to take pressure off the neck, and tap early if your neck is twisted."
+    }
+  ],
+  "related": [
+    "turtle-position",
+    "bjj-crucifix-position",
+    "backtake",
+    "anaconda-choke"
+  ]
+}

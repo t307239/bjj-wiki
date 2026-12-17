@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Breathing in BJJ: Stay Calm and Last Longer",
+  "description": "How you breathe on the mat changes how long you last and how clearly you think. Simple habits for rolling, bad positions and before a match.",
+  "h1": "Breath Control in BJJ",
+  "lede": "How you breathe on the mat changes how long you last and how clearly you think. Most people hold their breath when they push hard or get stuck under pressure. Breathing steadily is a skill, and you can practice it like any technique.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Breathe low into your belly, not high in your chest. Your belly should move more than your shoulders.",
+        "Do not hold your breath when you push. Breathe out as you bridge, frame or explode.",
+        "When you are under pressure, breathe out slowly first. A long breath out helps you calm down and think.",
+        "In calm parts of a roll, breathe through your nose when you can. It keeps your pace steady.",
+        "Before a match, a few slow breaths with the breath out longer than the breath in can settle your nerves."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Start off the mat. Lie on your back with a hand on your belly and breathe so the hand rises and falls. Then try box breathing: breathe in, hold, breathe out and hold, each for the same slow count. A few minutes a day is enough.",
+        "In rolls, pick one moment to practice, such as being in [mount](mount) or [side control](side-control) on the bottom. Before you try to escape, take a slow breath out, then use your [frames](frame) to make room for your chest. Breathe out again as you move.",
+        "Pace your effort too. Short bursts with steady breathing between them last longer than going hard the whole round."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Holding your breath during every hard effort, then running out of energy early.",
+        "Taking fast, shallow breaths in a bad position, which makes panic worse.",
+        "Only thinking about breathing on competition day instead of practicing it in training."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do I get tired so fast when I roll?",
+      "a": "Often it is not only fitness. Holding your breath, gripping too hard and moving at full speed all the time use up energy quickly. Steady breathing and a calmer pace help, and fitness improves with regular training."
+    }
+  ],
+  "related": [
+    "bjj-competition-mindset",
+    "bjj-conditioning-workout",
+    "frame",
+    "bjj-warm-up-routine"
+  ]
+}

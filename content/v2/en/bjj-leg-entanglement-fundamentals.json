@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Leg Entanglements in BJJ: Positions, Control and Safety",
+  "description": "A leg entanglement is a position where your legs wrap one of your partner's legs to control their hips and knee.",
+  "h1": "Leg Entanglement Fundamentals",
+  "lede": "A leg entanglement is a position where your legs wrap one of your partner's legs to control their hips and knee. Most leg locks start from one, so learn to hold and escape these positions before you learn the finishes.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "The main positions are single leg X (ashi garami), outside ashi garami, the saddle (inside sankaku) and [50/50](50-50-guard). Each traps the leg in a slightly different way.",
+        "Control comes before the attack. Their knee should be trapped between your legs, and their hips should not be able to turn away.",
+        "The knee line is the line across their knee. If your legs are above it, you control the leg. If their knee slides past your legs, they can pull free.",
+        "The usual attacks are the [straight ankle lock](ankle-lock), the [knee bar](knee-bar), the [toe hold](toe-hold) and the [heel hook](heel-hook). Which ones you may use depends on your belt, age, gi or no-gi and the event, so check your ruleset."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Start with the basic single leg X. Their leg is trapped between your legs, one of your feet presses on their hip, the other leg hooks behind their leg, and you hug their foot to your chest. First practise just holding it while your partner tries to stand up or pull the knee out.",
+        "Defend in a clear order. Get your knee out from between their legs, keep your heel hidden, then free the leg and come up. If your heel is already trapped and starting to turn, do not spin to escape. Tap.",
+        "Leg locks can injure the knee before you feel much pain. In training, apply every finish slowly, release the moment your partner taps, and tap early yourself. Learn heel hooks with a coach, after you know the positions and their escapes."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Grabbing the foot while their hips and knee are free. They turn out and the leg slips away.",
+        "Spinning or rolling out of a trapped heel. The twist can tear knee ligaments. Tap instead.",
+        "Learning only attacks. Without escapes, every leg lock exchange puts your knees at risk."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are leg locks allowed for beginners?",
+      "a": "It depends on the ruleset. In many rulesets the straight ankle lock is allowed at every adult belt, while heel hooks and some other leg locks are limited by belt, age or gi and no-gi. Check the rules of each event and your gym."
+    },
+    {
+      "q": "Should beginners train leg entanglements?",
+      "a": "Learning the positions and their escapes early is useful, because you will meet them in rolling. Add finishes slowly, with a coach and partners who tap early and release slowly."
+    }
+  ],
+  "related": [
+    "best-bjj-leg-locks",
+    "bjj-advanced-leg-lock-systems",
+    "50-50-guard",
+    "heel-hook"
+  ]
+}

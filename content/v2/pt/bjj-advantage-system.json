@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Vantagem no jiu-jitsu: o que é e como desempata",
+  "description": "Nas competições da IBJJF, a vantagem é dada quando você quase pontua: uma raspagem, passagem ou finalização que quase entra. Como ela desempata.",
+  "h1": "O sistema de vantagens no jiu-jitsu",
+  "lede": "Nas competições da IBJJF, a vantagem é dada quando você quase pontua: uma raspagem, passagem ou finalização que quase entra. Vantagem não é ponto. Ela só decide a luta quando os pontos estão empatados, e conta antes das punições.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "A vantagem é dada quando você quase pontua ou quando uma tentativa de finalização coloca o adversário em perigo real.",
+        "As vantagens são contadas à parte dos pontos. Só importam quando os pontos estão empatados.",
+        "A ordem de desempate é pontos, depois vantagens, depois punições e, por fim, a decisão do árbitro.",
+        "O árbitro julga se a tentativa foi uma ameaça real. Uma tentativa rápida e fácil de defender normalmente não vale nada.",
+        "Nem todo regulamento usa vantagens, então confira as regras do seu evento."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "A vantagem premia o ataque de verdade. Uma raspagem que quase te deixa por cima, uma passagem que passa das pernas antes de o adversário repor a guarda, ou um estrangulamento ou chave de que ele escapa por pouco podem valer uma vantagem. Quem decide é o árbitro, então a ameaça precisa ser clara.",
+        "Numa luta equilibrada, continue atacando. Vá até o fim nas raspagens e finalizações em vez de tentar pela metade, porque uma quase finalização pode ser a única diferença no placar. Mantenha o controle enquanto ataca, para que uma tentativa que falhe não entregue uma raspagem ou a sua posição.",
+        "Se você estiver na frente só nas vantagens no fim da luta, não pare de trabalhar. Os pontos sempre contam antes das vantagens, e amarrar a luta pode gerar punições. Para a pontuação completa, veja as [regras da IBJJF](ibjjf-rules) e a versão atual do livro de regras oficial."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Lutar só por vantagens. Uma raspagem completa vale mais do que qualquer número de vantagens.",
+        "Ataques pela metade, que o árbitro não vê como ameaça.",
+        "Achar que todo evento usa vantagens. Alguns regulamentos e eventos só de finalização desempatam de outro jeito."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Dá para vencer a luta por vantagem?",
+      "a": "Sim. Se os pontos estiverem empatados, vence quem tem mais vantagens."
+    },
+    {
+      "q": "A vantagem vira ponto?",
+      "a": "Não. É uma contagem separada, usada só para desempatar quando os pontos estão iguais."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "bjj-ibjjf-scoring-guide",
+    "bjj-rules-for-beginners",
+    "bjj-competition-guide"
+  ]
+}

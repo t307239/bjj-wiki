@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Adapting Your BJJ to Different Partners",
+  "description": "Every partner moves differently, so a game that works on one person may stall on the next. How to adjust to size, speed, style and new gyms.",
+  "h1": "Adapting Your Game to Different Partners",
+  "lede": "Every partner moves differently, so a game that works on one person may stall on the next. Adapting means noticing what they do and changing your plan, not forcing the same move harder. It is a skill you can practise like any technique.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Watch before you commit. The first minute of a roll tells you how they grip, where they put weight and how fast they move.",
+        "Against bigger, stronger partners, rely on frames, angles and timing. Do not try to win a pushing contest.",
+        "Against smaller, faster partners, slow the pace down, stay close and take away space before they can scramble.",
+        "Have a second option ready for each favourite move. When the first attack is blocked, the defence usually opens the next one.",
+        "In a new gym, start at a calm pace until you know the room. Training habits and intensity differ from place to place."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "When a technique fails, ask one plain question: did they defend it, or was my setup poor. If they defended it, look at which way they moved and attack that side, for example from a [kimura](kimura) attempt into a [hip bump sweep](hip-bump-sweep) when they pull the arm back. If the setup was poor, go back and drill it slowly.",
+        "Use positional rounds to practise against different body types. Start in one position, such as [half guard](half-guard), and switch partners often. You will feel quickly which details work on everyone and which only work on some people.",
+        "After class, write down one partner who gave you trouble and what they did. Next time, try one small change against that problem instead of a whole new game."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Using more strength when a move stops working. It tires you out and teaches nothing.",
+        "Changing everything at once. Adjust one detail, test it, then adjust the next.",
+        "Only rolling with partners who suit your game. Seek out the people who give you problems."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I deal with a much stronger partner?",
+      "a": "Keep your elbows close, build frames, and move your hips to change the angle instead of pushing back. Wait for them to commit their weight, then use that moment to sweep or escape."
+    },
+    {
+      "q": "What if my favourite technique never works on one person?",
+      "a": "Look at how they stop it. Their defence usually leaves another opening, so build a follow-up attack for that reaction."
+    }
+  ],
+  "related": [
+    "bjj-drilling-vs-rolling",
+    "bjj-flow-state-training",
+    "bjj-training-tips",
+    "bjj-open-mat"
+  ]
+}
