@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "slug": "balloon-sweep",
+ "lang": "en",
+ "title": "Balloon Sweep BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Balloon Sweep in BJJ. This guide provides precise biomechanical steps, injury warnings, drills, and counters for white belts.",
+ "noindex": false,
+ "h1": "Balloon Sweep: A White Belt's Biomechanical Guide",
+ "category": [
+  "Sweep"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Starting from <a href=\"../en/closed-guard.html\">Closed Guard</a>, the Balloon Sweep aims to invert your opponent and sweep them to your guard. White belts often struggle due to a lack of hip control and uncontrolled limb extension, leading to failed attempts or injury. The key is controlling the opponent's posture and using your hips to create the inversion.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish a cross-collar grip with your right hand and a sleeve grip (same-side sleeve) with your left hand.</li><li>Sit up, bringing your hips forward and creating space between your torso and your opponent's hips.</li><li>Insert your right foot between your opponent's legs, hooking their left hip with the arch of your foot.</li><li>Simultaneously, bring your left knee up towards your chest, creating a 'balloon' shape with your legs around their hips.</li><li>Pull hard on the collar grip to break your opponent's posture and draw their weight forward.</li><li>Use your right foot on their hip to push and drive your hips upwards and slightly to your left.</li><li>As your hips rise, continue to pull their head down with the collar grip, causing them to fall over your raised hips.</li><li>Transition immediately to your guard or a dominant top position as they fall.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to kick your leg up without proper hip control: This can hyperextend your knee joint, potentially tearing the ACL or MCL.</li><li>Forcing the sweep by extending your arms fully without hip drive: This can lead to shoulder impingement or rotator cuff strains.</li><li>Not maintaining a closed guard or secure hip connection during the inversion: This allows your opponent to posture up or escape, potentially leading to a knee-on-belly or side control position against you, risking knee or ankle sprains if they stack you improperly.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the hip-up and leg-insertion motion from closed guard, focusing on hip height and foot placement. (50 reps)</li><li>Partner drill (no resistance): Practice the entire sequence of grips, hip movement, and sweep motion with a compliant partner. (20 reps per side)</li><li>Partner drill (light resistance): Partner focuses on maintaining posture and not allowing the sweep, you focus on breaking posture and hip drive. (30 reps per side)</li><li>Flow drill: Incorporate the Balloon Sweep into a flow drill from closed guard, allowing the partner to defend naturally. (5 minutes)</li><li>Live rolling (controlled): Attempt the Balloon Sweep against a resisting white belt, focusing on correct mechanics and timing. (2 rounds)</li><li>Live rolling (full resistance): Attempt the Balloon Sweep in a full roll, integrating it with your other guard techniques. (5 minutes)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent has their hips close to yours in closed guard, making posture difficult to maintain.</li><li>When your opponent consistently tries to stack you from closed guard, creating an opportunity to invert.</li><li>When you have a strong cross-collar and sleeve grip that allows you to break their posture effectively.</li><li>PRIMARY COUNTERS:</li><li>Posture Up and Base Out: Immediately drive your hips back to your heels and push your knees apart, creating a wider base to resist the hip lift.</li><li>Knee Slide to Side Control: As they attempt to invert, bring your knee on the side they are trying to sweep towards, slide it across their hip, and transition to side control.</li><li>Hip Escape and Re-guard: If they initiate the sweep, perform a hip escape to the opposite side of their sweep attempt, creating space to re-establish a strong guard.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my lower back hurt when I try the Balloon Sweep?",
+   "a": "Lower back pain often occurs if you're trying to generate all the power from your back instead of your hips. Ensure you are actively driving your hips upwards towards the ceiling, using your glutes and hamstrings, rather than just arching your back. A strong cross-collar grip also helps break their posture, making the sweep easier and reducing strain on your back."
+  },
+  {
+   "q": "How can I Balloon Sweep a much bigger and heavier opponent?",
+   "a": "Against a larger opponent, focus on breaking their posture completely before attempting the sweep. Use a strong cross-collar grip to pull their head down towards your chest, and secure a deep sleeve grip to control their arm. The key is to make them feel light on their feet by controlling their upper body; then, your hip drive will be more effective in lifting their weight."
+  },
+  {
+   "q": "When is the right time to attempt the Balloon Sweep in closed guard?",
+   "a": "The ideal time is when your opponent is leaning forward, trying to establish control or pass your guard. If they are standing too tall and have a strong base, the Balloon Sweep will be very difficult. Look for moments where they are slightly off-balance or trying to pressure you down, as this is when their weight is most conducive to being swept."
+  }
+ ],
+ "videos": [
+  "43vgBeWyJks"
+ ],
+ "related": [
+  "scissor-sweep",
+  "flower-sweep",
+  "hip-bump-sweep",
+  "pendulum-sweep",
+  "tripod-sweep",
+  "closed-guard"
+ ],
+ "notes": {},
+ "source_sha1": "a8a111111f0106a5255531a208f56b5d689bd9b5"
+}

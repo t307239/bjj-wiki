@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-closed-guard-concepts",
+ "lang": "en",
+ "title": "BJJ Closed Guard Concepts: Control, Submissions, and Sweeps",
+ "description": "Master BJJ closed guard — breaking posture, hip movement, submission setups, and the key concepts that make the position dangerous.",
+ "noindex": false,
+ "h1": "BJJ Closed Guard Concepts",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The closed guard is one of the most fundamental and effective positions in BJJ. Understanding its concepts — rather than just memorizing techniques — allows you to adapt fluidly to whatever your opponent gives you.</p>"
+   ]
+  },
+  {
+   "heading": "The Primary Goal: Break Posture",
+   "id": null,
+   "blocks": [
+    "<p>Everything in closed guard starts with posture control. An opponent with good posture (upright spine, head up, base out) can resist and escape. Your first job is to break that posture — pull them forward and down, collapsing their spine. Grips to the collar and sleeve, combined with a hip-out hip position, accomplish this. A broken-posture opponent is now vulnerable to armbars, triangles, and chokes.</p>"
+   ]
+  },
+  {
+   "heading": "Hip Movement Is Everything",
+   "id": null,
+   "blocks": [
+    "<p>Closed guard is an active position. Static closed guard gets stacked and opened. Continuous hip movement — hip escape left to attack the right arm, hip escape right to create triangle angle — keeps the top player reactive rather than proactive. Master the hip movement before the submissions.</p>",
+    "<p><strong>💡 Key Concept:</strong> In closed guard, you have two weapons: your legs (to break posture and create angle) and your upper body (to control grips and create submission setups). Use them together rather than independently.</p>"
+   ]
+  },
+  {
+   "heading": "Submission Hierarchy",
+   "id": null,
+   "blocks": [
+    "<p>From broken posture: the triangle choke (leg over the near arm, lock the triangle), the armbar (hip out to the arm side, break posture further, extend the arm), and the guillotine (when they shoot or post on the mat) are the primary submissions. Cross-collar choke works when the collar is accessible. These four cover 90% of closed guard submission opportunities.</p>"
+   ]
+  },
+  {
+   "heading": "The Sweep-Submission Connection",
+   "id": null,
+   "blocks": [
+    "<p>Sweeps and submissions work together. When your opponent defends the triangle by posturing up — sweep them with scissor or hip bump. When they sprawl against the sweep — triangle or armbar. This toggle between submission and sweep threats is what makes closed guard formidable. Neither attack succeeds alone against a skilled defender; together, they create constant dilemmas.</p>"
+   ]
+  },
+  {
+   "heading": "Opening the Guard",
+   "id": null,
+   "blocks": [
+    "<p>Understanding how your guard gets opened helps you prevent it. The opponent wants to: stand up (gravity defeats the closed guard), break your grips (removing control), and stack your hips. Counter: maintain hip angle, control their posture aggressively, and always have a submission in play when they attempt to stand.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When I'm in closed guard, why does my opponent's arm sometimes slip out and I can't maintain control?",
+   "a": "This often happens when your hips are too flat on the mat, allowing your opponent to stack you. To maintain control, keep your hips elevated by bridging slightly, and ensure your knees are tucked tightly around their waist, creating a strong pinching effect with your hamstrings."
+  },
+  {
+   "q": "How can I prevent my opponent from posturing up and creating space when I'm stuck in their closed guard?",
+   "a": "To prevent their posture, actively use your legs to pull their hips closer to you, breaking their posture down. Simultaneously, use your arms to control their head and shoulders, preventing them from straightening their back and creating the leverage needed to posture up."
+  },
+  {
+   "q": "What's the best way to transition from closed guard to an offensive position without giving up my back or getting swept by a bigger opponent?",
+   "a": "Focus on creating an off-balancing opportunity by attacking their base. For example, a hip bump sweep requires you to drive your hips to one side while simultaneously pushing their knee to the opposite side, disrupting their base and allowing you to transition as they fall."
+  },
+  {
+   "q": "What is the main goal of closed guard in BJJ?",
+   "a": "The primary goal of closed guard is to control your opponent's posture and prevent them from passing your legs. From this position, you can set up sweeps, submissions, and maintain a strong defensive base."
+  },
+  {
+   "q": "How do I keep my opponent from posturing up in closed guard?",
+   "a": "To prevent your opponent from posturing up, keep your knees tight to your chest and your ankles crossed. You can also use your hands to control their arms or collar, pulling them down and breaking their posture."
+  },
+  {
+   "q": "What are some basic attacks from closed guard?",
+   "a": "Common attacks from closed guard include the triangle choke, armbar, and omoplata. These submissions are effective because you have excellent control over your opponent's body and can isolate limbs."
+  }
+ ],
+ "videos": [
+  "uQDX99y-Fyo"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "e820b314799bf845cee09db828307f0dc0a950d9"
+}

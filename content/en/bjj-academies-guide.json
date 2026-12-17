@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "slug": "bjj-academies-guide",
+ "lang": "en",
+ "title": "BJJ Academy Evaluation Guide | BJJ App Wiki",
+ "description": "Evaluate the right BJJ academy — what to look for in a coach, gym culture, class structure, lineage, and red flags that signal a poor training environment.",
+ "noindex": false,
+ "h1": "BJJ Academy Evaluation Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 5,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The BJJ academy you choose has more impact on your development than any other single factor. The right coach, training partners, and culture accelerate progress. The wrong environment creates bad habits or injury. This guide explains exactly what to evaluate.</p>"
+   ]
+  },
+  {
+   "heading": "Evaluating the Head Coach",
+   "id": null,
+   "blocks": [
+    "<p>The head coach is the most important factor. Look for: consistent class attendance, technical ability to demonstrate and explain, the ability to adapt instruction to different learning styles, and a track record of developing students across belt levels. A competitive resume is less important than teaching ability — many great competitors are poor teachers.</p>"
+   ]
+  },
+  {
+   "heading": "Training Culture",
+   "id": null,
+   "blocks": [
+    "<p>Observe a class before joining. Signs of a good culture: students of different levels train together, tapping is normalized and respected, no one uses excessive force against newer students, the instructor corrects technique rather than just letting people roll. Signs of a poor culture: ego-based sparring, bullying of new students, pressure not to tap.</p>"
+   ]
+  },
+  {
+   "heading": "Class Structure",
+   "id": null,
+   "blocks": [
+    "<p>Effective BJJ classes follow a structure: warm-up, technique instruction, drilling, and sparring. All four components are important. Gyms that only spar or only drill both produce limited development. Technique instruction should include explanation of the concept behind each technique, not just the steps.</p>"
+   ]
+  },
+  {
+   "heading": "Lineage and Affiliation",
+   "id": null,
+   "blocks": [
+    "<p>BJJ lineage (the instructor chain back to Helio or Carlos Gracie) matters for competitive BJJ because affiliation determines which tournaments you can enter with institutional support. For recreational practitioners, lineage is less critical than the quality of the specific instructor and gym culture.</p>",
+    "<h3>Common Mistakes in Academies Guide</h3>",
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many classes should I take before deciding on a gym?",
+   "a": "Take a free trial class or at least observe one full class. Ideally try 2–3 classes before committing to a membership. Pay attention to how the instructor treats new students and how experienced students behave during sparring."
+  },
+  {
+   "q": "What belt rank should my instructor be?",
+   "a": "At minimum, your primary instructor should be a purple belt with significant competition and teaching experience. Brown or black belt is ideal. For beginners, a knowledgeable purple belt teaches more than a black belt with poor communication skills."
+  },
+  {
+   "q": "As a new white belt, I'm struggling to maintain a stable base when someone tries to pass my guard in BJJ Academy Evaluation Guide, what specific body mechanics can I use to prevent them from getting past my legs?",
+   "a": "To maintain a stable base, actively drive your hips into the mat and keep your knees slightly bent, creating a solid foundation. Utilize your feet to 'hook' your opponent's hips or legs, preventing them from creating forward pressure and allowing you to maintain your structure."
+  },
+  {
+   "q": "When I'm in side control during BJJ Academy Evaluation Guide, I feel like my opponent can easily escape because I'm not using my weight effectively, what precise body mechanics should I focus on to improve my control?",
+   "a": "Shift your weight forward, driving your chest into your opponent's sternum and your hips towards the mat to create a heavy, pinning sensation. Use your shoulder and hip to 'trap' their body, preventing them from bridging or shrimping away by maintaining constant pressure."
+  },
+  {
+   "q": "I'm finding it hard to generate power when attempting a basic armbar from guard in BJJ Academy Evaluation Guide, what are the key biomechanical movements I need to execute to finish the submission effectively?",
+   "a": "To generate power for an armbar, simultaneously drive your hips upwards towards your opponent's head while extending your legs to create a fulcrum, isolating their arm. Squeeze your knees together to maintain control of their upper body and prevent them from posturing up, ensuring the extension of their elbow."
+  },
+  {
+   "q": "Is it worth paying more for a higher-ranked gym?",
+   "a": "Generally yes — if the higher-ranked gym has better instruction and culture. The quality of daily training partners matters more than the head instructor's belt rank. A world champion who rarely teaches is worth less than a skilled purple belt who runs excellent daily classes."
+  }
+ ],
+ "videos": [
+  "bErptxD1jho"
+ ],
+ "related": [
+  "bjj-absolute-division-strategy",
+  "bjj-academy-selection",
+  "bjj-absolute-division-bjj",
+  "bjj-academy-startup-guide",
+  "bjj-50-50-guard-strategy",
+  "bjj-active-recovery-bjj"
+ ],
+ "notes": {
+  "faq_answers_from_jsonld": 1
+ },
+ "source_sha1": "50a5f64880cc2175d9c9e93c018fa13f93dc041b"
+}

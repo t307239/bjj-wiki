@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-pull-system",
+ "lang": "en",
+ "title": "Guard Pull System: BJJ Complete Strategy",
+ "description": "Guard pulling system — when and how to pull guard, collar-sleeve pull, sit-down guard, and counters against guard pull prevention.",
+ "noindex": false,
+ "h1": "Guard Pull System: BJJ Complete Strategy",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Guard pulling is the deliberate act of establishing a ground guard position instead of fighting for a takedown. In sport BJJ, pulling guard is a strategic choice — not a failure. Understanding when and how to pull effectively is essential for guard specialists.</p>"
+   ]
+  },
+  {
+   "heading": "Why Pull Guard",
+   "id": null,
+   "blocks": [
+    "<p>Guard pulling is legitimate strategy, not cowardice. Guard specialists often have a much higher success rate attacking from their preferred guard than from scrambles after failed takedowns.</p>",
+    "<ul><li>Establish your strongest position immediately</li><li>Avoid wrestling where you may be weaker</li><li>Control the pace and position of the match</li><li>Force the fight to your preferred terrain</li></ul>"
+   ]
+  },
+  {
+   "heading": "Collar-Sleeve Guard Pull",
+   "id": null,
+   "blocks": [
+    "<p>The most common guard pull in gi BJJ. Control their collar with one hand and their sleeve with the other, then sit down while pulling their weight toward you.</p>",
+    "<ol><li>Establish collar and sleeve control</li><li>Step your foot to their hip (for spider guard entry)</li><li>Sit down while pulling their body forward</li><li>Extend your leg against their bicep</li><li>Establish spider guard or lasso</li></ol>",
+    "<p><strong>💡 Pro Tip:</strong> Pull guard when you have the grip, not before. Attempting to pull without secure grips often results in getting passed immediately.</p>"
+   ]
+  },
+  {
+   "heading": "Sit-Down Guard Pull",
+   "id": null,
+   "blocks": [
+    "<p>The quickest guard pull: break their balance with a push-pull action, then sit directly down into closed guard or butterfly guard. Less controlled but faster.</p>"
+   ]
+  },
+  {
+   "heading": "Jump Guard (Competition)",
+   "id": null,
+   "blocks": [
+    "<p>In competition, jumping to closed guard is effective against opponents who don't expect it. Time the jump during a grip fight or when they are loading weight on one leg.</p>",
+    "<p><strong>⚠️ Note:</strong> Jump guard in training requires partner permission and experience. The uncontrolled descent can injure training partners.</p>"
+   ]
+  },
+  {
+   "heading": "Guard Pull Timing",
+   "id": null,
+   "blocks": [
+    "<p>Pull guard when you have established grips and your opponent is stationary. Avoid pulling against opponents who step back — they will get the passing momentum.</p>"
+   ]
+  },
+  {
+   "heading": "Guard Pull Counters",
+   "id": null,
+   "blocks": [
+    "<p>When someone attempts to pull guard on you, step back to deny their grip, or post and pass as they sit down. Their momentum of sitting can be used to start a guard pass.</p>"
+   ]
+  },
+  {
+   "heading": "Guard Pull Scoring",
+   "id": null,
+   "blocks": [
+    "<p>In IBJJF, guard pulls score no points. The person who pulls guard receives 0 points — the other player must then work to pass.</p>",
+    "<p>See also: <a href=\"bjj-closed-guard-system.html\">Closed Guard System</a>, <a href=\"bjj-spider-guard-guide.html\">Spider Guard Guide</a>, <a href=\"bjj-butterfly-guard-guide.html\">Butterfly Guard Guide</a>, <a href=\"bjj-lasso-guard.html\">Lasso Guard</a></p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I feel a sharp pain in my neck when I attempt the Guard Pull System: BJJ Complete Strategy against a resisting opponent, and how can I avoid it?",
+   "a": "This pain often stems from the opponent's head driving into your chin or throat during the pull. To avoid this, ensure your head remains tucked and your chin is glued to your chest; simultaneously, use your forearm to create a wedge between their head and your neck as you initiate the pull, preventing direct impact."
+  },
+  {
+   "q": "How can I effectively implement the Guard Pull System: BJJ Complete Strategy when facing a significantly larger and stronger opponent who is trying to sprawl hard on me?",
+   "a": "Against a larger opponent, focus on grip fighting to control their posture and prevent them from reaching a stable base to sprawl. As you initiate the pull, drive your hips forward and slightly to the side to off-balance their weight distribution, making it harder for them to maintain their base and sprawl effectively."
+  },
+  {
+   "q": "What is the correct body positioning for my hips and legs when executing the Guard Pull System: BJJ Complete Strategy to ensure I can transition smoothly into a sweep or submission, instead of just ending up on my back?",
+   "a": "When pulling guard, your hips should drive forward and upward, creating a strong base and lifting the opponent's weight off their feet. Simultaneously, extend your legs to create distance and angle, allowing you to immediately insert your hooks or establish grips for your chosen sweep or submission, rather than settling into a passive guard."
+  },
+  {
+   "q": "When is the best time to pull guard in a BJJ match?",
+   "a": "Pulling guard is most effective when you have a positional advantage or to disrupt your opponent's momentum. It's also a good strategy when facing a significantly larger or stronger opponent, allowing you to leverage your technique over brute force."
+  },
+  {
+   "q": "What are the common counters to a guard pull?",
+   "a": "Common counters include a strong base and posture to resist the pull, or immediately transitioning to a pass if the pull is poorly executed. Opponents might also try to 'stack' you or use the momentum of your pull to their advantage."
+  },
+  {
+   "q": "How do I transition from a guard pull to an offensive submission?",
+   "a": "Once you've established your guard, focus on controlling your opponent's posture and hips. From there, you can look for common submissions like triangles, armbars, or omoplatas, depending on their reaction and your guard retention."
+  }
+ ],
+ "videos": [
+  "ce_0XT1BBQA"
+ ],
+ "related": [],
+ "notes": {},
+ "source_sha1": "1a8b4ca96083bb2a3a8e19119cc7c975391c46f4"
+}

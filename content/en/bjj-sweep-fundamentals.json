@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "slug": "bjj-sweep-fundamentals",
+ "lang": "en",
+ "title": "BJJ Sweep Fundamentals: Off-Balance and Convert Guard to Top | BJJ App Wiki",
+ "description": "Master BJJ sweeps: off-balancing, timing, hip bump, scissor, elevator and flower sweeps for guard players.",
+ "noindex": false,
+ "h1": "↩️ BJJ Sweep Fundamentals",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ sweeps: off-balancing, timing, hip bump, scissor, elevator and flower sweeps for guard players.</p>",
+    "<p>A sweep scores 2 points and reverses the position — but more importantly, it gives you top control. Understanding the mechanics of off-balancing and timing is the key to sweeping at every level.</p>"
+   ]
+  },
+  {
+   "heading": "The Three Off-Balancing Directions",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Forward (to knees):</strong> Pull collar + break posture forward. Sets up hip bump, guillotine.</li><li><strong>Sideways:</strong> Push/pull with sleeve + off-balance to the left or right. Sets up scissor, lasso sweeps.</li><li><strong>Backward (over the head):</strong> Both feet on hips, push up. Sets up overhead, flower sweep.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Core Sweep Inventory",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Sweep</th><th>Guard</th><th>Off-balance Direction</th></tr><tr><td>Scissor sweep</td><td>Closed</td><td>Sideways</td></tr><tr><td>Hip bump sweep</td><td>Closed</td><td>Forward</td></tr><tr><td>Elevator sweep</td><td>Butterfly</td><td>Sideways</td></tr><tr><td>Overhead sweep</td><td>Closed / spider</td><td>Backward over head</td></tr><tr><td>Old school sweep</td><td>Half guard</td><td>Sideways (underhook)</td></tr><tr><td>Flower sweep</td><td>Closed</td><td>Sideways + push leg</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Sweep Timing Tips",
+   "id": null,
+   "blocks": [
+    "<ul><li>Sweep in the direction of the top player's weight — never against it.</li><li>The best moment to sweep is immediately after they post a hand (less base).</li><li>Combine attack threats: threaten a submission first, then sweep when they defend.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Sweep Fundamentals",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a sweep in BJJ?",
+   "a": "A sweep is a technique where the guard player reverses the position to end up on top. Sweeps score 2 points in IBJJF competition when the reversal is achieved."
+  },
+  {
+   "q": "What makes a sweep work?",
+   "a": "Off-balancing is the key. You must break the top player's base first, then use the sweep mechanism. A sweep attempted without first disrupting their balance will almost always fail."
+  },
+  {
+   "q": "What is the easiest sweep in BJJ?",
+   "a": "The scissor sweep from closed guard is often the first sweep taught — it uses a collar-and-sleeve grip, kicks one leg out and scissor-kicks to reverse the position."
+  },
+  {
+   "q": "What is the main goal of a BJJ sweep?",
+   "a": "The main goal of a BJJ sweep is to reverse the position, moving from a bottom position (like guard) to a top position. This allows you to gain dominant control and potentially set up an advantageous submission."
+  },
+  {
+   "q": "How do I maintain balance when attempting a sweep?",
+   "a": "Maintaining balance is crucial. You need to keep your base solid and avoid overextending yourself. Use your hips and legs to drive into your opponent, creating leverage without compromising your own stability."
+  },
+  {
+   "q": "What are common mistakes beginners make during sweeps?",
+   "a": "Common mistakes include trying to force the sweep without proper leverage, losing grip on the opponent, and not following through with the movement. It's important to be patient and focus on understanding the mechanics before trying to power through."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "balloon-sweep",
+  "bjj-balloon-sweep-bjj",
+  "bjj-butterfly-sweep-guide",
+  "bjj-butterfly-sweep-mechanics",
+  "bjj-deep-half-sweep-system",
+  "bjj-dlr-sweeps-guide",
+  "bjj-guard-fundamentals-closed",
+  "bjj-flower-sweep-guide",
+  "bjj-scissor-sweep-guide",
+  "bjj-hip-bump-sweep-guide"
+ ],
+ "notes": {},
+ "source_sha1": "e3d94de4499e2292196519356d0e123f5bf2895d"
+}

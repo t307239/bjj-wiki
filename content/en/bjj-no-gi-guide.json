@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "slug": "bjj-no-gi-guide",
+ "lang": "en",
+ "title": "BJJ No-Gi Complete Guide — Techniques, Rules & How to Start",
+ "description": "Complete no-gi BJJ guide. Learn how no-gi differs from gi, essential techniques, what to wear, ADCC rules, and the best no-gi instructionals.",
+ "noindex": false,
+ "h1": "BJJ No-Gi Complete Guide: Everything You Need to Start",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>No-gi grappling is the fastest-growing branch of submission grappling. Whether you're preparing for ADCC, MMA, or just want to diversify your game, this guide covers everything you need.</p>"
+   ]
+  },
+  {
+   "heading": "Gi vs. No-Gi: Key Differences",
+   "id": null,
+   "blocks": [
+    "<p>Grips: No-gi uses wrist, neck, and body clinch — no collar or sleeve grips. Pace: No-gi is typically faster with less grip fighting. Leg locks: ADCC allows heel hooks for all belts; most no-gi circuits allow more leg attacks than IBJJF. Attire: Rash guard + shorts/spats instead of gi.</p>"
+   ]
+  },
+  {
+   "heading": "Essential No-Gi Techniques to Learn First",
+   "id": null,
+   "blocks": [
+    "<p>Guillotine choke (arm-in and front head lock), Double leg and single leg takedown, Heel hook (inside &amp; outside), Rear naked choke from back control, Leg drag pass, X-guard sweeps, Body triangle from back. See: <a href=\"best-no-gi-techniques.html\">Best No-Gi Techniques →</a></p>"
+   ]
+  },
+  {
+   "heading": "What to Wear for No-Gi",
+   "id": null,
+   "blocks": [
+    "<p>Compression rash guard (long or short sleeve): protects from mat burns, reduces friction for guillotine defense. Shorts (board shorts or grappling shorts) or compression spats. No-gi grappling socks optional. Ear guards for cauliflower prevention if training intensely.</p>"
+   ]
+  },
+  {
+   "heading": "ADCC Rules Basics",
+   "id": null,
+   "blocks": [
+    "<p>No points in first half of match. Second half: takedown = 2 pts, back control = 3 pts, mount = 3 pts, near-submission = 1 pt. Heel hooks legal for all divisions. Overtime after regulation tie. See: <a href=\"adcc-rules.html\">Full ADCC Rules →</a></p>"
+   ]
+  },
+  {
+   "heading": "How to Train No-Gi if You're a Gi Player",
+   "id": null,
+   "blocks": [
+    "<p>Start by drilling your existing technique vocabulary without grips. Find equivalent no-gi entries (e.g., seat belt for back take instead of collar). Embrace the scramble — no-gi rewards those who can fight in transitions. Train with wrestlers: their base and level-changes will challenge your guard.</p>",
+    "<p>🥋 Level Up Your No-Gi Game — Code BJJWIKI = 20% off</p>"
+   ]
+  },
+  {
+   "heading": "❓ FAQ",
+   "id": null,
+   "blocks": [
+    "<p>Is no-gi or gi BJJ better for beginners?</p>",
+    "<p>Gi BJJ is generally recommended first because the slower pace and additional grips give beginners more time to think and apply technique. However, no-gi is equally valid — many top competitors started no-gi from the beginning.</p>",
+    "<p>Can I compete no-gi without training gi?</p>",
+    "<p>Yes. Many top no-gi competitors train little or no gi. If your primary goal is no-gi competition (ADCC trials, WNO, EBI, etc.), focusing on no-gi training is appropriate.</p>",
+    "<p>What leg locks are allowed in no-gi?</p>",
+    "<p>This depends on the ruleset. IBJJF No-Gi allows heel hooks at brown/black belt. ADCC allows heel hooks for all divisions. EBI and WNO allow heel hooks at all levels. Always check the specific competition ruleset.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "As a complete beginner in BJJ No-Gi, what are the most common mistakes I make with my posture when trying to stand up from guard, and how can I fix them to avoid getting swept?",
+   "a": "Beginners often make the mistake of posturing too upright, exposing their base and allowing their opponent to easily break their grip and sweep. To fix this, when standing up, maintain a low center of gravity by bending your knees deeply and keeping your hips lower than your opponent's, driving your weight forward through your hips and into their base."
+  },
+  {
+   "q": "When I'm in the mount position in BJJ No-Gi, I feel like my opponent can easily escape by bucking or bridging, what specific body mechanics can I use to maintain control and prevent them from escaping?",
+   "a": "To prevent escapes from mount, avoid placing your weight too high; instead, drive your hips down and forward, creating a strong base that is difficult to buck against. Keep your knees wide and dig them into your opponent's hips, and use your chest to maintain chest-to-chest pressure, preventing them from creating space to bridge effectively."
+  },
+  {
+   "q": "In BJJ No-Gi, when someone is trying to pass my guard, especially if they are bigger than me, what are the key biomechanical principles I should focus on to prevent them from getting past my legs and into side control?",
+   "a": "To prevent guard passes from a larger opponent, focus on maintaining hip connection and using your leg frames to create space and angles, rather than directly pushing their weight. By actively controlling their hips and shoulders with your legs and arms, you can use your body's leverage to pivot and recompose guard, preventing them from establishing a dominant position."
+  }
+ ],
+ "videos": [
+  "tWUkxvM8ppA"
+ ],
+ "related": [
+  "gi-vs-nogi-bjj",
+  "best-no-gi-techniques",
+  "heel-hook",
+  "adcc-rules",
+  "bjj-gi-vs-nogi-comparison",
+  "bjj-no-gi-clinch-guide",
+  "bjj-no-gi-strategy-guide",
+  "bjj-adcc-rules-complete",
+  "bjj-no-gi-wrestling",
+  "bjj-no-gi-takedowns-guide",
+  "bjj-no-gi-submissions-guide",
+  "bjj-no-gi-passing-guide",
+  "bjj-no-gi-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "b1e8dec987f0612dee10b061fda3ec6a8057c057"
+}

@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "slug": "technical-standup",
+ "lang": "en",
+ "title": "Technical Stand-Up BJJ: White Belt Guide",
+ "description": "Learn the biomechanically precise Technical Stand-Up in BJJ. Avoid injury with expert tips for white belts. Perfect your transition.",
+ "noindex": false,
+ "h1": "Technical Stand-Up: A White Belt's Biomechanical Guide",
+ "category": [
+  "Transition"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This technique begins from a seated or kneeling position on the mat and aims to safely and efficiently bring you to your feet. White belts often rush this, leading to balance loss and submission opportunities for their opponent. The key is creating a stable base and controlled weight shift, using your limbs as levers.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From a seated guard, establish a \"collar and sleeve\" grip on your opponent's gi, one hand on the collar, the other on the sleeve.</li><li>Sit up, bringing your hips slightly forward, creating a 45-degree angle between your torso and the mat.</li><li>Swing your right leg (if gripping opponent's left sleeve/collar) forward, placing your foot flat on the mat, knee bent at 90 degrees.</li><li>Simultaneously, place your left hand flat on the mat beside your left hip, fingers pointing forward, creating a tripod base.</li><li>Drive through your right foot and left hand, pushing your hips up and forward, creating space to bring your left leg underneath your body.</li><li>Bring your left knee to the mat behind your right foot, establishing a stable kneeling base.</li><li>Drive through your right foot and the knee of your left leg, extending your hips and torso upwards, pulling your opponent forward with your grips.</li><li>As you stand, maintain pressure through your grips to control your opponent's posture, keeping your base wide and balanced.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Trying to stand too quickly by \"jumping\" your legs: This can hyperextend the knee joint, potentially tearing the ACL or MCL due to uncontrolled valgus stress.</li><li>Arching your back excessively to create space: This can lead to lumbar strain or disc injury by placing undue pressure on the spinal erector muscles.</li><li>Neglecting to create a stable base with the free hand and foot: This results in a loss of balance, exposing the neck to chokes or the arms to joint locks as you fall.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the entire sequence of movements without a partner, focusing on hip angles and weight transfer. (50 reps)</li><li>Partner drill (no resistance): Your partner remains completely passive. Execute the technical stand-up with light grips. (25 reps)</li><li>Passive partner drill (light control): Partner offers minimal resistance, allowing you to feel the timing of the hip movement and leg placement. (25 reps)</li><li>Semi-controlled drill (light pressure): Partner provides light pressure to your grips, simulating a mild attempt to prevent you from standing. (50 reps total, 25 attempts from each side)</li><li>Limited resistance drill (posture control): Partner attempts to maintain posture, allowing you to practice breaking it slightly to execute the stand-up. (50 reps total, 25 attempts from each side)</li><li>Live rolling (situational): Attempt the technical stand-up when appropriate during rolling, without overcommitting. (5-minute rounds, focus on 1-2 attempts per round)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is in your closed guard and you want to establish a dominant top position.</li><li>When you are in their guard and they are attempting to sweep you, and you see an opportunity to transition to a standing pass.</li><li>When you have successfully swept your opponent and are in a transition phase, needing to get to your feet quickly.</li><li>PRIMARY COUNTERS:</li><li>\"Guard Pull\" Defense: As your opponent begins to stand, immediately drive your hips back and down, creating a heavy base, and secure a \"grapevine\" grip on their ankles to prevent them from completing the stand-up.</li><li>\"Knee Trap\" Defense: If your opponent starts the stand-up and their knee is exposed, trap their knee with your own, creating a \"figure-four\" leg entanglement to control their base and pivot into a sweep or submission.</li><li>\"Posture Control\" Defense: As they attempt to create space, use your grips to pull their upper body forward and down, flattening them back to the mat and negating their upward momentum.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I do the Technical Stand-Up?",
+   "a": "Wrist pain during the Technical Stand-Up often stems from placing too much weight directly onto your palm with an extended wrist. Instead, focus on distributing the load across your entire hand and forearm, and maintain a slight bend in your wrist. Ensure your fingers are spread wide and pointing forward, creating a stable base and reducing direct pressure on the carpal bones."
+  },
+  {
+   "q": "How do I do the Technical Stand-Up against a bigger opponent?",
+   "a": "Against a larger opponent, the key is leverage and timing. Instead of relying on brute strength to push them away, use your grips to pull their upper body forward and down as you begin your stand-up. This breaks their base and creates the necessary space. Focus on a controlled, deliberate movement, ensuring your hips are angled correctly and your base is wide to prevent them from easily overpowering you."
+  },
+  {
+   "q": "When is the best time to attempt a Technical Stand-Up in rolling?",
+   "a": "The optimal time to attempt a Technical Stand-Up is when your opponent is momentarily off-balance or has their posture compromised. This often occurs immediately after a failed sweep attempt by them, or when you've just secured a dominant position like <a href=\"../en/side-control.html\">Side Control</a> and they are actively trying to regain guard. Avoid attempting it when they have a strong, stable base and are actively pressuring you."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "arm-drag",
+  "granby-roll",
+  "backtake",
+  "stand-in-base",
+  "closed-guard",
+  "guard-pass",
+  "double-leg-takedown"
+ ],
+ "notes": {},
+ "source_sha1": "70f99914f041472b5665cb160181e5ff547f13ef"
+}

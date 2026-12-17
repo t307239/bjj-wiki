@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "morote-seoi-nage",
+ "lang": "en",
+ "title": "Morote Seoi Nage BJJ: White Belt Biomechanics",
+ "description": "Master Morote Seoi Nage with this precise, biomechanically accurate guide for BJJ white belts. Learn grips, weight transfer, and injury prevention.",
+ "noindex": false,
+ "h1": "Morote Seoi Nage: A White Belt's Biomechanical Guide",
+ "category": [
+  "Takedown"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Morote Seoi Nage is a dynamic standing judo throw, often used in BJJ from a collar-and-sleeve grip. It aims to off-balance and throw your opponent to the mat.</p>",
+    "<p>White belts often struggle with this due to poor weight distribution and insufficient hip engagement, leading to ineffective attempts and potential injury.</p>",
+    "<p>The core principle is to create a strong pulling and lifting action with your arms while simultaneously dropping your hips and pivoting your base.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish a strong right collar grip (hand gripping the fabric just below the opponent's neckbone) and a left sleeve grip (hand gripping the opponent's left sleeve just above the wrist).</li><li>Step your left foot forward, angling your body approximately 45 degrees to your right, bringing your left hip closer to the opponent's right hip.</li><li>Simultaneously, pull the opponent's left sleeve towards your right hip with your left hand while driving your right shoulder into their chest.</li><li>Drop your hips by bending your knees, lowering your center of gravity below the opponent's.</li><li>Rotate your hips and torso counter-clockwise, using your right shoulder as a pivot point against the opponent's sternum.</li><li>As your hips drop and your body rotates, lift the opponent's sleeve upwards and slightly forwards with your left hand, guiding their weight onto your right hip.</li><li>Continue the rotation and hip lift, allowing your right arm to pass under the opponent's armpit and across their upper back, completing the throw as their weight is transferred over your hip.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>**Incorrect Spinal Flexion**: Jerking your head and upper back backward to try and pull the opponent over. This can cause lumbar strain or disc compression in the lower back.</li><li>**Correct**: Maintain a neutral spine and use your hips and legs to generate the lifting and rotational force.</li><li>**Knee Valgus Collapse**: Letting your knees cave inwards when stepping or dropping your hips. This places excessive stress on the medial collateral ligament (MCL) and anterior cruciate ligament (ACL) of the knee.</li><li>**Correct**: Keep your knees tracking over your toes, maintaining a stable base.</li><li>**Overextension of the Shoulder**: Reaching too far with your right arm to grip or drive into the opponent. This can lead to rotator cuff impingement or a shoulder dislocation.</li><li>**Correct**: Keep your shoulder joint packed and maintain control of your core throughout the movement.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>**Solo Mirror Drill**: Practice the footwork, hip rotation, and arm movements in front of a mirror without a partner. (100 reps)</li><li>**Partner Static Grip and Step**: With a compliant partner, practice establishing grips and taking the initial forward step and hip angle. (50 reps per side)</li><li>**Partner Hip Drop and Rotation (No Throw)**: Partner stands passively. You practice dropping your hips and rotating, feeling the connection and weight shift. (50 reps per side)</li><li>**Controlled Entry and Lift (No Throw)**: Partner resists slightly. Practice the pull, hip drop, and sleeve lift without attempting to complete the throw. Focus on maintaining balance. (50 reps per side)</li><li>**Assisted Throw (Light Resistance)**: Partner offers light resistance, allowing you to complete the throw. Focus on smooth execution. (25 reps per side)</li><li>**Live Rolling (Controlled)**: Attempt Morote Seoi Nage during sparring with a focus on technique, not winning. (5-minute rounds, 10 attempts max per round)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>**WHEN TO ATTEMPT**:</li><li>When the opponent is posturing up and you have a strong collar and sleeve grip.</li><li>When the opponent is leaning forward slightly, creating an opening for your entry.</li><li>When you have successfully disrupted their base and they are off-balance.</li><li>**PRIMARY COUNTERS**:</li><li>**Uke's Osoto Gari Counter**: As the Tori (thrower) enters, the Uke (receiver) can step their right leg back and outside the Tori's left leg, creating a strong base to resist the throw and potentially counter with their own Osoto Gari.</li><li>**Uke's Knee Trap (Against the Chest)**: If the Tori's hip is not low enough, the Uke can trap the Tori's right knee with their own left knee against the Tori's chest, preventing the hip from getting underneath and disrupting the throw.</li><li>**Uke's Posture Up and Grip Break**: The Uke can immediately attempt to break the collar and sleeve grips by posturing up forcefully and using their free hand to peel the Tori's hands off their uniform.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my back hurt when I try to do Morote Seoi Nage?",
+   "a": "Your back likely hurts because you are trying to use your upper body and spine to generate the force for the throw, rather than your hips and legs. When you pull with your arms, ensure you are simultaneously bending your knees and rotating your hips. This lowers your center of gravity and uses your larger leg muscles to drive the throw, protecting your lumbar spine."
+  },
+  {
+   "q": "How can I successfully perform Morote Seoi Nage against a much bigger and heavier opponent?",
+   "a": "Against a larger opponent, the key is to exploit their weight distribution and create a significant off-balancing moment. Focus on a very deep hip entry, getting your right hip significantly lower than theirs. Use a strong, sharp pull on the sleeve to drive their weight forward onto their toes, making it easier for your hip to do the work of lifting and rotating them."
+  },
+  {
+   "q": "I keep getting my arm stuck when I try to throw with Morote Seoi Nage, what am I doing wrong?",
+   "a": "If your arm is getting stuck, it usually means your entry and rotation are not synchronized. Ensure that as you drive your shoulder into their chest, your hips are already dropping and rotating. Your right arm should naturally follow the path of their body's rotation, passing under their armpit and across their back as you pivot. Don't force the arm; let the body mechanics lead it."
+  }
+ ],
+ "videos": [
+  "ey3VCTdxBYU"
+ ],
+ "related": [
+  "double-leg-takedown",
+  "single-leg-takedown",
+  "osoto-gari",
+  "ankle-pick",
+  "harai-goshi",
+  "snap-down"
+ ],
+ "notes": {},
+ "source_sha1": "c49bd83bf89def33cdcb32b2a08827fa5213dbf5"
+}

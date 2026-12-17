@@ -1,0 +1,126 @@
+{
+ "schema": 1,
+ "slug": "bjj-advanced-concepts-guide",
+ "lang": "en",
+ "title": "BJJ Advanced Concepts Guide | BJJ App Wiki",
+ "description": "Master the advanced concepts of BJJ: connection, framing, kuzushi, leverage, and positional hierarchy to elevate your game.",
+ "noindex": false,
+ "h1": "BJJ Advanced Concepts Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 5,
+  "label": "Expert"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master the advanced concepts of BJJ: connection, framing, kuzushi, leverage, and positional hierarchy to elevate your game.</p>",
+    "<p>Moving beyond basic techniques requires understanding the deep concepts that unite all of BJJ. These principles apply across every position and technique.</p>"
+   ]
+  },
+  {
+   "heading": "Connection & Control",
+   "id": null,
+   "blocks": [
+    "<p>Advanced BJJ is built on maintaining connection with your opponent. Connection means keeping physical contact that allows you to feel weight shifts, tension changes, and intended movements before they happen.</p>",
+    "<ul><li><strong>Hip-to-hip connection</strong> — the foundation of guard and passing</li><li><strong>Shoulder/chest connection</strong> — essential for side control and mount pressure</li><li><strong>Wrist/sleeve connection</strong> — Gi gripping strategy for redirection</li></ul>"
+   ]
+  },
+  {
+   "heading": "Kuzushi — Breaking Balance",
+   "id": null,
+   "blocks": [
+    "<p>Borrowed from Judo, kuzushi is the art of off-balancing your opponent before or during a technique. In BJJ, kuzushi comes from angle changes, pushing/pulling combinations, and sudden level changes.</p>",
+    "<p><strong>Drill:</strong> Practice breaking posture in closed guard with collar + sleeve. Feel when your partner leans to resist — that's when you sweep.</p>"
+   ]
+  },
+  {
+   "heading": "Framing vs. Posting",
+   "id": null,
+   "blocks": [
+    "<p>Frames are defensive structures that create space or prevent pressure. Posts are contact points that redirect force. Knowing when to frame vs. post determines your defensive efficiency.</p>",
+    "<ul><li><strong>Framing:</strong> elbow to the hip in side control, forearm across the throat</li><li><strong>Posting:</strong> hand to the mat to prevent roll-through, foot to hip to stop guard pass</li></ul>"
+   ]
+  },
+  {
+   "heading": "Leverage Over Strength",
+   "id": null,
+   "blocks": [
+    "<p>Every BJJ technique works because of mechanical advantage — using longer levers, better angles, and two-on-one advantages. When a technique fails, check your angle and leverage before adding strength.</p>"
+   ]
+  },
+  {
+   "heading": "Positional Hierarchy",
+   "id": null,
+   "blocks": [
+    "<p>BJJ has a positional hierarchy where certain positions dominate others. Back &gt; mount &gt; knee on belly &gt; side control &gt; half guard &gt; guard &gt; bottom. Understanding this hierarchy guides your decision-making in every scramble.</p>"
+   ]
+  },
+  {
+   "heading": "Inside Position",
+   "id": null,
+   "blocks": [
+    "<p>Whoever controls the inside track (underhooks, inside collar grip, inside leg position) typically wins the exchange. Training to recapture inside position is one of the highest ROI skills in BJJ.</p>"
+   ]
+  },
+  {
+   "heading": "The Principle of Angles",
+   "id": null,
+   "blocks": [
+    "<p>Attacks become far more efficient at an angle. A straight armbar is harder to finish than one at 45°. A guard pass from directly in front is harder than from an angle. Always ask: \"What angle gives me maximum leverage?\"</p>",
+    "<p><strong>Common mistake:</strong> Drilling techniques in a straight line only. Practice attacking from multiple angles to build realistic proficiency.</p>"
+   ]
+  },
+  {
+   "heading": "FAQ",
+   "id": null,
+   "blocks": []
+  }
+ ],
+ "faq": [
+  {
+   "q": "When do I start learning advanced concepts?",
+   "a": "These concepts become most useful at blue/purple belt, but even beginners benefit from understanding framing and leverage early."
+  },
+  {
+   "q": "How do I train these concepts?",
+   "a": "Positional rounds with specific goals (e.g., \"maintain inside position for 5 minutes\") and drilling with resistance are the best approaches."
+  },
+  {
+   "q": "Do these concepts apply in No-Gi?",
+   "a": "Yes — they're even more important in No-Gi where grips are less secure and scrambles happen faster."
+  },
+  {
+   "q": "How do advanced BJJ concepts differ from fundamental techniques?",
+   "a": "Advanced concepts focus on the 'why' and 'how' behind techniques, emphasizing strategic application, timing, and adaptation rather than just the mechanics. They involve understanding leverage, pressure, and body mechanics at a deeper, more nuanced level."
+  },
+  {
+   "q": "What are some examples of advanced BJJ concepts I should be focusing on?",
+   "a": "Examples include understanding positional hierarchy beyond basic top/bottom, mastering the art of framing and distance management, developing sophisticated submission chains, and implementing advanced guard retention strategies. It also involves understanding how to exploit subtle shifts in your opponent's weight and balance."
+  },
+  {
+   "q": "How can I effectively integrate advanced BJJ concepts into my rolling?",
+   "a": "Start by consciously identifying a specific concept you want to work on during each rolling session, like improving your hip escape's effectiveness or understanding how to create better angles. Don't try to implement everything at once; focus on one or two concepts and seek feedback from higher belts or instructors."
+  }
+ ],
+ "videos": [
+  "yD3R8Tfw4go"
+ ],
+ "related": [
+  "bjj-black-belt-concepts",
+  "bjj-guard-concepts-advanced",
+  "bjj-guard-pull-strategy-advanced",
+  "bjj-absolute-division-bjj",
+  "bjj-absolute-division-strategy",
+  "bjj-training-with-advanced",
+  "bjj-scramble-concepts",
+  "bjj-passing-concepts-bjj",
+  "bjj-passing-concepts",
+  "bjj-mastery-concepts"
+ ],
+ "notes": {},
+ "source_sha1": "eeb85421011f5685018698f8e6f88a0ba1593218"
+}

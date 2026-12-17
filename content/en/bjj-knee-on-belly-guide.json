@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "slug": "bjj-knee-on-belly-guide",
+ "lang": "en",
+ "title": "Knee-on-Belly System Guide | BJJ App Wiki",
+ "description": "BJJ knee-on-belly: positioning, pressure mechanics, attacks, transitions to mount and side control, and defending the escape attempts.",
+ "noindex": false,
+ "h1": "🦵 Knee-on-Belly System Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Knee-on-belly is a 2-point scoring position in IBJJF that also generates significant submission opportunities — a powerful intermediate station in your top game.</p>"
+   ]
+  },
+  {
+   "heading": "Knee-on-Belly Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>Proper knee-on-belly: place your knee across their stomach (driving toward the far hip), point your toes toward their head or feet depending on the attack, post your far leg on the mat for base, and use your knee to generate downward pressure. The far hand controls the collar or wrist; the near hand posts for balance.</p>"
+   ]
+  },
+  {
+   "heading": "Scoring with Knee-on-Belly",
+   "id": null,
+   "blocks": [
+    "<p>Knee-on-belly scores 2 points in IBJJF when your knee is on the opponent's stomach and you are in control. The scoring requires: (1) knee clearly on the stomach, (2) opponent is on their back, (3) you are controlling them. Transition to multiple knee-on-belly positions to score multiple times.</p>"
+   ]
+  },
+  {
+   "heading": "Attacks from Knee-on-Belly",
+   "id": null,
+   "blocks": [
+    "<p>Primary attacks: armbar (step over the head from knee-on-belly), baseball bat choke (with both hands on the collar, roll and apply), bow-and-arrow (with gi, spin to the back), clock choke (when they turn away, apply the clock), and straight ankle lock (if they expose their near ankle). The armbar transition is especially slick from knee-on-belly because you are already elevated.</p>"
+   ]
+  },
+  {
+   "heading": "Defending Escapes from Knee-on-Belly",
+   "id": null,
+   "blocks": [
+    "<p>Common escape attempts: push the knee off (answer: grip the lapel or wrist to maintain connection), shrimp away (answer: follow with a hip step to stay connected), stand up (answer: immediately go to turtle attacks). The key is to never let them create enough space to remove the knee.</p>"
+   ]
+  },
+  {
+   "heading": "Knee-on-Belly Transitions",
+   "id": null,
+   "blocks": [
+    "<p>From knee-on-belly: transition to mount (step over and mount), go to side control (step back), take the back (when they roll), go to north-south (walk to the head). Use knee-on-belly as a fluid position that connects all top game options.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much pressure should I apply with knee-on-belly?",
+   "a": "Enough pressure to make them uncomfortable but not so much that you sacrifice your own balance. The goal is to make escape difficult while staying mobile enough to attack. Against larger opponents, use more angle and less direct weight."
+  },
+  {
+   "q": "Is knee-on-belly useful in no-gi?",
+   "a": "Yes, knee-on-belly (often called knee-on-stomach in no-gi) is very effective without gi grips. Focus on wrist control and hip control rather than collar grips. The position itself is just as effective for pressure and attacks."
+  },
+  {
+   "q": "What do I do when they frame against my knee?",
+   "a": "When they frame (push your knee or hip), immediately use that energy — they are creating tension you can use to attack the arm. Grab the wrist, apply the armbar, or use the arm drag to take their back. Their frame is their mistake."
+  },
+  {
+   "q": "How do I prevent my opponent from bridging out of knee-on-belly?",
+   "a": "To counter the bridge, keep your weight forward and slightly to the side of their hips. Use your free leg to hook their leg or hip, creating a stable base and limiting their ability to generate upward momentum."
+  },
+  {
+   "q": "What are the common mistakes people make when applying knee-on-belly?",
+   "a": "A common mistake is not applying enough pressure, allowing the opponent to breathe or escape. Another is not controlling the hips effectively, which gives them space to bridge or shrimp. Ensure your knee is digging into their solar plexus or upper abdomen, not just resting there."
+  },
+  {
+   "q": "How can I transition from knee-on-belly to other submissions?",
+   "a": "From knee-on-belly, you have excellent opportunities to attack. Common transitions include moving to an armbar by stepping over their head, or transitioning to a kimura by controlling their arm and hip. You can also use it as a platform to attack the back if they turn away."
+  },
+  {
+   "q": "Why does my knee on belly feel unstable and my opponent can easily escape?",
+   "a": "Your instability likely stems from not driving your knee into your opponent's solar plexus with your hips, creating a fulcrum. Ensure your shin is perpendicular to their torso and your opposite foot is anchored firmly on the mat, allowing you to use your entire body weight for pressure."
+  },
+  {
+   "q": "How can I apply effective pressure with knee on belly when my opponent is much larger than me?",
+   "a": "Against a larger opponent, focus on driving your knee directly into their diaphragm to restrict their breathing and create discomfort, rather than simply resting it on their stomach. Simultaneously, use your opposite foot to hook their hip and pull them towards you, compressing their frame and limiting their ability to create space."
+  },
+  {
+   "q": "What is the correct arm placement when I am in knee on belly to prevent my opponent from defending or bridging?",
+   "a": "To prevent escapes, your arm on the same side as your knee should frame their hip, preventing them from shrimping away. Your opposite arm should either secure a grip on their far arm, preventing them from posturing up, or frame their shoulder to maintain control and prevent them from bridging effectively."
+  }
+ ],
+ "videos": [
+  "lHkceQiUUcI"
+ ],
+ "related": [
+  "bjj-top-game-guide",
+  "bjj-passing-styles-guide",
+  "bjj-submission-chain-guide",
+  "bjj-high-percentage-attacks",
+  "bjj-back-attacks-guide",
+  "bjj-knee-on-belly-attacks",
+  "bjj-knee-on-belly-control",
+  "bjj-knee-on-belly-system",
+  "knee-on-belly",
+  "bjj-knee-on-belly-transitions"
+ ],
+ "notes": {},
+ "source_sha1": "86c995643b84eab3a2a020270b24296d0d1db814"
+}

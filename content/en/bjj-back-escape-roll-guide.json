@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-back-escape-roll-guide",
+ "lang": "en",
+ "title": "Back Escape Roll Guide | BJJ App Wiki",
+ "description": "Master rolling escape from back control using proper rotation, timing, and positioning.",
+ "noindex": false,
+ "h1": "Back Escape Roll Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master rolling escape from back control using proper rotation, timing, and positioning. This comprehensive guide covers fundamental and advanced techniques used by elite competitors worldwide.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the foundational principles is essential for developing proficiency in this technique:</p>",
+    "<ul><li>Proper body positioning and weight distribution</li><li><strong>Grip</strong> control and hand placement sequencing</li><li>Hip movement and momentum generation</li><li>Timing and rhythm development</li><li><strong>Pressure</strong> management and control principles</li></ul>"
+   ]
+  },
+  {
+   "heading": "Technical Setup",
+   "id": null,
+   "blocks": [
+    "<p>Master the setup phase with attention to detail and precise positioning:</p>",
+    "<ul><li>Entry positioning and grip establishment</li><li>Control point development and sequencing</li><li>Pressure application and weight distribution</li><li>Transition mechanics and flow systems</li><li>Defense and counter-positioning strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Advanced Applications",
+   "id": null,
+   "blocks": [
+    "<p>Develop higher-level proficiency through advanced applications and combinations:</p>",
+    "<ul><li>Competition-proven combinations and sequences</li><li>Pressure-based control systems</li><li>Advanced grip variations and modifications</li><li><strong>No-gi</strong> adaptations and transitions</li><li>High-level timing and sensitivity development</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training and Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Build proficiency through structured training and deliberate <strong>drilling</strong>:</p>",
+    "<ul><li>Solo drilling progressions and exercises</li><li>Partner drilling systems and setups</li><li>Positional <strong>sparring</strong> protocols</li><li>Flow rolling and free sparring integration</li><li>Competition preparation strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes and Corrections",
+   "id": null,
+   "blocks": [
+    "<p>Avoid typical errors that limit effectiveness and create vulnerabilities:</p>",
+    "<ul><li>Improper body positioning and alignment</li><li>Inadequate grip control and hand placement</li><li>Incorrect weight distribution and pressure</li><li>Poor timing and rhythm development</li><li>Defensive vulnerabilities and counter-positioning</li></ul>",
+    "<p>Consistent practice of these techniques develops the muscle memory and sensitivity needed for reliable performance under pressure.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles' involve in this context?",
+   "a": "The core principles phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Technical Setup' involve in this context?",
+   "a": "The technical setup phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Advanced Applications' involve in this context?",
+   "a": "The advanced applications phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Training and Drilling' involve in this context?",
+   "a": "The training and drilling phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "Why does my neck hurt when I try to do the back escape roll and my opponent is still attached?",
+   "a": "Neck pain often occurs when you try to roll without creating space for your head. Ensure you are driving your hips into your opponent's hip while simultaneously tucking your chin to your chest and driving your shoulder into the mat to initiate the roll, preventing your neck from being the primary point of contact."
+  },
+  {
+   "q": "How can I effectively perform the back escape roll against a much bigger opponent who has a tight body triangle?",
+   "a": "To counter a larger opponent's body triangle, focus on bridging your hips aggressively towards their chest, creating a slight gap. Then, drive your shoulder into the mat and roll in the direction of the leg that is on top of your hip, using your free leg to push off their hip for momentum."
+  },
+  {
+   "q": "What is the correct hand and arm placement during a back escape roll to avoid getting my arm trapped or injured?",
+   "a": "When initiating the roll, keep your arms tight to your body, with your elbows tucked in. As you roll, actively push with the arm that is further away from your opponent's body, using it to create leverage and push yourself away, while keeping the other arm protected by your core."
+  },
+  {
+   "q": "When is the best time to attempt a back escape roll?",
+   "a": "The back escape roll is most effective when your opponent has a loose grip or is transitioning between control positions. If they have a tight body triangle or are actively working for a choke, it might be too late or too risky."
+  },
+  {
+   "q": "How do I avoid giving up my back again after the roll?",
+   "a": "Immediately after completing the roll, focus on getting to your knees or a strong defensive position like the turtle. Your goal is to prevent them from re-establishing back control by staying low and moving away."
+  },
+  {
+   "q": "What if my opponent anticipates the roll and counters?",
+   "a": "If your opponent anticipates the roll, they might try to follow you or use the momentum against you. Be prepared to adjust your roll slightly or transition to a different escape if you feel them countering effectively."
+  }
+ ],
+ "videos": [
+  "REuy4taamec"
+ ],
+ "related": [
+  "bjj-back-escape-counter-guide",
+  "bjj-back-escape-guide",
+  "bjj-back-escape-seat-belt-guide",
+  "bjj-back-escape-system",
+  "bjj-back-escape-to-turtle",
+  "bjj-back-escapes-guide"
+ ],
+ "notes": {},
+ "source_sha1": "f237441519e2b6d7b1bcb6bb9827dcdb6f26dea9"
+}

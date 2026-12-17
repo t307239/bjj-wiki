@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "slug": "closed-guard-vs-half-guard",
+ "lang": "en",
+ "title": "Closed Guard vs Half Guard | BJJ Guard Comparison",
+ "description": "Closed guard vs half guard — which guard should you master first? Differences in control, sweeps, submissions, and competition use.",
+ "noindex": false,
+ "h1": "Closed Guard vs Half Guard: Which to Master First?",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Closed guard and half guard are both fundamental BJJ guard positions, but they work very differently. Closed guard offers powerful control, while half guard offers more transitions and modern passing resistance.</p>",
+    "<p><a href=\"closed-guard.html\">🛡️Closed Guard</a></p>",
+    "<h4>VS</h4>",
+    "<p><a href=\"half-guard.html\">🔒Half Guard</a></p>"
+   ]
+  },
+  {
+   "heading": "📊 Head-to-Head",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Aspect</th><th>🛡️ Closed Guard</th><th>🔒 Half Guard</th></tr><tr><td>Control Type</td><td>Full leg wrap — very tight control</td><td>One leg trapped — partial control</td></tr><tr><td>Opponent Movement</td><td>Heavily restricted</td><td>Opponent can move more freely</td></tr><tr><td><strong>Submission</strong> Options</td><td><strong>Armbar</strong>, <strong>triangle</strong>, <strong>guillotine</strong>, <strong>kimura</strong></td><td>Kimura, D'Arce, electric chair, leg lock</td></tr><tr><td><strong>Sweep</strong> Options</td><td>Hip bump, scissor, flower</td><td>Dog fight, deep half, roll under</td></tr><tr><td>Guard <strong>Pass</strong> Risk</td><td>Lower — <strong>position</strong> is maintained well</td><td>Higher — opponent can <strong>pressure</strong> pass</td></tr><tr><td>Transition Options</td><td>Limited — very controlled</td><td>High — deep half, lockdown, leg locks</td></tr><tr><td>Best Against</td><td>Passive top players</td><td>Heavy pressure passers</td></tr><tr><td>Recommended For</td><td>White/Blue <strong>belt</strong> beginners</td><td>Blue/Purple belt and above</td></tr></table>",
+    "<h4>⚖️ Verdict</h4>",
+    "<p>Start with closed guard to learn fundamental principles, then develop half guard as your second system. Many elite competitors use both — closed guard as their first response and half guard when the opponent breaks their closed guard <strong>posture</strong>.</p>"
+   ]
+  },
+  {
+   "heading": "❓ FAQ",
+   "id": null,
+   "blocks": [
+    "<p>Should I learn closed guard or half guard first?</p>",
+    "<p>Start with closed guard — it teaches fundamental guard mechanics, posture breaking, and submission setups with the most control. Half guard is an excellent second guard system once you understand the basics.</p>",
+    "<p>Is closed guard or half guard better in <strong>no-gi</strong>?</p>",
+    "<p>Both work no-gi but closed guard is slightly harder to maintain without grips. Half guard, particularly the lockdown variation, can be very effective in no-gi despite <strong>grip</strong> limitations.</p>",
+    "<h4>🎬 Go Deeper</h4>",
+    "<p>Master both techniques.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Closed Guard Vs Half Guard",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Closed Guard Vs Half Guard",
+   "id": null,
+   "blocks": [
+    "<h3>Build Active Hip Movement</h3>",
+    "<p>Hip mobility is the engine of guard play. Drill hip escapes, bridges, and granby rolls daily — 50+ reps per session — to develop the automatic responses needed in live <strong>rolling</strong>.</p>",
+    "<h3>Drill Combinations, Not Isolates</h3>",
+    "<p>Guard attacks rarely work in isolation. Chain sweeps and submissions: if the armbar is defended, flow to the triangle; if blocked, transition to the omoplata.</p>",
+    "<h3>Study Your Escapes</h3>",
+    "<p>Understanding how opponents <strong>escape</strong> strengthens your guard. Deliberately practice the top position to identify and close the holes in your game.</p>",
+    "<h3>Train Both Sides Equally</h3>",
+    "<p>Developing guard attacks from both sides doubles your options and prevents opponents from predicting your go-to moves.</p>"
+   ]
+  },
+  {
+   "heading": "Learning Progression for Closed Guard Vs Half Guard",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start with controlled <strong>drilling</strong> of the core mechanics at 30% resistance.</li><li>Progress to positional <strong>sparring</strong>: your partner starts in the relevant position and you practice Closed Guard Vs Half Guard with moderate resistance.</li><li>Integrate into flow rolling — actively hunt for Closed Guard Vs Half Guard opportunities without forcing.</li><li>Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li>Record and review footage to identify timing gaps and mechanical errors.</li></ol>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "As a complete beginner in Brazilian Jiu-Jitsu, should I focus on learning Closed Guard techniques or Half Guard techniques first, and why is one considered more fundamental than the other for a new student?",
+   "a": "For beginners, Closed Guard is generally recommended to master first because it allows for a more controlled environment to learn fundamental concepts like hip movement, posture control, and submission mechanics without immediate risk of significant positional loss. The ability to effectively \"hug\" your opponent with your legs in Closed Guard teaches you to use your entire body as a unit to break their posture and create openings."
+  },
+  {
+   "q": "When I'm trying to pass my opponent's guard in Brazilian Jiu-Jitsu, I find myself getting stuck in Half Guard a lot. Should I prioritize learning how to escape Half Guard or how to pass from Half Guard first, and what's the key biomechanical difference in how I should approach each?",
+   "a": "As a beginner struggling to pass, you should prioritize learning how to establish and maintain a dominant Half Guard position first, as this allows you to control your opponent's hips and legs, preventing them from achieving a strong Closed Guard. From a dominant Half Guard, you can then focus on controlling their knee-on-belly transition or leg pummeling to create a passing opportunity."
+  },
+  {
+   "q": "I'm a smaller white belt and I'm finding it difficult to maintain control in Closed Guard against bigger opponents because they can just muscle their way out. Is Half Guard a better starting point for me to learn BJJ techniques, and what specific body mechanics should I use to make Half Guard work against someone much larger?",
+   "a": "Yes, Half Guard can be more advantageous for smaller practitioners against larger opponents because it allows you to use your legs to \"underhook\" your opponent's leg, creating a strong base and limiting their mobility by controlling their hip and knee. Focus on driving your shoulder into their chest and using your bottom leg to \"tie up\" their far leg, preventing them from easily posturing up or switching to a dominant side."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "a24a005741d17ab11e7834a4eaff78305dbb9f63"
+}

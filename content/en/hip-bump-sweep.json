@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "hip-bump-sweep",
+ "lang": "en",
+ "title": "Hip Bump Sweep BJJ: White Belt Biomechanics",
+ "description": "Master the Hip Bump Sweep with this biomechanically precise guide for BJJ white belts. Learn grips, execution, and common pitfalls.",
+ "noindex": false,
+ "h1": "The Hip Bump Sweep: A White Belt's Biomechanical Blueprint",
+ "category": [
+  "Sweep"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Starting from <a href=\"../en/closed-guard.html\">Closed Guard</a>, the Hip Bump Sweep aims to invert your opponent's base and create an opportunity to move to a dominant position like side control or mount.</p>",
+    "<p>White belts often fail by muscling the sweep, neglecting the crucial hip rotation and weight shift required for leverage.</p>",
+    "<p>The key mechanical insight is to use your hips as a lever, creating a powerful upward and outward thrust against their base.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish a strong two-on-one grip on the opponent's arm: one hand gripping the wrist, the other gripping above the elbow on the same arm. Your legs remain locked in closed guard.</li><li>Control the opponent's posture by pulling their head slightly towards your chest with your free hand on their collar or shoulder. Keep your back flat on the mat.</li><li>Initiate the sweep by driving your hips upwards and slightly to the side of the arm you are controlling. Your supporting hip (on the side of the controlled arm) will lift off the mat.</li><li>Simultaneously, rotate your hips and torso towards the opponent's controlled arm. Imagine 'humping' the air with your hips.</li><li>As your hips lift and rotate, extend your legs forcefully, pushing your feet into the opponent's hips or thighs. This creates a fulcrum.</li><li>Drive your hips *through* the opponent's base, creating an angle of attack. Your body should move in a circular, sweeping motion.</li><li>As the opponent begins to fall, immediately transition your hips to the mat on the side they are falling, bringing your legs to a secure control position (e.g., half guard or knee-on-belly).</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to 'push' the opponent over with your hands while your hips remain flat: This puts excessive strain on the shoulder joint and rotator cuff, risking tears. The correct movement involves lifting and rotating the hips.</li><li>Arching the lower back excessively to generate power: This can lead to lumbar disc compression or strains. Maintain a flat back and drive with your hips and legs.</li><li>Letting your legs go slack during the hip drive: This negates the leg extension's leverage and can cause your opponent to regain balance or pass your guard. Keep your legs engaged and actively pushing into their hips.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the hip lift and rotation motion on your back with no opponent. Focus on the hip movement and leg extension. (50 reps)</li><li>Partner drill (no resistance): From closed guard, have a partner hold a neutral posture. Practice the entire sweep sequence, focusing on grip, hip drive, and rotation. (20 reps per side)</li><li>Partner drill (light resistance): Partner offers minimal resistance to your grips and hip drive. Focus on feeling the leverage. (15 reps per side)</li><li>Controlled sweep attempts: Partner actively tries to prevent the sweep but doesn't counter aggressively. Focus on maintaining your frames and hip angle. (10 reps per side)</li><li>Positional sparring (guard retention focus): Start from closed guard. The goal is to execute the sweep or maintain guard if the sweep is defended. (5 minutes, 50% resistance)</li><li>Live rolling (sweep attempts): Integrate the Hip Bump Sweep into live rolling. Focus on timing and recognizing opportunities. (5 minutes, 75% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent establishes a strong cross-collar grip and is posturing up, creating a lever.</li><li>Opponent attempts a guard pass by stacking you, bringing their weight forward.</li><li>Opponent's base is narrow and they are leaning heavily to one side.</li><li>PRIMARY COUNTERS:</li><li>Stacking Pass: If the opponent tries to stack you, instead of a hip bump, drive your hips up and forward, creating space to shrimp out and regain guard or transition to a better position.</li><li>Leg Hook Defense: If the opponent tries to hook your leg to pass, immediately bring your knee closer to your chest and use your free leg to push their hooking leg away, re-establishing closed guard.</li><li>Counter-Sweep: If they attempt a hip bump sweep against you, your primary defense is to maintain a strong base, keep your hips heavy, and if they lift, use your weight to drive them back down or transition to a better control position.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my back hurt when I try to Hip Bump Sweep?",
+   "a": "Your lower back likely hurts because you're arching your spine to generate power instead of using your hips. Ensure your back remains flat against the mat and focus on driving your hips upward and rotating them forcefully. Engage your glutes and core for a more effective and safer hip thrust."
+  },
+  {
+   "q": "How do I Hip Bump Sweep against a much bigger and heavier opponent?",
+   "a": "Against a larger opponent, leverage is para<a href=\"../en/mount.html\">Mount</a>. Focus on isolating one arm with a tight two-on-one grip and controlling their posture with your head. The key is a sharp, explosive hip drive and rotation, combined with a strong leg extension into their hips, rather than trying to overpower them."
+  },
+  {
+   "q": "When is the best time to use the Hip Bump Sweep from closed guard?",
+   "a": "The Hip Bump Sweep is most effective when your opponent is posturing up and leaning forward, creating an unstable base. Look for opportunities when they are reaching for grips, attempting to break your guard, or settling into a more forward-leaning posture. Avoid attempting it when they are already in a strong, balanced, and low base."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "scissor-sweep",
+  "flower-sweep",
+  "pendulum-sweep",
+  "tripod-sweep",
+  "elevator-sweep",
+  "closed-guard",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "9539e4df4e73e65b0c76686ad846f8b93401cd07"
+}

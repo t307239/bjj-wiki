@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "slug": "bjj-headlock-escapes",
+ "lang": "en",
+ "title": "BJJ Headlock Escapes — Side Headlock & Guillotine Defense",
+ "description": "How to escape BJJ headlocks — side headlock escape, guillotine defense, and the concepts that apply to all head-control situations.",
+ "noindex": false,
+ "h1": "",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": "Why Headlock Escapes Matter",
+   "id": null,
+   "blocks": [
+    "<p>Headlocks — side headlocks, guillotines, and front headlock control — trap your head and neck, limiting movement and creating choke opportunities. Knowing the escape mechanics prevents panic and allows you to attack from compromised positions.</p>"
+   ]
+  },
+  {
+   "heading": "Side Headlock Escape",
+   "id": null,
+   "blocks": [
+    "<p>The side headlock (kesa gatame or scarf hold) is one of the most common defensive positions. The standard escape: create space with a hip bump, post the far leg, bridge into the opponent, and spin under to recover guard or take side control.</p>",
+    "<h3>Key Steps</h3>",
+    "<ul><li>Never reach up with the trapped arm — this tightens the headlock</li><li>Pull their elbow down to relieve pressure on your neck first</li><li>Bridge toward them (not away) to off-balance before spinning</li><li>Keep your chin down to protect against choke attempts</li></ul>"
+   ]
+  },
+  {
+   "heading": "Guillotine Defense",
+   "id": null,
+   "blocks": [
+    "<p>Against a standing guillotine: tuck your chin, step to the same side as their guillotine arm, and circle your head out in that direction (not against the choke). Alternatively, shoot a double leg — if the guillotine arm isn't very deep, the takedown often forces a release.</p>"
+   ]
+  },
+  {
+   "heading": "Arm-In Guillotine Defense",
+   "id": null,
+   "blocks": [
+    "<p>The arm-in guillotine (a high-percentage position) is more dangerous. Your arm is trapped inside the choke, making chin-tuck less effective. Focus on getting your hips past theirs and your head to their hip, or transition to a top-control position to relieve the choke angle.</p>"
+   ]
+  },
+  {
+   "heading": "Front Headlock Defense",
+   "id": null,
+   "blocks": [
+    "<p>From front headlock control (them standing above you), do not let them establish the D'Arce or anaconda grip. Use a pummel to free the trapped arm, step under with your hips, and recover to a level change or guard.</p>",
+    "<p><strong>🥋 Pro Tip:</strong> Headlock escapes depend on managing your neck, not fighting with your arms. Tuck the chin, create hip space, and move your head out of the danger zone before attempting any reversal.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I escape a tight side headlock?",
+   "a": "Pull their elbow down to relieve pressure, bridge toward them to off-balance, then spin under to recover guard. Never reach up with the trapped arm — it tightens the lock."
+  },
+  {
+   "q": "How do I defend the guillotine choke?",
+   "a": "Tuck your chin and circle your head to the same side as their choking arm. Stepping to that side while turning your head out breaks most standing guillotines."
+  },
+  {
+   "q": "Is the arm-in guillotine harder to escape?",
+   "a": "Yes — the arm-in position removes the chin-tuck defense. Focus on getting your hips past theirs and your body into a top-control angle to relieve the choke geometry."
+  },
+  {
+   "q": "Why does my neck feel like it's going to snap when someone has me in a side headlock in BJJ, and how do I stop it?",
+   "a": "Your neck is vulnerable because your head is not actively protected and your opponent is using their shoulder to compress your carotid artery. To escape, immediately drive your hips into their hip, creating space, and simultaneously tuck your chin to your chest to protect your airway and prevent further pressure."
+  },
+  {
+   "q": "I'm a smaller white belt and I get caught in guillotines a lot. How can I defend a guillotine choke against a bigger opponent who has a strong grip?",
+   "a": "Against a bigger opponent with a strong grip, your primary goal is to break their posture and create a base. Drive your hips forward and down, while simultaneously shooting your head up and forward to break their grip and create space to begin your escape."
+  },
+  {
+   "q": "When I'm in a side headlock, I feel like I can't breathe and my arm gets trapped. What are the specific body movements to escape a side headlock and free my arm?",
+   "a": "To escape a side headlock and free your arm, you need to create a strong base by driving your hips into your opponent's hip, forcing them to post their weight. Simultaneously, use your trapped arm to frame against their bicep or shoulder, and then shrimp your hips away to break their control and create space to recover."
+  },
+  {
+   "q": "What's the most basic way to escape a side headlock?",
+   "a": "The most fundamental escape involves establishing a strong base, turning your hips towards your opponent's legs, and then bridging or shrimping to create space and relieve pressure. Focus on getting your head free and establishing a dominant position."
+  },
+  {
+   "q": "How do I defend against a guillotine choke when I'm on my back?",
+   "a": "When caught in a guillotine from the guard, the primary defense is to secure your opponent's arm and hip, then drive forward to relieve pressure and potentially transition to a sweep or pass. Maintaining a tight grip on their arm is crucial to prevent them from finishing the choke."
+  },
+  {
+   "q": "What if my opponent has a really tight side headlock and I can't move?",
+   "a": "If the pressure is immense, focus on tucking your chin to protect your neck and try to get your hips to the mat. Once you have a solid base, use your free arm to push against their hip or leg to create the necessary space to start turning your body."
+  }
+ ],
+ "videos": [
+  "nSCsMuzOqvc"
+ ],
+ "related": [
+  "ankle-lock",
+  "best-bjj-leg-locks",
+  "bjj-advanced-leg-lock-systems",
+  "bjj-ankle-lock-guide",
+  "bjj-body-lock-guide",
+  "bjj-body-lock-pass-guide"
+ ],
+ "notes": {},
+ "source_sha1": "608ad948e1d1d44c22b8c53486e023c1f7a405c8"
+}

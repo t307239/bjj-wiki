@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "slug": "half-guard",
+ "lang": "en",
+ "title": "Half Guard BJJ: White Belt Biomechanical Guide",
+ "description": "Master BJJ Half Guard with this precise biomechanical guide for white belts. Learn grips, body mechanics, and injury prevention for effective guard retention.",
+ "noindex": false,
+ "h1": "Half Guard: A White Belt's Biomechanical Guide",
+ "category": [
+  "Guard"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Half guard is a defensive position where one of your legs is between your opponent's legs, and the other is outside. It aims to prevent a <a href=\"../en/guard-pass.html\">Guard Pass</a> and create opportunities for sweeps or submissions.</p>",
+    "<p>White belts often struggle by losing their frames, allowing pressure, or not understanding hip connection, leading to being flattened out.</p>",
+    "<p>The key is maintaining a strong frame with your outside leg and actively using your hips to control distance and angle, creating space to recover or attack.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Opponent advances past your closed guard, their weight is forward.</li><li>Immediately trap one of their legs between your knees, creating a \"half\" barrier.</li><li>Secure a \"collar grip\" (under the chin, thumb inside) with your near-side arm, and a \"sleeve grip\" (on the opponent's gi sleeve) with your far-side arm.</li><li>Drive your hips back and to the side, creating a 45-degree angle relative to your opponent's hips.</li><li>Keep your outside knee pointed towards your opponent's hip, creating a strong \"frame\" to prevent them from crushing you.</li><li>Use your collar grip to pull their head down and your sleeve grip to control their arm's posture, preventing them from posturing up.</li><li>Actively \"shrimp\" (move your hips away and to the side) to create space, aiming to get your trapped leg free or establish a better angle for a sweep.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Allowing the opponent to flatten you out by not maintaining hip angle: This can lead to knee ligament damage (ACL/MCL) due to hyperextension or twisting under pressure. Maintain a 45-degree hip angle and keep your outside knee up.</li><li>Overextending your arm for a grip: This can cause shoulder impingement or rotator cuff tears. Keep your elbows tucked and use your body to create leverage, not just arm strength.</li><li>Trying to \"muscle\" your way out of bad positions: This leads to fatigue and potential muscle strains. Focus on precise body mechanics and hip movement to create space, rather than brute force.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the hip-shrimping motion and frame creation with no resistance (50 reps).</li><li>Partner drill (no resistance): Practice trapping the leg and establishing collar/sleeve grips, focusing on hip angle and frame (20 reps per side).</li><li>Partner drill (light resistance): Opponent attempts to pass, you focus on maintaining half guard and frame (30 reps per side, 25% resistance).</li><li>Partner drill (moderate resistance): Opponent applies pressure, you focus on creating space and recovering guard (30 reps per side, 50% resistance).</li><li>Live rolling (controlled): Focus specifically on maintaining half guard and preventing the pass (3 x 2-minute rounds, 75% resistance).</li><li>Live rolling (free roll): Apply half guard concepts as they naturally occur in rolling (5 x 3-minute rounds, 90-100% resistance).</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent has successfully passed your closed guard and is driving forward.</li><li>When you are on your back and they are trying to establish side control or mount.</li><li>When you've attempted a sweep from another guard and ended up in a compromised position.</li><li>PRIMARY COUNTERS:</li><li>Recovering to Full Guard: Use your outside leg to hook their hip and your free leg to swing over their back, re-establishing a closed guard.</li><li>Sweeping to Mount/Side Control: Use your trapped leg to \"kickstand\" and your hips to drive forward, creating an angle to sweep them over your body and land in a dominant position.</li><li>Transitioning to Deep Half Guard: If they are pressuring heavily, tuck your trapped leg deeper and drive your hips forward to secure a deep half guard position for a sweep or submission.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I try to hold Half Guard?",
+   "a": "Your knee might hurt if you're letting your opponent's weight collapse your frame. Ensure your outside knee is actively pushing into their hip and your leg is angled to absorb pressure, not hyperextend. Think of it as a strong post, not a floppy noodle."
+  },
+  {
+   "q": "When should I try to sweep from Half Guard versus trying to pass it?",
+   "a": "As the person in Half Guard, your primary goal is to create an advantageous position. Sweeps are your main objective. Only consider passing from Half Guard if you've successfully established a dominant angle and your opponent is completely out of position, allowing you to transition to a passing stance."
+  }
+ ],
+ "videos": [
+  "E8x1Cva8hJ8"
+ ],
+ "related": [
+  "closed-guard",
+  "open-guard",
+  "spider-guard",
+  "de-la-riva-guard",
+  "berimbolo",
+  "guard-pass",
+  "butterfly-guard"
+ ],
+ "notes": {},
+ "source_sha1": "5645b5e6f29afa423513cc4616780c20f32f49f3"
+}

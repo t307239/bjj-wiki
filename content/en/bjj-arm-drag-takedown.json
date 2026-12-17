@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "slug": "bjj-arm-drag-takedown",
+ "lang": "en",
+ "title": "Arm Drag Takedown: Control & Back Take Setup",
+ "description": "Arm drag takedown mechanics — entry grip, level change, finishing options, back take setup, and counters from open guard.",
+ "noindex": false,
+ "h1": "Arm Drag Takedown: Control & Back Take Setup",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The arm drag is a versatile control technique that can finish as a takedown, a guard pass, or a setup for back control. It works in both gi and no-gi and is useful from white belt through black belt competition.</p>"
+   ]
+  },
+  {
+   "heading": "Arm Drag vs Direct Takedowns",
+   "id": null,
+   "blocks": [
+    "<p>Unlike the double leg or single leg which directly try to lift/trip the opponent's legs, the arm drag disrupts their posture and grip strength by removing arm control. It's less about leg mechanics and more about upper body control and positioning.</p>"
+   ]
+  },
+  {
+   "heading": "The Arm Drag Entry",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish collar tie or wrist control</li><li>Grip the opponent's same-side arm behind the wrist</li><li>Drag their arm across your body toward your opposite hip</li><li>As you drag the arm, take a step to create angle</li><li>Your body is now perpendicular to theirs — massive control advantage</li></ol>"
+   ]
+  },
+  {
+   "heading": "Finishing the Arm Drag as Takedown",
+   "id": null,
+   "blocks": [
+    "<p>Once the arm is dragged across, you have several options: trip the far leg with your same-side leg, drop levels for a double leg, or drive forward for a body slam-style finish. The arm drag primarily disrupts their balance, making any of these finishes easier.</p>"
+   ]
+  },
+  {
+   "heading": "Arm Drag to Back Control",
+   "id": null,
+   "blocks": [
+    "<p>The arm drag naturally leads to back control because you're already positioned on their side. From the arm drag position, extend your leg hooks and secure seat belt control for a take-the-back finish rather than a takedown.</p>"
+   ]
+  },
+  {
+   "heading": "Arm Drag Mechanics in No-Gi",
+   "id": null,
+   "blocks": [
+    "<p>The arm drag is significantly more effective in no-gi because there are no gi grips to replace your control with. In gi, the opponent can often grab your gi fabric to frame. In no-gi, once their arm is dragged, they have no control options and must rely on leg-based escapes.</p>",
+    "<p><strong>⚡ Pro Tip:</strong> The timing of the arm drag matters. If the opponent is moving away from you, the drag is easier. If they're moving toward you, you need more angle adjustment before the drag is effective. Timing the drag with their forward movement is ideal.</p>"
+   ]
+  },
+  {
+   "heading": "Arm Drag Defenses",
+   "id": null,
+   "blocks": [
+    "<p>The primary defense is preventing the initial grip on your arm. Keep your arm close to your body and avoid reaching. If the drag begins, immediately grab their leg or collar to disrupt their angle control.</p>"
+   ]
+  },
+  {
+   "heading": "Frequently Asked Questions",
+   "id": null,
+   "blocks": [
+    "<p><strong>Is arm drag a takedown or a pass?</strong></p>",
+    "<p>Both. It depends on context. From standing, the arm drag typically leads to a takedown. From guard position, the arm drag typically leads to a guard pass. The mechanics are the same; the context determines the classification.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How can I prevent my opponent from spinning away when I attempt the Arm Drag Takedown: Control & Back Take Setup?",
+   "a": "To prevent spinning, ensure your pulling arm's elbow stays tight to their body, creating a fulcrum. Simultaneously, drive your hips forward and slightly down, using your chest to apply pressure and block their escape path, forcing them to face you."
+  },
+  {
+   "q": "What is the correct way to grip for the Arm Drag Takedown: Control & Back Take Setup to maximize my pulling power?",
+   "a": "Grip their far-side sleeve with your thumb inside the cuff for a secure hold, and use your other hand to grab their elbow or bicep. This allows you to generate superior leverage by pulling their arm across their body while simultaneously driving your shoulder into their chest."
+  },
+  {
+   "q": "How can I effectively transition to the back take after a successful Arm Drag Takedown: Control & Back Take Setup, especially against a heavier opponent?",
+   "a": "Immediately after the drag, pivot your hips and step your outside leg between their legs, securing a seatbelt grip. Drive your shoulder into their back and use your legs to hook their hips, maintaining constant pressure to prevent them from turning into you and securing the dominant back control."
+  }
+ ],
+ "videos": [
+  "8mF1A41q1Mg"
+ ],
+ "related": [
+  "bjj-clinch-to-takedown",
+  "bjj-collar-tie-takedowns",
+  "bjj-double-leg-takedown-system",
+  "bjj-double-leg-takedown",
+  "bjj-high-crotch-takedown",
+  "bjj-no-gi-takedowns-guide"
+ ],
+ "notes": {},
+ "source_sha1": "ab368733969ecd728e460898f9569bd5ff04d328"
+}

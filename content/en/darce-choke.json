@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "darce-choke",
+ "lang": "en",
+ "title": "D'Arce Choke BJJ: White Belt Biomechanical Guide",
+ "description": "Master the D'Arce choke with this precise, biomechanically accurate guide for white belts. Learn setup, execution, and common mistakes to avoid injury.",
+ "noindex": false,
+ "h1": "D'Arce Choke: A White Belt's Biomechanical Guide",
+ "category": [
+  "Choke"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The D'Arce choke is typically initiated from a front-headlock position or when your opponent is <a href=\"../en/turtle-position.html\">Turtle</a>d. It aims to constrict the carotid arteries and the trachea, leading to a submission.</p>",
+    "<p>White belts often struggle by relying on brute strength or poor body positioning, leading to ineffective chokes and increased injury risk.</p>",
+    "<p>The key mechanical insight is to use your opponent's own body weight and momentum against them by driving your shoulder into their neck while maintaining a tight grip.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From a front-headlock, secure a \"collar grip\" with your right hand on your opponent's left collar, thumb inside, palm facing your opponent's chest.</li><li>Bring your left arm UNDER your opponent's chin, reaching for your right bicep. Your left forearm should be pressing into the side of their neck.</li><li>With your opponent facing forward, turn your hips 45 degrees to your left, creating a \"hip angle\".</li><li>Drive your right shoulder down and forward, into the side of your opponent's neck, creating pressure.</li><li>Your left hand, gripping your right bicep, acts as a \"handle\" to pull your opponent's head towards your chest.</li><li>Lower your chest and drive your hips slightly forward, creating a \"stacking\" effect that compresses the choke.</li><li>Maintain a \"closed frame\" with your elbows tucked to prevent your opponent from creating space.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Trying to crank the neck with your arms: This can lead to a hyperextension injury of the cervical spine or damage to the trapezius muscles.</li><li>Incorrect collar grip, leading to a \"choking\" grip on the shoulder: This can cause rotator cuff impingement or tears in the shoulder joint.</li><li>Not establishing a proper hip angle and instead \"pulling\" directly: This can strain the lower back and lead to a loss of leverage, making the choke ineffective.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling of the grip sequence and shoulder drive with a dummy or pillow (5 minutes, 0% resistance).</li><li>Partner drilling of grip setup and shoulder placement without any pressure (5 minutes, 25% resistance).</li><li>Partner drilling with light pressure, focusing on hip angle and shoulder drive (5 minutes, 50% resistance).</li><li>Partner drilling with increasing pressure, focusing on maintaining the choke as the opponent defends (5 minutes, 75% resistance).</li><li>Live rolling, specifically looking for opportunities to attack the D'Arce choke from the front-headlock position (2 rounds, 90% resistance).</li><li>Live rolling, focusing on integrating the D'Arce choke into your overall game plan (3 rounds, 100% resistance).</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is turtled and you have a front-headlock control.</li><li>When your opponent attempts to pass your guard and you can transition to a front-headlock.</li><li>When your opponent is in a \"wall walk\" situation and you can secure the neck.</li><li>PRIMARY COUNTERS:</li><li>\"The Escape\": Opponent posts their free arm on your hip and drives their hips away, creating space to untuck their chin.</li><li>\"The Roll\": Opponent uses their free arm to \"climb\" your back, creating a bridge and rolling over your shoulder to relieve pressure.</li><li>\"The Grip Release\": Opponent uses their free hand to peel your choking arm off their neck by breaking your grip on your bicep.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to do the D'Arce choke?",
+   "a": "Your wrist is likely hurting because you are trying to generate the choking power by \"bending\" your wrist backward instead of using your shoulder and core. Ensure your grip on your own bicep is firm and your forearm is pressing into the opponent's neck. The power comes from driving your shoulder into their neck and rotating your torso, not from wrist flexion."
+  },
+  {
+   "q": "How can I use the D'Arce choke against a much bigger opponent?",
+   "a": "Against a larger opponent, leverage is para<a href=\"../en/mount.html\">Mount</a>. Focus on establishing a very tight collar grip and ensuring your choking arm is deep under their chin. Critically, utilize your hip angle and shoulder drive to their fullest. Instead of trying to lift them, use your body weight and their own forward momentum against them by sinking your shoulder into their carotid artery and driving down."
+  },
+  {
+   "q": "When is the best time to attempt the D'Arce choke versus a Rear Naked Choke?",
+   "a": "The D'Arce choke is best attempted when you have control of your opponent's head from the front, typically in a front-headlock position or when they are turtled. The <a href=\"../en/rear-naked-choke.html\">Rear Naked Choke</a> requires you to have dominant control of your opponent's back. Attempting a D'Arce from a bad back control position will usually result in your opponent escaping or countering effectively."
+  }
+ ],
+ "videos": [
+  "VOliFfkp5Ik"
+ ],
+ "related": [
+  "rear-naked-choke",
+  "triangle-choke",
+  "guillotine-choke",
+  "bow-and-arrow-choke",
+  "ezekiel-choke",
+  "front-headlock"
+ ],
+ "notes": {},
+ "source_sha1": "496835dbc593d70d1010b2f30c118967d83a4416"
+}

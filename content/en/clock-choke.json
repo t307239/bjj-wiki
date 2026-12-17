@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "slug": "clock-choke",
+ "lang": "en",
+ "title": "Clock Choke BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Clock Choke with this precise BJJ guide for white belts. Learn biomechanics, injury prevention, and drill progressions for effective execution.",
+ "noindex": false,
+ "h1": "Clock Choke: A White Belt's Biomechanical Guide",
+ "category": [
+  "Choke"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Clock Choke is typically applied from <a href=\"../en/side-control.html\">Side Control</a>, aiming to restrict blood flow to the brain via pressure on the carotid arteries. White belts often struggle with maintaining control and applying leverage correctly, leading to ineffective attempts and potential injury. The key is to achieve a tight, perpendicular angle to your opponent's neck and use your body weight to generate choke pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From side control, establish a strong Cross-Collar Grip with your right hand on your opponent's left lapel, thumb inside.</li><li>Secure a Sleeve Grip with your left hand on your opponent's right sleeve near the wrist, palm facing up.</li><li>Walk your hips towards your opponent's head, creating a 90-degree angle between your torso and their body. Your chest should be flush with their upper chest.</li><li>Drive your right shoulder into their neck area, pinning their head. Your left arm slides under their chin, establishing a Cross-Face grip on their head.</li><li>Extend your right arm straight, pulling their lapel towards their opposite shoulder. Simultaneously, pull their head down and across your body with your left arm.</li><li>Shift your weight forward onto your opponent's chest, compressing their airway and restricting blood flow.</li><li>Maintain the perpendicular angle and continue to apply steady pressure until the submission is achieved. Avoid twisting your own spine.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Incorrect Elbow Drive:</strong> Driving your right elbow too far down towards your opponent's hip can hyperextend their shoulder joint, risking rotator cuff tears. The correct movement is to keep your elbow angled upwards, driving your shoulder into their neck.</li><li><strong>Neck Cranking Motion:</strong> Twisting your torso excessively to 'crank' the choke can strain your own spine and put dangerous rotational pressure on your opponent's cervical spine, risking disc injury. Instead, focus on compressing their neck using your shoulder and arms with a steady, controlled pull.</li><li><strong>Loose Hip Positioning:</strong> Allowing your hips to drift away from your opponent's head creates a gap, reducing choke effectiveness and opening opportunities for escape. Maintain tight hip connection and a perpendicular angle to maximize leverage and prevent counter-attacks.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Grip and Angle Practice:</strong> With no opponent, practice establishing the Cross-Collar and Sleeve grips, then walking your hips to the 90-degree angle. (20 reps)</li><li><strong>Static Positioning Drill:</strong> From side control, have a partner hold still. Practice executing the grips and hip movement to the 90-degree angle, holding for 5 seconds. (10 reps per side)</li><li><strong>Controlled Choke Attempt:</strong> From side control, execute the full Clock Choke sequence with a partner providing minimal resistance (25% resistance), focusing on correct body mechanics. (10 reps per side)</li><li><strong>Gradual Resistance Choke Drill:</strong> Increase partner resistance to 50%. Focus on maintaining your position and applying the choke. (5 reps per side)</li><li><strong>Timed Choke Submission Drill:</strong> With 75% resistance, attempt to secure the choke. Partner taps immediately upon feeling significant pressure. (5 reps per side)</li><li><strong>Live Rolling Application:</strong> Attempt the Clock Choke during live rolling (90-100% resistance), focusing on timing and positional control. Do not force the submission if the position is not ideal.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>When you have established a strong side control position, your opponent's head is slightly angled away from you.</li><li>When your opponent attempts to shrimp or bridge, creating an opening for you to adjust your angle.</li><li>When you have secured a strong cross-collar grip and can begin to isolate their head.</li><li><strong>PRIMARY COUNTERS:</strong></li><li><strong>Head and Arm Escape:</strong> If your opponent begins to turn their head into the choke, they can create space to bring their arm across their face to block the pressure. They should then attempt to bridge and roll or shrimp out.</li><li><strong>Framing with Forearm:</strong> The opponent can use their free arm to create a frame between your chest and their neck, preventing you from getting the tight angle needed for the choke. This allows them to create space to escape.</li><li><strong>Turning into the Choke:</strong> By turning their body into the direction of the choke (towards your armpit), the opponent can relieve pressure. This is often a precursor to shrimping or bridging to escape.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to do the Clock Choke?",
+   "a": "Wrist pain often occurs if you are gripping the lapel too tightly with your fingers extended or if you are using excessive wrist flexion to generate power. Instead, use a strong thumb-in grip on the lapel and focus on driving your shoulder and pulling with your bicep. Ensure your sleeve grip is firm but not overly tense, allowing your forearm to act as a lever."
+  },
+  {
+   "q": "How can I apply the Clock Choke effectively against a much larger opponent?",
+   "a": "Against a larger opponent, your angle and weight distribution are para<a href=\"../en/mount.html\">Mount</a>. Focus intensely on achieving that 90-degree perpendicular angle to their neck, ensuring your chest is flush with their upper chest. Use your hips to drive into their neck and maintain forward pressure, rather than relying solely on upper body strength. A tight cross-face grip on their head is crucial for control."
+  },
+  {
+   "q": "I'm getting stuck in the Clock Choke setup; my opponent always escapes before I can finish. What am I doing wrong?",
+   "a": "The most common reason for escape is not achieving the correct perpendicular angle or not maintaining tight hip pressure. If you are too parallel, they can turn into you. If your hips are too far away, they can shrimp. Ensure your right shoulder is driving into their neck and your hips are driving forward and slightly upwards, pinning their head."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "rear-naked-choke",
+  "triangle-choke",
+  "guillotine-choke",
+  "bow-and-arrow-choke",
+  "ezekiel-choke",
+  "side-control",
+  "cross-collar-choke",
+  "lapel-choke"
+ ],
+ "notes": {},
+ "source_sha1": "aa5e2d771d496e2ce0145de8f4a81c8612647f5c"
+}

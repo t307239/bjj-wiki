@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-passing-mastery-guide",
+ "lang": "en",
+ "title": "BJJ Passing Mastery Guide | BJJ App Wiki",
+ "description": "Master guard passing: pressure passes, speed passes, leg drag, and positional advancement.",
+ "noindex": false,
+ "h1": "BJJ Passing Mastery Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Guard passing is the bridge between bottom defense and top control. Effective passing requires understanding different guard types and developing multiple passing approaches. Passing mastery means advancing position methodically and controlling your opponent.</p>"
+   ]
+  },
+  {
+   "heading": "Passing Fundamentals",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Control First</strong>: Before passing, establish hand/arm control. Prevent hip movement and underhooks.</li><li><strong>Posture</strong>: Stay high on your toes, weight forward. Low posture gets caught in leg lock threats.</li><li><strong>Timing</strong>: Pass when opponent is defending other threats, not when they're defending the guard specifically.</li><li><strong>Pressure</strong>: Use body weight and pressure to advance, not just speed or explosiveness.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Passing Styles",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Pressure Passing</strong>: Methodical, control-based. Advance slowly with constant pressure.</li><li><strong>Speed Passing</strong>: Fast, explosive transitions. Less suitable for beginners or smaller athletes.</li><li><strong>Leg Drag Passing</strong>: Control leg position, advance to side control. Excellent foundation.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Handling Guard Variations",
+   "id": null,
+   "blocks": [
+    "<p>Different guards need different passes: closed guard requires collar-tie control, open guard needs leg management, half-guard needs specific passes. Study each variation.</p>"
+   ]
+  },
+  {
+   "heading": "Post-Pass Positioning",
+   "id": null,
+   "blocks": [
+    "<p>After passing, establish side control dominance. Don't immediately hunt submissions. Control first, then attack.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Passing Mastery Guide?",
+   "a": "Most practitioners develop functional competency with Passing Mastery Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Passing Mastery Guide effective for beginners?",
+   "a": "Yes. Passing Mastery Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Passing Mastery Guide?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Passing Mastery Guide?",
+   "a": "BJJ is a linked system. Passing Mastery Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How do I maintain pressure during side control passes?",
+   "a": "Maintaining consistent pressure is crucial. Focus on driving your hips into your opponent's body and using your chest to smother their breathing. Keep your weight distributed effectively, preventing them from creating space or bridging."
+  },
+  {
+   "q": "What are the common mistakes beginners make when passing guard?",
+   "a": "Common mistakes include being too upright, allowing the opponent to create frames and space. Another is not committing to the pass, hesitating and giving the opponent time to recover their guard. Finally, neglecting to control the hips and legs can lead to easy escapes."
+  },
+  {
+   "q": "How do I adapt my passing strategy against different guard types?",
+   "a": "You must adapt your approach based on the guard. For open guards, focus on controlling distance and breaking grips. Against closed guard, prioritize breaking the legs and establishing a dominant top position like side control or knee-on-belly."
+  },
+  {
+   "q": "Why do I feel like I'm losing my balance and falling over when I try to do a knee slide pass in BJJ Passing Mastery Guide?",
+   "a": "You're likely overextending your hips forward and not keeping your base low and anchored. To correct this, ensure your lead knee drives forward while your trail leg stays planted, creating a stable tripod with your hips and supporting foot, and keep your chest close to your opponent's hip."
+  },
+  {
+   "q": "How can I effectively BJJ Passing Mastery Guide a much larger opponent who keeps their hips heavy and difficult to move?",
+   "a": "Focus on breaking their posture and creating angles rather than trying to brute-force your way through. Use your grips to pull their head down and away from their hips, then circle your hips to the side to create a passing lane, maintaining pressure through your shoulder."
+  },
+  {
+   "q": "What is the most common mistake white belts make when trying to perform an over-under pass in BJJ Passing Mastery Guide, and how do I avoid it?",
+   "a": "The most common mistake is not establishing a strong cross-face and head control, allowing them to shrimp away. Ensure your head is on the same side as your lead arm, and use your bicep to drive into their jawline while your hip presses into their hip socket to prevent them from creating space."
+  }
+ ],
+ "videos": [
+  "REuy4taamec"
+ ],
+ "related": [
+  "bjj-ashi-from-passing",
+  "bjj-back-step-pass",
+  "bjj-bullfighter-pass-guide",
+  "bjj-cartwheel-pass-technique",
+  "bjj-counter-leg-drag-pass",
+  "bjj-counter-pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "9df17a3d710e55d2f0f8de79730b4f89bfe49edd"
+}

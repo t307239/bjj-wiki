@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "bjj-arm-triangle-details",
+ "lang": "en",
+ "title": "BJJ Arm Triangle Choke Details Guide | BJJ App Wiki",
+ "description": "Master arm triangle variations, position transitions, and counter strategies in all positions.",
+ "noindex": false,
+ "h1": "BJJ Arm Triangle Choke Details Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers bjj arm triangle choke details guide in Brazilian Jiu-Jitsu with detailed mechanics, variations, and training methods.</p>"
+   ]
+  },
+  {
+   "heading": "Fundamental Principles",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the fundamental principles of this <strong>technique</strong> is essential for proper execution and improvement.</p>",
+    "<ul><li>Core mechanics and positioning</li><li>Proper weight distribution</li><li>Movement sequencing</li><li>Common application errors</li></ul>"
+   ]
+  },
+  {
+   "heading": "Technique Variations",
+   "id": null,
+   "blocks": [
+    "<p>Different variations allow adaptation to various situations and opponent styles. Master multiple approaches for maximum flexibility.</p>",
+    "<ul><li>Basic variation</li><li>Advanced variation</li><li><strong>Position</strong>-specific variation</li><li>High-percentage variation</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Methods",
+   "id": null,
+   "blocks": [
+    "<p>Effective training combines <strong>drilling</strong>, positional <strong>sparring</strong>, and live <strong>rolling</strong>. Build technique reliability through progressive training.</p>",
+    "<ul><li>Isolated drill work</li><li>Positional sparring</li><li>Integration training</li><li>Live rolling application</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<p>Avoid these common errors when learning and applying this technique.</p>",
+    "<ul><li>Poor timing</li><li>Incorrect positioning</li><li>Insufficient <strong>pressure</strong></li><li>Lack of follow-up</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Arm Triangle Details?",
+   "a": "Most practitioners develop functional competency with Arm Triangle Details within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Arm Triangle Details effective for beginners?",
+   "a": "Yes. Arm Triangle Details is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Arm Triangle Details?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Arm Triangle Details?",
+   "a": "BJJ is a linked system. Arm Triangle Details flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "Why does my neck hurt when I try to finish the Arm Triangle Choke in BJJ, and what are the specific body mechanics to avoid this?",
+   "a": "Neck pain often stems from over-rotating your hips or forcing the choke with your neck muscles. Instead, focus on driving your hip into their shoulder and using your chest to create pressure, while keeping your head neutral to avoid straining your cervical spine."
+  },
+  {
+   "q": "How can I effectively set up and finish the Arm Triangle Choke against a bigger opponent in BJJ, focusing on leverage and body positioning?",
+   "a": "Against a larger opponent, prioritize securing a tight crossface and controlling their posture by sitting up and pulling them towards you. Then, drive your shoulder deep into their neck and use your hips to create a fulcrum, lifting their arm and chest to apply the choke biomechanically."
+  },
+  {
+   "q": "What are the key finishing details for the Arm Triangle Choke in BJJ to ensure a tap, specifically regarding my arm placement and body pressure?",
+   "a": "To maximize the choke's effectiveness, ensure your choking arm's bicep is pressed firmly against their carotid artery and your forearm is behind their head, creating a vise. Then, drive your chest into their shoulder and actively squeeze your hips towards their back, using your entire body's weight and leverage to cut off blood flow."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me when I'm setting up the arm triangle?",
+   "a": "To counter stacking, focus on maintaining a strong base by driving your hips into your opponent. You can also use your free arm to push off their hip or shoulder, creating space to adjust your position and secure the choke."
+  },
+  {
+   "q": "What's the best way to finish the arm triangle if my opponent defends by tucking their chin?",
+   "a": "If they tuck their chin, you need to break that grip. Try to use your shoulder to pry their chin up, or alternatively, adjust your body position to cut off the space around their head more effectively, making it harder for them to keep their chin tucked."
+  },
+  {
+   "q": "I feel pressure but no tap with the arm triangle, what am I doing wrong?",
+   "a": "Often, the issue is not cutting off the space properly. Ensure your shoulder is firmly against their carotid artery and your hips are driving forward to compress the air supply. Also, make sure your arm is deep enough to trap their bicep, preventing them from creating space."
+  }
+ ],
+ "videos": [
+  "3rcFOD06ANE"
+ ],
+ "related": [
+  "arm-triangle",
+  "bjj-body-triangle-control",
+  "bjj-body-triangle-guide",
+  "bjj-body-triangle-system",
+  "bjj-omoplata-to-triangle",
+  "bjj-triangle-finish-guide"
+ ],
+ "notes": {},
+ "source_sha1": "826856ac7e20bc9397fb90d1cddd26f748dbba64"
+}

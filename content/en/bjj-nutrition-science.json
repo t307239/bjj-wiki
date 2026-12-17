@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "bjj-nutrition-science",
+ "lang": "en",
+ "title": "Nutrition Science for BJJ Athletes: Evidence-Based Fueling",
+ "description": "Science-backed nutrition strategies for BJJ practitioners: protein timing, carbohydrate periodization, weight management, and competition-day fueling.",
+ "noindex": false,
+ "h1": "Nutrition Science for BJJ Athletes: Evidence-Based Fueling",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>🌐 <a href=\"/ja/bjj-nutrition-science.html\">日本語</a> | <a href=\"/pt/bjj-nutrition-science.html\">Português</a></p>",
+    "<p>Science-backed nutrition strategies for BJJ practitioners: protein timing, carbohydrate periodization, weight management, and competition-day fueling.</p>"
+   ]
+  },
+  {
+   "heading": "Nutrition as a Performance Variable",
+   "id": null,
+   "blocks": [
+    "<p>Nutrition is one of the most controllable performance variables for BJJ athletes, yet it's frequently neglected or approached with misinformation. The evidence base for sports nutrition has grown substantially—here's what actually works for grapplers who need strength, endurance, and quick recovery.</p>"
+   ]
+  },
+  {
+   "heading": "Protein: The Non-Negotiable",
+   "id": null,
+   "blocks": [
+    "<p>BJJ is physically demanding and causes significant muscle damage requiring repair. Current evidence supports <strong>1.6-2.2g of protein per kilogram of bodyweight daily</strong> for athletes engaged in regular intense training. Distribution matters as much as total: aim for 4-5 protein-containing meals/snacks, each with 25-40g protein, to maximize muscle protein synthesis throughout the day. Leucine-rich sources (chicken, fish, eggs, dairy) stimulate synthesis most effectively.</p>"
+   ]
+  },
+  {
+   "heading": "Carbohydrate Periodization",
+   "id": null,
+   "blocks": [
+    "<p>Carbohydrates are your primary training fuel, but constant high carbohydrate intake isn't necessary or optimal. Practice <strong>carbohydrate periodization</strong>: higher carb intake on hard training days (4-6g/kg), moderate intake on light days (2-3g/kg), and lower intake on rest days (1-2g/kg). Pre-training: consume 1-2g/kg carbohydrates 2-3 hours before intense sessions. Post-training: 0.5-1g/kg within 30-45 minutes to begin glycogen replenishment.</p>"
+   ]
+  },
+  {
+   "heading": "Hydration for Grapplers",
+   "id": null,
+   "blocks": [
+    "<p>BJJ causes substantial sweat loss, especially in the gi. Even 2% dehydration measurably impairs strength, power, and decision-making. Aim to begin every session fully hydrated (pale yellow urine) and replace fluids during and after. For sessions over 60 minutes, electrolyte replacement becomes important—sodium, potassium, and magnesium are lost in sweat and need replacement.</p>"
+   ]
+  },
+  {
+   "heading": "Competition Weight Management",
+   "id": null,
+   "blocks": [
+    "<p>Drastic last-minute weight cutting is harmful and potentially dangerous. A evidence-based approach: if you're within 3-5% of your competition weight three days out, gradual water restriction and glycogen depletion can work safely. Beyond this, you're risking performance and health. The strongest evidence supports competing at or near your natural training weight and choosing the appropriate division.</p>"
+   ]
+  },
+  {
+   "heading": "Competition Day Nutrition",
+   "id": null,
+   "blocks": [
+    "<p>Competition day has unique nutritional demands. Eat your last substantial meal 3-4 hours before your first match: moderate carbohydrates, lean protein, minimal fat and fiber to avoid GI distress. Between matches, focus on quickly digestible carbohydrates: sports drinks, bananas, white rice. Avoid novel foods or heavy meals on competition day—stick with what your gut tolerates in practice.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are the best pre-workout meals for a BJJ athlete?",
+   "a": "Focus on easily digestible carbohydrates and a moderate amount of protein 1-3 hours before training. Examples include oatmeal with fruit and a scoop of whey protein, or a banana with peanut butter. Avoid heavy fats and excessive fiber which can cause digestive discomfort during intense rolls."
+  },
+  {
+   "q": "How much protein do BJJ athletes actually need per day?",
+   "a": "BJJ athletes generally need more protein than sedentary individuals to support muscle repair and growth. A common recommendation is 1.6-2.2 grams of protein per kilogram of body weight daily. Distribute this intake throughout the day to maximize muscle protein synthesis."
+  },
+  {
+   "q": "Is carb cycling effective for BJJ performance?",
+   "a": "Carb cycling can be beneficial for some BJJ athletes by strategically manipulating carbohydrate intake to optimize energy levels and fat utilization. It's an advanced strategy that requires careful planning and monitoring to ensure sufficient fuel for high-intensity training sessions."
+  },
+  {
+   "q": "As a beginner in BJJ, what are the most important foods I should be eating to have enough energy for my training sessions, and when should I eat them?",
+   "a": "Focus on complex carbohydrates like whole grains and sweet potatoes 2-3 hours before training for sustained energy release, ensuring your muscles have ample glycogen stores. Prioritize lean protein sources such as chicken breast or fish within 1-2 hours post-training to facilitate muscle repair and growth, aiding recovery."
+  },
+  {
+   "q": "I feel really tired and sore after my BJJ classes, what specific foods can help my body recover faster and reduce muscle soreness?",
+   "a": "Incorporate anti-inflammatory foods like berries, fatty fish (salmon, mackerel), and leafy greens to combat exercise-induced inflammation, which contributes to soreness. Ensure adequate intake of electrolytes through sources like bananas and coconut water to rehydrate and replenish minerals lost through sweat, aiding nerve and muscle function."
+  },
+  {
+   "q": "I'm trying to cut weight for a competition, what are some evidence-based dietary strategies for BJJ athletes that won't negatively impact my performance on the mats?",
+   "a": "Prioritize a slight caloric deficit by focusing on nutrient-dense, low-calorie foods like vegetables and lean proteins, ensuring you still meet your protein needs for muscle maintenance. Avoid drastic carbohydrate restriction close to competition, as this can deplete glycogen stores, leading to reduced power output and endurance during grappling exchanges."
+  }
+ ],
+ "videos": [
+  "Ef2bMqZbdOM"
+ ],
+ "related": [
+  "athlete-andre-galvao",
+  "athlete-bernardo-faria",
+  "athlete-bia-mesquita",
+  "athlete-caio-terra",
+  "athlete-claudio-calasans",
+  "bjj-nutrition-guide",
+  "bjj-recovery-science",
+  "bjj-nutrition-timing",
+  "bjj-diet-nutrition",
+  "bjj-conditioning-science",
+  "bjj-competition-day-nutrition"
+ ],
+ "notes": {},
+ "source_sha1": "37186f8374598dcac9f5f1c33a0de030aff45a48"
+}

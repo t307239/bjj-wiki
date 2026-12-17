@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "slug": "osoto-gari",
+ "lang": "en",
+ "title": "Osoto Gari BJJ: White Belt Biomechanical Guide",
+ "description": "Master Osoto Gari with this biomechanically precise guide for BJJ white belts. Learn grips, weight transfer, and injury prevention for effective takedowns.",
+ "noindex": false,
+ "h1": "Osoto Gari: A White Belt's Biomechanical Guide",
+ "category": [
+  "Takedown"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Osoto Gari, a major outer reaping throw, is initiated from a standing position, aiming to unbalance your opponent and take them to the mat.</p>",
+    "<p>White belts often struggle by relying on brute strength or incorrect body positioning, leading to failed attempts and potential injury.</p>",
+    "<p>The key is to use your body as a lever, breaking your opponent's base with controlled movement and precise hip and leg action.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish a strong collar grip with your right hand, reaching across your opponent's chest to their left lapel. Your left hand secures their left sleeve, near the elbow joint.</li><li>Step your left foot forward, positioning it slightly ahead of your opponent's right foot. Your feet should be shoulder-width apart for a stable base.</li><li>Rotate your hips counter-clockwise, aligning your right hip towards your opponent's center of mass. This creates a fulcrum.</li><li>Simultaneously, begin to move your weight onto your right leg, bending your knee and keeping your back straight.</li><li>Sweep your right leg in a wide arc behind and slightly to the outside of your opponent's right leg, aiming for their hamstring area.</li><li>As your right leg sweeps, drive your hips forward and slightly down, pulling with your collar grip and pushing with your sleeve grip to initiate the unbalancing.</li><li>Your opponent's weight will shift onto their left leg as you reap their right leg, causing them to fall to their right side.</li><li>Maintain a stable base with your left leg as you follow your opponent down, controlling their posture.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to 'pull hard' with your arms without proper hip rotation can strain your shoulder joint (glenohumeral joint), leading to rotator cuff impingement or tears. Instead, focus on driving your hips forward.</li><li>Stepping too close or too far with your lead leg can compromise your base. If too close, you risk being swept; if too far, your reaping leg won't connect effectively, potentially leading to a knee hyperextension if you twist awkwardly.</li><li>Reaping with a bent knee instead of a straight, controlled sweep can strain your knee ligaments (ACL/MCL). Ensure your sweeping leg is mostly straight and moves in a clean arc.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Shadow Drilling:</strong> Practice the footwork and body rotation without a partner. Focus on hip movement and leg sweep arc. (50 reps, 0% resistance)</li><li><strong>Grip Fighting &amp; Footwork:</strong> With a partner, practice establishing grips and taking the correct stance and initial steps. No throwing. (20 reps per side, 0% resistance)</li><li><strong>Controlled Sweep Motion:</strong> Partner stands passively. Execute the full Osoto Gari motion, focusing on the sweep and hip drive. Partner gently assists the fall. (15 reps per side, 25% resistance)</li><li><strong>Responding to Resistance:</strong> Partner offers light resistance to your initial setup. Practice breaking their posture and executing the sweep. (10 reps per side, 50% resistance)</li><li><strong>Timing &amp; Flow:</strong> Practice Osoto Gari against a resisting partner who is actively trying to maintain their base. Focus on unbalancing before the sweep. (10 reps per side, 75% resistance)</li><li><strong>Live Takedown Practice:</strong> Incorporate Osoto Gari into live rolling scenarios, aiming for the takedown when the opportunity arises. (5-10 attempts per round, 90-100% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>When your opponent is posturing up and you have a strong collar and sleeve grip.</li><li>When your opponent takes a wide, unstable stance while defending your guard pass.</li><li>When your opponent is leaning forward, creating an opportunity to break their balance.</li><li><strong>PRIMARY COUNTERS:</strong></li><li><strong>Inside Reaping (Uchi Mata Counter):</strong> As your opponent initiates Osoto Gari, step your right leg inside their reaping leg and drive your hips forward, creating a base to absorb their weight and potentially counter with your own throw.</li><li><strong>Pulling the Head Down &amp; Stepping In:</strong> If your opponent commits to the reap, quickly pull their head down towards your chest and step your left foot past their hips. This disrupts their balance and can lead to a guard pass or a different takedown.</li><li><strong>Posting and Base Preservation:</strong> Maintain a wide base and actively push into your opponent's hip with your own hip as they attempt the sweep. This direct resistance can prevent the unbalancing and allow you to reset or transition.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I try to do Osoto Gari?",
+   "a": "Knee pain during Osoto Gari often stems from a lack of proper leg extension during the sweep. If you bend your knee significantly and twist, you place undue stress on the ligaments. Ensure your sweeping leg is kept relatively straight and moves in a wide, controlled arc behind your opponent's leg to avoid hyperextension or twisting."
+  },
+  {
+   "q": "How do I execute Osoto Gari against a much bigger opponent?",
+   "a": "Against a larger opponent, focus on using their own weight and momentum against them. Establish a strong collar grip and use it to break their posture, pulling them forward. Your hip rotation becomes even more critical; align your hip deeply into their center of gravity to create leverage. A precise sweep of their furthest leg is key, as their mass will make them fall more dramatically once unbalanced."
+  },
+  {
+   "q": "Should I use my legs to 'kick' when doing Osoto Gari?",
+   "a": "No, Osoto Gari is not a kicking motion. The term 'reap' refers to sweeping the leg behind the opponent's, not kicking. The power comes from your hip rotation and weight transfer, using your leg as a lever to sweep their base. A forceful, uncontrolled leg movement can lead to injury and is biomechanically inefficient."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "double-leg-takedown",
+  "single-leg-takedown",
+  "ankle-pick",
+  "harai-goshi",
+  "ippon-seoi-nage",
+  "snap-down"
+ ],
+ "notes": {},
+ "source_sha1": "649d908a1bbdec4bb30e6adbb44a3aacb11e6de3"
+}

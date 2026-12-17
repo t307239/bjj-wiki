@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-de-la-riva-guard",
+ "lang": "en",
+ "title": "BJJ De La Riva Guard: Complete Guide to Entries and Attacks | BJJ App Wiki",
+ "description": "Master BJJ de la Riva guard: hook, grips, sweeps, berimbolo entries and submission setups.",
+ "noindex": false,
+ "h1": "🌊 BJJ De La Riva Guard Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>De la Riva hook, grips, sweeps, berimbolo entries and submission setups.</p>"
+   ]
+  },
+  {
+   "heading": "De La Riva Guard Fundamentals",
+   "id": null,
+   "blocks": [
+    "<p>De la Riva guard (DLR) was developed by Ricardo De La Riva and became one of the most influential guards in competitive BJJ. It is the gateway to the berimbolo, supine leg lock entries, and numerous sweeps against a standing opponent.</p>"
+   ]
+  },
+  {
+   "heading": "De La Riva Hook Details",
+   "id": null,
+   "blocks": [
+    "<ul><li>Your lead leg wraps around their near leg — your leg goes in front of their shin and behind their calf</li><li>Keep the hook active (pointing your foot outward creates tighter control)</li><li>Standard grips: sleeve + ankle, or belt + ankle for gi; ankle + ankle or wrist + ankle for no-gi</li></ul>"
+   ]
+  },
+  {
+   "heading": "De La Riva Sweeps",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Sweep</th><th>Setup</th><th>Key Action</th></tr><tr><td>Flower Sweep</td><td>DLR hook + ankle grip</td><td>Off-balance to DLR side, roll up</td></tr><tr><td>Push Sweep</td><td>DLR hook + far ankle</td><td>Push their hips forward, follow through</td></tr><tr><td>SLX Entry</td><td>DLR, sit up</td><td>Convert to single leg X for leg attacks</td></tr></table>",
+    "<p><strong>💡 Pro Tip:</strong> The de la Riva hook is only as good as your grips. Without sleeve or ankle control, they can simply step over your hook. Fight for the secondary grip before using the hook to sweep.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in De La Riva Guard",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is de la Riva guard?",
+   "a": "De la Riva guard (DLR) is an open guard where your lead leg hooks around the outside of your opponent's lead leg (wrapping around the front and back). The DLR hook controls their base and opens transitions to sweeps, the berimbolo, and back takes."
+  },
+  {
+   "q": "What are the best sweeps from de la Riva?",
+   "a": "The flower sweep (off-balance to the DLR side, roll up), the push sweep (DLR hook + ankle grip, push them forward), and the sit up sweep (use the hook to load their weight, sit up into single leg) are the main DLR sweeps."
+  },
+  {
+   "q": "How do I enter the berimbolo from de la Riva?",
+   "a": "From DLR with far ankle grip, pull the ankle across to your centerline while inverting toward your inside shoulder. Roll under their hips, use the momentum to emerge on their back. This requires practice inverting slowly first."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my De La Riva guard?",
+   "a": "Focus on maintaining a strong hook and actively controlling your opponent's base. Use your free leg to push their hips away or to create frames, and be ready to switch to other guards if they establish a strong pass attempt."
+  },
+  {
+   "q": "What are the most common sweeps from De La Riva guard?",
+   "a": "The most fundamental sweeps involve using your De La Riva hook to off-balance your opponent and then transitioning to a position to sweep. Common examples include the Berimbolo sweep, the flip sweep, and the leg drag sweep."
+  },
+  {
+   "q": "How do I transition from De La Riva to other guards effectively?",
+   "a": "De La Riva is a dynamic guard that lends itself well to transitions. You can often transition to Spider Guard, Lasso Guard, or even Butterfly Guard by adjusting your grips and the position of your hooks and free leg based on your opponent's reactions."
+  }
+ ],
+ "videos": [
+  "rOWQUHemNTU"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "485f1076d965c53712526eb01605a8e25b43af44"
+}

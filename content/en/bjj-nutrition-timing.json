@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "slug": "bjj-nutrition-timing",
+ "lang": "en",
+ "title": "Nutrition Timing for BJJ",
+ "description": "Optimize nutrition timing around training: pre-workout meals, intra-workout fuel, post-workout recovery, hydration strategies, and weight-cutting protocols.",
+ "noindex": false,
+ "h1": "Nutrition Timing for BJJ",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": "Pre-Workout Nutrition",
+   "id": null,
+   "blocks": [
+    "<p><strong>3-4 hours before:</strong> Eat a complete meal with carbs (rice, pasta), protein (chicken, fish), and healthy fats (avocado, olive oil). This gives your body time to digest and provides sustained energy.</p>",
+    "<p><strong>30-60 minutes before:</strong> Eat easily digestible carbs: banana, white rice, honey, fruit juice. This raises blood sugar and provides immediately available energy without bloating.</p>",
+    "<p><strong>Avoid:</strong> Heavy fats and fiber right before training — they slow digestion and cause discomfort during drilling.</p>"
+   ]
+  },
+  {
+   "heading": "During Training",
+   "id": null,
+   "blocks": [
+    "<p><strong>Training under 90 minutes:</strong> Water alone usually suffices if you're well-fed beforehand.</p>",
+    "<p><strong>Training 90+ minutes:</strong> Sip a sports drink with carbs (4-8g per 100ml) and electrolytes every 15-20 minutes. This prevents blood sugar crash and maintains energy for harder rounds.</p>",
+    "<p><strong>Grappling-specific:</strong> Mouthfuls of water between rounds preserve hydration without overfilling the stomach.</p>"
+   ]
+  },
+  {
+   "heading": "Post-Workout Recovery (The Anabolic Window)",
+   "id": null,
+   "blocks": [
+    "<p>Within 30-60 minutes after training, consume a meal with carbs and protein. Carbs restore glycogen depleted during training, protein repairs muscle tissue damaged during rolling. A simple option: banana + Greek yogurt, or rice + grilled chicken.</p>",
+    "<p><strong>The 3:1 carb-to-protein ratio</strong> is scientifically supported for optimal muscle recovery. Don't wait hours to eat \"something small\" — prioritize that meal.</p>"
+   ]
+  },
+  {
+   "heading": "Daily Hydration",
+   "id": null,
+   "blocks": [
+    "<p>Most grapplers are chronically under-hydrated. Drink consistently throughout the day, not just during training. A simple rule: urine should be pale yellow, not dark. If it's dark, drink more water.</p>",
+    "<p><strong>Pre-hydration:</strong> 400-600ml water 2-3 hours before training ensures you start well-hydrated.</p>"
+   ]
+  },
+  {
+   "heading": "Weight Cutting Protocols",
+   "id": null,
+   "blocks": [
+    "<p>Never cut more than 5% of your body weight, and do so carefully over the week leading up to competition, not the night before. Severe dehydration hurts performance and increases injury risk.</p>",
+    "<p><strong>Safe cutting:</strong> Reduce carbs and sodium gradually over 3-4 days, increase water initially, then taper water slightly the final 24 hours.</p>"
+   ]
+  },
+  {
+   "heading": "Meal Timing Around Double Sessions",
+   "id": null,
+   "blocks": [
+    "<p>If you train twice per day (morning and evening): eat a full meal 2 hours after morning training, light snack 1 hour before evening training. This prevents muscle catabolism between sessions while maintaining energy.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What should I eat right before a BJJ training session?",
+   "a": "Focus on easily digestible carbohydrates for quick energy, like a banana, a small bowl of oatmeal, or a sports drink. Avoid heavy, fatty, or overly fibrous foods that can cause digestive discomfort during intense rolling."
+  },
+  {
+   "q": "How long after a hard BJJ session should I eat to maximize recovery?",
+   "a": "Aim to consume a meal or snack containing both protein and carbohydrates within 30-60 minutes post-training. This 'anabolic window' helps replenish glycogen stores and initiate muscle repair."
+  },
+  {
+   "q": "Does hydration timing matter as much as food timing for BJJ?",
+   "a": "Absolutely. Consistent hydration throughout the day is crucial, but pay extra attention to drinking water before, during, and after training. Dehydration significantly impairs performance and recovery."
+  },
+  {
+   "q": "I'm feeling really tired and weak during my BJJ classes, especially in the last 30 minutes. What's the best way to time my meals and snacks to have sustained energy for my entire training session?",
+   "a": "For sustained energy, consume a carbohydrate-rich meal 2-3 hours before training to allow for digestion and glycogen replenishment. A smaller, easily digestible snack like a banana or a sports drink 30-60 minutes prior can provide a quick energy boost without causing digestive discomfort."
+  },
+  {
+   "q": "I've noticed that after I eat a big meal, I feel sluggish and my movements are slow on the mats during BJJ. How should I adjust my eating schedule around my training to avoid this post-meal slump?",
+   "a": "Avoid large, heavy meals within 2-3 hours of training; this diverts blood flow from your muscles to your digestive system, leading to reduced power and stamina. Opt for lighter, nutrient-dense meals or snacks that are easily digestible and provide steady energy release."
+  },
+  {
+   "q": "I'm a morning BJJ practitioner and I often feel like I'm starting my training session with empty fuel tanks. What should I eat right before my morning class to maximize my performance without feeling too full?",
+   "a": "Consume a readily available carbohydrate source 30-60 minutes before your morning class, such as a piece of fruit, a small bowl of oatmeal, or a sports drink. This provides immediate energy for your muscles without overloading your digestive system."
+  }
+ ],
+ "videos": [
+  "SZghcpOOf7Y"
+ ],
+ "related": [
+  "bjj-nutrition-guide",
+  "bjj-nutrition-science",
+  "bjj-submission-timing-bjj",
+  "bjj-timing-and-reactions",
+  "bjj-timing-in-bjj",
+  "bjj-timing-reactions-guide"
+ ],
+ "notes": {},
+ "source_sha1": "109cb181204e62dbb0c9bb5d9944d7ca72ca3633"
+}

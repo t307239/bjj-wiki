@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "slug": "bjj-wrist-locks",
+ "lang": "en",
+ "title": "BJJ Wrist Locks: The Hidden Submission | BJJ App Wiki",
+ "description": "Learn BJJ wrist locks: how to apply them from guard, mount, and standing, why they work as surprise submissions, and safety considerations.",
+ "noindex": false,
+ "h1": "✋ BJJ Wrist Locks",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Learn BJJ wrist locks: how to apply them from guard, mount, and standing, why they work as surprise submissions, and safety considerations.</p>"
+   ]
+  },
+  {
+   "heading": "Why Wrist Locks Are Underused",
+   "id": null,
+   "blocks": [
+    "<p>Wrist locks are legal at all IBJJF belt levels yet are massively underused — making them high-percentage surprise submissions. Because defenders rarely train wrist lock defense, a well-timed wrist lock often catches black belts.</p>"
+   ]
+  },
+  {
+   "heading": "Common Wrist Lock Setups",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Position</th><th>Setup</th><th>Application</th></tr><tr><td>From Guard</td><td>They post hand on your stomach</td><td>Grab wrist, fold fingers back, rotate</td></tr><tr><td>From Mount</td><td>They frame against your hips</td><td>Trap the wrist against your thigh and fold</td></tr><tr><td>From Side Control</td><td>Near arm extended</td><td>Figure-four the wrist while controlling</td></tr><tr><td>Standing (Clinch)</td><td>Grip break attempt</td><td>Redirect their grip into a wrist fold</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "The Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>All wrist locks work by hyperextending or rotating the wrist joint beyond its natural range of motion. The key is controlling the elbow — if the elbow is controlled, the wrist cannot escape the torque.</p>"
+   ]
+  },
+  {
+   "heading": "Safety Note",
+   "id": null,
+   "blocks": [
+    "<p><strong>⚠️ Tap early:</strong> Wrist locks engage fast with little warning. Tap before pain — the wrist joint is vulnerable and slow to heal if damaged.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Are wrist locks allowed in BJJ competitions?",
+   "a": "Yes — wrist locks are legal at all belt levels in IBJJF gi competitions, making them one of the few submissions allowed for white belts that aren't straight arm locks or chokes."
+  },
+  {
+   "q": "Do wrist locks actually work in sparring?",
+   "a": "Absolutely — especially on grapplers who haven't specifically trained to defend them. The surprise factor is high, and they work well in transitional moments."
+  },
+  {
+   "q": "How do I defend against wrist locks?",
+   "a": "Curl your fingers into a fist immediately when grips are controlled, keep elbows tucked, and practice tapping early to feel the position — forearm strength also helps."
+  },
+  {
+   "q": "Are wrist locks legal in BJJ competitions?",
+   "a": "Wrist locks are legal in most IBJJF and ADCC rulesets for adult colored belts (blue and above). However, they are typically forbidden in white belt divisions and for younger competitors due to the risk of injury."
+  },
+  {
+   "q": "What is the difference between a kimura and a wrist lock?",
+   "a": "While both attacks target the arm, a kimura is a shoulder lock that uses a figure-four grip to hyperextend the shoulder. A wrist lock, on the other hand, targets the wrist joint itself, often by bending it in a way it's not designed to move."
+  },
+  {
+   "q": "How do I defend against a wrist lock?",
+   "a": "The primary defense is to keep your wrist straight and avoid allowing your opponent to isolate and bend it. Maintaining a strong grip and immediately attacking their base or posture can also disrupt their setup for a wrist lock."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "ankle-lock",
+  "best-bjj-leg-locks",
+  "bjj-advanced-leg-lock-systems",
+  "bjj-ankle-lock-guide",
+  "bjj-body-lock-guide",
+  "bjj-body-lock-pass-guide"
+ ],
+ "notes": {},
+ "source_sha1": "caa0bd16dd98f0313f757135fae327ddc5c938d1"
+}

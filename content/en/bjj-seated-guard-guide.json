@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "slug": "bjj-seated-guard-guide",
+ "lang": "en",
+ "title": "Seated Guard: Position Setup & Attacks",
+ "description": "Master seated guard position — setup, attacks, sweeps, and transitions from this mobile guard system.",
+ "noindex": false,
+ "h1": "Seated Guard: Position Setup & Attacks",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Seated guard is a dynamic, mobile guard position used primarily by flexible practitioners. It offers excellent sweep opportunities and standing attacks.</p>"
+   ]
+  },
+  {
+   "heading": "Position Setup",
+   "id": null,
+   "blocks": [
+    "<p>Establish seated guard with good posture, knees active, and hands ready for gripping. Your back should remain relatively straight.</p>"
+   ]
+  },
+  {
+   "heading": "Key Techniques",
+   "id": null,
+   "blocks": [
+    "<p>From seated guard, you can execute sweeps using collar control, sleeves, and leg positioning to topple your opponent forward.</p>"
+   ]
+  },
+  {
+   "heading": "Frequently Asked Questions",
+   "id": null,
+   "blocks": [
+    "<p><strong>How many grips do I need to maintain guard?</strong></p>",
+    "<p>Minimum 2-3 active grips to maintain control. More grips provide better security but can fatigue your hands. Rotate grips strategically to manage stamina.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Seated Guard Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When I try to set up Seated Guard, why do my hips feel like they're getting stuck and not allowing me to get my legs in position to attack?",
+   "a": "Your hips are likely getting stuck because you're trying to drive your legs forward without actively engaging your glutes and core to create a stable base. To fix this, focus on bridging your hips slightly off the mat while simultaneously pushing your opponent away with your hands, allowing your legs to clear their hips and establish the seated guard."
+  },
+  {
+   "q": "How can I prevent my opponent from easily passing my legs when I'm in Seated Guard and trying to set up submissions?",
+   "a": "To prevent passes, ensure your knees are always wider than your hips and your shins are actively pressing against your opponent's hips and thighs, creating a strong frame. Maintain constant pressure by driving your heels towards your glutes and keeping your back straight to make it difficult for them to penetrate your guard."
+  },
+  {
+   "q": "What's the most effective way to transition from Seated Guard to an attacking position when my opponent is posturing up and trying to break my grip?",
+   "a": "When your opponent postures up, use the momentum to your advantage by driving your hips towards them while simultaneously pulling their upper body down with your arms, creating an angle. This action allows you to either sweep them or transition to a submission like an armbar by extending your hips and creating space for your leg to come over their head."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "47d37d2a24c079cb3bed1624f2c0ed562e96955d"
+}

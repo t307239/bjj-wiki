@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "slug": "bjj-no-gi-guard-passing",
+ "lang": "en",
+ "title": "No-Gi Guard Passing System",
+ "description": "Master no-gi guard passing techniques — adapting passes for no-gi grips and leverage.",
+ "noindex": false,
+ "h1": "No-Gi Guard Passing System",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>No-gi guard passing requires different strategies than gi passing. Without collar grips, you rely more on leg positioning, speed, and pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Speed Passes",
+   "id": null,
+   "blocks": [
+    "<p>No-gi facilitates speed-based passes since you cannot grip the gi for control. Focus on footwork and level changes.</p>"
+   ]
+  },
+  {
+   "heading": "Pressure Passing",
+   "id": null,
+   "blocks": [
+    "<p>Pressure passing is still effective in no-gi, using body weight and positioning rather than sleeve grips.</p>"
+   ]
+  },
+  {
+   "heading": "Key Techniques",
+   "id": null,
+   "blocks": [
+    "<ul><li>No-gi grip fighting</li><li>Speed passes</li><li>Pressure passing no-gi</li><li>Knee pin pass</li><li>Leg drag no-gi</li></ul>"
+   ]
+  },
+  {
+   "heading": "Frequently Asked Questions",
+   "id": null,
+   "blocks": [
+    "<p><strong>Should I train no-gi if I only compete in gi?</strong></p>",
+    "<p>Yes. No-gi training improves your fundamental movement, grip strength, and positioning skills that transfer to gi BJJ.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in No Gi Guard Passing",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I keep getting my legs tangled when I try to pass the guard in No-Gi BJJ and how can I prevent it biomechanically?",
+   "a": "Leg entanglement often occurs when your hips are too close to your opponent's hips, allowing them to easily hook your ankles. To prevent this, maintain a greater distance by driving your chest into their hips and keeping your knees slightly bent and pointed away from their legs, creating a wedge with your body."
+  },
+  {
+   "q": "How can I effectively use my shoulder and head to break down a strong No-Gi guard pass attempt when my opponent is using a lot of pressure?",
+   "a": "To break down a strong guard, use your shoulder and head to apply downward pressure directly onto their hips and sternum, forcing their base to crumble. Simultaneously, drive your hips forward and down, aligning your spine and creating a solid base that prevents them from elevating or bridging effectively."
+  },
+  {
+   "q": "What is the most efficient way to transition from a knee-slide pass to a toreando pass in No-Gi BJJ when my opponent tries to re-guard?",
+   "a": "As your opponent attempts to re-guard during a knee-slide, pivot your lead leg outward and use your trailing leg to step around their hips, creating space. Your upper body should naturally follow, keeping your chest low and your arms extended to maintain control of their hips as you transition to the toreando position."
+  }
+ ],
+ "videos": [
+  "vn18o7QH9U0"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "a88982626fa6094fa8630577db5628bec832fd66"
+}

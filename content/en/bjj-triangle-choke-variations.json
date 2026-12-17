@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-triangle-choke-variations",
+ "lang": "en",
+ "title": "BJJ Triangle Choke Variations | BJJ App Wiki",
+ "description": "Master all BJJ triangle choke variations: front triangle, rear triangle, side triangle, reverse triangle, and mounting the triangle from guard.",
+ "noindex": false,
+ "h1": "🔺 BJJ Triangle Choke Variations",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master all BJJ triangle choke variations: front triangle, rear triangle, side triangle, reverse triangle, and mounting the triangle from guard.</p>"
+   ]
+  },
+  {
+   "heading": "Beyond the Basic Triangle",
+   "id": null,
+   "blocks": [
+    "<p>The triangle choke system extends far beyond the standard guard triangle. Once you understand the core mechanics — one arm in, one arm out, legs creating a figure-four around the neck — you can apply triangles from every position.</p>"
+   ]
+  },
+  {
+   "heading": "Triangle Variations",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Variation</th><th>Position</th><th>Key Entry</th></tr><tr><td>Guard Triangle (Front)</td><td>Guard — standard entry</td><td>2-on-1, overhook the arm out</td></tr><tr><td>Rear Triangle</td><td>Back control</td><td>Legs wrap around neck from behind</td></tr><tr><td>Mounted Triangle</td><td>From mount</td><td>Armbar escape attempt → triangle</td></tr><tr><td>Side Triangle</td><td>Side control</td><td>Nearside arm + head locked</td></tr><tr><td>Reverse Triangle</td><td>Guard (facing away)</td><td>Invert, catch their arm + neck</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Finishing the Triangle",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Angle:</strong> Cut 90° to the arm that's in — this tightens the choke dramatically</li><li><strong>Head control:</strong> Pull their head down toward your hip, not straight down</li><li><strong>Squeeze:</strong> Tighten your legs while pulling down — both simultaneously</li></ul>",
+    "<p><strong>💡 Most missed detail:</strong> Most failed triangles lose because the angle is wrong. Scoot your hips to cut a hard 90° perpendicular to the trapped arm and the choke locks tight.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Triangle Choke Variations",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my triangle not finish?",
+   "a": "Three common reasons: wrong angle (you need to be perpendicular to the trapped arm), head not pulled down, or the arm isn't correctly positioned (one in, one out of the choke)."
+  },
+  {
+   "q": "Can triangles be applied from all positions?",
+   "a": "Yes — triangles can be set up from guard, mount, back, side control, standing (flying triangle), and in scrambles. The core mechanics are the same in every position."
+  },
+  {
+   "q": "What is the mounted triangle?",
+   "a": "A mounted triangle locks the figure-four around the opponent's neck from a mounted position rather than guard. It's very tight and hard to escape compared to guard triangles."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me in a triangle choke?",
+   "a": "To counter stacking, you can shift your hips to the side of the leg that's across their neck, creating a better angle. Alternatively, you can try to 'walk' your hips away from their stack, creating space and re-establishing your control."
+  },
+  {
+   "q": "What are the common mistakes people make when applying a triangle choke?",
+   "a": "A common mistake is not fully extending the leg across the neck, leaving a gap for the opponent to breathe. Another frequent error is not 'squeezing' with the hips and legs enough, relying too much on just the arm."
+  },
+  {
+   "q": "How can I finish the triangle choke if my opponent is defending by posturing up?",
+   "a": "If they posture up, you can use your free arm to grab their head or arm and pull them down, tightening the choke. You can also try to 'climb' your legs higher on their back to secure a more dominant position and finish."
+  }
+ ],
+ "videos": [
+  "1oZSl5lJd1M"
+ ],
+ "related": [
+  "anaconda-choke",
+  "arm-triangle-choke",
+  "baseball-choke",
+  "bjj-anaconda-choke-guide",
+  "bjj-anaconda-choke",
+  "bjj-baseball-bat-choke-guide"
+ ],
+ "notes": {},
+ "source_sha1": "55d591fdbb80797d9d6be6fb8d85731306ce638f"
+}

@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-butterfly-guard-sweeps",
+ "lang": "en",
+ "title": "BJJ Butterfly Guard Sweeps | BJJ App Wiki",
+ "description": "Master BJJ butterfly guard sweeps: the basic lift, hook sweep, Homer Simpson, and why butterfly guard works equally well in gi and no-gi.",
+ "noindex": false,
+ "h1": "🦋 BJJ Butterfly Guard Sweeps",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ butterfly guard sweeps: the basic lift, hook sweep, Homer Simpson, and why butterfly guard works equally well in gi and no-gi.</p>"
+   ]
+  },
+  {
+   "heading": "Why Butterfly Guard Works Everywhere",
+   "id": null,
+   "blocks": [
+    "<p>Butterfly guard is one of the few guards that works equally well in gi and no-gi — it uses underhooks and hooks, not cloth grips. Developed and mastered by Marcelo Garcia, butterfly guard is the entry point to half guard, single leg X, and back takes.</p>"
+   ]
+  },
+  {
+   "heading": "Butterfly Guard Setup",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Hooks:</strong> Both feet inserted under their thighs with heels facing the floor</li><li><strong>Underhook or overhook:</strong> Underhook gives more control; overhook creates different angles</li><li><strong>Head position:</strong> Keep your head tight against theirs — this prevents their posture and makes sweeping easier</li></ul>"
+   ]
+  },
+  {
+   "heading": "Butterfly Sweeps",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Sweep</th><th>Direction</th><th>Key Trigger</th></tr><tr><td>Basic Hook Sweep</td><td>Toward them (they post)</td><td>Lift one hook, drive underhook shoulder</td></tr><tr><td>Double Underhook Lift</td><td>Straight back (both hooks)</td><td>Grab both sleeves/wrists, lift simultaneously</td></tr><tr><td>Homer Simpson</td><td>Away (they lean forward)</td><td>Fall to side, extend hooks to roll them over</td></tr><tr><td>Back Take (over/under)</td><td>Behind them</td><td>Underhook + hook, limp arm to back</td></tr></table>",
+    "<p><strong>💡 Marcelo Garcia's secret:</strong> The butterfly guard works because you're lifting their center of mass — their hips. Control their hips with your hooks and you control everything above.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Butterfly Guard Sweeps",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is butterfly guard good in no-gi?",
+   "a": "Butterfly guard is one of the best no-gi guards. It doesn't rely on cloth grips — underhooks and hooks create the same control. Marcelo Garcia dominated world-class no-gi competition using butterfly exclusively."
+  },
+  {
+   "q": "How do I prevent the butterfly guard sweep?",
+   "a": "Post your foot (base), sprawl slightly, or strip the underhook. The butterfly sweep works by destabilizing base — if you maintain wide, low base, the hook lift is ineffective."
+  },
+  {
+   "q": "What is the best entry to butterfly guard?",
+   "a": "Pull butterfly from standing, recover butterfly when someone stands in your guard, or transition from half guard when they flatten you. The DLR hook can also transfer into butterfly as they step through."
+  },
+  {
+   "q": "How do I stop my opponent from passing my butterfly guard?",
+   "a": "Maintaining tight hips and framing with your arms are crucial. Actively use your hooks to prevent them from getting their hips to the mat and establishing a strong base."
+  },
+  {
+   "q": "What are the most common mistakes when doing butterfly guard sweeps?",
+   "a": "A common mistake is not using your hooks effectively to control your opponent's base. Another is to overextend and lose your connection, giving them an opportunity to pass."
+  },
+  {
+   "q": "How can I transition to other submissions from butterfly guard sweeps?",
+   "a": "Once you've swept your opponent, you can immediately look to secure a dominant position like side control or mount. From there, you can set up submissions like armbars, kimuras, or chokes."
+  }
+ ],
+ "videos": [
+  "PVEd0vA5N7M"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "1be95fdec05e24d3e1c575f4a03c77b3c1e479b5"
+}

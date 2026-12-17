@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "slug": "bjj-half-guard-mastery",
+ "lang": "en",
+ "title": "Half Guard Mastery | BJJ App Wiki",
+ "description": "Advanced half guard systems: lockdown positions, old school sweeps, and underhook battles.",
+ "noindex": false,
+ "h1": "Half Guard Mastery",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers all aspects of half guard mastery in Brazilian Jiu-Jitsu.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Understanding fundamentals and advanced principles</li><li>Practical applications in training and competition</li><li>Progressive development and skill building</li><li>Integration with other BJJ systems</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Recommendations",
+   "id": null,
+   "blocks": [
+    "<p>Consistent practice of these techniques will develop your skills and improve your overall BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Further Reading",
+   "id": null,
+   "blocks": [
+    "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Half Guard Mastery",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip <strong>Position</strong></h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting <strong>Grip</strong> Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any <strong>technique</strong> begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Half Guard Mastery?",
+   "a": "Most practitioners develop functional competency with Half Guard Mastery within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Half Guard Mastery effective for beginners?",
+   "a": "Yes. Half Guard Mastery is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Half Guard Mastery?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Half Guard Mastery?",
+   "a": "BJJ is a linked system. Half Guard Mastery flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "Why does my knee and hip get really sore after trying to maintain a good half guard position for more than a minute, and what can I do to prevent this?",
+   "a": "Your knee and hip soreness likely stems from your knee being too far forward and your hips being too close to your opponent's hips. To alleviate this, focus on creating space by extending your bottom leg and driving your knee towards their hip socket, while simultaneously shrimping your hips away to maintain a strong, off-balancing frame."
+  },
+  {
+   "q": "When I'm stuck in my opponent's half guard, how can I effectively prevent them from passing my guard by trapping my leg and driving forward?",
+   "a": "To prevent a pass, immediately establish a strong cross-face with your top arm, using your bicep to push into their jawline and neck. Simultaneously, keep your trapped leg's knee pointed towards their hip and actively use your free leg to create a wedge or hook behind their knee, preventing their forward drive."
+  },
+  {
+   "q": "What's the best way to transition from a defensive half guard to an offensive sweep or submission when my opponent is much larger than me?",
+   "a": "Against a larger opponent, focus on using their weight against them by creating an underhook and hip-bumping them to their side. Then, use your underhook to pull them into your guard while simultaneously extending your legs to create an angle and initiate a sweep like the 'Old School' or a basic knee-tap."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my half guard?",
+   "a": "Focus on maintaining strong hip pressure and controlling your opponent's knee and ankle. Use your free leg to create frames and prevent them from getting their hips close enough to pass."
+  },
+  {
+   "q": "What are the most common submissions from half guard?",
+   "a": "The most common submissions from half guard include the kimura, armbar, and triangle choke. These are often set up by controlling your opponent's posture and creating openings."
+  },
+  {
+   "q": "How can I improve my underhook in half guard?",
+   "a": "To get a strong underhook, focus on driving your shoulder into your opponent's hip and using your arm to wrap around their waist or chest. Maintaining this connection is crucial for controlling their movement and setting up sweeps or submissions."
+  }
+ ],
+ "videos": [
+  "E8x1Cva8hJ8"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "8bad2254d3d68ace2377b2a015159489b185c8fd"
+}

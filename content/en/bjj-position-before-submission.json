@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "slug": "bjj-position-before-submission",
+ "lang": "en",
+ "title": "Position Before Submission: BJJ's Core Principle | BJJ App Wiki",
+ "description": "Understand BJJ's core principle: position before submission. Why dominant positions lead to more submissions and how to build a positional hierarchy.",
+ "noindex": false,
+ "h1": "📐 Position Before Submission: BJJ's Core Principle",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Why positional dominance leads to more submissions and how to build a positional hierarchy in BJJ.</p>"
+   ]
+  },
+  {
+   "heading": "What Does 'Position Before Submission' Mean?",
+   "id": null,
+   "blocks": [
+    "<p>This principle, attributed to Hélio Gracie, means that securing a dominant position should always precede attempting a submission. Hunting for submissions from bad positions leads to failed attempts and ended up in worse positions.</p>"
+   ]
+  },
+  {
+   "heading": "The Positional Hierarchy in BJJ",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Position</th><th>Relative Value</th><th>Primary Threats</th></tr><tr><td>Back Control</td><td>⭐⭐⭐⭐⭐</td><td>RNC, bow and arrow, chokes</td></tr><tr><td>Mount</td><td>⭐⭐⭐⭐⭐</td><td>Armbar, triangle, collar chokes</td></tr><tr><td>Side Control</td><td>⭐⭐⭐⭐</td><td>Kimura, americana, north-south choke</td></tr><tr><td>Knee on Belly</td><td>⭐⭐⭐</td><td>Transition to mount/back, cross collar</td></tr><tr><td>Guard (bottom)</td><td>⭐⭐</td><td>Triangle, armbar, omoplata, sweeps</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "When to Hunt Submissions vs. Improve Position",
+   "id": null,
+   "blocks": [
+    "<p>General rule: if you're in top control, stabilize first, then attack. If you're in guard (bottom), attack immediately — you're already not improving the position. The exception: opportunistic submissions (when the submission presents itself perfectly, take it regardless of hierarchy).</p>"
+   ]
+  },
+  {
+   "heading": "How This Principle Develops",
+   "id": null,
+   "blocks": [
+    "<p>At white belt: submissions are the goal. At blue belt: position becomes more valued. At purple and above: position and submission attempts merge — attacks serve to improve position and vice versa. The most advanced practitioners use submissions to move to better positions even when they fail.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does this principle mean I should never go for submissions from bad positions?",
+   "a": "It means you should generally prioritize position, but opportunistic submissions are always valid. If an armbar presents itself perfectly from half-guard, take it. The principle guides default behavior, not absolute rules."
+  },
+  {
+   "q": "How do I get better at maintaining position?",
+   "a": "Positional sparring with time constraints. Drilling mount escapes as the bottom player — understanding escapes makes you better at preventing them from the top. Work on connection and weight distribution, not just grips."
+  },
+  {
+   "q": "What position should beginners focus on?",
+   "a": "Mount and back control for top players. Guard retention and basic sweeps for bottom players. Learn how to escape bad positions before focusing on attacking from dominant ones."
+  },
+  {
+   "q": "What is 'position before submission' in BJJ?",
+   "a": "It's the fundamental principle that you must establish a dominant position before attempting a submission. This means controlling your opponent's body and preventing them from escaping or counter-attacking."
+  },
+  {
+   "q": "Why is position more important than submission early on?",
+   "a": "Without good position, your submission attempts are often easily defended or lead to you being swept or put in a worse situation. Mastering position provides the foundation for effective and safe submissions."
+  },
+  {
+   "q": "How do I know when I have a good position to submit?",
+   "a": "You'll feel a significant control advantage where your opponent has limited mobility and escape options. They will likely be struggling to breathe or move effectively, indicating you've achieved a dominant position."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-butterfly-submissions",
+  "bjj-dlr-submissions-guide",
+  "bjj-injury-from-submissions",
+  "bjj-no-gi-submissions-guide",
+  "bjj-nogi-submissions",
+  "bjj-side-control-submissions"
+ ],
+ "notes": {},
+ "source_sha1": "654ce47794b66222ad703429b740086dd69a0bea"
+}

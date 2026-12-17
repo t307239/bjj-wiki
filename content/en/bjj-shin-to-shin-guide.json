@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "slug": "bjj-shin-to-shin-guide",
+ "lang": "en",
+ "title": "Shin-to-Shin Guard Guide | BJJ App Wiki",
+ "description": "Shin-to-shin guard: position setup, sweep options, standing attacks, leg lock entries, and why it is essential for modern open guard.",
+ "noindex": false,
+ "h1": "🦴 Shin-to-Shin Guard Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Shin-to-shin guard is a versatile open guard position that creates immediate sweep threats and connects to X-guard, single-leg X, and leg lock entries in modern BJJ.</p>"
+   ]
+  },
+  {
+   "heading": "What Is Shin-to-Shin Guard?",
+   "id": null,
+   "blocks": [
+    "<p>In shin-to-shin guard, you are seated with one leg inside the opponent's near leg — your shin pressing against their shin — while the other leg controls their hip or posted on the mat. This creates a tripod-like structure that prevents guard passing and threatens multiple attacks.</p>"
+   ]
+  },
+  {
+   "heading": "Entries to Shin-to-Shin",
+   "id": null,
+   "blocks": [
+    "<p>You can enter shin-to-shin from: seated guard when the opponent stands or kneels, De La Riva guard by pulling your leg in, single-leg guard, or during guard recovery when the opponent is passing. It is especially useful when the opponent attempts to stand in your guard.</p>"
+   ]
+  },
+  {
+   "heading": "Sweeps from Shin-to-Shin",
+   "id": null,
+   "blocks": [
+    "<p>Primary sweeps: basic shin-to-shin sweep (drive the shin into their leg, push their far knee, and come to top), knee tap sweep (grab the far knee and lift as you drive forward), and elevator sweep (hook the near leg and elevate). These sweeps are accessible at all belt levels.</p>"
+   ]
+  },
+  {
+   "heading": "Leg Lock Entries from Shin-to-Shin",
+   "id": null,
+   "blocks": [
+    "<p>From shin-to-shin you can enter single-leg X-guard for the outside heel hook threat, K-guard by threading outside, or ashi garami by pulling the near leg in. This makes shin-to-shin a critical transition point for leg lock practitioners.</p>"
+   ]
+  },
+  {
+   "heading": "Standing Attacks from Shin-to-Shin",
+   "id": null,
+   "blocks": [
+    "<p>When the opponent stands, use shin-to-shin to immediately threaten a single-leg takedown by driving into their leg, follow with a level change to execute a double-leg, or use the angle to hit a fireman's carry. Shin-to-shin creates excellent attacking angles against a standing opponent.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is shin-to-shin useful in gi and no-gi?",
+   "a": "Yes, shin-to-shin is highly effective in both. In gi, you can add cross collar grips for more control. In no-gi, shin-to-shin transitions more easily to leg lock entries and wrestling-based takedowns."
+  },
+  {
+   "q": "What is the difference between shin-to-shin and butterfly guard?",
+   "a": "In butterfly guard, your feet are inside the opponent's thighs as hooks. In shin-to-shin, your shin is directly pressing against their shin. Butterfly guard is more symmetric; shin-to-shin creates more directional pressure and wrestling angles."
+  },
+  {
+   "q": "Who uses shin-to-shin guard at high levels?",
+   "a": "Modern ADCC champions like Gordon Ryan, Mikey Musumeci, and Felipe Andrew use shin-to-shin as a transitional position connecting open guard to leg locks and wrestling attacks."
+  },
+  {
+   "q": "What is the main goal of Shin-to-Shin guard?",
+   "a": "The primary objective of Shin-to-Shin guard is to control your opponent's base and prevent them from passing your guard. It allows you to set up sweeps and submissions by creating angles and disrupting their posture."
+  },
+  {
+   "q": "How do I prevent my opponent from passing when I'm in Shin-to-Shin?",
+   "a": "Maintain constant pressure with your shins against their shins and hips, preventing them from establishing a solid base. Use your arms to control their upper body and create frames to keep them at bay."
+  },
+  {
+   "q": "What are some common sweeps from Shin-to-Shin guard?",
+   "a": "Common sweeps include the 'Inside Trip' sweep, where you use your shin to sweep their leg from the inside, and the 'Outside Trip' sweep, which involves using your shin to hook and lift their outside leg. The key is to off-balance them by attacking their base."
+  },
+  {
+   "q": "How do I effectively maintain 🦴 Shin-to-Shin Guard against someone who keeps trying to pass my legs by posturing up?",
+   "a": "To counter posturing, drive your shin into their hip crease, using your ankle to hook their thigh, and simultaneously extend your hips to create distance. This biomechanical wedge prevents them from straightening their base and advancing their hips."
+  },
+  {
+   "q": "What is the best way to transition from 🦴 Shin-to-Shin Guard to a sweep when my opponent is trying to flatten me out?",
+   "a": "When they flatten you, use your free leg to cup their ankle and pull it towards your body while simultaneously driving your shin into their hip to create a lever. This coordinated hip extension and ankle pull disrupts their base and allows you to initiate a sweep."
+  },
+  {
+   "q": "My opponent keeps stacking me in 🦴 Shin-to-Shin Guard, how can I prevent them from crushing my legs?",
+   "a": "To prevent stacking, actively push your shin into their hip, creating a strong frame, and use your free foot to grip their opposite leg's ankle. This establishes a solid base with your hips and prevents their weight from collapsing your structure."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-guard-types-guide",
+  "bjj-half-guard-guide",
+  "bjj-leg-entanglement",
+  "bjj-no-gi-concepts",
+  "bjj-submission-chain-guide",
+  "bjj-guard-retention-active",
+  "bjj-arm-drag-guard",
+  "bjj-closed-guard-armlocks",
+  "bjj-closed-guard-attacks",
+  "bjj-closed-guard-systems"
+ ],
+ "notes": {},
+ "source_sha1": "9415c79928b035cc10a3f98ad77b640a08fd83d4"
+}

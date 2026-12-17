@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "slug": "bjj-blast-double-leg",
+ "lang": "en",
+ "title": "Blast Double Leg: Snapdown & Power Shot",
+ "description": "Blast double leg technique — snapdown setup, explosive shooting from clinch, power-based mechanics, and high-impact finishing methods.",
+ "noindex": false,
+ "h1": "Blast Double Leg: Snapdown & Power Shot",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": "The Snapdown Setup",
+   "id": null,
+   "blocks": [
+    "<p>The snapdown is the key to the blast double leg. From collar tie or front headlock position, snap the opponent's head down by pulling their chin toward their chest. This breaks their level and disrupts their base — perfect timing for the shot.</p>"
+   ]
+  },
+  {
+   "heading": "From Snapdown to Shot",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish collar tie with hand on neck</li><li>Snap the head down — opponent's eyes look downward</li><li>As opponent stands up to recover level, immediately shoot</li><li>Drive explosive leg extension through their hips</li><li>Finish by controlling legs and driving forward</li></ol>"
+   ]
+  },
+  {
+   "heading": "Power-Based Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>Unlike the technical double leg that relies on precise mechanics, the blast double uses raw power and explosive leg extension. This makes it excellent for strength-trained athletes and wrestlers but less dependent on perfect form.</p>"
+   ]
+  },
+  {
+   "heading": "No-Gi Application",
+   "id": null,
+   "blocks": [
+    "<p>The blast double is significantly more effective in no-gi than gi because there's no lapel to establish grips from. Snapdown mechanics work better without fabric friction, and the explosive nature of the shot is harder to counter without grips.</p>",
+    "<p><strong>⚡ Pro Tip:</strong> The blast double is timing-dependent. The optimal moment is immediately after the opponent begins to recover from the snapdown — when their weight is still coming forward but they're trying to regain vertical posture. Too early and they base out; too late and they've recovered to neutral.</p>"
+   ]
+  },
+  {
+   "heading": "Finishing the Blast Double",
+   "id": null,
+   "blocks": [
+    "<p>Once legs are controlled, drive forward with your hips. Unlike the technical double which prioritizes control first, the blast double prioritizes momentum and impact. This often results in a more aggressive landing and more scrambling but can catch aggressive opponents off-guard.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I feel a sharp pain in my neck after attempting the Blast Double Leg: Snapdown & Power Shot?",
+   "a": "This typically occurs when you're snapping your opponent's head down by pulling their chin directly towards your sternum, creating excessive cervical flexion. Instead, aim to drive your forehead into their upper chest or shoulder while simultaneously pulling down on their head, distributing the force across your upper back and shoulders rather than just your neck."
+  },
+  {
+   "q": "How can I effectively execute the Blast Double Leg: Snapdown & Power Shot when my opponent is significantly larger and heavier than me?",
+   "a": "Against a larger opponent, focus on using their weight and momentum against them by initiating the snapdown with a strong pull and a slight lateral shift, causing them to over-extend. Then, as they step forward to recover, explode into the power shot by driving your hips low and forward, utilizing your legs to lift and off-balance their superior mass."
+  },
+  {
+   "q": "My Blast Double Leg: Snapdown & Power Shot feels weak and my opponent easily defends it, what am I doing wrong with my body mechanics?",
+   "a": "You are likely not generating enough forward momentum and power from your legs and hips. Ensure your penetration step is deep and your hips are driving forward and down, creating a solid base, before attempting to lift. The snapdown should be a prelude to the shot, not the primary force generation; the power comes from your lower body driving through."
+  }
+ ],
+ "videos": [
+  "ETpgDGw1ITs"
+ ],
+ "related": [
+  "ankle-lock",
+  "bjj-straight-ankle-lock-finish",
+  "bjj-calf-slicer-guide",
+  "bjj-inside-heel-hook-guide",
+  "bjj-knee-injury-prevention",
+  "bjj-blast-double-guide",
+  "double-leg-vs-single-leg",
+  "double-leg-takedown",
+  "bjj-double-leg-takedown",
+  "bjj-double-leg-defense",
+  "bjj-double-leg-takedown-system"
+ ],
+ "notes": {},
+ "source_sha1": "d2c56d30eff648afb78f22504e65668e3cd6b3a3"
+}

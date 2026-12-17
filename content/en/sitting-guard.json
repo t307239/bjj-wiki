@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "sitting-guard",
+ "lang": "en",
+ "title": "Sitting Guard BJJ: White Belt Biomechanical Guide",
+ "description": "Master Sitting Guard in BJJ. Precise biomechanical guide for white belts, covering setup, common errors, drills, and counters. Improve your guard.",
+ "noindex": false,
+ "h1": "Sitting Guard: A White Belt's Biomechanical Foundation",
+ "category": [
+  "Guard"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Sitting Guard is a versatile open guard position initiated from a seated posture, aiming to control distance and create attack vectors.</p>",
+    "<p>White belts often struggle by presenting a flat back or allowing their hips to be easily driven forward, compromising their base.</p>",
+    "<p>The core principle is to maintain a strong \"frame\" with your forearms and prevent the opponent from collapsing your posture by actively \"posting\" your hips.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start from a seated position with knees bent, feet flat on the mat, spine neutral. Your opponent is likely in your guard or trying to pass.</li><li>Establish \"forearm frames\" by placing your forearms against the opponent's biceps, elbows bent at 90 degrees, palms facing inward.</li><li>Simultaneously, grip the opponent's sleeves or collar with your hands, creating \"pulling\" tension to break their posture.</li><li>\"Post\" your hips by driving your glutes slightly back and down, creating a stable base and preventing forward pressure.</li><li>Adjust your leg position to control distance; typically, one leg is extended slightly, the other bent, ready to \"hook\" or \"climb\".</li><li>Maintain a \"concave\" spine, actively drawing your belly button towards your spine to protect your lower back.</li><li>Use your foot on the opponent's hip (if available) to \"push\" and create space for your leg to \"climb\" into a more advantageous position.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Incorrectly arching your lower back: This hyperextends the lumbar spine, risking disc injury or muscle strain.</li><li>Correct: Maintain a neutral or slightly \"concave\" spine, engaging your core.</li><li>Allowing opponent to \"stack\" your hips: If your hips are not posted back, the opponent can drive forward, compressing your pelvis and potentially injuring your hips or knees.</li><li>Correct: Actively drive your glutes backward and downward to create a stable base.</li><li>Overextending your arms: Keeping your elbows locked when framing can expose your joints to armbars or kimuras and strain your shoulder capsules.</li><li>Correct: Maintain bent elbows in your forearm frames, creating a \"spring\" effect.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo \"frame and post\" drill: Sit on the mat, practice creating forearm frames and posting hips without a partner. (50 reps)</li><li>Partner \"frame and hold\": With a compliant partner, practice establishing frames and posting hips, holding for 10 seconds each. (10 reps)</li><li>\"Guard Retention\" drill: Partner attempts to \"pass\" by driving forward; you focus on maintaining frames and hip posting. (2 minutes, 25% resistance)</li><li>\"Leg Climb\" drill: From Sitting Guard, practice climbing one leg to the opponent's shoulder or hip. (3 minutes, 50% resistance)</li><li>\"Controlled Guard Exchange\": Practice transitioning between Sitting Guard and closed guard with a partner. (5 minutes, 75% resistance)</li><li>\"Live Rolling\" with focus on Sitting Guard: Attempt to establish and maintain Sitting Guard for 30-second intervals. (5 minutes, 90% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent attempts a \"guard pass\" by driving forward into your legs.</li><li>Opponent \"kneels\" in front of you, and you can \"sit up\" before they \"establish\" a strong \"base\".</li><li>You have \"established\" \"control\" of opponent's \"sleeves\" or \"collar\" and can use \"leverage\" to \"sit\" up.</li><li>PRIMARY COUNTERS:</li><li>\"Stack Pass\" Defense: If opponent stacks, \"post\" hips \"aggressively\" back, \"drive\" \"forearm frames\" into their \"biceps\", and \"walk\" your \"feet\" \"up\" their \"back\" to \"create\" \"space\".</li><li>\"Knee Slice Pass\" Defense: \"Maintain\" \"frames\" on \"biceps\", \"sit\" \"up\" \"tall\", and \"use\" your \"legs\" to \"hook\" their \"hip\" or \"thigh\" to \"prevent\" them from \"advancing\" their \"knee\".</li><li>\"Head and Arm Control\" Defense: If opponent \"drives\" \"low\" for a \"headlock\", \"post\" \"hips\" \"back\", \"frame\" \"hard\" on their \"shoulders\", and \"use\" your \"legs\" to \"push\" them \"away\" to \"re-establish\" \"guard\".</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my lower back hurt so much when I try to use Sitting Guard?",
+   "a": "Your lower back pain is likely due to \"lumbar hyperextension\". When you \"sit up\" \"without\" \"engaging\" your \"core\" and \"posting\" your \"hips\" \"back\", your \"spine\" \"arches\" \"excessively\". To fix this, \"consciously\" \"draw\" your \"belly button\" \"towards\" your \"spine\" to \"engage\" your \"abdominal\" \"muscles\" and \"actively\" \"push\" your \"glutes\" \"back\" to create a stable base."
+  },
+  {
+   "q": "How can I effectively use Sitting Guard against a much larger and heavier opponent?",
+   "a": "Against a larger opponent, your \"frames\" and \"hip posting\" are \"crucial\". \"Focus\" on \"creating\" \"space\" with your \"forearm frames\" on their \"biceps\" and \"hips\", and \"aggressively\" \"post\" your \"hips\" \"back\" to \"prevent\" them from \"driving\" \"forward\". \"Utilize\" \"leg\" \"hooks\" to \"control\" their \"base\" and \"prevent\" \"weight\" \"advancement\", \"making\" it \"harder\" for them to \"use\" their \"size\"."
+  },
+  {
+   "q": "When is the best time to transition from Closed Guard to Sitting Guard?",
+   "a": "The \"optimal\" \"time\" to \"transition\" from \"<a href=\"../en/closed-guard.html\">Closed Guard</a>\" to \"Sitting Guard\" is when the opponent is \"actively\" \"trying\" to \"break\" your \"guard\" by \"driving\" \"forward\" or \"attempting\" a \"pass\". By \"sitting\" \"up\" and \"establishing\" \"frames\" \"before\" they \"fully\" \"commit\" to their \"pass\", you can \"maintain\" \"distance\" and \"control\", \"turning\" a potential \"passing\" \"situation\" into a \"guard\" \"retention\" \"opportunity\"."
+  }
+ ],
+ "videos": [
+  "DxGlWeiHXs4"
+ ],
+ "related": [
+  "closed-guard",
+  "open-guard",
+  "half-guard",
+  "spider-guard",
+  "de-la-riva-guard",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "e4f91d98d9e57020d6a6bdf0e44e5d8e4a706504"
+}

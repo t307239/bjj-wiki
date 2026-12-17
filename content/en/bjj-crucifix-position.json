@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-crucifix-position",
+ "lang": "en",
+ "title": "BJJ Crucifix Position | BJJ App Wiki",
+ "description": "Master the BJJ crucifix position: entries from turtle, arm isolation mechanics, neck cranks, and rear naked choke setups from crucifix control.",
+ "noindex": false,
+ "h1": "✝️ BJJ Crucifix Position",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master the BJJ crucifix position: entries from turtle, arm isolation mechanics, neck cranks, and rear naked choke setups from crucifix control.</p>"
+   ]
+  },
+  {
+   "heading": "What Is the Crucifix?",
+   "id": null,
+   "blocks": [
+    "<p>The crucifix is a top position where both of the opponent's arms are isolated and controlled — one arm trapped under your legs, the other controlled by your hands. The position is often called 'double arm isolation' and creates near-inescapable submission setups.</p>"
+   ]
+  },
+  {
+   "heading": "Entering the Crucifix",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>From turtle:</strong> Reach under and grab the near arm, step over their head, roll them to create the leg-over-arm trap</li><li><strong>From side control:</strong> Near arm floats → step leg over it, establish crucifix</li><li><strong>Turtle roll:</strong> Clock choke grip → roll through → land in crucifix</li></ul>"
+   ]
+  },
+  {
+   "heading": "Crucifix Attacks",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Attack</th><th>Type</th><th>Mechanism</th></tr><tr><td>Rear Naked Choke</td><td>Blood choke</td><td>One arm in (body), choke hand free</td></tr><tr><td>Armbar (near side)</td><td>Joint lock</td><td>Leg-trapped arm + hip drop</td></tr><tr><td>Neck Crank</td><td>Cervical compression</td><td>Avoid in training — very high injury risk</td></tr></table>",
+    "<p><strong>⚠️ Neck cranks:</strong> Many crucifix attacks can become neck cranks. In training, prioritize the RNC and avoid applying spinal compression. Competition legality varies by organization and rule set.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Crucifix Position",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is the crucifix position legal in BJJ competitions?",
+   "a": "The position itself is legal in most competitions. However, neck cranks derived from it are regulated — check specific organization rules. The RNC and armbars from crucifix are universally legal."
+  },
+  {
+   "q": "How do I escape the crucifix position?",
+   "a": "The crucifix is one of the hardest positions to escape once fully established. Prevention is better — don't stay in turtle long. If caught, bridge hard to create space and focus on freeing the leg-trapped arm."
+  },
+  {
+   "q": "How common is the crucifix in competition?",
+   "a": "Less common than major positions but dangerous when used correctly. It appears often in no-gi submissions-only events and is a specialty technique for those with strong turtle attack systems."
+  },
+  {
+   "q": "What are the main advantages of the crucifix position in BJJ?",
+   "a": "The crucifix offers superior control over your opponent's upper body, limiting their ability to defend or escape. It also provides excellent leverage for transitioning to powerful submissions like armbars, kimuras, and rear-naked chokes."
+  },
+  {
+   "q": "How do I prevent my opponent from escaping the crucifix?",
+   "a": "Maintaining tight control of the opponent's arms and hips is crucial. Focus on keeping their shoulders perpendicular to the mat and using your legs to control their hips, preventing them from turning into you or creating space."
+  },
+  {
+   "q": "What are common mistakes beginners make in the crucifix position?",
+   "a": "A common mistake is not securing the opponent's arms properly, allowing them to post or escape. Another is failing to maintain hip control, which gives them the opportunity to shrimp or bridge out of the position."
+  }
+ ],
+ "videos": [
+  "EcXue-cD12Q"
+ ],
+ "related": [
+  "bjj-411-position-guide",
+  "bjj-bad-position-survival",
+  "bjj-crossbody-position",
+  "bjj-crucifix-position-system",
+  "bjj-dog-bar-position",
+  "bjj-dogfight-position-guide"
+ ],
+ "notes": {},
+ "source_sha1": "259aeaadb71b1ded93611014e38610d172660b2c"
+}

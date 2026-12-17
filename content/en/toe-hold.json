@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "toe-hold",
+ "lang": "en",
+ "title": "Toe Hold BJJ: White Belt Biomechanics Guide",
+ "description": "Learn the Toe Hold in BJJ with this precise biomechanical guide for white belts. Avoid injury and master the technique.",
+ "noindex": false,
+ "h1": "Toe Hold: A White Belt's Biomechanical Guide",
+ "category": [
+  "Leg Lock"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Toe Hold is a leg lock targeting the ankle joint, typically initiated from positions like the 50-50 guard or when an opponent is on their hands and knees.</p>",
+    "<p>White belts often struggle due to a lack of proprioception and an instinct to simply 'pull hard,' leading to ineffective attempts and potential injury.</p>",
+    "<p>The key mechanical insight is to isolate the foot and create a fulcrum with your hip, using your body to control the opponent's leg rather than brute force.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Setup:</strong> From a 50-50 guard, ensure your opponent's foot is between your hips. Your opponent's heel should be facing away from you.</li><li><strong>Grip 1 (Foot Isolation):</strong> Secure a \"figure-four\" grip on the opponent's foot. Place your right forearm across the top of their foot, and your left forearm underneath their heel, creating a \"shelf\" with your left bicep.</li><li><strong>Grip 2 (Leg Control):</strong> Your left hand grips your own right wrist, creating a stable frame. Your right hand grips your opponent's toes, specifically the big toe and the second toe, with your thumb on the outside.</li><li><strong>Hip Angle:</strong> Drive your hips forward, tucking them slightly underneath the opponent's calf. Your pelvis should be perpendicular to their shin bone.</li><li><strong>Weight Transfer:</strong> Shift your weight onto your hips and shoulders, creating a fulcrum point at your hip against their calf.</li><li><strong>Finishing Pressure:</strong> Extend your hips upwards and slightly arch your back. Simultaneously, pull your opponent's toes towards your chest, creating dorsiflexion and pressure on the ankle.</li><li><strong>Refinement:</strong> Ensure your opponent's knee is not bent significantly; the pressure is on the ankle's ability to extend beyond its natural range of motion.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Incorrect Isolation:</strong> Trying to grip the opponent's foot with only one hand, leading to slippage and the opponent easily escaping. This can cause the ankle to roll unnaturally, potentially tearing the anterior talofibular ligament (ATFL) of the ankle.</li><li><strong>Excessive Torquing:</strong> Applying rotational force directly to the opponent's foot or knee instead of isolating the ankle joint. This can cause ligamentous damage in the knee (MCL/LCL) or severe sprains in the ankle.</li><li><strong>Overextension of Body:</strong> Using your back to generate power by hyperextending, rather than using your hips as the primary lever. This can lead to lumbar spine strain or disc injury.</li><li><strong>Not Controlling Opponent's Knee:</strong> Allowing the opponent to bend their knee significantly during the submission attempt. This dissipates the force and can lead to the attacker's own hip or knee being stressed if they try to compensate with excessive pulling.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Foot Isolation Drill (10 reps per side):</strong> Practice the \"figure-four\" grip on your own foot, then on a training partner's foot without any resistance. Focus on the grip security and the \"shelf\" created by your bicep.</li><li><strong>Solo Toe Grip Drill (10 reps per side):</strong> Practice gripping the opponent's toes with your thumb on the outside. Ensure you can isolate the big toe and second toe.</li><li><strong>Partnered Setup and Grip Practice (20 reps per side, 25% resistance):</strong> From a 50-50 guard, practice establishing the \"figure-four\" grip and the toe grip. Your partner offers light resistance to the grip.</li><li><strong>Partnered Hip Drive and Fulcrum Practice (20 reps per side, 50% resistance):</strong> From the established grips, practice driving your hips forward and creating the fulcrum. Your partner maintains a stable base but doesn't actively resist the hip movement.</li><li><strong>Controlled Submission Attempt (10 reps per side, 75% resistance):</strong> Execute the full Toe Hold sequence. Your partner taps immediately when they feel any pressure, or you communicate \"tap\" before applying significant force. Focus on the hip extension and toe pull.</li><li><strong>Live Rolling Scenario (5 rounds, 90% resistance):</strong> Attempt the Toe Hold when the opportunity arises in rolling. Both partners are actively trying to achieve and defend positions, but submission taps are still immediate. Focus on timing and setup.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>When you achieve a stable 50-50 guard with your opponent's foot isolated.</li><li>When your opponent attempts to stack you from the 50-50 guard, exposing their ankle.</li><li>When your opponent is on their hands and knees and you can secure a leg from the side, transitioning to a modified 50-50.</li><li><strong>PRIMARY COUNTERS:</strong></li><li><strong>Leg Escape (Hip Rotation):</strong> If the opponent attempts the Toe Hold, immediately rotate your hips away from the pressure. Drive your heel towards your own glute, creating space and breaking the lock.</li><li><strong>Stalling/Defensive Grip Release:</strong> If the opponent has a weak grip on your toes, actively try to pull your foot out by wiggling your toes and rotating your foot internally. Simultaneously, try to free your heel from their \"figure-four\" grip by driving your knee towards the mat.</li><li><strong>Stacking Defense:</strong> If the opponent is trying to create the fulcrum with their hip, immediately attempt to stack their upper body by driving your shoulders into their chest and face. This shifts their weight and disrupts their base, making the Toe Hold ineffective.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my ankle hurt when I try to do the Toe Hold, even if my partner doesn't tap?",
+   "a": "This usually happens because you are not correctly isolating the ankle joint as the primary target. Instead, you might be applying twisting or shearing forces to other parts of the foot or lower leg. Ensure your \"figure-four\" grip is tight, your hips are creating a stable fulcrum against their calf, and you are focusing the pressure on the dorsiflexion of the ankle by pulling their toes towards your chest."
+  },
+  {
+   "q": "How can I effectively use the Toe Hold against a much larger opponent?",
+   "a": "Against a larger opponent, brute strength is not your ally. Focus on impeccable technique and biomechanical leverage. Ensure you achieve a clean \"figure-four\" grip and isolate their foot precisely. Drive your hips forward to create a solid fulcrum, and use your body weight and core to generate the finishing pressure rather than just pulling with your arms. The key is to control their leg's structure, not to overpower them."
+  },
+  {
+   "q": "When is the best time to set up a Toe Hold, and is it okay to do it from open guard?",
+   "a": "The Toe Hold is most effectively set up when you can achieve a stable positional control that isolates one of your opponent's legs, such as the 50-50 guard or certain transitions from <a href=\"../en/half-guard.html\">Half Guard</a>. While theoretically possible from some open guards, it's generally less secure and carries higher risk of escape or counter for a white belt. Focus on achieving a dominant leg entanglement first before attempting the Toe Hold."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "heel-hook",
+  "inside-heel-hook",
+  "outside-heel-hook",
+  "knee-bar",
+  "calf-slicer",
+  "50-50-guard",
+  "ankle-lock",
+  "leg-drag-pass"
+ ],
+ "notes": {},
+ "source_sha1": "923bd6e1526488a1486aea5e6f709963c5defe75"
+}

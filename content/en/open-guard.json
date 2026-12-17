@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "open-guard",
+ "lang": "en",
+ "title": "Open Guard BJJ: White Belt Biomechanical Guide",
+ "description": "Master Open Guard in BJJ. Learn biomechanically precise techniques, common errors, and safe drilling for white belts. Prevent injuries and improve your guard.",
+ "noindex": false,
+ "h1": "Open Guard: A White Belt's Biomechanical Foundation",
+ "category": [
+  "Guard"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Open Guard begins from a seated or supine position, utilizing your legs to create distance and control your opponent's base. Its goal is to prevent your opponent from establishing a dominant top position while creating opportunities for sweeps and submissions.</p>",
+    "<p>White belts often struggle with Open Guard due to a lack of understanding of leverage and frame building, leading to them being too close or too far, losing control. They also tend to rely on strength rather than precise angles and grip fighting.</p>",
+    "<p>The ONE key mechanical insight is establishing a consistent, dynamic frame with your legs and arms, allowing you to constantly adjust distance and angles to dictate the engagement. This frame is your primary defensive and offensive tool.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start seated with knees bent, feet flat on the mat. Your opponent is in front of you.</li><li>Establish \"Spider Guard\" grips: grip opponent's left sleeve with your right hand, and left pant leg (above knee) with your left hand.</li><li>Extend your left leg, placing the sole of your foot on the opponent's left hip crease, creating a frame. Your left knee points slightly upwards.</li><li>Simultaneously, extend your right leg, placing the sole of your foot on the opponent's right bicep, creating a secondary frame. Your right knee points slightly outwards.</li><li>Maintain a slight posterior pelvic tilt, keeping your hips off the mat. This allows for better leg extension and power.</li><li>Use your left leg on the hip to push and create space, while your right leg on the bicep controls their arm and balance.</li><li>Shift your weight slightly to your left hip to maintain balance and prepare for movement or sweeps. Your base should be wide enough to prevent easy collapses.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Trying to \"pull\" your opponent in by scrunching your legs: This compresses your knees and can lead to ACL or meniscus tears. Instead, use your arms to control sleeves and your legs to push and create angles.</li><li>Letting your knees collapse inwards when extending your legs: This puts excessive stress on your knee joints, increasing risk of ligament damage. Keep your knees tracking over your toes and maintain outward pressure on your legs.</li><li>Gripping too loosely on sleeves or pants and having opponent easily break grips: This results in a loss of control and can lead to your opponent collapsing your guard, potentially causing hip or lower back strain. Ensure strong, precise grips with thumb-wrapped knuckles.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice extending and retracting legs, establishing frames on imaginary opponents, focusing on hip angle and knee position. (50 reps)</li><li>Partner drill (no resistance): Partner stands passively. Practice establishing Spider Guard grips and leg positions. Focus on creating frames and maintaining hip angle. (20 reps per side)</li><li>Partner drill (light resistance): Partner offers minimal resistance, allowing you to feel the frames and grips. Focus on pushing and pulling with legs and arms. (30 reps per side)</li><li>Half-speed drilling: Partner applies light pressure, allowing you to practice creating space and holding your guard. Focus on hip movement and weight distribution. (15 reps per side)</li><li>Controlled rolling (25% resistance): Focus solely on maintaining your Open Guard and preventing your partner from passing. Do not attempt submissions or sweeps yet. (3 rounds)</li><li>Live rolling (50% resistance): Focus on implementing Open Guard techniques and maintaining control. Gradually increase resistance as comfort and control improve. (3 rounds)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is posturing up and trying to establish pressure on your closed guard.</li><li>When your opponent is attempting to \"pass\" your guard by stepping around your legs.</li><li>When you want to create distance to reset or transition to a different guard.</li><li>PRIMARY COUNTERS:</li><li>Guard Pass Prevention: Maintain active leg frames, pushing on hips and biceps, and using sleeve grips to pull opponent's arms to create angles. Keep your hips mobile and off the mat.</li><li>Sweep Opportunity: As opponent commits to a pass, use your leg on their hip to sweep them by extending your leg and turning your hips. Simultaneously pull on their sleeve to off-balance them.</li><li>Submission Setup: When opponent is posturing or reaching, use your leg frames to control their posture and create openings for sweeps or submissions like a triangle choke or armbar.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do my knees hurt when I try to use Open Guard?",
+   "a": "Knee pain in Open Guard often stems from collapsing your knees inward or forcing extensions without proper hip engagement. Ensure your knees track over your toes and you maintain a slight outward pressure. Focus on using your hips and core to generate power, not just your leg muscles."
+  },
+  {
+   "q": "How can I use Open Guard effectively against a much bigger opponent?",
+   "a": "Against a larger opponent, leverage and angles are para<a href=\"../en/mount.html\">Mount</a>. Use your legs to create and maintain maximum distance. Focus on controlling their base with your feet on their hips and biceps, and use your arm grips to break their posture and off-balance them. Prioritize preventing them from closing the distance."
+  },
+  {
+   "q": "Is Open Guard always better than Closed Guard for white belts?",
+   "a": "No, Open Guard requires more technical understanding and body awareness. For many white belts, mastering <a href=\"../en/closed-guard.html\">Closed Guard</a> first provides a more stable foundation for learning control and basic submissions, while minimizing injury risk. Open Guard is best introduced once basic control and movement are established."
+  }
+ ],
+ "videos": [
+  "pn59xw1z9nE"
+ ],
+ "related": [
+  "closed-guard",
+  "half-guard",
+  "spider-guard",
+  "de-la-riva-guard",
+  "berimbolo",
+  "guard-pass",
+  "triangle-choke"
+ ],
+ "notes": {},
+ "source_sha1": "3622dcfa214a0c448228d5e0448f5c8cead1edbb"
+}

@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "slug": "bjj-americana-guide",
+ "lang": "en",
+ "title": "Americana (Ude Garami): BJJ Complete Guide",
+ "description": "Americana shoulder lock from mount and side control — grip mechanics, arm position, finish details, and common defense counters.",
+ "noindex": false,
+ "h1": "Americana (Ude Garami): BJJ Complete Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The americana (ude garami in judo terminology) is one of the most fundamental shoulder locks in BJJ. Applied from mount or side control, it attacks the shoulder's internal rotation limit using a figure-4 grip.</p>"
+   ]
+  },
+  {
+   "heading": "Grip Setup",
+   "id": null,
+   "blocks": [
+    "<p>The americana grip is a figure-4: control their wrist with one hand (palm down), pass your other arm under their elbow, and grab your own wrist. This creates a powerful double-arm lever.</p>",
+    "<ul><li>Wrist hand: palm facing down on their wrist</li><li>Elbow hand: slides under their elbow, grabs your own wrist</li><li>Keep their elbow below their shoulder at all times</li><li>Maintain control even before moving to finish</li></ul>"
+   ]
+  },
+  {
+   "heading": "Americana from Mount",
+   "id": null,
+   "blocks": [
+    "<p>From high mount, isolate one of their arms by pressing your knee against their elbow. Apply the figure-4 grip, then rotate their arm in a windshield-wiper motion toward the mat.</p>",
+    "<ol><li>Flatten their arm to the mat</li><li>Apply figure-4 grip (wrist and elbow)</li><li>Keep their elbow lower than their shoulder</li><li>Rotate their forearm toward their head</li></ol>",
+    "<p><strong>💡 Pro Tip:</strong> The americana works by creating a rotation around the shoulder. Maintain the lever angle — don't pull straight up.</p>"
+   ]
+  },
+  {
+   "heading": "Americana from Side Control",
+   "id": null,
+   "blocks": [
+    "<p>From side control, isolate their near arm by controlling the wrist and pressing their elbow to the mat. Apply the same figure-4 grip and execute the rotation from a perpendicular body angle.</p>"
+   ]
+  },
+  {
+   "heading": "Common Defenses",
+   "id": null,
+   "blocks": [
+    "<ul><li>Reaching to grab their own belt or leg (prevents full rotation)</li><li>Framing with the other arm to create space</li><li>Hip escape to create room to pull the elbow free</li></ul>"
+   ]
+  },
+  {
+   "heading": "Defeating Defenses",
+   "id": null,
+   "blocks": [
+    "<p>When they grab their own leg, apply downward pressure on their elbow while maintaining rotation. The combined torque overcomes the grip defense.</p>"
+   ]
+  },
+  {
+   "heading": "Americana vs Kimura",
+   "id": null,
+   "blocks": [
+    "<p>The americana attacks internal shoulder rotation; the kimura attacks external. They are mirror images of the same figure-4 control, attacking in opposite directions.</p>",
+    "<p><strong>⚠️ Safety:</strong> Tap before pain becomes injury. The americana's rotation can damage the shoulder quickly once full torque is applied.</p>",
+    "<p>See also: <a href=\"bjj-kimura-system.html\">Kimura System</a>, <a href=\"bjj-omoplata-system.html\">Omoplata System</a>, <a href=\"bjj-shoulder-lock-guide.html\">Shoulder Lock Guide</a>, <a href=\"bjj-mount-control.html\">Mount Control</a></p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my opponent's arm always slip out when I try to finish the Americana (Ude Garami) in BJJ?",
+   "a": "This often happens because you're not creating sufficient shoulder flexion and external rotation. Ensure your bicep is firmly against their shoulder joint while your forearm presses their wrist towards their head, creating a fulcrum that locks their arm in place."
+  },
+  {
+   "q": "How can I effectively set up and apply the Americana (Ude Garami) against a significantly larger opponent in BJJ?",
+   "a": "Against a larger opponent, focus on isolating their arm by controlling their wrist and elbow tightly, preventing them from posturing up. Then, use your hips to drive their arm across your body, creating the necessary angle to apply the shoulder lock with your body weight."
+  },
+  {
+   "q": "What is the correct way to grip for the Americana (Ude Garami) to maximize pressure and avoid injury in BJJ?",
+   "a": "The standard grip involves your hand controlling their wrist, forming a 'figure four' with your other arm. Your forearm then acts as a lever against their bicep, and you want to keep your elbows tucked in to maintain a strong, compact structure and avoid exposing your own joints."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me when I try to Americana?",
+   "a": "To counter stacking, keep your hips low and tight to your opponent's body. You can also try to shrimp out slightly to create space and prevent them from driving their weight directly down on you."
+  },
+  {
+   "q": "What's the most common mistake people make when applying the Americana?",
+   "a": "A very common mistake is not controlling the opponent's shoulder properly, allowing them to escape by shrugging or rotating. Ensure your forearm is firmly behind their elbow and your bicep is pressing into their shoulder joint."
+  },
+  {
+   "q": "How can I finish the Americana if my opponent is very strong and resisting?",
+   "a": "If they are strong, focus on isolating their arm and creating a strong base with your hips. Slowly and deliberately increase the pressure, using your body weight to assist the lock rather than just arm strength."
+  }
+ ],
+ "videos": [
+  "_XjAAnIBlhA"
+ ],
+ "related": [],
+ "notes": {},
+ "source_sha1": "b1920a8d876a8cfd68401d4d59a30cc44fa4f348"
+}

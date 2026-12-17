@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "slug": "bjj-leg-lock-defense",
+ "lang": "en",
+ "title": "BJJ Leg Lock Defense: Protect Your Legs and Escape Entanglements | BJJ App Wiki",
+ "description": "Master BJJ leg lock defense: heel hook escapes, ashi garami defense, and the knee-on-floor rule to protect your legs.",
+ "noindex": false,
+ "h1": "🦵 BJJ Leg Lock Defense Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Protect your legs from heel hooks, toe holds, and ashi garami with systematic defense.</p>"
+   ]
+  },
+  {
+   "heading": "Why Leg Lock Defense is Essential",
+   "id": null,
+   "blocks": [
+    "<p>Leg locks — especially heel hooks — can injure knees with little warning. The damage happens before the pain signal reaches your brain. Understanding the danger zones and having reliable escape routes is not optional; it is a safety requirement.</p>"
+   ]
+  },
+  {
+   "heading": "The Danger Zones: Know When to Tap",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Leg Lock</th><th>Tap When...</th><th>Injury Risk</th></tr><tr><td>Straight ankle lock</td><td>You feel ankle pressure building</td><td>Moderate — tendons</td></tr><tr><td>Toe hold</td><td>Knee or ankle rotation begins</td><td>High — ligaments</td></tr><tr><td>Heel hook (inside)</td><td>Any rotation on the heel</td><td>Very high — ACL/MCL</td></tr><tr><td>Heel hook (outside)</td><td>Immediately on connection</td><td>Extreme — multiple knee ligaments</td></tr></table>",
+    "<p><strong>⚠️ Critical rule:</strong> With heel hooks, tap before you feel pain. By the time you feel discomfort, ligament damage may already be occurring.</p>"
+   ]
+  },
+  {
+   "heading": "Escaping Ashi Garami",
+   "id": null,
+   "blocks": [
+    "<p>The first priority is to prevent the heel from being isolated. When caught in ashi garami, immediately:</p>",
+    "<ol><li>Turn your toes to the ceiling (internal rotation removes heel hook leverage)</li><li>Stack on the inside — push opponent's hips away with your free leg</li><li>Pull your trapped heel to center (never away from opponent)</li><li>Re-entangle or stand up to disengage</li></ol>"
+   ]
+  },
+  {
+   "heading": "Preventing Leg Lock Exposure",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Feet together rule:</strong> When crossing legs in guard, keep feet together so both can be extracted simultaneously</li><li><strong>Avoid crossed feet in bad positions:</strong> Never cross your feet behind an opponent's back in a bad position</li><li><strong>Know the 411:</strong> Understanding how the single leg X (411) works helps you avoid getting caught there</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is it safe to train heel hooks as a beginner?",
+   "a": "Beginners should learn heel hook awareness early but practice them at controlled intensity with trusted training partners. Many gyms restrict heel hooks until blue belt (or purple) specifically due to injury risk from poor technique or slow taps."
+  },
+  {
+   "q": "How do I get better at leg lock defense without getting hurt?",
+   "a": "Drill the escape sequences slowly and with cooperative partners first. Learn the positions conceptually — what is dangerous, what is safe — before going live. When you do go live, communicate with your partner about intensity."
+  },
+  {
+   "q": "What is the most common leg lock injury in BJJ?",
+   "a": "Knee ligament injuries from heel hooks, particularly the ACL and MCL. These often occur when practitioners try to muscle out instead of escaping systematically, or when they do not recognize the danger early enough to tap."
+  },
+  {
+   "q": "What is the most common mistake people make when defending leg locks?",
+   "a": "The most common mistake is panicking and trying to rip their leg out forcefully. This often makes the lock tighter and can lead to injury. Instead, focus on controlled movements and finding the correct escape angles."
+  },
+  {
+   "q": "How can I prevent my opponent from getting a good grip on my leg?",
+   "a": "Maintaining good posture and base is crucial. Keep your hips heavy and try to keep your legs tight to your body. When you feel a grip forming, actively work to break it by pushing or pulling their arms away."
+  },
+  {
+   "q": "When is it better to tap early to a leg lock?",
+   "a": "It's always better to tap early if you feel significant pressure or pain, especially if you're unsure of the escape. Your joints are more valuable than a few extra seconds of resistance. Learn to recognize the difference between uncomfortable pressure and dangerous torque."
+  }
+ ],
+ "videos": [
+  "cdu1V2lP9k0"
+ ],
+ "related": [
+  "ankle-lock",
+  "best-bjj-leg-locks",
+  "bjj-advanced-leg-lock-systems",
+  "bjj-ankle-lock-guide",
+  "bjj-body-lock-guide",
+  "bjj-body-lock-pass-guide"
+ ],
+ "notes": {},
+ "source_sha1": "6fc8a8da478e4e695a99ce05ca3280401818fb87"
+}

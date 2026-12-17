@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "slug": "bjj-base-and-balance",
+ "lang": "en",
+ "title": "BJJ Base and Balance: Top Game Fundamentals",
+ "description": "Base and balance in BJJ top positions — how to distribute weight, prevent sweeps, maintain control in side control and mount, and pressure mechanics.",
+ "noindex": false,
+ "h1": "BJJ Base and Balance: Top Game Fundamentals",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Base and balance are the cornerstones of the BJJ top game. Without them, every sweep attempt will succeed. With them, you become nearly impossible to move from dominant top positions.</p>"
+   ]
+  },
+  {
+   "heading": "What Is Base?",
+   "id": null,
+   "blocks": [
+    "<p>Base refers to the stability of your body relative to the ground. In BJJ top positions, good base means your weight is distributed low and wide — making it difficult for the bottom player to displace you.</p>"
+   ]
+  },
+  {
+   "heading": "What Is Balance?",
+   "id": null,
+   "blocks": [
+    "<p>Balance is the ability to maintain your center of gravity over your base even as the bottom player moves. Balance is dynamic — it requires continuous micro-adjustments as the opponent shifts weight and attempts sweeps.</p>"
+   ]
+  },
+  {
+   "heading": "Base in Side Control",
+   "id": null,
+   "blocks": [
+    "<p>From side control, the base comes from spreading the knees wide (posting the near knee, extending the far leg), keeping the hips low and heavy, and distributing weight through the chest and hip onto the opponent. The base should absorb the opponent's bridge attempts — think \"heaviness\" rather than \"strength.\"</p>"
+   ]
+  },
+  {
+   "heading": "Base in Mount",
+   "id": null,
+   "blocks": [
+    "<p>From mount, the knees grip the opponent's sides (hooks deep toward the hips), and the hips stay connected throughout. The base widens when threatened with the upa (bridge and roll) — the feet post wide and low to counter the bridge. The base narrows and elevates when chasing a submission.</p>"
+   ]
+  },
+  {
+   "heading": "Preventing Sweeps with Balance",
+   "id": null,
+   "blocks": [
+    "<p>Most sweeps work by creating an imbalance — either pulling the top player forward, backward, or sideways. The counter is early recognition and weight distribution adjustment:</p>",
+    "<ul><li>Forward push sweep: post hand back, sit back slightly</li><li>Hip bump sweep: post hand to the mat immediately</li><li>Bridge and roll: post foot wide, widen the base</li><li>Scissor sweep: post elbow, maintain base through the cut</li></ul>",
+    "<p><strong>⚡ Pro Tip:</strong> Heavy hips beat strong arms. Don't try to muscle out of sweeps — lower your hips and distribute weight instead. A 140-pound practitioner with good base is harder to sweep than a 200-pound one with poor base mechanics.</p>"
+   ]
+  },
+  {
+   "heading": "Frequently Asked Questions",
+   "id": null,
+   "blocks": [
+    "<p><strong>What is base in BJJ?</strong></p>",
+    "<p>Base in BJJ refers to the stability of your body position. Good base means your weight is distributed low and wide, making it difficult for the opponent to displace you with sweeps or escapes.</p>",
+    "<p><strong>How do I improve my base in mount?</strong></p>",
+    "<p>Practice keeping your hooks deep (near the opponent's hips), maintaining constant hip connection, and immediately posting when you feel a bridge coming. Drilling mount pressure with a resisting partner is the fastest way to improve mount base.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I feel like I'm always falling over when I try to maintain top position in BJJ, and how can I improve my base?",
+   "a": "Your base is unstable because your weight distribution is too high, making you a target for sweeps. To improve, sink your hips low, keeping your center of gravity directly over your opponent's, and maintain contact with the mat through your hips and feet, creating a wide, solid base."
+  },
+  {
+   "q": "How can I stop bigger opponents from easily shrimping out from under my top control in BJJ, even when I think I have good position?",
+   "a": "Bigger opponents exploit gaps in your base to shrimp. To counter, keep your hips heavy and low, actively preventing them from creating space by driving your chest into their sternum and maintaining knee-to-hip connections on their legs to stifle their movement."
+  },
+  {
+   "q": "What are the key body mechanics to use when trying to pass guard from the top in BJJ so I don't get swept or lose my position?",
+   "a": "When passing guard, your base must be actively engaged and low to the mat, with your hips driving forward and your weight distributed over your opponent's hips and shoulders. Maintain constant pressure and connection, using your legs and feet to control their limbs while your upper body drives through, preventing them from establishing leverage for sweeps."
+  }
+ ],
+ "videos": [
+  "_1CrMowmTwc"
+ ],
+ "related": [
+  "bjj-beginners-guide",
+  "bjj-fundamentals-guide",
+  "bjj-beginner-mind-bjj",
+  "bjj-for-beginners-guide",
+  "bjj-beginner-game-plan",
+  "bjj-base-balance-guide",
+  "bjj-base-in-bjj",
+  "bjj-balance-in-bjj",
+  "stand-in-base",
+  "bjj-combat-base-guide",
+  "bjj-balance-training-bjj"
+ ],
+ "notes": {},
+ "source_sha1": "0c986d039f016e65060350b974c4b3a557010e37"
+}

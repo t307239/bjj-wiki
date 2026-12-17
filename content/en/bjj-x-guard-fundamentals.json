@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-x-guard-fundamentals",
+ "lang": "en",
+ "title": "BJJ X-Guard: Sweeps and Back Takes from X-Guard | BJJ App Wiki",
+ "description": "Master BJJ X-guard: entry, sweep mechanics, back take and transition from butterfly to X-guard.",
+ "noindex": false,
+ "h1": "✖️ BJJ X-Guard",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ X-guard: entry, <strong>sweep</strong> mechanics, back take and transition from butterfly to X-guard.</p>",
+    "<p>X-guard is a single-leg entanglement guard where both legs wrap around one of the opponent's legs in an X-shape. It creates powerful off-balancing <strong>leverage</strong> for sweeps and back takes.</p>"
+   ]
+  },
+  {
+   "heading": "X-Guard Mechanics",
+   "id": null,
+   "blocks": [
+    "<ul><li>The lower hook is under the thigh, pushing up and outward.</li><li>The upper hook is behind the knee, creating the X-shape.</li><li>Both hooks working together tilt and elevate the opponent's leg.</li></ul>"
+   ]
+  },
+  {
+   "heading": "X-Guard Attacks",
+   "id": null,
+   "blocks": [
+    "<table><tr><th><strong>Attack</strong></th><th>Entry</th><th>Key Detail</th></tr><tr><td>Tilt sweep</td><td>Extend both hooks</td><td>Turn the hip under and push</td></tr><tr><td>Backstep sweep</td><td>Stand, backstep opponent's near leg</td><td>Drive them forward as you step</td></tr><tr><td>Back take</td><td>When they post a hand</td><td>Release X, take the back on post side</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "From Butterfly to X-Guard",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Butterfly guard</strong>: one hook under opponent's thigh.</li><li>They stand: extend the hook to single-leg X.</li><li>Add second hook across to form full X-guard.</li><li>Now attack — sweeps or back take.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in X Guard Fundamentals",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting <strong>Grip</strong> Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the X-guard in BJJ?",
+   "a": "X-guard is a guard <strong>position</strong> where you are underneath the opponent with both legs wrapped around one of their legs. The name comes from the X-shape formed by the entanglement. It was popularized by Marcelo Garcia."
+  },
+  {
+   "q": "How do I enter X-guard?",
+   "a": "The most common entry is from butterfly guard — when the opponent stands, extend one hook to become single-leg X, then bring the second hook to form full X-guard."
+  },
+  {
+   "q": "What are the best sweeps from X-guard?",
+   "a": "The tilt sweep (extend both hooks to tilt the opponent over), the back-step sweep (step back and tilt) and the back take (when they post a hand) are the primary X-guard attacks."
+  },
+  {
+   "q": "What are the main advantages of using X-Guard in BJJ?",
+   "a": "X-Guard provides excellent leverage for sweeps and transitions, allowing you to off-balance your opponent and create opportunities for submissions. It's particularly effective at controlling the opponent's base and preventing them from posturing up."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my guard when I'm in X-Guard?",
+   "a": "Maintaining tight control of your opponent's legs and hips is crucial. Use your hooks and body positioning to prevent them from establishing a strong base or driving forward to pass. Be ready to adjust your angle and grip as they attempt to move."
+  },
+  {
+   "q": "What are common mistakes beginners make in X-Guard?",
+   "a": "Beginners often struggle with maintaining proper body alignment, leading to a loss of control and making them susceptible to sweeps. Another common mistake is not committing to the sweep or submission attempt, hesitating and allowing the opponent to recover their base."
+  }
+ ],
+ "videos": [
+  "HG4_4IgSXpg"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "05ad0fb6e127a9e59e0408bfb86df11de9e651ef"
+}

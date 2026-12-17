@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "slug": "bjj-no-gi-guard-game",
+ "lang": "en",
+ "title": "No-Gi Guard Game | BJJ App Wiki",
+ "description": "Master no-gi guard: wrist control, overhooks, butterfly guard, and submission entries.",
+ "noindex": false,
+ "h1": "No-Gi Guard Game",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers all aspects of no gi guard game in Brazilian Jiu-Jitsu.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Understanding fundamentals and advanced principles</li><li>Practical applications in training and competition</li><li>Progressive development and skill building</li><li>Integration with other BJJ systems</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Recommendations",
+   "id": null,
+   "blocks": [
+    "<p>Consistent practice of these techniques will develop your skills and improve your overall BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Further Reading",
+   "id": null,
+   "blocks": [
+    "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in No Gi Guard Game",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip <strong>Position</strong></h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting <strong>Grip</strong> Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any <strong>technique</strong> begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn No Gi Guard Game?",
+   "a": "Most practitioners develop functional competency with No Gi Guard Game within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is No Gi Guard Game effective for beginners?",
+   "a": "Yes. No Gi Guard Game is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill No Gi Guard Game?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to No Gi Guard Game?",
+   "a": "BJJ is a linked system. No Gi Guard Game flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What are the fundamental principles of no-gi guard?",
+   "a": "No-gi guard relies heavily on grips, body positioning, and leg entanglement to control your opponent. Unlike gi guard, you'll emphasize using your arms and legs to create frames, off-balances, and opportunities for sweeps and submissions."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my no-gi guard?",
+   "a": "Focus on maintaining tight hip control and creating frames with your forearms and shins to keep distance. Strong grips on their wrists, biceps, or even their pants can help you control their posture and prevent them from establishing dominant passing positions."
+  },
+  {
+   "q": "What are some common submissions from no-gi guard?",
+   "a": "Common no-gi guard submissions include triangles, armbars, omoplatas, and kimuras. The absence of gi grips means you'll need to be more dynamic with your body positioning and use your legs and hips to secure and finish these techniques."
+  },
+  {
+   "q": "Why do I keep getting my arm trapped and feeling pressure on my ribs when I try to play butterfly guard in No-Gi BJJ?",
+   "a": "This often happens when your hips are too flat on the mat and your knees are too far forward, allowing your opponent to collapse your base. To prevent this, actively drive your knees towards your chest and keep your hips elevated off the mat by bridging slightly, creating a tighter frame and preventing arm penetration."
+  },
+  {
+   "q": "How can I effectively use my legs to control my opponent's posture and prevent them from passing my guard when I'm on my back in No-Gi Jiu-Jitsu?",
+   "a": "Focus on creating a strong 'hook' with your shins by bending your knees and placing your feet on your opponent's hips or thighs, ensuring your ankles are crossed. Maintain tension by actively pushing your knees towards your chest and pulling your opponent's hips towards you, limiting their ability to drive forward and pass."
+  },
+  {
+   "q": "What's the best way to stop my opponent from stacking me when I'm in a closed guard position in No-Gi Brazilian Jiu-Jitsu?",
+   "a": "To prevent stacking, you need to maintain a tight closed guard by keeping your knees squeezed together and your feet locked behind your opponent's back, creating a strong 'seatbelt' grip with your legs. Actively use your hips to shrimp away and create space, preventing them from driving their weight directly down onto your spine."
+  }
+ ],
+ "videos": [
+  "Ze10eulM1xg"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "1dccbcc8c5e6271eb1fc4bb9313f75b849a0056a"
+}

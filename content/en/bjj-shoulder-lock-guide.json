@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "slug": "bjj-shoulder-lock-guide",
+ "lang": "en",
+ "title": "Shoulder Lock Guide | BJJ App Wiki",
+ "description": "BJJ shoulder locks: kimura, americana, omoplata — mechanics comparison, entries from every position, and combining them into a system.",
+ "noindex": false,
+ "h1": "🦾 Shoulder Lock Guide (Kimura, Americana, Omoplata)",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The three shoulder locks form a complete attacking system targeting the shoulder joint from different angles — mastering all three and their connections gives you options from every position.</p>"
+   ]
+  },
+  {
+   "heading": "Kimura (Double Wrist Lock)",
+   "id": null,
+   "blocks": [
+    "<p>The kimura attacks the shoulder in internal rotation. Entry: grip the wrist with one hand and figure-four with the other arm, create leverage by pushing the hand toward the back. Available from: guard bottom (hip escape to angle), side control (step over the head), north-south, half guard. Gordon Ryan uses the kimura as a control system for back takes and sweeps, not just as a submission.</p>"
+   ]
+  },
+  {
+   "heading": "Americana (Key Lock)",
+   "id": null,
+   "blocks": [
+    "<p>The americana attacks the shoulder in external rotation — the opposite of the kimura. Entry from mount or side control: push the arm into an L-shape (hand by the ear), figure-four the wrist and elbow, drive the elbow down to the mat. Key: keep the elbow pinned to the mat and use your body weight rather than arm strength to finish.</p>"
+   ]
+  },
+  {
+   "heading": "Omoplata",
+   "id": null,
+   "blocks": [
+    "<p>The omoplata attacks the shoulder from the guard bottom using leg leverage: hip escape to create angle, swing your leg over the shoulder (as if for a triangle but continue rotating), lock the leg tight against their side, and sit up while driving your knee forward. The omoplata is both a submission and a sweep/back take platform.</p>"
+   ]
+  },
+  {
+   "heading": "Kimura vs. Americana vs. Omoplata",
+   "id": null,
+   "blocks": [
+    "<p>Kimura: internal rotation, best from guard bottom or north-south. Americana: external rotation, best from top positions. Omoplata: rotation + pressure, best from guard bottom. Together they form a 360-degree shoulder attack system where each technique creates transitions to the others.</p>"
+   ]
+  },
+  {
+   "heading": "Shoulder Lock Combinations",
+   "id": null,
+   "blocks": [
+    "<p>The key combinations: kimura to back take (if they roll to escape), americana to mounted triangle (if they move their arm), omoplata to triangle (if they posture), omoplata to back take (if they roll forward). Each shoulder lock should be treated as an entry to the next technique.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can shoulder locks cause injury in training?",
+   "a": "Yes — shoulder locks apply direct pressure to the shoulder joint and rotator cuff. Always tap before feeling pain (not at the point of pain). Apply slowly in training. The kimura especially can cause injury if applied quickly."
+  },
+  {
+   "q": "What is the kimura trap/control system?",
+   "a": "The kimura trap is a modern system (popularized by IBJJF/ADCC competitors) where you use the kimura grip not just for the submission but for control: using it to sweep, take the back, maintain position, and threaten multiple attacks simultaneously."
+  },
+  {
+   "q": "Is the omoplata legal in IBJJF?",
+   "a": "Yes, the omoplata is legal at all belt levels in IBJJF gi and no-gi competition. It is considered a standard shoulder joint lock."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me during an omoplata?",
+   "a": "To prevent stacking, focus on maintaining hip control and keeping your hips heavy. You can also try to 'sit up' and use your legs to create space or transition to a different submission if they are successfully stacking."
+  },
+  {
+   "q": "What's the difference between a Kimura and an Americana?",
+   "a": "Both are shoulder locks, but the grip and arm position differ. The Kimura uses a figure-four grip on the opponent's arm, with their elbow bent and palm facing up. The Americana is a straight armbar variation where the opponent's arm is extended, and you control their wrist and elbow."
+  },
+  {
+   "q": "When is the best time to transition from a failed omoplata attempt?",
+   "a": "If your opponent defends the omoplata effectively by stacking or escaping, look to transition quickly. Common transitions include rolling to a sweep, attacking the back, or setting up a different submission like a triangle choke if they overcommit to defending."
+  },
+  {
+   "q": "I keep feeling a pinch in my shoulder when I try to finish the Kimura from guard, what am I doing wrong?",
+   "a": "You are likely overextending your opponent's arm and creating a valgus stress on your own shoulder joint. To avoid this, keep your elbow tucked close to your body and use your hips to drive forward, rotating your opponent's arm with your forearm and wrist, rather than yanking with your biceps."
+  },
+  {
+   "q": "How can I effectively apply the Americana from side control without my training partner easily escaping by turning into me?",
+   "a": "To prevent escape, establish a strong cross-face to control their head and pin their shoulder to the mat with your chest. Then, isolate their arm by keeping your elbow tight to their body and your forearm on their bicep, ensuring their elbow cannot bend to relieve pressure."
+  },
+  {
+   "q": "When I attempt an Omoplata from guard, my opponent often defends by stacking me, making it impossible to finish. What body mechanics can I use to counter the stack?",
+   "a": "To counter the stack, you need to maintain hip connection and drive your hips forward to create space. As they stack, sit up and use your free leg to hook their hip, preventing them from driving their weight directly onto your shoulders and allowing you to continue rotating into the submission."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-submission-chain-guide",
+  "bjj-high-percentage-attacks",
+  "bjj-back-attacks-guide",
+  "bjj-guard-types-guide",
+  "bjj-no-gi-concepts",
+  "ankle-lock",
+  "best-bjj-leg-locks",
+  "bjj-advanced-leg-lock-systems",
+  "bjj-ankle-lock-guide",
+  "bjj-body-lock-guide",
+  "bjj-body-lock-pass-guide"
+ ],
+ "notes": {},
+ "source_sha1": "89869ae6d3c35fd3db69a2058f78463e17683cbb"
+}

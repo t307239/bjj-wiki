@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "hip-escape",
+ "lang": "en",
+ "title": "Hip Escape BJJ: White Belt Biomechanical Guide",
+ "description": "Master the BJJ Hip Escape with this biomechanically precise guide for white belts. Learn exact movements, avoid injuries, and improve your defense.",
+ "noindex": false,
+ "h1": "Hip Escape: A White Belt's Biomechanical Guide",
+ "category": [
+  "Defense"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Hip Escape, or 'Shrimping,' is a fundamental defensive movement from bottom positions like <a href=\"../en/closed-guard.html\">Closed Guard</a> or half guard. It creates space to re-establish guard or escape unfavorable positions.</p>",
+    "<p>White belts often fail by pushing with their feet or lifting their hips too high, losing their base and balance. This makes them vulnerable to passes and submissions.</p>",
+    "<p>The key mechanical insight is to use your hips and core to 'peel' your body away, maintaining contact with the mat and driving your hips towards your knees. This creates efficient, controlled distance.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Starting from a supine position (e.g., bottom of closed guard), maintain a neutral spine and slightly flexed knees.</li><li>Place your feet flat on the mat, hip-width apart, with knees pointing towards the ceiling.</li><li>Actively drive your heels into the mat, creating a stable base.</li><li>Initiate movement by flexing your core and driving your right knee towards your right elbow, simultaneously pushing your hips to the left.</li><li>Your left foot remains planted, acting as a pivot point as your hips move laterally.</li><li>As your hips clear your opponent's knee or chest, extend your left leg to create maximum space.</li><li>Immediately bring your right leg to a defensive guard position (e.g., closed guard or half guard), maintaining hip connection with the mat.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Lifting hips too high off the mat: This hyperextends the lumbar spine, risking a lower back strain or disc injury. The correct movement keeps the hips low and drives laterally.</li><li>Pushing off opponent's hips with feet: This can lead to knee valgus (knees collapsing inward), stressing the ACL and MCL ligaments. The correct movement uses the mat as the primary driving surface.</li><li>Extending legs too early: This leaves the hips exposed and can result in a leg entanglement or sweep. The correct movement prioritizes hip clearance before leg extension.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo Hip Escapes: Perform 10 repetitions in each direction, focusing on hip movement and core engagement (0% resistance).</li><li>Partnered Hip Escapes (No Resistance): Lie on your back with a partner on top in guard. Practice hip escapes, focusing on creating space without the partner resisting (10% resistance).</li><li>Partnered Hip Escapes (Light Resistance): Partner offers minimal resistance, allowing you to feel the space creation. 15 repetitions each direction (25% resistance).</li><li>Guard Retention Drills: From closed guard, have your partner attempt to pass. Hip escape to regain guard after each failed pass attempt. 5 minutes (50% resistance).</li><li>Half Guard Escapes: From half guard, practice hip escaping to create space for a sweep or to establish full guard. 5 minutes (75% resistance).</li><li>Live Rolling (Positional): Start in a bottom guard position. Focus solely on hip escaping to maintain guard or escape unfavorable positions for 2-minute rounds (90% resistance).</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When an opponent is pressuring forward in your guard, threatening to pass.</li><li>When you are caught in a bad position within half guard or side control.</li><li>To create space to initiate a sweep or submission from the bottom.</li><li>PRIMARY COUNTERS:</li><li><strong>Against Guard Pass Pressure:</strong> As opponent drives forward, initiating a hip escape to the opposite side of their forward pressure to create space and realign guard.</li><li><strong>From Half Guard Bottom:</strong> When opponent establishes a strong cross-face, hip escape towards their trapped leg to create space for the knee shield or to recover full guard.</li><li><strong>To Escape Side Control:</strong> If opponent is on your hip, hip escape away from their chest to create space and potentially bridge or recover guard.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my lower back hurt when I try to hip escape?",
+   "a": "Your lower back likely hurts because you are arching your back and lifting your hips too high off the mat. This puts excessive strain on your lumbar spine. Focus on engaging your core and driving your hips laterally, keeping your back relatively flat and close to the mat throughout the movement."
+  },
+  {
+   "q": "How can I hip escape effectively against a much bigger and heavier opponent?",
+   "a": "Against a larger opponent, the key is to generate momentum and use their weight against them. Instead of just pushing your hips, actively drive your knee towards your opposite elbow while simultaneously pushing your hips away. Think of 'peeling' your body off them, using your heels to dig into the mat for leverage."
+  },
+  {
+   "q": "When is the best time to hip escape versus trying to shrimp out?",
+   "a": "The terms 'hip escape' and 'shrimp' are essentially interchangeable in BJJ. The 'best time' is whenever an opponent is closing distance and threatening to pass your guard or advance position. The goal is always to create space to defend or re-establish a superior position, so any time space is compromised is a good time to execute it."
+  }
+ ],
+ "videos": [
+  "Cy2eE7XXoWI"
+ ],
+ "related": [
+  "guard-retention",
+  "frame",
+  "sprawl",
+  "back-defense",
+  "closed-guard",
+  "half-guard",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "fdd01e3e92581505c49fd497d975045c9188dba3"
+}

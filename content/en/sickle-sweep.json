@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "slug": "sickle-sweep",
+ "lang": "en",
+ "title": "Sickle Sweep BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Sickle Sweep in Brazilian Jiu-Jitsu. This guide details precise biomechanics, injury prevention, and drills for white belts.",
+ "noindex": false,
+ "h1": "The Sickle Sweep: A White Belt's Biomechanical Blueprint",
+ "category": [
+  "Sweep"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Sickle Sweep is initiated from <a href=\"../en/closed-guard.html\">Closed Guard</a>, aiming to off-balance your opponent and transition to a dominant top position. White belts often fail by relying on brute strength rather than coordinated body mechanics and leverage. The key is to create a strong lever with your leg and use your hips to drive the sweep motion.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish a strong closed guard by locking your ankles behind your opponent's hips, ensuring your knees are close together.</li><li>Secure a cross-collar grip with your right hand and a sleeve grip (left arm) with your left hand.</li><li>Pull your opponent forward and slightly to your left by simultaneously tugging on the collar and sleeve, compressing their posture.</li><li>As your opponent leans forward, release your left sleeve grip and place your left foot firmly on their right hip bone, creating a strong pivot point.</li><li>Simultaneously, extend your right leg (the 'sickle') outwards and upwards, hooking their right ankle or shin with the back of your calf.</li><li>Drive your hips upwards and towards your opponent's right side, using your planted left foot as a fulcrum.</li><li>As you drive, keep your right leg straight and taut, acting as a lever to lift and unbalance their base.</li><li>Immediately transition to your feet or a dominant top position (like side control) as they fall.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to lift the opponent solely with your arms, leading to shoulder impingement or rotator cuff tears. The correct action is to use your hips and legs as the primary power source.</li><li>Hyperextending your knee on the sweeping leg, risking ACL or meniscus tears. Maintain a slight bend in your knee and focus on the hip drive.</li><li>Planting your supporting foot too far away from your opponent's hip, losing your base and allowing them to easily recover or pass, potentially leading to ankle sprains.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the leg extension and hip drive motion without a partner. Focus on the feeling of creating a lever with your right leg. (50 reps)</li><li>Partner drilling (static): With a compliant partner lying on their back, practice establishing grips and performing the sweep motion. Focus on the timing of releasing the sleeve and placing the foot. (20 reps per side)</li><li>Partner drilling (light resistance): Partner offers minimal resistance, allowing you to feel the sweep connect. Focus on driving your hips. (30 reps per side, 25% resistance)</li><li>Partner drilling (moderate resistance): Partner actively tries to prevent the sweep but doesn't resist fully. Focus on breaking their posture and maintaining control. (40 reps per side, 50% resistance)</li><li>Flow rolling (controlled): Execute the sweep as part of a larger sequence, with both partners moving at a controlled pace. (5 minutes, 75% resistance)</li><li>Live rolling: Attempt the Sickle Sweep during regular rolling. Focus on recognizing the correct timing and opportunities. (10 minutes, 90-100% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent has a very tight closed guard and is posturing up slightly.</li><li>When your opponent is posturing forward heavily, creating an opportunity to pull them in.</li><li>When you feel your opponent is posturing up and creating space to insert your foot on their hip.</li><li>PRIMARY COUNTERS:</li><li>Knee Shield: If the opponent tries to sickle sweep, immediately bring your knee (of the leg being hooked) up to create a strong shield against their hip, preventing the hip drive. Maintain a wide base.</li><li>Posture Recovery: As the sweep begins, quickly drive your hips back down to the mat and try to regain a strong, upright posture. This negates the lever effect.</li><li>Leg Re-capture: If they hook your ankle, immediately try to pull your leg back towards your body and re-establish a tighter guard or transition to a defensive position.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to do the Sickle Sweep?",
+   "a": "Wrist pain often occurs if you are gripping too tightly with your knuckles forward, putting excessive strain on the joint. Ensure you are using a strong, relaxed grip, focusing on the pad of your thumb and fingers. Also, try to minimize the time spent pulling directly on the sleeve; use it as a directional cue and focus your power on the hip drive."
+  },
+  {
+   "q": "How can I Sickle Sweep a much bigger opponent?",
+   "a": "Against a larger opponent, your leverage is para<a href=\"../en/mount.html\">Mount</a>. Focus on breaking their posture down as much as possible before attempting the sweep. Use your hips to create a strong pivot, and ensure your sweeping leg is straight and taut to maximize the lever effect. Do not try to lift them with pure strength; instead, focus on unbalancing them by driving your hips in the direction of the sweep."
+  },
+  {
+   "q": "When is the best time to attempt the Sickle Sweep from closed guard?",
+   "a": "The optimal time to attempt the Sickle Sweep is when your opponent is posturing up slightly or leaning forward to create space. This forward pressure allows you to pull them in effectively and create the necessary angle for your foot to get to their hip. Avoid attempting it when they are already very low and stacked, as this reduces your leverage."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "scissor-sweep",
+  "flower-sweep",
+  "hip-bump-sweep",
+  "pendulum-sweep",
+  "tripod-sweep",
+  "closed-guard"
+ ],
+ "notes": {},
+ "source_sha1": "1c84e7c0ae5278f8e7ce97a572a83d8be95b81d9"
+}

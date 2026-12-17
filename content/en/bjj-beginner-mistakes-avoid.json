@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "bjj-beginner-mistakes-avoid",
+ "lang": "en",
+ "title": "Most Common BJJ Beginner Mistakes",
+ "description": "Avoid common beginner mistakes — ego, strength reliance, neglecting defense, and more.",
+ "noindex": false,
+ "h1": "Most Common BJJ Beginner Mistakes",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Using Too Much Strength",
+   "id": null,
+   "blocks": [
+    "<p>Beginners often rely on strength instead of <strong>technique</strong>. This burns energy, stalls your learning, and makes you a dangerous partner. Focus on technique and <strong>position</strong> before power.</p>"
+   ]
+  },
+  {
+   "heading": "Neglecting Defense",
+   "id": null,
+   "blocks": [
+    "<p>Many beginners focus only on attacks. Defense and escapes are equally important. Spend time <strong>drilling</strong> defensive positions and survival techniques.</p>"
+   ]
+  },
+  {
+   "heading": "Ego in Rolling",
+   "id": null,
+   "blocks": [
+    "<p>Let higher belts submit you. Don't thrash around when caught. Accept that you're losing many rolls and that's part of learning.</p>"
+   ]
+  },
+  {
+   "heading": "Skipping Fundamentals",
+   "id": null,
+   "blocks": [
+    "<p>Trying advanced techniques before mastering basics leads to bad habits. Master <strong>guard</strong> position, <strong>mount</strong>, <strong>side control</strong>, and basic submissions first.</p>"
+   ]
+  },
+  {
+   "heading": "Inconsistency",
+   "id": null,
+   "blocks": [
+    "<p>Skipping training or going too hard too fast leads to burnout or injury. Find a sustainable pace and stick to consistent training schedules.</p>"
+   ]
+  },
+  {
+   "heading": "Not Asking Questions",
+   "id": null,
+   "blocks": [
+    "<p>Ask your instructor to clarify techniques. Ask higher belts for advice. Engage actively in your learning process.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Beginner Mistakes Avoid?",
+   "a": "Most practitioners develop functional competency with Beginner Mistakes Avoid within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Beginner Mistakes Avoid effective for beginners?",
+   "a": "Yes. Beginner Mistakes Avoid is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Beginner Mistakes Avoid?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Beginner Mistakes Avoid?",
+   "a": "BJJ is a linked system. Beginner Mistakes Avoid flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "Why do I feel like I'm always getting my hips stuck and can't create space when I'm trying to escape side control in BJJ?",
+   "a": "Your hips are likely stuck because you're trying to push straight up with your back, which puts your spine in a vulnerable position and doesn't leverage your body's power. Instead, focus on creating a 'frame' with your forearm and elbow against your opponent's hip or shoulder, and then use your hip to 'bridge' or 'shuck' away, creating a small pocket of space to bring your knee inside."
+  },
+  {
+   "q": "When I try to do an armbar from guard, my opponent just seems to be able to hold my legs together and prevent me from finishing, what am I doing wrong?",
+   "a": "You're probably not isolating the arm effectively. Ensure your hips are elevated and you're actively squeezing your knees together to control your opponent's posture, preventing them from stacking you. Crucially, keep your opponent's arm trapped between your thighs and use your opposite leg to hook their far hip, preventing them from turning out and relieving pressure on the arm."
+  },
+  {
+   "q": "I keep getting swept when I try to stand up from my guard, how can I avoid this as a beginner?",
+   "a": "When standing up, you're likely exposing your base too early. Instead, maintain a strong connection with your opponent's hips or legs with your hands and feet, and use a controlled 'shrimping' motion to create distance before you initiate the stand-up. Then, drive your hips forward and down, keeping your base wide and your opponent's hips controlled, allowing you to stand up without losing balance."
+  },
+  {
+   "q": "Why do I keep getting tapped out when I try to do a move?",
+   "a": "Beginner mistakes often stem from a lack of fundamental understanding of body mechanics and leverage. Focusing on proper posture, base, and weight distribution in every position will significantly reduce the instances of being submitted."
+  },
+  {
+   "q": "I feel like I'm always in bad positions, what am I doing wrong?",
+   "a": "This is common for new practitioners. Many beginners neglect to maintain proper guard retention or fail to establish a strong base when on top. Actively working to keep your hips close to your opponent and your knees tucked when defending guard are crucial first steps."
+  },
+  {
+   "q": "How can I stop my training partners from passing my guard so easily?",
+   "a": "Guard passing is a major challenge for beginners. Common errors include having your knees too far apart, not using your feet to create frames, or not actively attacking to create space. Focus on keeping your knees inside your opponent's hips and using your feet to push and create angles."
+  }
+ ],
+ "videos": [
+  "vrNnNTOHnz8"
+ ],
+ "related": [
+  "bjj-base-and-balance",
+  "bjj-beginners-guide",
+  "bjj-fundamentals-guide",
+  "bjj-beginner-mind-bjj",
+  "bjj-for-beginners-guide",
+  "bjj-beginner-mistakes",
+  "bjj-capitalizing-mistakes",
+  "bjj-beginner-game-plan"
+ ],
+ "notes": {},
+ "source_sha1": "e318e0cf01907dd4981f24e2472e913e63d5ef11"
+}

@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-no-gi-fundamentals-advanced",
+ "lang": "en",
+ "title": "Advanced No-Gi BJJ Fundamentals: Beyond the Basics | BJJ App Wiki",
+ "description": "Level up your no-gi BJJ: body lock, wrist control, underhook battles, inside positioning, and advanced no-gi guard retention.",
+ "noindex": false,
+ "h1": "🤸 Advanced No-Gi BJJ Fundamentals",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Level up your no-gi BJJ: body lock, wrist control, underhook battles, inside positioning, and advanced no-gi guard retention.</p>"
+   ]
+  },
+  {
+   "heading": "What Makes No-Gi Different at the Advanced Level",
+   "id": null,
+   "blocks": [
+    "<p>Basic no-gi teaches grips and positions. Advanced no-gi is about controlling the kinetic chain — wrists, elbows, shoulders, and hips — through friction and leverage rather than cloth.</p>"
+   ]
+  },
+  {
+   "heading": "Advanced No-Gi Control Points",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Control Point</th><th>What It Controls</th><th>How to Use It</th></tr><tr><td>Wrist control (both)</td><td>Full arm control</td><td>Strip to two-on-one, arm drag to back</td></tr><tr><td>Head control</td><td>Direction opponent can move</td><td>Collar tie, front headlock</td></tr><tr><td>Hip control</td><td>Bottom player movement</td><td>Knee cut, crab ride, leg drag</td></tr><tr><td>Ankle control</td><td>Leg entanglement entry</td><td>Ashi garami, toe hold setup</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Inside Position Principle",
+   "id": null,
+   "blocks": [
+    "<p>In no-gi, the player with inside position (arms on the inside of the opponent's arms) controls the exchange. Fight for inside position on every tie-up: underhooks beat overhooks, inside wrist beats outside wrist.</p>",
+    "<p><strong>💡 Pro Tip:</strong> In no-gi, control the head and you control everything. Front headlock chains into guillotines, D'arce, anaconda, and back takes — all from one position.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in No Gi Fundamentals Advanced",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I get better at no-gi specifically?",
+   "a": "Focus on wrist control and inside position — these replace grip fighting in no-gi. Practice front headlock entries and escapes. Drill leg entanglement entries from guard and passing. Competition-focused no-gi requires different drilling than gi BJJ."
+  },
+  {
+   "q": "What are the most important positions to learn in advanced no-gi?",
+   "a": "The front headlock system, back control system, and leg entanglement system are the three most important advanced no-gi systems. Each creates submission chains that reward systematic study."
+  },
+  {
+   "q": "Can gi training transfer to no-gi at the advanced level?",
+   "a": "Yes, but efficiency drops without specific no-gi training. Hip movement, positional concepts, and submission mechanics transfer well. Grip fighting, friction-based control, and leg entanglement depth do not transfer automatically — practice both."
+  },
+  {
+   "q": "How do I transition from a failed leg lock attempt to a dominant position without giving up my back in no-gi?",
+   "a": "The key is to maintain hip control and use your free leg to either shrimp out or frame against your opponent's hips. Immediately look to re-establish guard or move to a superior position like side control before they can capitalize on your mistake."
+  },
+  {
+   "q": "What are the most common counters to advanced no-gi sweeps, and how can I defend them?",
+   "a": "Common counters include leg pummeling to prevent being swept, and immediate hip escapes to create space. If they successfully initiate a sweep, focus on landing on top or transitioning to a scramble, prioritizing your base and posture."
+  },
+  {
+   "q": "When is it appropriate to use a high-risk, high-reward submission from an unstable position in no-gi?",
+   "a": "This is typically reserved for situations where you are already in a losing position or are facing a significant skill gap. It requires a deep understanding of timing, leverage, and your opponent's tendencies, and should be practiced extensively before being applied in live rolling."
+  }
+ ],
+ "videos": [
+  "AAL3fPgIvIQ"
+ ],
+ "related": [
+  "bjj-fundamentals-guide",
+  "bjj-gi-grip-fundamentals",
+  "bjj-leg-entanglement-fundamentals",
+  "bjj-no-gi-fundamentals",
+  "bjj-pressure-fundamentals",
+  "bjj-top-game-fundamentals"
+ ],
+ "notes": {},
+ "source_sha1": "d84acbec5e441a553e99fadb3c7b284ff1be275b"
+}

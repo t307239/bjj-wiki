@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "s-mount",
+ "lang": "en",
+ "title": "S-Mount BJJ: White Belt Biomechanics Guide",
+ "description": "Master the S-Mount position in BJJ. This guide details biomechanics, injury risks, drills, and counters for white belts.",
+ "noindex": false,
+ "h1": "S-Mount: A White Belt's Biomechanical Guide",
+ "category": [
+  "Position"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The S-<a href=\"../en/mount.html\">Mount</a> is a dominant attacking position achieved from the mount, allowing for powerful submissions and transitions.</p>",
+    "<p>White belts often struggle due to a lack of control, poor weight distribution, and neglecting their opponent's frames.</p>",
+    "<p>The key is to create a stable base by connecting your shin to the mat and maintaining hip pressure, preventing escapes.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From mount, secure your opponent's arms with a collar grip (both hands on the lapel) or wrist control (both hands gripping opponent's wrists).</li><li>Shift your weight onto your opponent's chest, creating a slight forward lean.</li><li>Bring your right knee (if attacking to the left) up and across your opponent's chest, aiming to place your shin vertically against their sternum.</li><li>Simultaneously, pivot your left foot so your left shin lies flat on the mat, parallel to your opponent's torso.</li><li>Drive your hips down and forward, ensuring your left hip is directly over your opponent's left hip.</li><li>Your right foot should now be positioned behind your opponent's head, creating a \"figure four\" with your shins.</li><li>Maintain a constant upward pressure with your hips and a downward pressure with your chest, preventing your opponent from bridging or bucking.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Incorrectly \"driving\" your knee into the opponent's throat or face: This can cause hyperextension of the cervical spine, leading to neck injuries.</li><li>Correct: Maintain knee placement on the sternum, focusing on pressure and control, not forceful impact.</li><li>Letting your hips fall back when transitioning to S-Mount: This creates a gap, allowing the opponent to shrimp out or establish a frame.</li><li>Correct: Keep your hips forward and connected to the opponent's body throughout the entire transition.</li><li>Gripping the opponent's arms too loosely or not at all while transitioning: This allows them to create space and escape your control.</li><li>Correct: Maintain a strong, controlling grip on the opponent's wrists or collar throughout the entire movement.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the hip and knee movement to achieve the S-Mount position without a partner. (50 reps)</li><li>Partner drill (no resistance): From mount, practice transitioning to S-Mount with a compliant partner. Focus on correct hip and shin placement. (20 reps per side)</li><li>Partner drill (light resistance): Partner actively tries to prevent the transition with minimal pressure. Focus on maintaining control. (15 reps per side)</li><li>Partner drill (moderate resistance): Partner uses light shrimping and framing to make the transition more challenging. (10 reps per side)</li><li>Live rolling (controlled): Attempt S-Mount from mount with a partner who is actively defending but not trying to submit you. (5 rounds, 1-minute attempts)</li><li>Live rolling (full intensity): Incorporate S-Mount transitions naturally into sparring scenarios. (Full rolling sessions)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is turtled or has their hands clasped defensively in mount.</li><li>When you have secured a dominant mount position with good hip pressure.</li><li>When your opponent attempts to bridge or buck, creating an opening for the transition.</li><li>PRIMARY COUNTERS:</li><li>Frame and Shrimp: If the attacker's hips are too high, create a frame with your forearm against their hip and shrimp your hips out to create space and escape.</li><li>Underhook the Knee: If the attacker's knee is too close to your head, secure an underhook on their knee and use it to pull it away and create space.</li><li>Bridge and Roll: If the attacker is not maintaining tight hip pressure, bridge your hips and attempt to roll them to the side and escape.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I try to get into S-Mount from mount?",
+   "a": "Knee pain often occurs when your knee is forced into an awkward angle, usually by trying to drive it too high or too fast without proper hip alignment. Ensure your shin is placed vertically against the opponent's sternum and your hips are driving forward and down, not just your knee. This alignment distributes pressure correctly and protects your knee joint."
+  },
+  {
+   "q": "How can I use S-Mount against a much bigger opponent?",
+   "a": "Against a larger opponent, focus on maintaining constant pressure and minimizing space. Instead of driving your knee straight up, aim to hook their hip with your foot (like a \"grapevine\") to prevent them from shrimping. Keep your hips heavy and connected, making it difficult for them to use their size to create leverage."
+  },
+  {
+   "q": "When should I transition to S-Mount, and when should I stay in regular mount?",
+   "a": "Transition to S-Mount when your opponent actively tries to bridge or buck, as this often creates the necessary space. If your opponent is settled and not creating opportunities, staying in a tight, controlling mount with good hip pressure is often more effective for setting up submissions like <a href=\"../en/armbar.html\">Armbar</a>s or Americana. S-Mount is an offensive progression, not a default."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "mount",
+  "back-mount",
+  "side-control",
+  "north-south",
+  "knee-on-belly",
+  "guard-pass",
+  "armbar"
+ ],
+ "notes": {},
+ "source_sha1": "6c6ddba0c7ce60d0a9a5851a56c46f456d46751d"
+}

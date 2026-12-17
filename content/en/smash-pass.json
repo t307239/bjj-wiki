@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "slug": "smash-pass",
+ "lang": "en",
+ "title": "Smash Pass BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Smash Pass in BJJ. This guide details biomechanics, common white belt errors, drills, and counters for beginners.",
+ "noindex": false,
+ "h1": "Smash Pass: A White Belt's Biomechanical Guide",
+ "category": [
+  "Passing"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Smash Pass initiates from your opponent's guard, aiming to break their leg structure and create a dominant side-control position. White belts often struggle by telegraphing their intentions or relying on brute strength instead of leverage. The core mechanical insight is to use your shoulder and hip pressure to flatten your opponent's legs, controlling their base.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish a strong cross-collar grip with your right hand, palm facing you, on your opponent's collarbone.</li><li>Secure a deep over-under grip on their left arm with your left arm, placing your bicep against their armpit.</li><li>Drive your right shoulder into their chest, angling your hips slightly towards your left.</li><li>Begin to walk your right foot forward, stepping it outside their hip line, maintaining pressure.</li><li>Simultaneously, drive your hips down and forward, creating a fulcrum with your right shoulder.</li><li>Use your left arm to control their arm and prevent them from posting.</li><li>Continue to drive forward, collapsing their leg structure and moving your right knee towards their hip.</li><li>Once their legs are flattened, transition your right knee to the mat and secure side control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Incorrectly driving forward with a square base: This can hyper-extend the opponent's knee or ankle, causing ligament tears in the knee (ACL/MCL) or ankle sprain due to uncontrolled external rotation.</li><li>Relying on lifting the opponent's legs instead of smashing them: This puts immense strain on your own lower back, potentially leading to disc compression or muscle strains.</li><li>Allowing the opponent to reguard by not maintaining head and arm control: This can result in your opponent securing a sweep or submission, often by trapping your arm and causing shoulder impingement or rotator cuff tears.</li><li>Gripping too high on the collar or too loosely on the arm: This allows the opponent to create space and break your structure, leading to loss of position and potential limb entrapment injuries.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the footwork and hip movement without a partner. 10 reps each side.</li><li>Partner drilling (no resistance): Execute the grips and movement with a compliant partner. 5 reps each side.</li><li>Partner drilling (light pressure): Partner offers minimal resistance, focusing on breaking their guard structure. 5 reps each side.</li><li>Partner drilling (controlled resistance): Partner actively tries to maintain guard. Focus on maintaining pressure and control. 5 reps each side.</li><li>Flow rolling (50% resistance): Apply the Smash Pass with moderate resistance from the opponent. 3 rounds, 2 minutes each.</li><li>Live rolling (90-100% resistance): Attempt the Smash Pass in a live roll scenario. Focus on execution and adaptation. 5 rounds, 3 minutes each.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When the opponent has established a closed guard and is attempting to create space.</li><li>When the opponent attempts to bait you into a submission from their open guard.</li><li>When you have established a strong over-under or cross-face and are looking to advance past their legs.</li><li>PRIMARY COUNTERS:</li><li>To escape a failed Smash Pass attempt: When the opponent drives forward, immediately shrimp your hips away to create space and attempt to re-guard or establish half-guard.</li><li>To counter the initial grip fighting: As the opponent attempts the cross-collar grip, peel their hand off with your opposite hand while simultaneously framing with your forearm against their shoulder.</li><li>To prevent the leg smash: If the opponent commits to the smash, immediately attempt to bring your knees to your chest and use your feet to push their hips away, creating a frame to prevent them from flattening your legs.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my shoulder hurt when I try to Smash Pass from closed guard?",
+   "a": "Your shoulder pain likely stems from using your shoulder as a primary lifting mechanism rather than a pressure point. When you drive your shoulder into their chest, your hips should be simultaneously driving forward and down, using your entire body's weight. If you're just shrugging your shoulder, you're creating leverage against your rotator cuff instead of using your core and hips for power."
+  },
+  {
+   "q": "How can I effectively Smash Pass against a much bigger opponent?",
+   "a": "Against a larger opponent, leverage and precise mechanics are para<a href=\"../en/mount.html\">Mount</a>. Focus on controlling their hips and base before attempting to smash. Instead of trying to lift their legs, aim to collapse them inwards by driving your shoulder into their hip and using your cross-collar grip to pull their head slightly towards you, breaking their posture and making their base unstable."
+  },
+  {
+   "q": "When is the best time to initiate a Smash Pass, and what if they keep their guard closed?",
+   "a": "The Smash Pass is most effective when the opponent has opened their guard slightly or is attempting to create space. If they maintain a tight <a href=\"../en/closed-guard.html\">Closed Guard</a>, you must first work to break their guard. Focus on controlling their ankles or knees to create an opening, then transition to your Smash Pass grips and pressure. Trying to force a Smash Pass on a locked closed guard is inefficient and risks getting swept."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "guard-pass",
+  "torreando-pass",
+  "knee-slice-pass",
+  "leg-drag-pass",
+  "headquarters-pass",
+  "closed-guard",
+  "pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "c3f8e948ba1e0345b2c5aa42aa2c4975c6a1e586"
+}

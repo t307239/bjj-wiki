@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "slug": "bjj-mat-etiquette",
+ "lang": "en",
+ "title": "BJJ Mat Etiquette: The Unwritten Rules Every Grappler Must Know",
+ "description": "Complete guide to BJJ mat etiquette — bowing customs, hygiene, tapping culture, communication, and the unwritten codes of the academy.",
+ "noindex": false,
+ "h1": "BJJ Mat Etiquette",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": "Hygiene Is Non-Negotiable",
+   "id": null,
+   "blocks": [
+    "<p>Wash your Gi after every single training session — no exceptions. Trim your fingernails and toenails before class (long nails cause cuts and mat burns). Shower before training if you're sweaty from work or other exercise. Infections like ringworm and staph spread rapidly in close-contact training; your hygiene protects everyone.</p>"
+   ]
+  },
+  {
+   "heading": "Arrive on Time, Warm Up First",
+   "id": null,
+   "blocks": [
+    "<p>Arriving late disrupts class structure and requires you to jump into drilling cold — a recipe for injury. If you must arrive late, wait at the edge of the mat, bow on, and quietly join at an appropriate break point.</p>"
+   ]
+  },
+  {
+   "heading": "Bowing and Respect Customs",
+   "id": null,
+   "blocks": [
+    "<p>Most BJJ academies follow Japanese-influenced customs. Bow when stepping on and off the mat. Acknowledge your instructor and senior belts. Fist-bump or shake hands before and after every roll. These small gestures build the culture of mutual respect that makes BJJ unique.</p>",
+    "<p><strong>💡 Key Rule:</strong> When someone taps — for any reason — release immediately. No exceptions. This is the single most important safety rule in all of BJJ.</p>"
+   ]
+  },
+  {
+   "heading": "Respecting the Hierarchy",
+   "id": null,
+   "blocks": [
+    "<p>Belt hierarchy exists not for ego, but for structured learning. Higher belts often calibrate their intensity to serve your development. Accept this with gratitude rather than resistance. Challenging up the hierarchy is fine in competition; in the academy, focus on learning.</p>"
+   ]
+  },
+  {
+   "heading": "Communication During Rolling",
+   "id": null,
+   "blocks": [
+    "<p>Ask before practicing dangerous techniques (heel hooks, neck cranks) on training partners, especially lower belts. Communicate if something hurts. \"That's my shoulder, watch it\" is perfectly acceptable. Good training partners check in after positions that felt risky.</p>"
+   ]
+  },
+  {
+   "heading": "No Coaching from the Sidelines",
+   "id": null,
+   "blocks": [
+    "<p>Unless you're the instructor, don't give unsolicited technique advice during someone's roll. It's disruptive and presumptuous. Save feedback for after the round, and even then, offer it carefully.</p>"
+   ]
+  },
+  {
+   "heading": "Handling Submissions Properly",
+   "id": null,
+   "blocks": [
+    "<p>Apply submissions slowly and with control. Give your partner time to tap. Speed-cranking submissions is dangerous, disrespectful, and a sign of poor training culture. Receive submissions graciously — tapping is how you learn, not how you lose.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I feel like I'm always getting tapped out too quickly when I'm trying to learn BJJ mat etiquette, even when I think I'm doing it right?",
+   "a": "Often, white belts tap prematurely due to a lack of understanding of the pressure distribution in submissions. When a submission is applied correctly, the force is concentrated on a specific joint or nerve cluster, and tapping before that peak pressure is reached is unnecessary and hinders learning."
+  },
+  {
+   "q": "How can I avoid getting my arm bent backwards when I'm rolling and trying to practice BJJ mat etiquette, especially against someone stronger?",
+   "a": "To protect your arm, maintain a tight frame by keeping your elbow tucked close to your body and your forearm perpendicular to your bicep, creating a strong structural triangle. Actively push into your opponent's shoulder or bicep with your palm to create space and prevent them from isolating your limb."
+  },
+  {
+   "q": "What's the best way to prevent my head from getting crushed when I'm in someone's guard and trying to learn BJJ mat etiquette?",
+   "a": "Keep your chin tucked and your head slightly angled away from your opponent's hips, creating a defensive posture that prevents them from driving their hips into your head. Use your hands to post on their hips or shoulders to maintain distance and control the pressure."
+  }
+ ],
+ "videos": [
+  "rIYa7EgRTT8"
+ ],
+ "related": [
+  "bjj-mat-culture-etiquette",
+  "bjj-gi-culture-etiquette",
+  "bjj-etiquette-dojo-guide",
+  "bjj-mat-hygiene-guide",
+  "bjj-gi-etiquette",
+  "bjj-open-mat",
+  "bjj-gym-etiquette"
+ ],
+ "notes": {},
+ "source_sha1": "76b176c2483bc53f8690b1b4141a61aec1837045"
+}

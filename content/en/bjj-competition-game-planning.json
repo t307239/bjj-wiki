@@ -1,0 +1,126 @@
+{
+ "schema": 1,
+ "slug": "bjj-competition-game-planning",
+ "lang": "en",
+ "title": "Competition Game Planning in BJJ | BJJ App Wiki",
+ "description": "A systematic approach to developing, refining, and executing your competition game plan — from bracket analysis to in-match adjustments.",
+ "noindex": false,
+ "h1": "Competition Game Planning in BJJ",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>A systematic approach to developing, refining, and executing your competition game plan — from bracket analysis to in-match adjustments.</p>"
+   ]
+  },
+  {
+   "heading": "What is a Game Plan?",
+   "id": null,
+   "blocks": [
+    "<p>A game plan is your pre-determined set of actions and reactions for a match. It covers your preferred entries, positions you want to achieve, techniques you're most comfortable finishing with, and how you'll respond to your opponent's likely counters.</p>"
+   ]
+  },
+  {
+   "heading": "Building Your A-Game",
+   "id": null,
+   "blocks": [
+    "<p>Your A-game should consist of 2-3 high-confidence positions you can flow between naturally. Common A-game structures include: <strong>guard</strong> pull → <strong>sweep</strong> → <strong>mount</strong> → <strong>submission</strong>, or <strong>takedown</strong> → <strong>side control</strong> → mount → choke.</p>"
+   ]
+  },
+  {
+   "heading": "Scouting Opponents",
+   "id": null,
+   "blocks": [
+    "<p>When possible, watch footage of upcoming opponents. Look for: defensive tendencies (how do they react when submitted?), preferred guard, guard passing style, and any positional weaknesses. Don't obsess — adapt your A-game rather than building entirely around opponent tendencies.</p>"
+   ]
+  },
+  {
+   "heading": "In-Match Adjustments",
+   "id": null,
+   "blocks": [
+    "<p>The best game plan is flexible. If your guard pull is stuffed, have a backup. If they're stalling, know how to break their grips. The ability to read and react mid-match is built through experience in competition and <strong>pressure</strong><strong>rolling</strong>.</p>"
+   ]
+  },
+  {
+   "heading": "Bracket and Weight Class Strategy",
+   "id": null,
+   "blocks": [
+    "<p>In a bracket tournament, consider energy management. Don't gas out in early rounds. Reserve your highest-effort techniques for later matches. Know your bracket — if you face a tough opponent in round 2, you may need to conserve in round 1.</p>"
+   ]
+  },
+  {
+   "heading": "Post-Match Review",
+   "id": null,
+   "blocks": [
+    "<p>Video your matches if possible. Review with your coach: what worked, what didn't, and what adjustments to make for the next tournament. Systematic post-match analysis accelerates development dramatically.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Competition Game Planning?",
+   "a": "Most practitioners develop functional competency with Competition Game Planning within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Competition Game Planning effective for beginners?",
+   "a": "Yes. Competition Game Planning is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Competition Game Planning?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Competition Game Planning?",
+   "a": "BJJ is a linked system. Competition Game Planning flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "As a brand new white belt, I'm struggling to understand how to even start thinking about a game plan for my first BJJ competition, especially if I get nervous and forget everything I learned in class?",
+   "a": "For white belts, a simple competition game plan focuses on establishing dominant positions. Prioritize securing a takedown to top position, or if you start on the bottom, focus on achieving a sweep to get on top, always aiming to maintain a stable base with hips low and chest pressure to control your opponent's center of gravity."
+  },
+  {
+   "q": "When I'm in a BJJ competition as a white belt, how can I adapt my game plan if my opponent is significantly bigger and stronger than me?",
+   "a": "Against a larger opponent, your game plan should emphasize leverage and angles over brute force. Focus on maintaining a tight guard to prevent them from passing, using your legs to create space and 'climb' your hips to their shoulders, then explosively bridging or hip escaping to create an angle for a sweep or submission, ensuring your grips are secure on their limbs."
+  },
+  {
+   "q": "I'm a white belt and I keep getting stuck in bad positions during BJJ competitions. How can I adjust my game plan to avoid being controlled and submitted?",
+   "a": "To avoid being controlled, your game plan needs to prioritize defensive posture and escape mechanics. When in a bad position, focus on creating space by extending your hips away from your opponent's pressure, using your hands to frame against their body to prevent them from collapsing your structure, and then explosively shrimp or bridge to re-establish guard or escape to a neutral position."
+  },
+  {
+   "q": "How do I adapt my game plan if my opponent is much stronger than me?",
+   "a": "Focus on timing, leverage, and positional control rather than brute force. Look for opportunities to use their strength against them, such as in sweeps or submissions that require precise movement and grip fighting."
+  },
+  {
+   "q": "What's the best way to scout my opponent before a match?",
+   "a": "Watch their previous matches if available, paying attention to their preferred positions, common submissions, and escape strategies. Note any weaknesses or predictable patterns in their attacks and defenses."
+  },
+  {
+   "q": "How important is it to have a backup game plan?",
+   "a": "Extremely important. Your primary game plan might not work against a skilled opponent or if you find yourself in an unexpected position. Having a secondary strategy allows you to adapt and maintain control of the match."
+  }
+ ],
+ "videos": [
+  "uqllMuvRTzQ"
+ ],
+ "related": [
+  "bjj-adcc-rules-complete",
+  "adcc-rules",
+  "bjj-competition-anxiety-guide",
+  "bjj-belt-system",
+  "bjj-bottom-game-mastery",
+  "bjj-game-planning-guide",
+  "bjj-game-planning-bjj",
+  "bjj-top-game-guide",
+  "bjj-technical-bjj-game",
+  "bjj-pressure-pressure-game-guide",
+  "bjj-mental-game"
+ ],
+ "notes": {},
+ "source_sha1": "4d0d6f005c5f09e535e8bb7a969716d7e87e85f6"
+}

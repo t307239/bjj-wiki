@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "slug": "bjj-defensive-bjj-guide",
+ "lang": "en",
+ "title": "Defensive BJJ Guide | BJJ App Wiki",
+ "description": "Defensive postures, escape mechanics, positional survival from guard, passing, mount, and back.",
+ "noindex": false,
+ "h1": "Defensive BJJ Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Defensive excellence enables you to survive aggressive opponents and create escape opportunities. A strong defense includes preventing position loss, maintaining composure under pressure, and executing reliable escapes.</p>"
+   ]
+  },
+  {
+   "heading": "Defensive Fundamentals",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Frame Control</strong>: Use hands and arms to create distance. A strong frame prevents sweeps and submissions.</li><li><strong>Hip Escaping</strong>: Movement away from dominant positions. Essential for guard retention and mount escape.</li><li><strong>Grip Fighting</strong>: Control opponent's grips before they establish position. Prevents arm locks and chokes.</li><li><strong>Posture Defense</strong>: Maintain good posture to prevent neck attacks. Avoid hunched shoulders.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Guard Survival",
+   "id": null,
+   "blocks": [
+    "<p>When your guard is under attack, focus on preventing pass. Use frames, control opponent's hips, maintain closed guard when possible. Know when to transition to half-guard.</p>"
+   ]
+  },
+  {
+   "heading": "Escaping Bad Positions",
+   "id": null,
+   "blocks": [
+    "<p>Every bad position has escape routes. Mount = bridge and roll. Side control = underhook and hip escape. Back control = buck and roll or sit-up escape. Practice all escapes repeatedly until they're automatic.</p>"
+   ]
+  },
+  {
+   "heading": "Defensive Mindset",
+   "id": null,
+   "blocks": [
+    "<p>Defense isn't passive. Active defense means constantly adjusting, fighting for better position, and looking for counter-attacks. Never accept a position without fighting.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Defensive Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Defensive Guide?",
+   "a": "Most practitioners develop functional competency with Defensive Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Defensive Guide effective for beginners?",
+   "a": "Yes. Defensive Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Defensive Guide?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Defensive Guide?",
+   "a": "BJJ is a linked system. Defensive Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "Why do I feel like I can't breathe when my opponent is in side control during Defensive BJJ, and how can I fix it?",
+   "a": "When your opponent is in side control, they are likely using their chest and shoulder to apply pressure directly onto your diaphragm, restricting your ability to inhale deeply. To counter this, focus on creating space by shrugging your shoulders upwards towards your ears, creating a small gap, and simultaneously driving your hips into their chest to off-balance them and relieve the direct pressure."
+  },
+  {
+   "q": "How can I prevent my opponent from passing my guard easily when I'm trying to stay defensive in Brazilian Jiu-Jitsu?",
+   "a": "To prevent guard passes, maintain a strong base by keeping your hips low and your knees bent, creating a solid foundation. Actively use your legs to control your opponent's hips and knees, preventing them from establishing a dominant posture or driving their weight forward; think of your shins as levers to push their hips away."
+  },
+  {
+   "q": "What are the most important body mechanics to use when defending a submission like an armbar from the guard in Defensive BJJ?",
+   "a": "When defending an armbar from the guard, your primary goal is to bring your hips in tight to your opponent's body, preventing them from extending your arm. Simultaneously, use your free arm to create a frame against their shoulder or bicep, stopping them from creating the necessary leverage to hyperextend your elbow."
+  },
+  {
+   "q": "What is the most important principle of BJJ defense?",
+   "a": "The most important principle is maintaining good posture and base. This prevents your opponent from easily sweeping or taking you down."
+  },
+  {
+   "q": "How do I defend against a takedown?",
+   "a": "When someone shoots for a takedown, focus on sprawling your hips back and down to create distance. Keep your weight on your opponent and try to control their head and arms."
+  },
+  {
+   "q": "What should I do if I'm stuck in side control?",
+   "a": "The primary goal is to create space and get back to guard. Use your hips to shrimp away and try to bring your knees back between you and your opponent."
+  }
+ ],
+ "videos": [
+  "uZt4c2yEETc"
+ ],
+ "related": [
+  "bjj-defensive-frames-guide",
+  "bjj-defensive-posture-guide",
+  "bjj-defensive-game-plan",
+  "bjj-defensive-guard-play"
+ ],
+ "notes": {},
+ "source_sha1": "105859e4ce7785cbc7703964a832c72da7f0592e"
+}

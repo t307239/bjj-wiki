@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "slug": "bjj-hygiene-guide",
+ "lang": "en",
+ "title": "BJJ Hygiene Guide: Preventing Ringworm & Mat Infections | BJJ App Wiki",
+ "description": "Essential BJJ hygiene: prevent ringworm, staph, mat burns and skin infections. Showering protocol, gi washing and nail care for grapplers.",
+ "noindex": false,
+ "h1": "🧼 BJJ Hygiene Guide: Stay Clean, Stay Training",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Prevent ringworm, staph and mat infections: shower protocol, gi washing, nail care and hygiene best practices for BJJ.</p>"
+   ]
+  },
+  {
+   "heading": "Why Hygiene Matters in BJJ",
+   "id": null,
+   "blocks": [
+    "<p>BJJ involves prolonged skin-to-skin contact on shared mats. This creates elevated risk for skin infections including ringworm (fungal), staph (bacterial), and impetigo. Good hygiene protects both you and your training partners and keeps you training consistently.</p>"
+   ]
+  },
+  {
+   "heading": "The BJJ Hygiene Checklist",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>When</th><th>What to Do</th></tr><tr><td>Before training</td><td>Shower, trim nails short, cover any open cuts with waterproof bandaging</td></tr><tr><td>After training</td><td>Shower within 30 minutes using antibacterial soap. Wash gi or rashguard immediately.</td></tr><tr><td>Gi care</td><td>Never wear a gi twice without washing. Hot wash, hang dry. Replace gi if persistent odor.</td></tr><tr><td>Foot care</td><td>Wear flip-flops off the mat. Treat athlete's foot immediately.</td></tr><tr><td>Skin checks</td><td>Inspect weekly for unusual spots, bumps, or rashes. Ringworm appears as a circular, scaly red ring.</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Recognizing Common Mat Infections",
+   "id": null,
+   "blocks": [
+    "<p>Ringworm: circular, itchy, scaly ring — highly contagious. Don't train until treated and cleared. Staph/MRSA: red, warm, raised bumps that may look like pimples but worsen — see a doctor immediately. Impetigo: honey-colored crusting sores — highly contagious, requires antibiotic treatment.</p>"
+   ]
+  },
+  {
+   "heading": "Your Responsibility to Training Partners",
+   "id": null,
+   "blocks": [
+    "<p>If you have any active skin infection, do not train. This isn't optional — training with an infection exposes your partners to the same risk. Most academies have explicit policies requiring practitioners to stay off the mats with active infections. Communicate with your instructor.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Hygiene Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
+    "<h3>Using Strength Over <strong>Technique</strong></h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
+    "<h3>Skipping <strong>Drilling</strong></h3>",
+    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I get rid of ringworm from BJJ?",
+   "a": "Ringworm is fungal and responds to antifungal creams (clotrimazole, terbinafine). Apply twice daily for 2-4 weeks even after the visible ring disappears. See a doctor for severe or widespread cases. Do not train until the infection is visually gone and the area is covered or healed."
+  },
+  {
+   "q": "How often should I wash my BJJ gi?",
+   "a": "After every single use. No exceptions. A gi worn twice without washing creates an environment for bacterial and fungal growth that harms you and your training partners. Have at least 2 gis so one is always clean."
+  },
+  {
+   "q": "What soap is best for BJJ hygiene?",
+   "a": "Antibacterial soap or tea tree oil-based body wash. <strong>Defense</strong> Soap is popular in the grappling community specifically for preventing mat infections. Use it on the entire body, especially skin folds and feet, within 30 minutes of training."
+  },
+  {
+   "q": "What's the most important hygiene practice before BJJ class?",
+   "a": "The absolute most important practice is showering before class. This helps remove sweat and bacteria from your skin, preventing the spread of infections to yourself and others."
+  },
+  {
+   "q": "How often should I wash my gi?",
+   "a": "You should wash your gi after every single training session. Leaving a sweaty gi in your bag is a breeding ground for bacteria and can lead to unpleasant odors and skin issues."
+  },
+  {
+   "q": "What should I do if I have a cut or scrape?",
+   "a": "Never train with an open wound. Cover any cuts or scrapes thoroughly with bandages and consider wearing a rashguard to further protect the area and prevent transmission to training partners."
+  }
+ ],
+ "videos": [
+  "UbkiJwRgTpA"
+ ],
+ "related": [
+  "bjj-adaptation-bjj",
+  "bjj-drilling-methodology",
+  "bjj-drilling-vs-rolling",
+  "bjj-flow-state-training",
+  "bjj-injury-prevention-training",
+  "bjj-mat-hygiene-guide",
+  "bjj-hydration-bjj",
+  "bjj-ibjjf-rules-complete-guide",
+  "bjj-hooks-in-back-control",
+  "bjj-ibjjf-scoring-guide",
+  "bjj-hook-sweep-details"
+ ],
+ "notes": {},
+ "source_sha1": "062e83e16c6a295509538022bc578d8ddc7d61ba"
+}

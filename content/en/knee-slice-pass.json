@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "knee-slice-pass",
+ "lang": "en",
+ "title": "Knee Slice Pass: White Belt Biomechanics Guide",
+ "description": "Master the Knee Slice Pass with this biomechanically precise guide for white belts. Learn exact grips, weight transfer, and injury prevention.",
+ "noindex": false,
+ "h1": "Knee Slice Pass: A White Belt's Biomechanical Guide",
+ "category": [
+  "Passing"
+ ],
+ "difficulty": {
+  "belt": "white/blue",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This pass initiates from a position where you are facing your opponent's legs, often in their half-guard or <a href=\"../en/closed-guard.html\">Closed Guard</a>. Its goal is to break their guard and establish side control.</p>",
+    "<p>White belts often struggle by muscling the pass or losing their base, leading to inefficient movement and potential injury.</p>",
+    "<p>The core mechanic is using your knee as a wedge to control and displace their leg, allowing your hips to drive through.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Grip:</strong> Secure a cross-collar grip with your right hand and a same-side sleeve grip (e.g., opponent's left sleeve) with your left hand.</li><li><strong>Base:</strong> Establish a wide, stable base with your feet shoulder-width apart, knees slightly bent.</li><li><strong>Hip Angle:</strong> Angle your hips towards your opponent's left side, creating a slight diagonal line.</li><li><strong>Knee Placement:</strong> Drive your right knee forward, aiming to place it just inside your opponent's left thigh, perpendicular to their hip.</li><li><strong>Weight Transfer:</strong> Shift your weight onto your right knee and the ball of your left foot, lowering your center of gravity.</li><li><strong>Hip Drive:</strong> Simultaneously, drive your hips forward and slightly down, forcing your right knee to slice between their legs.</li><li><strong>Clearing the Leg:</strong> Use your left arm to control their sleeve and prevent them from regripping, while your right arm maintains collar control.</li><li><strong>Transition to Side Control:</strong> Once their left leg is displaced, step your left foot back and drive your right shoulder into their chest, securing side control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Incorrect Knee Placement:</strong> Driving your knee directly into the opponent's shin or ankle can hyperextend their knee or cause a direct ligament tear (ACL/MCL) if they resist forcefully. The correct placement is to slice *between* their thigh and torso.</li><li><strong>Standing Up Too Early:</strong> Attempting to stand up with your opponent still in a strong guard position can lead to your lower back being strained or injured if they execute a sweep. Maintain a low base and drive forward through the pass.</li><li><strong>Over-Extending the Neck:</strong> When maintaining the collar grip, if you pull your opponent's head too far towards you while they are resisting with their legs, you can strain your neck muscles or even injure your cervical spine. Keep your head neutral and focus on driving with your hips and legs.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Hip Escape &amp; Knee Slice Motion:</strong> Practice driving your knee forward and slicing motion without a partner. (50 reps per side)</li><li><strong>Partner: Static Knee Slice Setup:</strong> Partner lies on their back, you establish grips and hip angle. Practice driving the knee and hip forward without pressure. (20 reps per side)</li><li><strong>Partner: Gentle Resistance Knee Slice:</strong> Partner offers minimal resistance (e.g., just holding your arms). Focus on the hip drive and clearing their leg. (20 reps per side, 25% resistance)</li><li><strong>Partner: Light Resistance Half-Guard Pass:</strong> Start in half-guard. Partner offers light leg resistance. Focus on the knee slice mechanics. (30 reps per side, 50% resistance)</li><li><strong>Partner: Controlled Knee Slice Pass:</strong> Work with a partner who understands the technique. Focus on executing the full pass with controlled pressure. (10 reps per side, 75% resistance)</li><li><strong>Live Rolling: Integrated Knee Slice Pass:</strong> Attempt the knee slice pass during live rolling when the opportunity arises. (5 minutes, 90-100% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>When opponent has you in half-guard and is trying to establish an underhook.</li><li>When opponent is in closed guard and you have broken their grip on your collar.</li><li>When opponent is attempting a spider guard or lasso guard and their legs are extended.</li><li><strong>PRIMARY COUNTERS:</strong></li><li><strong>Back Take:</strong> If your opponent creates space by pushing your head away, use your free arm to establish a seatbelt grip and transition to a back take.</li><li><strong>Leg Re-Guard:</strong> If the opponent successfully shucks your knee away, immediately re-establish your base and attempt to re-guard or transition to a different pass.</li><li><strong>Knee-on-Belly Transition:</strong> If you successfully displace their leg but they try to shrimp away, drive your knee onto their belly to transition to a dominant control position.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I try the Knee Slice Pass?",
+   "a": "Your knee likely hurts because you are driving it directly into the hard bone of your opponent's tibia or fibula, or you are not properly placing it inside their thigh. Ensure your knee is slicing *between* their thigh and torso, and that you are using your hips to drive forward, not just your knee's impact."
+  },
+  {
+   "q": "How can I Knee Slice Pass against a much bigger opponent?",
+   "a": "Against a larger opponent, leverage and precision are key. Focus on breaking their posture with your collar grip to create angles. Use your hip and shoulder pressure to drive *through* their leg, rather than trying to lift or push it. A strong, low base is crucial to avoid being muscled."
+  },
+  {
+   "q": "When is the best time to attempt a Knee Slice Pass from closed guard?",
+   "a": "The ideal time to attempt a Knee Slice Pass from closed guard is after you have successfully broken their posture and their legs are slightly separated. Specifically, when you can get your knee inside their thigh before they can fully clamp their guard back together. A good trigger is when they extend their legs to try and create space."
+  }
+ ],
+ "videos": [
+  "m4UI__rEDI8"
+ ],
+ "related": [
+  "guard-pass",
+  "torreando-pass",
+  "leg-drag-pass",
+  "headquarters-pass",
+  "stack-pass",
+  "half-guard",
+  "pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "72e3b8f1c73d018f9743a2f669d4b74add6d37d1"
+}

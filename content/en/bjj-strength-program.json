@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "slug": "bjj-strength-program",
+ "lang": "en",
+ "title": "BJJ Strength Training Program | BJJ App Wiki",
+ "description": "BJJ-specific strength training program — hip hinge patterns, grip strength, anti-rotation core, and periodization for BJJ athletes without sacrificing mat time.",
+ "noindex": false,
+ "h1": "BJJ Strength Training Program",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": "Primary Movement Patterns",
+   "id": null,
+   "blocks": [
+    "<p>BJJ strength prioritizes: hip hinge (deadlift, RDL), vertical pull (weighted pull-ups, lat pulldown), horizontal pull (barbell row), and anti-rotation core (Pallof press, single-leg RDL). These movements build the muscle and force production most used in BJJ.</p>"
+   ]
+  },
+  {
+   "heading": "Grip Strength Development",
+   "id": null,
+   "blocks": [
+    "<p>Grip is the limiting factor in BJJ for most athletes. Dead hangs, towel pull-ups, farmers carries, and grip-specific training (thick bar, fat gripz) directly transfer to gi grip strength. Grip training should happen at the end of workouts to avoid fatiguing mat training.</p>"
+   ]
+  },
+  {
+   "heading": "Avoiding Overtraining",
+   "id": null,
+   "blocks": []
+  },
+  {
+   "heading": "Common Mistakes in Strength Program",
+   "id": null,
+   "blocks": []
+  },
+  {
+   "heading": "Rushing the Setup",
+   "id": null,
+   "blocks": [
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>"
+   ]
+  },
+  {
+   "heading": "Using Strength Over Technique",
+   "id": null,
+   "blocks": [
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>"
+   ]
+  },
+  {
+   "heading": "Skipping Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Ignoring Defensive Reactions",
+   "id": null,
+   "blocks": [
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the most important lift for BJJ?",
+   "a": "The deadlift. It builds the entire posterior chain — glutes, hamstrings, and lower back — which is the engine of most BJJ movements including bridging, hip escapes, and shooting."
+  },
+  {
+   "q": "As a white belt starting a BJJ strength training program, what are the best exercises to build foundational grip strength for controlling opponents?",
+   "a": "Focus on exercises that directly target the forearm extensors and flexors, such as farmer's walks with heavy dumbbells or kettlebells, and plate pinches where you squeeze two weight plates together. These movements strengthen the muscles responsible for maintaining a tight grip, allowing you to control your opponent's posture and prevent them from escaping your control."
+  },
+  {
+   "q": "When implementing a BJJ strength training program as a beginner, how can I develop core stability to prevent being swept by larger training partners?",
+   "a": "Incorporate exercises like planks, side planks, and Pallof presses, ensuring you maintain a neutral spine and actively engage your transverse abdominis and obliques. This builds isometric strength in your core, creating a rigid base that resists rotational forces and prevents your opponent from using their weight to unbalance and sweep you."
+  },
+  {
+   "q": "For a white belt's BJJ strength training program, what exercises are most effective for developing the explosive hip drive needed for takedowns and guard passes?",
+   "a": "Prioritize compound movements like kettlebell swings and box jumps, focusing on a powerful triple extension through the ankles, knees, and hips. This trains your posterior chain (glutes and hamstrings) to generate rapid force, translating into a more effective and explosive hip drive for initiating takedowns or driving through your opponent's guard."
+  },
+  {
+   "q": "How many days per week should I lift for BJJ?",
+   "a": "Two sessions per week is the sweet spot for most BJJ athletes. Three sessions is possible during competition prep with reduced mat time. One session is better than none if you are training 5+ days of BJJ."
+  },
+  {
+   "q": "Will strength training make me slower on the mat?",
+   "a": "Only if you overtrain or neglect mobility. Proper strength training improves explosiveness, grip, and injury resilience without reducing speed. Keep sessions short and focused."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-adaptation-bjj",
+  "bjj-drilling-methodology",
+  "bjj-drilling-vs-rolling",
+  "bjj-flow-state-training",
+  "bjj-injury-prevention-training",
+  "bjj-strength-training-program",
+  "bjj-strength-conditioning-program",
+  "bjj-strength-in-bjj",
+  "bjj-strength-training-guide",
+  "bjj-strength-training-bjj",
+  "bjj-strength-training"
+ ],
+ "notes": {
+  "faq_answers_from_jsonld": 2
+ },
+ "source_sha1": "2ca3e2a55d460d97bd0620d0f107dab8be8226be"
+}

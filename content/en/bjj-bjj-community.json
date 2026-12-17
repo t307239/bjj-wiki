@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "bjj-bjj-community",
+ "lang": "en",
+ "title": "The BJJ Community",
+ "description": "Complete guide to The BJJ Community. Learn techniques, tips, and training methods on BJJ Wiki.",
+ "noindex": false,
+ "h1": "The BJJ Community",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers the essential concepts and techniques for this BJJ topic, from fundamentals to advanced strategies.</p>",
+    "<h3>Foundational Concepts</h3>",
+    "<p>Understand the core principles and theory behind this technique.</p>",
+    "<h3>Technical Execution</h3>",
+    "<p>Learn step-by-step how to properly execute this technique in training.</p>",
+    "<h3>Application in Sparring</h3>",
+    "<p>Integrate this technique into your live rolling and sparring sessions.</p>",
+    "<p><strong>💡 Pro Tip:</strong> Consistency beats intensity. Focus on perfect technique repetition in drilling before testing in live sparring.</p>"
+   ]
+  },
+  {
+   "heading": "Training Recommendations",
+   "id": null,
+   "blocks": [
+    "<ul><li>Drill this technique 2-3 times per week minimum</li><li>Practice both left and right side variations equally</li><li>Start with cooperative partners before adding resistance</li><li>Record yourself to identify technical errors</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Community",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Community",
+   "id": null,
+   "blocks": [
+    "<h3>Shadow Drill at Full Speed</h3>",
+    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
+    "<h3>Use a Skilled Partner</h3>",
+    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
+    "<h3>Isolate Weak Phases</h3>",
+    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
+    "<h3>Compete in Tournaments</h3>",
+    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>",
+    "<ul><li><a href=\"bjj-guard-types-guide.html\">Guard Types</a></li><li><a href=\"bjj-submission-chain-guide.html\">Submission Chains</a></li><li><a href=\"bjj-passing-styles-guide.html\">Passing Styles</a></li><li><a href=\"skill-tree.html\">Skill Tree Progress</a></li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Community?",
+   "a": "Most practitioners develop functional competency with Community within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Community effective for beginners?",
+   "a": "Yes. Community is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Community?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Community?",
+   "a": "BJJ is a linked system. Community flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "Why do I feel a sharp pain in my neck when I'm trying to escape side control using the shrimp movement in BJJ?",
+   "a": "This often happens when you're not properly bracing your head against the mat or your opponent's shoulder. Ensure your chin is tucked, and actively use your neck muscles to create a stable base, pushing your head into the surface to absorb impact and prevent hyperextension."
+  },
+  {
+   "q": "How can I effectively use the knee-on-belly position to control a much larger and stronger opponent in BJJ?",
+   "a": "To maximize pressure and control against a heavier opponent on knee-on-belly, drive your knee deep into their solar plexus, creating discomfort and limiting their breathing. Simultaneously, extend your hips forward and maintain a strong base with your supporting leg, using your body weight to pin them down."
+  },
+  {
+   "q": "What's the best way to prevent my opponent from passing my guard when they're much heavier and have a strong grip on my pants?",
+   "a": "When a heavier opponent grips your pants for a guard pass, focus on actively breaking their posture by pulling their head down towards your chest with your arms. Simultaneously, use your hips to create space and re-engage your legs, either by shrimping out or by bringing your knee inside their hip to establish a strong guard retention position."
+  },
+  {
+   "q": "What is the BJJ community?",
+   "a": "The BJJ community refers to the collective group of practitioners, instructors, and academies worldwide who share a passion for Brazilian Jiu-Jitsu. It's a supportive network built on mutual respect and the shared journey of learning and improving."
+  },
+  {
+   "q": "How can I get involved in the BJJ community?",
+   "a": "The best way to get involved is to join a reputable academy and participate regularly in classes and open mat sessions. Engaging with your training partners, attending seminars, and supporting other gyms are also great ways to become part of the community."
+  },
+  {
+   "q": "Why is the BJJ community important?",
+   "a": "The BJJ community is crucial for growth, learning, and safety. It provides a supportive environment for practitioners of all levels to learn from each other, push their boundaries, and build lasting friendships, all while fostering a culture of respect and humility."
+  }
+ ],
+ "videos": [
+  "tNIOSiCMzFw"
+ ],
+ "related": [],
+ "notes": {},
+ "source_sha1": "ad11d36e150a74ac0e64ee696e38e697fab9bf3f"
+}

@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-passing-advanced",
+ "lang": "en",
+ "title": "BJJ Advanced Guard Passing | BJJ App Wiki",
+ "description": "Master advanced BJJ guard passing: the leg drag, torreando pass, headquarters position, and how to chain passes against modern guard players.",
+ "noindex": false,
+ "h1": "⚡ BJJ Advanced Guard Passing",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master advanced BJJ guard passing: the leg drag, torreando pass, headquarters position, and how to chain passes against modern guard players.</p>"
+   ]
+  },
+  {
+   "heading": "The Modern Passing Framework",
+   "id": null,
+   "blocks": [
+    "<p>Advanced guard passing in modern BJJ revolves around three key systems: the leg drag (control the leg, bypass the guard), torreando (redirect hips), and headquarters position (the universal passing hub that connects all passes). Master all three and you control the entire passing game.</p>"
+   ]
+  },
+  {
+   "heading": "The Leg Drag Pass",
+   "id": null,
+   "blocks": [
+    "<ol><li>Control the DLR or butterfly hook with both hands</li><li>Drag the leg across your body to your hip — their leg now points away</li><li>Their guard is disconnected — their knee can't engage</li><li>Pass to either side: knee cut (nearside) or step over (farside)</li></ol>"
+   ]
+  },
+  {
+   "heading": "Headquarters Position (HQ)",
+   "id": null,
+   "blocks": [
+    "<p>HQ is the universal entry position: inside knee on the mat, outside knee up, controlling the near hip. From HQ you can: leg drag left, leg drag right, knee cut, jump over, or torreando to either side. All passes are connected through HQ.</p>"
+   ]
+  },
+  {
+   "heading": "Chaining Passes",
+   "id": null,
+   "blocks": [
+    "<p><strong>💡 Pass chains:</strong> Leg drag → they recover DLR → torreando → they frame → knee cut → they take underhook → smash. Every defense creates a new attack. Never stop moving.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is headquarters position in BJJ?",
+   "a": "Headquarters (HQ) is a standing/kneeling passing position where one knee is inside between their legs and one knee is raised outside. It's the central hub from which you can transition to any pass."
+  },
+  {
+   "q": "What is the best pass against de la riva guard?",
+   "a": "The leg drag is specifically designed to defeat DLR by removing the hook's connection to your hip. Once the leg is dragged, you can pass to either side before they can reset."
+  },
+  {
+   "q": "How do I chain guard passes?",
+   "a": "Train transitions: when your primary pass is blocked, have the counter ready. Leg drag → knee cut → smash → over-under are a natural chain. Practice the transitions more than individual passes."
+  },
+  {
+   "q": "When is the best time to transition from a pressure pass to a knee slice when facing a strong guard?",
+   "a": "You transition when your opponent starts to base out with their legs to counter your pressure. This is your opportunity to change the angle and slice your knee through, forcing them to readjust their base."
+  },
+  {
+   "q": "How do I maintain control of my opponent's hips during an advanced guard pass like the Torreando pass?",
+   "a": "Focus on keeping your chest tight to their hip and using your free arm to control their far leg or hip. This prevents them from re-guarding or creating space to shrimp away."
+  },
+  {
+   "q": "What are common mistakes to avoid when attempting advanced guard passes against experienced grapplers?",
+   "a": "A common mistake is overcommitting to one pass and telegraphing your intentions, allowing your opponent to counter. Always maintain a balanced posture and be ready to switch to a different pass if your initial attempt is stuffed."
+  }
+ ],
+ "videos": [
+  "7xzIfsXYduY"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "23a6523b613087d42d0e274f39159c292b4497a7"
+}

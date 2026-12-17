@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "slug": "bjj-triangle-choke-guide",
+ "lang": "en",
+ "title": "BJJ Triangle Choke: Complete Guide to Setup, Finish, and Variations | BJJ App Wiki",
+ "description": "Master the BJJ triangle choke: setup from closed guard, arm across, angle adjustment, finish mechanics, and triangle variations.",
+ "noindex": false,
+ "h1": "🔺 BJJ Triangle Choke: Complete Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Setup, finish mechanics, and variations for the most versatile choke in BJJ.</p>"
+   ]
+  },
+  {
+   "heading": "Why the Triangle is the Most Versatile Choke in BJJ",
+   "id": null,
+   "blocks": [
+    "<p>The triangle choke works from guard, mount, back, and from top positions. It combines a blood choke (carotid compression) with a neck crank element, making it effective even against large opponents. Once mastered, the triangle opens a universe of combination attacks — armbar, omoplata, and wristlock all flow naturally from triangle attempts.</p>"
+   ]
+  },
+  {
+   "heading": "Triangle Setup from Closed Guard",
+   "id": null,
+   "blocks": [
+    "<ol><li>Break posture (collar drag or sleeve control)</li><li>Control opposite sleeve (right hand grips left sleeve)</li><li>Shoot left leg over right shoulder — the leg shoots to the same side as the controlled sleeve</li><li>Lock figure-4: left ankle behind right knee</li><li>Cut angle by turning hips 45° away</li><li>Pull head down and extend hips to finish</li></ol>",
+    "<p><strong>⚠️ Common mistake:</strong> Shooting the leg to the WRONG side. The leg shoots to the SAME side as the arm that is across. If you control the left sleeve, shoot the RIGHT leg over.</p>"
+   ]
+  },
+  {
+   "heading": "Making It Tight: The Three Keys",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Arm across centerline:</strong> The trapped arm must be fully across — shoulder at the neck, not the arm at the neck</li><li><strong>Angle:</strong> Turn 45° away from the trapped arm; this puts your leg bone directly on the carotid artery</li><li><strong>Head down:</strong> Pull opponent's head toward your hip; this closes the gap and completes the squeeze</li></ul>"
+   ]
+  },
+  {
+   "heading": "Triangle Variations",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Variation</th><th>Entry</th><th>Use Case</th></tr><tr><td>Guard triangle</td><td>Closed/open guard</td><td>Most common</td></tr><tr><td>Inverted triangle</td><td>Upside down when opponent stacks</td><td>Stack defense</td></tr><tr><td>Triangle from mount</td><td>When opponent defends choke from top</td><td>Mount finishing</td></tr><tr><td>Triangle from back</td><td>Body triangle → leg triangle transition</td><td>Back control finishing</td></tr><tr><td>Flying triangle</td><td>From standing, jumping</td><td>Advanced / No-gi</td></tr></table>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my triangle feel loose even when locked?",
+   "a": "Usually angle. Most failed triangles are aimed at the neck rather than at the carotid artery. Turn 45° away from the trapped arm and make sure your THIGH (not knee) is pressing into the side of the neck. If your knee is what is pressing, you are not at the right angle."
+  },
+  {
+   "q": "What do I do when opponent stacks in my triangle?",
+   "a": "Hip escape to one side (do not fight the stack directly), or switch to inverted triangle by posting on your shoulder and inverting. The key is to not tighten your triangle while being stacked — this lets them drive further in."
+  },
+  {
+   "q": "Can the triangle be finished in no-gi?",
+   "a": "Yes — the triangle is equally effective gi and no-gi. In no-gi, you lose collar grips for the setup but the same arm-across principle applies. Control the wrist instead of sleeve, use underhooks to set up the angle, and the finish mechanics are identical."
+  },
+  {
+   "q": "How do I finish the triangle choke when my opponent is defending by stacking?",
+   "a": "When your opponent stacks, try to bring your hips back and away from them, creating space. This will help you secure the choke by tightening your legs around their neck and arm. Look to extend your legs to cut off blood flow."
+  },
+  {
+   "q": "What's the best way to prevent my opponent from passing my guard when I'm setting up a triangle?",
+   "a": "Maintain tight hip control and use your legs to actively push and frame against their hips and shoulders. Keep your knees close to your body and use your foot on their hip to prevent them from getting past your legs."
+  },
+  {
+   "q": "My triangle choke feels loose, what am I doing wrong?",
+   "a": "Ensure your shin is across your opponent's throat, not their face, and that your ankle is locked behind their knee. Tighten your grip on your own shin and pull your knee towards your chest, while simultaneously pushing your hips forward to create pressure."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "anaconda-choke",
+  "arm-triangle-choke",
+  "baseball-choke",
+  "bjj-anaconda-choke-guide",
+  "bjj-anaconda-choke",
+  "bjj-baseball-bat-choke-guide"
+ ],
+ "notes": {},
+ "source_sha1": "55b1e029cacd4f3f92e5066099dc964cd9e26f74"
+}

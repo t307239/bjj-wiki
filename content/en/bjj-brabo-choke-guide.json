@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-brabo-choke-guide",
+ "lang": "en",
+ "title": "Brabo Choke: Side Control & Entries",
+ "description": "Learn the brabo choke from side control — grip variations, belt control, and transitions.",
+ "noindex": false,
+ "h1": "Brabo Choke: Side Control & Entries",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>The brabo choke (also called bravo) is a <strong>submission</strong> from side control using collar control and <strong>belt</strong><strong>pressure</strong>.</p>"
+   ]
+  },
+  {
+   "heading": "Setup from Side Control",
+   "id": null,
+   "blocks": [
+    "<p>From side control, secure a collar <strong>grip</strong> on the far side. Use your other hand to control their belt or hip, creating maximum pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Grip Mechanics",
+   "id": null,
+   "blocks": [
+    "<ul><li>Far side collar grip with fingers deep</li><li>Belt or hip control with near side arm</li><li>Drive body weight downward</li></ul>"
+   ]
+  },
+  {
+   "heading": "Finishing Position",
+   "id": null,
+   "blocks": [
+    "<p>Keep your chest pressured into their chest. The combination of collar and hip pressure makes this choke very effective.</p>"
+   ]
+  },
+  {
+   "heading": "Common Escapes",
+   "id": null,
+   "blocks": [
+    "<p>Opponents can defend by <strong>bridging</strong>, turning away, or creating space with their legs.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Brabo Choke Guide?",
+   "a": "Most practitioners develop functional competency with Brabo Choke Guide within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Brabo Choke Guide effective for beginners?",
+   "a": "Yes. Brabo Choke Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Brabo Choke Guide?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Brabo Choke Guide?",
+   "a": "BJJ is a linked system. Brabo Choke Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "When I try to set up the Brabo choke from side control, my opponent's arm seems to always slip out, what am I doing wrong biomechanically?",
+   "a": "Ensure your shoulder is firmly planted against their neck, creating a wedge that prevents their arm from sliding out. Your chest should be pressing into their upper chest and shoulder, limiting their ability to create space and shrimp away."
+  },
+  {
+   "q": "How can I generate enough pressure for a Brabo choke from side control against someone significantly larger than me?",
+   "a": "Focus on driving your hip into their hip to prevent them from turning into you, and use your shoulder to create a tight seal around their neck, cutting off blood flow. Arch your back and pull your opponent's head towards your chest, using your lats to create a powerful squeezing action."
+  },
+  {
+   "q": "What's the correct body positioning to avoid giving up my back when I'm trying to transition to a Brabo choke from side control?",
+   "a": "Maintain hip-to-hip connection by keeping your hips low and driving your hip bone into their hip bone, preventing them from hip escaping and turning. Your chest should remain heavy on their chest and shoulder, and your head should be positioned to control their posture and prevent them from posturing up to escape."
+  },
+  {
+   "q": "What is the main difference between a Brabo choke and a standard arm triangle?",
+   "a": "The Brabo choke, also known as the darce choke, involves securing the opponent's head and arm with your own arm and then using your other arm to cinch the choke. A standard arm triangle typically involves trapping the opponent's arm across their neck and then driving your shoulder into their carotid artery."
+  },
+  {
+   "q": "How do I prevent my opponent from defending the Brabo choke from side control?",
+   "a": "Focus on maintaining tight chest-to-chest pressure and controlling their hips to prevent them from turning into you. As you initiate the choke, use your free arm to push their head away or control their bicep to limit their ability to create space."
+  },
+  {
+   "q": "What are common mistakes when applying the Brabo choke from side control?",
+   "a": "A common mistake is not securing the opponent's head and arm tightly enough, allowing them to escape or create space. Another error is rushing the finish; ensure you have a solid base and proper body positioning before applying pressure, otherwise, you might lose control."
+  }
+ ],
+ "videos": [
+  "tja1ct3Ps94"
+ ],
+ "related": [
+  "anaconda-choke",
+  "arm-triangle-choke",
+  "baseball-choke",
+  "bjj-anaconda-choke-guide",
+  "bjj-anaconda-choke",
+  "bjj-baseball-bat-choke-guide"
+ ],
+ "notes": {},
+ "source_sha1": "17913ef806e05b366dddc19f78dc88c848bef25a"
+}

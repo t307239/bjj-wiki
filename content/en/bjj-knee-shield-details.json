@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "slug": "bjj-knee-shield-details",
+ "lang": "en",
+ "title": "Knee Shield Details",
+ "description": "In-depth guide to knee shield positioning, maintenance, and sweep setups",
+ "noindex": false,
+ "h1": "Knee Shield Details",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers knee shield details. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master knee shield details through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Knee Shield Details?",
+   "a": "Most practitioners develop functional competency with Knee Shield Details within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Knee Shield Details effective for beginners?",
+   "a": "Yes. Knee Shield Details is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Knee Shield Details?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Knee Shield Details?",
+   "a": "BJJ is a linked system. Knee Shield Details flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What is the main purpose of the knee shield in BJJ?",
+   "a": "The knee shield is primarily a defensive tool used to create space and prevent your opponent from passing your guard. It acts as a barrier, making it difficult for them to establish control and advance their position."
+  },
+  {
+   "q": "How do I effectively use my knee shield to create space?",
+   "a": "To create space, extend your knee shield leg straight and drive your heel into your opponent's hip or thigh. Simultaneously, use your free leg and arm to push off their body, creating distance and allowing you to re-establish your guard or escape."
+  },
+  {
+   "q": "Can the knee shield be used offensively?",
+   "a": "While primarily defensive, the knee shield can be transitioned into offensive attacks. Once you've created space, you can use it to set up sweeps, submissions, or to shrimp out and regain a stronger guard position."
+  },
+  {
+   "q": "Why do I feel like my opponent is crushing my ribs when I try to use the knee shield from guard?",
+   "a": "This often happens when your knee shield is too flat and perpendicular to your opponent's hips. To create space and protect your ribs, actively flex your hip to bring your knee closer to your chest, and angle your shin across their torso, creating a tight wedge with your heel digging into their hip crease."
+  },
+  {
+   "q": "How can I effectively use my knee shield to prevent my opponent from passing my guard when they are much bigger than me?",
+   "a": "Against a larger opponent, focus on using your knee shield as a lever to create distance and off-balance them. Drive your knee forcefully into their hip and use your heel to hook their opposite leg, creating a fulcrum to push them away and prevent them from establishing a strong base."
+  },
+  {
+   "q": "My knee shield feels weak and my opponent keeps getting around it, what am I doing wrong with my leg positioning?",
+   "a": "Ensure your knee shield isn't just passively resting; actively engage your hip flexors and glutes to create tension. Drive your knee forward and slightly upwards towards their shoulder while simultaneously digging your heel into their hip crease, creating a strong, active barrier that resists inward pressure."
+  }
+ ],
+ "videos": [
+  "mPDafcPeF7s"
+ ],
+ "related": [
+  "ankle-lock",
+  "bjj-straight-ankle-lock-finish",
+  "bjj-calf-slicer-guide",
+  "bjj-inside-heel-hook-guide",
+  "bjj-knee-injury-prevention",
+  "knee-shield",
+  "bjj-knee-cut-details",
+  "bjj-elbow-knee-shield",
+  "knee-on-belly",
+  "knee-bar",
+  "bjj-shrimping-details"
+ ],
+ "notes": {},
+ "source_sha1": "2c2a06c0c1f3efa168b91db0f4b5a4a67f99fa9e"
+}

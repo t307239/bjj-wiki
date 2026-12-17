@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "slug": "bjj-combat-base-guide",
+ "lang": "en",
+ "title": "Combat Base: BJJ Passing & Control Position",
+ "description": "Combat base position in BJJ — knee-up posture for guard passing, preventing sweeps, and attacking from the half guard top position.",
+ "noindex": false,
+ "h1": "Combat Base: BJJ Passing & Control Position",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Combat base is a specific posture used in half guard passing and closed guard passing. With one knee up and one knee down, it creates a stable base that resists sweeps while providing passing options and submission threats.</p>"
+   ]
+  },
+  {
+   "heading": "Combat Base Setup",
+   "id": null,
+   "blocks": [
+    "<p>From inside someone's half guard or closed guard, establish combat base by placing one foot flat on the mat (knee up) and kneeling on the other knee. Your weight sits centered between both legs.</p>",
+    "<ul><li>One knee planted on the mat</li><li>Other foot flat on mat, knee elevated</li><li>Hips centered, weight balanced</li><li>Hands free to control or attack</li></ul>",
+    "<p><strong>💡 Pro Tip:</strong> Combat base defeats the scissor sweep and basic butterfly sweep. Use it whenever you feel your base threatened in half guard.</p>"
+   ]
+  },
+  {
+   "heading": "Combat Base vs Sweeps",
+   "id": null,
+   "blocks": [
+    "<p>The combat base counters many guard sweeps because it spreads your weight over a wider base. The elevated knee prevents them from inserting their knee shield effectively.</p>"
+   ]
+  },
+  {
+   "heading": "Attacking from Combat Base",
+   "id": null,
+   "blocks": [
+    "<p>From combat base, you can attack kimura and darce chokes by controlling their near arm. The position also sets up guard passes by loading weight toward their legs.</p>"
+   ]
+  },
+  {
+   "heading": "Combat Base in Closed Guard",
+   "id": null,
+   "blocks": [
+    "<p>When you stand to break closed guard, dropping back to combat base (instead of fully standing) maintains guard control while allowing posture recovery and arm attacks.</p>"
+   ]
+  },
+  {
+   "heading": "Transitioning Out",
+   "id": null,
+   "blocks": [
+    "<p>Transition from combat base to a full guard pass by driving your knee-up knee toward the mat and using a knee slice or leg drag entry.</p>",
+    "<p>See also: <a href=\"half-guard.html\">Half Guard Top Guide</a>, <a href=\"bjj-technical-standup-guide.html\">Technical Standup Guide</a>, <a href=\"bjj-guard-break-guide.html\">Guard Break Guide</a>, <a href=\"bjj-posture-in-guard.html\">Posture in Guard</a></p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my opponent keep getting back to their feet when I try to pass their guard using Combat Base?",
+   "a": "Your opponent is likely recovering their base because your hips are too far away, allowing them to establish a solid frame with their hands on your hips and feet on your knees. To prevent this, maintain tight hip pressure by driving your chest into their hips and keeping your base legs bent and close to their body, preventing them from creating distance."
+  },
+  {
+   "q": "How can I effectively control my opponent's hips and prevent them from shrimping away when I'm in Combat Base during a pass?",
+   "a": "To stifle their shrimping, anchor your knee closest to their hips firmly onto the mat while simultaneously driving your opposite hip down towards their hip. This creates a stable base and limits their ability to generate the necessary leverage to push away."
+  },
+  {
+   "q": "What is the correct way to transition from Combat Base to a side control pin without giving up my position?",
+   "a": "As you drive forward in Combat Base, flatten your body by extending your hips towards the mat and collapsing your chest onto your opponent's torso. Simultaneously, bring your trailing leg forward to secure a strong chest-to-chest connection, establishing a stable side control position before they can recover their guard."
+  },
+  {
+   "q": "What is Combat Base in BJJ and why is it important for passing?",
+   "a": "Combat Base is a defensive and transitional position where you are on your hands and knees, but with one knee up and the other foot planted, creating a stable base. It's crucial for passing because it allows you to safely navigate around your opponent's legs while maintaining control and preventing them from easily sweeping or submitting you."
+  },
+  {
+   "q": "How do I transition from Combat Base to a dominant passing position?",
+   "a": "From Combat Base, you want to use your elevated knee to create pressure and off-balance your opponent. You can then drive forward, using your hands to push their hips or legs away, and step your free leg through to establish side control or knee-on-belly."
+  },
+  {
+   "q": "What are common mistakes people make when using Combat Base for passing?",
+   "a": "A common mistake is staying too flat or too high on your knees, making you vulnerable to sweeps and less effective in applying pressure. Another error is not committing to the pass, hesitating to drive forward and create space, which allows the opponent to recover their guard."
+  }
+ ],
+ "videos": [
+  "f5Oef5PwV10"
+ ],
+ "related": [],
+ "notes": {},
+ "source_sha1": "cf0636a1321289de183983af8d7bc859ffe53adc"
+}

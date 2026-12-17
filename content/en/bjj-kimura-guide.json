@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "slug": "bjj-kimura-guide",
+ "lang": "en",
+ "title": "BJJ Kimura: Setup, Finish, and Kimura Trap System | BJJ App Wiki",
+ "description": "Master the BJJ kimura: double wrist lock mechanics, entries from guard and side control, the kimura trap, and finishing against defense.",
+ "noindex": false,
+ "h1": "🔑 BJJ Kimura: Complete Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Double wrist lock mechanics, kimura trap, and entries from guard, top, and back.</p>"
+   ]
+  },
+  {
+   "heading": "The Kimura: A Submission and a Control System",
+   "id": null,
+   "blocks": [
+    "<p>The kimura (double wristlock/ude garami) is unique: it is both a submission and a positional control system. The \"kimura trap\" uses a kimura grip to maintain position, sweep, and transition even when the immediate submission is defended. Understanding the kimura as a system rather than a single technique unlocks enormous offensive potential.</p>"
+   ]
+  },
+  {
+   "heading": "Kimura Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>The kimura attacks the shoulder's internal rotation limit. The trapped arm rotates internally (thumb toward opponent's back) until the shoulder cannot rotate further, then the elbow joint is compressed. The finish requires:</p>",
+    "<ul><li>Your near hand grips their wrist (from below)</li><li>Far hand grips your near wrist to create a figure-4</li><li>Arm bent at 90° (important — this maximizes torque)</li><li>Drive the hand toward their back, away from your body</li></ul>"
+   ]
+  },
+  {
+   "heading": "Kimura from Closed Guard",
+   "id": null,
+   "blocks": [
+    "<ol><li>Isolate near arm — push it to the outside with hip escape</li><li>Establish wrist grip from below, figure-4 grip</li><li>Open guard, hip escape to far side</li><li>Sit up and rotate elbow over their wrist</li><li>Finish by driving hand behind their back</li></ol>"
+   ]
+  },
+  {
+   "heading": "Kimura Trap from Side Control",
+   "id": null,
+   "blocks": [
+    "<p>Lock the kimura grip from side control. Instead of immediately going for the submission, use it to:</p>",
+    "<ul><li>Control their movement (they cannot bridge, shrimp, or turn)</li><li>Walk around to north-south for armbar finish</li><li>Take the back when they try to turn away</li><li>Step over to mount while maintaining grip</li></ul>",
+    "<p><strong>💡 Kimura trap principle:</strong> Never let go of the kimura grip. If they straighten the arm (defending submission), walk to north-south and finish the armbar. If they turn away, follow to the back. The kimura grip controls everything.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I finish the kimura against someone who clasps their hands?",
+   "a": "Clasping hands (defending kimura) is common. Solutions: take the back (they give up back trying to clasp), walk to north-south armbar (straightened arm becomes armbar), or break the grip by using your elbow to pry their top hand off while driving the trapped arm with your body weight."
+  },
+  {
+   "q": "What is the kimura trap?",
+   "a": "The kimura trap is a positional system built around maintaining the kimura grip. Once you have a kimura grip, you do not go for the submission immediately — instead you use the grip as a control handle to transition between back takes, armbars, and sweeps. Developed most notably by Gordon Ryan and Danaher."
+  },
+  {
+   "q": "Kimura vs omoplata — which is better?",
+   "a": "They target the same joint (shoulder) from different directions. Kimura gives you more positional control and can be used from top and bottom. Omoplata is a guard-specific technique but allows a sweep even when the submission fails. Learn both — they complement each other."
+  },
+  {
+   "q": "How do I prevent my opponent from escaping the Kimura grip?",
+   "a": "To prevent escapes, focus on maintaining tight control of the wrist and elbow. Use your body weight to pin their arm to the mat and consider switching your grip to a gable grip or figure-four for added security."
+  },
+  {
+   "q": "What are the common mistakes beginners make with the Kimura?",
+   "a": "Common mistakes include not securing a strong grip, allowing the opponent to turn into you, or applying pressure too early. It's crucial to establish a solid base and control before initiating the submission attempt."
+  },
+  {
+   "q": "When is the best time to transition to other submissions from a Kimura attempt?",
+   "a": "If your opponent defends the Kimura by stacking or turning into you, look for opportunities to transition to an armbar or a sweep. Anticipating their defensive movements will open up new submission and positional advantages."
+  }
+ ],
+ "videos": [
+  "iiF0S-B_81o"
+ ],
+ "related": [
+  "bjj-kimura-details-bjj",
+  "bjj-kimura-from-top",
+  "bjj-kimura-system",
+  "bjj-kimura-to-guillotine",
+  "bjj-kimura-trap-guide",
+  "bjj-kimura-trap-system"
+ ],
+ "notes": {},
+ "source_sha1": "d0bd5a8449ec5c50aaedf05bda6e61a77a2a62bd"
+}

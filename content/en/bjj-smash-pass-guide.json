@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "slug": "bjj-smash-pass-guide",
+ "lang": "en",
+ "title": "Smash Pass Guide: Direct Pressure & Leg Drag",
+ "description": "Smash pass mechanics — level change, hip driving, leg drag finishes, pressure principles, and defending the smash pass.",
+ "noindex": false,
+ "h1": "Smash Pass Guide: Direct Pressure & Leg Drag",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The smash pass is a direct, high-pressure guard passing technique that uses bodyweight and hip control to flatten the opponent and create passing opportunities. Often combined with leg drag mechanics for finishing, it's one of the most direct passing systems.</p>"
+   ]
+  },
+  {
+   "heading": "Core Concept",
+   "id": null,
+   "blocks": [
+    "<p>The smash pass relies on dropping your weight directly onto the opponent's legs to limit their mobility, then driving around to side control or using leg drag techniques to finish the pass. It's less technical than footwork-based passes and more about pressure and positioning.</p>"
+   ]
+  },
+  {
+   "heading": "Initiating the Smash",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start in passing position with some pressure</li><li>Lower your level and drop your weight onto opponent's legs</li><li>Keep your hips low and pressure constant</li><li>As the opponent is flattened, begin driving around or leg dragging</li></ol>"
+   ]
+  },
+  {
+   "heading": "Pressure Principles",
+   "id": null,
+   "blocks": [
+    "<p>Weight distribution is critical. You want your weight distributed across the opponent's legs, not concentrated on one point. Keep moving — static pressure invites defensive adjustments. Move your hips and adjust pressure points constantly to prevent the opponent from mounting a defense.</p>"
+   ]
+  },
+  {
+   "heading": "Leg Drag Finish",
+   "id": null,
+   "blocks": [
+    "<p>From the smash position, wrap one of the opponent's legs across your body (leg drag). As you drag the leg across your chest, transition to side control. This is the classic smash → leg drag finish sequence.</p>"
+   ]
+  },
+  {
+   "heading": "Smash to Side Control Finish",
+   "id": null,
+   "blocks": [
+    "<p>Alternatively, after achieving pressure with the smash, step around directly into side control without the leg drag intermediate step. This is faster but requires precise timing.</p>",
+    "<p><strong>⚡ Pro Tip:</strong> The smash pass is extremely effective in the gi because fabric weight adds to your pressure. In no-gi, the smash still works but requires more active pressure maintenance because there's no fabric helping hold the opponent's legs down.</p>"
+   ]
+  },
+  {
+   "heading": "Frequently Asked Questions",
+   "id": null,
+   "blocks": [
+    "<p><strong>Is smash pass effective in no-gi?</strong></p>",
+    "<p>Yes, but different. The mechanics remain the same, but you must apply more active pressure maintenance because there's no gi fabric to help compress the guard. No-gi smash passes also require sharper weight transitions.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my opponent keep escaping my Smash Pass Guide: Direct Pressure & Leg Drag by shrimping away?",
+   "a": "Your opponent is likely shrimping because your chest pressure isn't effectively pinning their hips. To counter this, drive your sternum directly into their hip bone and keep your shoulder socket lower than their hip, preventing them from creating space to shrimp."
+  },
+  {
+   "q": "How can I maintain control during the Smash Pass Guide: Direct Pressure & Leg Drag if my opponent's legs are really long and hard to trap?",
+   "a": "When facing longer legs, focus on driving your forearm deep into their thigh crease, almost to the hip joint, to control the leg. Simultaneously, use your other arm to secure their ankle, preventing them from using their limb length to create distance."
+  },
+  {
+   "q": "My Smash Pass Guide: Direct Pressure & Leg Drag feels weak and I can't get past their guard, what am I doing wrong with my body positioning?",
+   "a": "You're likely not generating enough downward force. Ensure your hips are lower than your opponent's, and drive your weight through your chest and shoulder directly onto their hips, creating a heavy base that makes it difficult for them to bridge or shrimp."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-ashi-from-passing",
+  "bjj-back-step-pass",
+  "bjj-bullfighter-pass-guide",
+  "bjj-cartwheel-pass-technique",
+  "bjj-counter-leg-drag-pass",
+  "bjj-counter-pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "b9ace916ae4addc89d201bc571fd881c042508a2"
+}

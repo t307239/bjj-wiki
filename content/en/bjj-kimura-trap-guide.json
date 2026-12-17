@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-kimura-trap-guide",
+ "lang": "en",
+ "title": "Kimura Trap Guide | BJJ App Wiki",
+ "description": "Master kimura trap techniques for controlling opponents and setting up submissions from various positions.",
+ "noindex": false,
+ "h1": "Kimura Trap Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master kimura trap techniques for controlling opponents and setting up submissions from various positions. This comprehensive guide covers fundamental and advanced techniques used by elite competitors worldwide.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the foundational principles is essential for developing proficiency in this technique:</p>",
+    "<ul><li>Proper body positioning and weight distribution</li><li><strong>Grip</strong> control and hand placement sequencing</li><li>Hip movement and momentum generation</li><li>Timing and rhythm development</li><li><strong>Pressure</strong> management and control principles</li></ul>"
+   ]
+  },
+  {
+   "heading": "Technical Setup",
+   "id": null,
+   "blocks": [
+    "<p>Master the setup phase with attention to detail and precise positioning:</p>",
+    "<ul><li>Entry positioning and grip establishment</li><li>Control point development and sequencing</li><li>Pressure application and weight distribution</li><li>Transition mechanics and flow systems</li><li>Defense and counter-positioning strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Advanced Applications",
+   "id": null,
+   "blocks": [
+    "<p>Develop higher-level proficiency through advanced applications and combinations:</p>",
+    "<ul><li>Competition-proven combinations and sequences</li><li>Pressure-based control systems</li><li>Advanced grip variations and modifications</li><li><strong>No-gi</strong> adaptations and transitions</li><li>High-level timing and sensitivity development</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training and Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Build proficiency through structured training and deliberate <strong>drilling</strong>:</p>",
+    "<ul><li>Solo drilling progressions and exercises</li><li>Partner drilling systems and setups</li><li>Positional <strong>sparring</strong> protocols</li><li>Flow <strong>rolling</strong> and free sparring integration</li><li>Competition preparation strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes and Corrections",
+   "id": null,
+   "blocks": [
+    "<p>Avoid typical errors that limit effectiveness and create vulnerabilities:</p>",
+    "<ul><li>Improper body positioning and alignment</li><li>Inadequate grip control and hand placement</li><li>Incorrect weight distribution and pressure</li><li>Poor timing and rhythm development</li><li>Defensive vulnerabilities and counter-positioning</li></ul>",
+    "<p>Consistent practice of these techniques develops the muscle memory and sensitivity needed for reliable performance under pressure.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles' involve in this context?",
+   "a": "The core principles phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Technical Setup' involve in this context?",
+   "a": "The technical setup phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Advanced Applications' involve in this context?",
+   "a": "The advanced applications phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Training and Drilling' involve in this context?",
+   "a": "The training and drilling phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What's the main goal of the Kimura trap?",
+   "a": "The primary goal is to control your opponent's arm and prevent them from escaping or posturing up. It sets up a variety of submissions and sweeps by limiting their defensive options."
+  },
+  {
+   "q": "How do I prevent my opponent from rolling out of the Kimura trap?",
+   "a": "To prevent a roll, maintain tight hip control and use your legs to 'hug' their hips, preventing them from creating space. Keep your weight distributed forward, making it difficult for them to generate momentum."
+  },
+  {
+   "q": "When is the best time to transition from the Kimura trap to a submission?",
+   "a": "Transition when you feel your opponent is trapped and unable to defend effectively, often when they've committed to a specific escape. Look for opportunities to attack with the Kimura submission itself, or transition to armbars or other attacks if they defend the initial grip."
+  },
+  {
+   "q": "I'm struggling to get the Kimura Trap to lock up properly, my opponent just seems to be able to defend it easily, what am I doing wrong with my body mechanics?",
+   "a": "Ensure your shoulder is driving *into* your opponent's neck, not just pulling their arm. Simultaneously, use your hips to create a fulcrum, pushing your hips towards their head while keeping your own body tight to their shoulder line."
+  },
+  {
+   "q": "When I try to finish the Kimura Trap, my opponent's arm feels too loose and I can't get the leverage, how can I tighten it up for a submission?",
+   "a": "Focus on squeezing your opponent's bicep with your chest and forearm, creating a 'sandwich' effect that restricts their arm's movement. Simultaneously, drive your hips forward to increase the rotational pressure on their shoulder joint."
+  },
+  {
+   "q": "I feel like I'm using too much brute strength to apply the Kimura Trap and it's tiring me out quickly, what are the key biomechanical principles for an efficient finish?",
+   "a": "The Kimura Trap relies on leverage, not strength; think of using your opponent's own body against them. Drive your hips towards their head to create a strong base and use your shoulder to control their posture, then apply a controlled, rotational pull with your arm."
+  }
+ ],
+ "videos": [
+  "p-6lmaseoGI"
+ ],
+ "related": [
+  "bjj-kimura-details-bjj",
+  "bjj-kimura-from-top",
+  "bjj-kimura-guide",
+  "bjj-kimura-system",
+  "bjj-kimura-to-guillotine",
+  "bjj-kimura-trap-system"
+ ],
+ "notes": {},
+ "source_sha1": "0a2d9c51bc270672d5cf13c6b5f41b1bd1e5c10e"
+}

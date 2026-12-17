@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "sprawl",
+ "lang": "en",
+ "title": "Sprawl BJJ: White Belt Biomechanical Guide",
+ "description": "Learn the BJJ Sprawl defense with precise biomechanical instructions for white belts. Prevent takedowns and improve your defense.",
+ "noindex": false,
+ "h1": "Sprawl: A White Belt's Biomechanical Defense Guide",
+ "category": [
+  "Defense"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Sprawl is a defensive maneuver initiated when an opponent attempts a takedown, usually a double-leg or single-leg. Its purpose is to prevent them from securing a grip and completing the takedown.</p>",
+    "<p>White belts often fail by collapsing their hips or not committing their weight, leaving them vulnerable to sweeps or control.</p>",
+    "<p>The core mechanical insight is to create a wide, stable base with your hips low and your weight driving forward and down, dispersing the opponent's force.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Starting Position:</strong> Standing, opponent initiates a penetration step for a takedown.</li><li><strong>Initial Reaction:</strong> Immediately widen your stance to approximately shoulder-width or slightly wider, creating a stable base.</li><li><strong>Hip Movement:</strong> Drive your hips straight down and slightly backward, aiming to get your pelvis below the opponent's center of gravity.</li><li><strong>Leg Extension:</strong> Simultaneously extend your legs backward, placing your shins and the balls of your feet on the mat.</li><li><strong>Weight Distribution:</strong> Distribute your weight evenly across your feet and shins, driving your chest forward and down over the opponent's upper back.</li><li><strong>Frame Creation:</strong> Ensure your forearms create a strong frame against the opponent's shoulders or upper back to prevent them from driving forward.</li><li><strong>Head Position:</strong> Keep your head up and look towards the opponent's hips, maintaining awareness and control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Incorrect Movement:</strong> Bending knees excessively and collapsing hips inward instead of driving them down and back.</li><li><strong>Injury Risk:</strong> This can lead to knee valgus stress, potentially damaging the MCL (medial collateral ligament) and ACL (anterior cruciate ligament) due to internal rotation and valgus force.</li><li><strong>Correct Alternative:</strong> Drive hips straight down and slightly back, then extend legs, maintaining a wide base.</li><li><strong>Incorrect Movement:</strong> Attempting to sprawl by simply jumping backward without sinking the hips.</li><li><strong>Injury Risk:</strong> This places excessive shear force on the lumbar spine, potentially leading to disc compression or facet joint injury.</li><li><strong>Correct Alternative:</strong> Sink hips low and drive forward with chest weight.</li><li><strong>Incorrect Movement:</strong> Leaving arms loose and not establishing a frame against the opponent's upper body.</li><li><strong>Injury Risk:</strong> This allows the opponent to easily drive through your defense, potentially causing shoulder dislocation or neck strain as you are pulled forward uncontrolled.</li><li><strong>Correct Alternative:</strong> Establish a strong forearm frame on the opponent's shoulders or upper back.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Sprawl Drill (0%):</strong> Stand, practice the hip-down, leg-back motion 10 times. Focus on hip angle and base width.</li><li><strong>Partner Sprawl Drill (0%):</strong> Partner stands, initiates a slow penetration step. You sprawl. Repeat 10 times.</li><li><strong>Partner Sprawl Drill (25%):</strong> Partner initiates a slow double-leg attempt. You sprawl and hold. Partner applies minimal forward pressure. Hold for 5 seconds, 10 reps.</li><li><strong>Partner Sprawl Drill (50%):</strong> Partner initiates a controlled double-leg. You sprawl, drive weight. Partner attempts to drive through. Hold for 5 seconds, 10 reps.</li><li><strong>Partner Sprawl Drill (75%):</strong> Partner initiates a more committed double-leg attempt. You sprawl and fight to maintain position. Partner applies significant forward pressure. Hold for 5 seconds, 10 reps.</li><li><strong>Live Sprawl Practice (90%):</strong> Start from standing, no initial takedown initiated. Partner attempts to initiate a takedown at will. You react with a sprawl. 5 rounds, 2 minutes each.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>When your opponent initiates a penetration step for a double-leg takedown.</li><li>When your opponent initiates a penetration step for a single-leg takedown.</li><li>When your opponent is attempting to shoot for your legs from a distance.</li><li><strong>PRIMARY COUNTERS:</strong></li><li><strong>Sprawl to Hip Control:</strong> After sprawling, drive your hips into the opponent's hips, creating a strong base and controlling their movement. Use your forearms to push their head down and away.</li><li><strong>Sprawl to Leg Pin:</strong> If the opponent's legs are trapped under your hips, drive your weight down and use your shins to pin their thighs, preventing them from recovering or switching legs.</li><li><strong>Sprawl to Counter-Grapevine:</strong> Once sprawled and stable, you can reach around the opponent's hips or thighs and secure a grapevine grip with your feet, further limiting their mobility and setting up potential sweeps or transitions.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my back hurt when I try to Sprawl?",
+   "a": "Back pain during the sprawl often occurs when you try to sprawl by simply jumping your legs backward without sinking your hips low. This motion excessively extends and compresses your lumbar spine. To fix this, focus on driving your hips straight down and slightly backward, creating a wide base, before extending your legs."
+  },
+  {
+   "q": "How do I Sprawl effectively against a much bigger opponent?",
+   "a": "Against a larger opponent, the key is to maximize your base and use their weight against them. Drive your hips down and back with maximum force to get underneath their center of gravity. Once sprawled, use your entire body weight to push forward and down, creating a strong frame with your forearms to prevent them from driving through you."
+  },
+  {
+   "q": "When is the best time to Sprawl in BJJ?",
+   "a": "The optimal time to initiate a sprawl is the moment you recognize your opponent is committing to a takedown, typically when they lower their level and penetrate with a leg. Sprawling too early can telegraph your intention, and sprawling too late means they've already secured a strong position. React instantly to their penetration step."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "guard-retention",
+  "hip-escape",
+  "frame",
+  "back-defense",
+  "double-leg-takedown",
+  "single-leg-takedown",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "45e7b72b512cc0c19186c0b0fa09200bb9dec672"
+}

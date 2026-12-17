@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-north-south-position-attacks",
+ "lang": "en",
+ "title": "BJJ North-South Position — Attacks, Chokes & Kimura System",
+ "description": "Dominate from north-south with kimura traps, chokes, and arm attacks. Complete guide to maximizing the north-south position.",
+ "noindex": false,
+ "h1": "BJJ North-South Position Attacks",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>North-south is an often underutilized but highly effective dominant position. Positioned perpendicular to your opponent with hip-to-hip <strong>pressure</strong>, north-south creates unique <strong>submission</strong> opportunities — particularly the kimura, reverse <strong>triangle</strong>, arm attacks, and north-south choke. This guide covers establishing, maintaining, and attacking from this powerful position.</p>"
+   ]
+  },
+  {
+   "heading": "Establishing and Maintaining North-South",
+   "id": null,
+   "blocks": [
+    "<p>Transition to north-south by walking your hips perpendicular to your opponent from <strong>side control</strong> or <strong>mount</strong>. Apply hip pressure to their shoulder girdle and keep your weight distributed through your hips, not your hands. Countering their escapes — the bridge, the <strong>guard</strong> recovery — requires stepping with your feet and shifting your center of gravity.</p>"
+   ]
+  },
+  {
+   "heading": "The Kimura from North-South",
+   "id": null,
+   "blocks": [
+    "<p>The north-south kimura is one of the highest-percentage submissions in BJJ. Isolate the far arm, figure-four the wrist and elbow, and finish by driving their hand toward their shoulder blade. The key is securing the arm before the opponent tucks it — use your chest pressure to create the opening.</p>"
+   ]
+  },
+  {
+   "heading": "North-South Choke",
+   "id": null,
+   "blocks": [
+    "<p>The north-south choke (marcelotine) involves trapping the near arm, establishing a deep under-neck <strong>grip</strong>, and using shoulder pressure to compress the carotid arteries. It's a blood choke that can be applied from both sides, and particularly effective on opponents who bridge or turn into you during <strong>escape</strong> attempts.</p>"
+   ]
+  },
+  {
+   "heading": "Arm Attacks and Reverse Triangle",
+   "id": null,
+   "blocks": [
+    "<p>From north-south, <strong>attack</strong> the near arm with a straight <strong>armbar</strong> by stepping over the head and extending. The reverse triangle (inverted triangle) traps both arm and neck from a perpendicular angle, creating a unique choke that is difficult to defend. These attacks chain naturally with the kimura system.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn North South Position Attacks?",
+   "a": "Most practitioners develop functional competency with North South Position Attacks within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is North South Position Attacks effective for beginners?",
+   "a": "Yes. North South Position Attacks is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill North South Position Attacks?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to North South Position Attacks?",
+   "a": "BJJ is a linked system. North South Position Attacks flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How do I prevent my opponent from escaping the North-South position?",
+   "a": "Control their hips by maintaining strong shoulder pressure and framing with your legs. Keep your chest tight to their body to limit their movement and prevent them from bridging or turning into you."
+  },
+  {
+   "q": "What are the most common submissions from North-South?",
+   "a": "The most common submissions are the kimura, the armbar, and the north-south choke (also known as the Von Flue choke). Each requires specific body positioning and leverage to execute effectively."
+  },
+  {
+   "q": "How can I generate more pressure and control in North-South?",
+   "a": "Focus on driving your shoulder into their sternum and keeping your hips low and heavy. Actively use your legs to 'hug' their hips or legs, preventing them from creating space or turning."
+  },
+  {
+   "q": "Why do my shoulders and neck feel strained when I try to attack from the BJJ North-South position?",
+   "a": "This strain often comes from pushing your opponent's head away with your arms instead of using your chest and collarbone to control their posture. To alleviate this, keep your chest firmly pressed against their sternum and use your shoulder and upper chest to drive into their head, creating a secure base that doesn't rely on isolated arm strength."
+  },
+  {
+   "q": "How can I effectively apply a kimura from the North-South position when my opponent is much larger than me?",
+   "a": "To overcome size disparity, focus on isolating their arm by driving your hip into their shoulder and using your opposite leg to hook their leg, preventing them from bridging out. Then, secure the kimura grip by cupping their wrist with your palm and sliding your other hand under their elbow, ensuring your forearm presses against their bicep to initiate the lock."
+  },
+  {
+   "q": "What's the best way to finish a kimura from North-South if my opponent keeps their arm tucked in close to their body?",
+   "a": "If their arm is tucked, use your chest and the pressure from your hips to create space by driving your shoulder into their ribs, forcing them to slightly extend their arm. Once you have a small opening, quickly slide your arm under their bicep, secure the wrist, and then use your body weight to pull their elbow towards their head, creating the leverage for the submission."
+  }
+ ],
+ "videos": [
+  "cans383if9Q"
+ ],
+ "related": [
+  "bjj-411-position-guide",
+  "bjj-bad-position-survival",
+  "bjj-crossbody-position",
+  "bjj-crucifix-position-system",
+  "bjj-crucifix-position",
+  "bjj-dog-bar-position"
+ ],
+ "notes": {},
+ "source_sha1": "0a857b92d3ca2709bf61d1941d11ab1e33f87f2a"
+}

@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "bjj-pendulum-sweep-details",
+ "lang": "en",
+ "title": "BJJ Pendulum Sweep Details Guide | BJJ App Wiki",
+ "description": "Master the pendulum sweep from guard with proper hip positioning and timing.",
+ "noindex": false,
+ "h1": "BJJ Pendulum Sweep Details Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers bjj pendulum sweep details guide in Brazilian Jiu-Jitsu with detailed mechanics, variations, and training methods.</p>"
+   ]
+  },
+  {
+   "heading": "Fundamental Principles",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the fundamental principles of this <strong>technique</strong> is essential for proper execution and improvement.</p>",
+    "<ul><li>Core mechanics and positioning</li><li>Proper weight distribution</li><li>Movement sequencing</li><li>Common application errors</li></ul>"
+   ]
+  },
+  {
+   "heading": "Technique Variations",
+   "id": null,
+   "blocks": [
+    "<p>Different variations allow adaptation to various situations and opponent styles. Master multiple approaches for maximum flexibility.</p>",
+    "<ul><li>Basic variation</li><li>Advanced variation</li><li><strong>Position</strong>-specific variation</li><li>High-percentage variation</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Methods",
+   "id": null,
+   "blocks": [
+    "<p>Effective training combines <strong>drilling</strong>, positional <strong>sparring</strong>, and live <strong>rolling</strong>. Build technique reliability through progressive training.</p>",
+    "<ul><li>Isolated drill work</li><li>Positional sparring</li><li>Integration training</li><li>Live rolling application</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<p>Avoid these common errors when learning and applying this technique.</p>",
+    "<ul><li>Poor timing</li><li>Incorrect positioning</li><li>Insufficient <strong>pressure</strong></li><li>Lack of follow-up</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Pendulum Sweep Details?",
+   "a": "Most practitioners develop functional competency with Pendulum Sweep Details within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Pendulum Sweep Details effective for beginners?",
+   "a": "Yes. Pendulum Sweep Details is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Pendulum Sweep Details?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Pendulum Sweep Details?",
+   "a": "BJJ is a linked system. Pendulum Sweep Details flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me during a pendulum sweep?",
+   "a": "Maintain a strong base and keep your hips low. Use your free leg to push off their hip or thigh, creating space and preventing them from collapsing on you."
+  },
+  {
+   "q": "What's the most common mistake people make when attempting a pendulum sweep?",
+   "a": "Often, practitioners don't commit to the hip movement or fail to get their hips high enough. This leads to a weak sweep attempt and makes it easy for the opponent to defend."
+  },
+  {
+   "q": "How can I transition to a submission after a successful pendulum sweep?",
+   "a": "Once you've swept them, look to immediately establish side control or mount. From there, you can attack with common submissions like an armbar or kimura, depending on their reaction."
+  },
+  {
+   "q": "Why does my opponent's hip seem to escape my leg during the BJJ Pendulum Sweep and how can I prevent this?",
+   "a": "Ensure your hooking leg's foot is actively pressing into their hip crease, not just passively resting, and simultaneously use your free leg to drive your knee forward, creating a solid frame that prevents their hip from disengaging."
+  },
+  {
+   "q": "How can I generate enough hip elevation to effectively execute the BJJ Pendulum Sweep when my opponent is much larger and heavier than me?",
+   "a": "Focus on driving your hips up by contracting your glutes and lower back, while simultaneously extending your hooking leg forcefully against their hip to create a lever, lifting their weight off the mat."
+  },
+  {
+   "q": "What is the correct angle to swing my leg during a BJJ Pendulum Sweep to maximize my chances of sweeping and not just ending up in a bad position?",
+   "a": "Your swinging leg should arc in a wide, horizontal plane, aiming to clear their far leg and drive their hip across your body, rather than a vertical upward motion which often stalls the sweep."
+  }
+ ],
+ "videos": [
+  "E3zq1vTOwt4"
+ ],
+ "related": [
+  "balloon-sweep",
+  "bjj-balloon-sweep-bjj",
+  "bjj-butterfly-sweep-guide",
+  "bjj-butterfly-sweep-mechanics",
+  "bjj-deep-half-sweep-system",
+  "bjj-dlr-sweeps-guide"
+ ],
+ "notes": {},
+ "source_sha1": "c55952e2412f110ac3ecfd9e14addf444940e183"
+}

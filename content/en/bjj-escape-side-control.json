@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "bjj-escape-side-control",
+ "lang": "en",
+ "title": "BJJ Side Control Escapes | BJJ App Wiki",
+ "description": "Master BJJ side control escapes: the elbow-knee escape, bridge and roll, guard recovery, and how to survive and escape heavy pressure from side control.",
+ "noindex": false,
+ "h1": "🚪 BJJ Side Control Escapes",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 3,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ side control escapes: the elbow-knee escape, bridge and roll, guard recovery, and how to survive and escape heavy pressure from side control.</p>"
+   ]
+  },
+  {
+   "heading": "Why Side Control Is Dangerous",
+   "id": null,
+   "blocks": [
+    "<p>Side control (side mount) gives the top player full weight distribution, arm access, and time to set up submissions while the bottom player has no direct offense. Escaping quickly before they settle is critical — every second adds more control.</p>"
+   ]
+  },
+  {
+   "heading": "The Elbow-Knee Escape",
+   "id": null,
+   "blocks": [
+    "<p>The #1 escape: shrimp your hips away while simultaneously bringing your inside knee to your inside elbow, creating a frame. Continue shrimping until you can hook their leg with your bottom knee and recover guard or half guard.</p>"
+   ]
+  },
+  {
+   "heading": "Bridge and Roll Escape",
+   "id": null,
+   "blocks": [
+    "<p>Wait for them to reach across your body (kimura grip, collar reach). Bridge explosively toward their head while turning into them. The bridge height and rotation combine to create a sweep. If they base out, shoot for guard from the scramble.</p>"
+   ]
+  },
+  {
+   "heading": "Side Control Escape Options",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Escape</th><th>Best When</th><th>Key Movement</th></tr><tr><td>Elbow-Knee</td><td>They're heavy but stationary</td><td>Shrimp + knee to elbow frame</td></tr><tr><td>Bridge and Roll</td><td>They reach across</td><td>Explosive bridge toward head side</td></tr><tr><td>Ghost Escape</td><td>Very heavy pressure</td><td>Invert under them, slide out</td></tr><tr><td>Underhook Recovery</td><td>They have overhook</td><td>Fight for underhook, frame to knees</td></tr></table>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best side control escape?",
+   "a": "The elbow-knee escape is the most reliable because it works progressively — you can pause, adjust, and continue. It doesn't require perfect timing like the bridge and roll."
+  },
+  {
+   "q": "How do I avoid getting stuck in side control?",
+   "a": "Move immediately when they're passing — don't wait for them to settle. Active guard retention (framing during the pass) is much easier than escaping established side control."
+  },
+  {
+   "q": "How long should it take to escape side control?",
+   "a": "Immediately in an ideal world. In practice, 3-10 seconds of active escaping is normal. If you're still in side control after 15+ seconds, your opponent is likely too heavy or you've missed early escape windows."
+  },
+  {
+   "q": "What is the most important thing to do when someone has side control on me?",
+   "a": "The absolute most important thing is to create space and prevent them from flattening you out. You need to get your hips involved and try to get your knees back in between you and your opponent."
+  },
+  {
+   "q": "How do I stop my opponent from getting an armbar from side control?",
+   "a": "To prevent an armbar, keep your arms tight to your body and try to get your elbow to your hip. If they are attacking one arm, focus on defending that arm and then work to bring your other knee in for a better escape."
+  },
+  {
+   "q": "What are the basic escapes from side control?",
+   "a": "The most fundamental escapes involve shrimp escapes (also known as hip escapes) to create space and bring your knees back in, and elbow-knee escapes to establish a guard. These are the building blocks for getting out from under side control."
+  }
+ ],
+ "videos": [
+  "9CDDn2hZGSY"
+ ],
+ "related": [
+  "bjj-back-escape-counter-guide",
+  "bjj-back-escape-guide",
+  "bjj-back-escape-roll-guide",
+  "bjj-back-escape-seat-belt-guide",
+  "bjj-back-escape-system",
+  "bjj-back-escape-to-turtle"
+ ],
+ "notes": {},
+ "source_sha1": "08dda038177be5fea730fb03eddd5a7d9b8dc87b"
+}

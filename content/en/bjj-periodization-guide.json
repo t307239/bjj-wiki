@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "slug": "bjj-periodization-guide",
+ "lang": "en",
+ "title": "BJJ Periodization Guide | BJJ App Wiki",
+ "description": "Master periodized training cycles for BJJ: base, build, peak, and taper phases to optimize competition performance.",
+ "noindex": false,
+ "h1": "BJJ Periodization Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Periodization is the systematic division of training into distinct phases, each with specific goals and intensities. In BJJ, effective periodization ensures you peak for important competitions while maintaining long-term progress and injury prevention.</p>"
+   ]
+  },
+  {
+   "heading": "The Four Phases of Periodization",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Base Phase (8-12 weeks)</strong>: Build aerobic capacity, refine technique fundamentals, increase training frequency. Focus on drilling, light sparring, and general conditioning. This establishes your foundation for harder training ahead.</li><li><strong>Build Phase (4-6 weeks)</strong>: Increase intensity, add competition-specific drills, moderate sparring intensity. Introduce positional wrestling and submission drilling at game-speed.</li><li><strong>Peak Phase (2-3 weeks)</strong>: Maximum intensity, competition simulation, live rolling at 80-90% intensity. Reduce volume while maintaining sharpness.</li><li><strong>Deload/Transition (1 week)</strong>: Active recovery, technique work only, minimal sparring. Allows CNS recovery before next cycle.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Periodization Models for BJJ",
+   "id": null,
+   "blocks": [
+    "<p>Linear periodization gradually increases intensity while decreasing volume. Undulating periodization varies intensity day-to-day. Block periodization focuses on one quality per block (strength, power, endurance).</p>",
+    "<h3>Linear Periodization</h3>",
+    "<p>Start with high volume/low intensity, gradually shift to low volume/high intensity. Works well for beginner-intermediate competitors preparing for one major tournament.</p>",
+    "<h3>Undulating Periodization</h3>",
+    "<p>Vary intensity throughout the week: Monday technical drilling, Wednesday moderate intensity sparring, Friday high-intensity competition simulation. Prevents overuse injuries and maintains freshness.</p>"
+   ]
+  },
+  {
+   "heading": "Competition-Specific Periodization",
+   "id": null,
+   "blocks": [
+    "<p>Plan your periodization backwards from competition date. If competing in 16 weeks: Base (Weeks 1-10), Build (Weeks 11-14), Peak (Weeks 15-16), then deload after competition.</p>"
+   ]
+  },
+  {
+   "heading": "Sample Weekly Structure During Build Phase",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Monday</strong>: Technique focus, light sparring (30%)</li><li><strong>Tuesday</strong>: Positional drilling, moderate sparring (60%)</li><li><strong>Wednesday</strong>: Competition-specific setups, high-intensity rolling (80%)</li><li><strong>Thursday</strong>: Active recovery, drilling only</li><li><strong>Friday</strong>: Game-simulation sparring (75%)</li><li><strong>Saturday</strong>: Optional light session or rest</li><li><strong>Sunday</strong>: Complete rest</li></ul>"
+   ]
+  },
+  {
+   "heading": "Deload Weeks and Recovery",
+   "id": null,
+   "blocks": [
+    "<p>Every 4-6 weeks, implement a deload week where intensity drops to 40% and volume reduces by 50%. This allows nervous system recovery, connective tissue adaptation, and injury prevention. Use deload weeks for technique refinement and mobility work.</p>"
+   ]
+  },
+  {
+   "heading": "Periodizing Different Skills",
+   "id": null,
+   "blocks": [
+    "<p>You can periodize different BJJ skills independently. For example: periodize positional control separately from submission drilling. Focus on takedowns during base phase, guard passing during build phase, submission chains during peak phase.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I structure my training week with BJJ periodization?",
+   "a": "A common approach is to dedicate specific days to different aspects of your game, such as drilling technique, sparring focused on a particular position, and open mat for live rolling. The key is to balance intensity and volume, ensuring adequate recovery between demanding sessions."
+  },
+  {
+   "q": "What are the different phases of BJJ periodization?",
+   "a": "Periodization typically involves phases like a general preparation phase (building a broad technical base), a specific preparation phase (focusing on competition-relevant techniques and strategies), a peaking phase (maximizing performance for a specific event), and a transition or recovery phase. Each phase has a different training goal and intensity."
+  },
+  {
+   "q": "Can periodization help me break through a plateau in my BJJ progress?",
+   "a": "Absolutely. Periodization helps prevent overtraining and staleness by strategically varying training stimulus. By cycling through different training focuses and intensities, you can challenge your body and mind in new ways, leading to renewed progress and overcoming plateaus."
+  },
+  {
+   "q": "As a beginner in Brazilian Jiu-Jitsu, I'm struggling to maintain a strong base and keep my hips from being easily swept when I'm in someone's guard, what specific body mechanics can I focus on to improve my stability?",
+   "a": "To improve your base and hip stability, focus on keeping your weight distributed through your feet and shins, creating a wide, triangular base. Actively drive your hips down and forward, preventing your opponent from getting underneath your center of gravity by maintaining a slight forward lean."
+  },
+  {
+   "q": "When I'm trying to pass my opponent's guard in Brazilian Jiu-Jitsu, I find myself getting stuck and my opponent easily re-guards, what specific hip and leg mechanics can I use to effectively penetrate and maintain forward pressure?",
+   "a": "When passing guard, drive your hips forward and down, using your legs to create a frame by extending your shins to keep your opponent's knees away from your body. Focus on 'climbing' your hips forward by bringing your knees closer to your chest while maintaining hip-to-hip contact, preventing them from re-establishing their guard."
+  },
+  {
+   "q": "I'm new to Brazilian Jiu-Jitsu and often feel like my submissions are not tight enough, specifically when attempting an armbar from mount, what precise shoulder and hip positioning can I adjust to increase the leverage and effectiveness of my submission?",
+   "a": "To increase armbar leverage from mount, ensure your hips are elevated and driving forward, creating a strong 'S' grip on their arm by trapping their elbow between your chest and your opposite arm. Simultaneously, rotate your hips towards their head, causing their elbow to hyperextend due to the increased torque applied to their shoulder joint."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-periodization-bjj",
+  "bjj-periodization",
+  "bjj-periodization-program",
+  "bjj-periodization-training",
+  "bjj-strength-programming-guide",
+  "bjj-cardio-systems-guide",
+  "bjj-recovery-optimization-guide"
+ ],
+ "notes": {},
+ "source_sha1": "461916dc1485aa6ec3e51e844e92726be885bc37"
+}

@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "slug": "bjj-berimbolo-guide",
+ "lang": "en",
+ "title": "Berimbolo Guide: Back Take from De La Riva",
+ "description": "Berimbolo mechanics from De La Riva guard — inversion entry, back take sequence, finishing the back take, and defending against the berimbolo.",
+ "noindex": false,
+ "h1": "Berimbolo Guide: Back Take from De La Riva",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The berimbolo is an inversion-based back take system developed by the Mendes brothers and popularized in competition BJJ. It revolutionized how guard players attack the back from bottom positions.</p>"
+   ]
+  },
+  {
+   "heading": "The Core Concept",
+   "id": null,
+   "blocks": [
+    "<p>The berimbolo uses an inversion — rolling over one shoulder — to get underneath the opponent and attack their back. The key insight is that by going underneath rather than coming over the top, you can take the back against a standing or crouching opponent who would otherwise base out and resist traditional sweeps.</p>"
+   ]
+  },
+  {
+   "heading": "Starting Position: De La Riva Guard",
+   "id": null,
+   "blocks": [
+    "<p>The berimbolo typically starts from De La Riva guard with a shin-to-shin connection and sleeve control (in gi). The outside De La Riva hook (behind the opponent's lead leg) is the primary control point.</p>"
+   ]
+  },
+  {
+   "heading": "Entry Sequence",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish De La Riva hook and sleeve grip</li><li>Use the sleeve grip to pull the opponent's arm across as you begin to invert</li><li>Roll over the trapped-side shoulder (not the free shoulder)</li><li>As you invert, the De La Riva hook lifts the opponent's leg across your body</li><li>Complete the inversion to get your hips beneath the opponent</li><li>Attack the back with hooks and seat belt grip</li></ol>"
+   ]
+  },
+  {
+   "heading": "The Inversion Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>The inversion is the most technically demanding part. The roll happens over the shoulder on the same side as the De La Riva hook. Many practitioners make the error of rolling over the wrong shoulder — this puts you in a bad position rather than under the opponent.</p>"
+   ]
+  },
+  {
+   "heading": "Back Take Finish",
+   "id": null,
+   "blocks": [
+    "<p>After the inversion, establish seat belt control and work to insert both hooks. The opponent will be facing away from you as you emerge from the inversion. Quick hook insertion before the opponent can re-orient is critical.</p>",
+    "<p><strong>⚡ Pro Tip:</strong> The berimbolo is primarily a gi technique — the sleeve grip is essential for the inversion. The no-gi version exists (using wrist control instead of sleeve), but it's significantly more difficult and requires more precise timing.</p>"
+   ]
+  },
+  {
+   "heading": "Defense Against Berimbolo",
+   "id": null,
+   "blocks": [
+    "<p>The primary defense is preventing the De La Riva hook from being established. If the hook is set, staying square (not allowing the angle change that enables the inversion) makes the berimbolo much harder. Torreando-style footwork to keep your base square is effective.</p>"
+   ]
+  },
+  {
+   "heading": "Frequently Asked Questions",
+   "id": null,
+   "blocks": [
+    "<p><strong>Is the berimbolo a high-percentage technique?</strong></p>",
+    "<p>The berimbolo is high-percentage at high levels but requires significant practice to develop timing and inversion mechanics. It is more common in gi BJJ than no-gi and is associated with sport-specific competition styles.</p>",
+    "<p><strong>How long does it take to learn the berimbolo?</strong></p>",
+    "<p>The berimbolo is a purple-to-brown belt level technique. Most practitioners need 1-2 years of dedicated practice after learning De La Riva guard before the berimbolo becomes reliable in live rolling.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my back hurt when I try to Berimbolo from De La Riva guard and go for the back take?",
+   "a": "Your back pain likely stems from overextending your spine by arching away from your opponent. Instead, maintain a neutral spine and use your hips to generate the scooping motion, driving your shoulder into their hip to initiate the roll, not your lower back."
+  },
+  {
+   "q": "How can I successfully Berimbolo for a back take from De La Riva guard when my opponent is much bigger than me?",
+   "a": "Against a larger opponent, focus on using your leg as a lever to off-balance them and create space. Your De La Riva hook should be deep on their ankle, and as you initiate the roll, keep your hips low and drive your shoulder into their hip, using their weight against them to propel your rotation."
+  },
+  {
+   "q": "What is the correct foot placement for my free leg when I'm attempting the Berimbolo back take from De La Riva guard?",
+   "a": "Your free leg should swing *over* your opponent's hip, not around it, to secure the overhook and initiate the rotation. The foot should land on or slightly behind their far hip, creating an anchor point that allows you to pivot your hips and drive your chest towards their back."
+  }
+ ],
+ "videos": [
+  "REuy4taamec"
+ ],
+ "related": [
+  "bjj-berimbolo-system",
+  "bjj-inversion-system",
+  "bjj-dlr-berimbolo-guide",
+  "bjj-inversion-mechanics-guide",
+  "bjj-inversion-guide-bjj",
+  "bjj-berimbolo",
+  "berimbolo"
+ ],
+ "notes": {},
+ "source_sha1": "20ac47f91b4d4f563448af9664b113c1009c4213"
+}

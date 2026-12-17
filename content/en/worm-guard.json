@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "worm-guard",
+ "lang": "en",
+ "title": "Worm Guard BJJ: White Belt Biomechanical Guide",
+ "description": "Master Worm Guard! Learn precise biomechanics, safety, drills, and counters for white belts. Avoid injury and improve your BJJ guard.",
+ "noindex": false,
+ "h1": "Worm Guard: A White Belt's Biomechanical Guide",
+ "category": [
+  "Guard"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Worm Guard originates from an open guard position, aiming to control the opponent's legs and hips for sweeps and submissions. White belts often struggle due to a lack of foundational hip and leg dexterity, leading to uncontrolled positions.</p>",
+    "<p>The key insight is understanding the \"worm hook\" as a dynamic fulcrum, not a static hold, allowing you to manipulate the opponent's base and create openings.</p>",
+    "<p>This guard leverages leverage and body control to disrupt the opponent's structure, enabling you to attack from unexpected angles.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Assume an open guard stance with knees tucked towards your chest, feet flat on the mat.</li><li>From your left side, secure a \"worm hook\" grip: place your left foot on the opponent's right hip crease, with your left shin perpendicular to their torso.</li><li>Simultaneously, grip the opponent's right pant leg with your right hand, just above the knee.</li><li>Place your left hand on the opponent's right knee to help frame and control their leg's angle.</li><li>Angle your hips 45 degrees to your left, away from the opponent's forward pressure.</li><li>Shift your weight onto your left hip, creating a strong base and pulling the opponent's right leg towards your chest.</li><li>Use your right hand on their pant leg to \"walk\" their leg up your torso, bringing their knee closer to your shoulder.</li><li>Simultaneously, extend your right leg to create distance and leverage, allowing you to transition to sweeps or submissions.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Placing your shin across the opponent's hip bone instead of the crease: This can cause a hyperextension of the opponent's knee if they drive forward, potentially tearing the ACL or MCL.</li><li>Gripping the opponent's ankle instead of the pant leg: This provides less control over their leg's angle and can lead to your own ankle being easily attacked or your grip being broken, risking a knee bar.</li><li>Extending your supporting leg too aggressively while the opponent is postured up: This can result in a \"banana back\" situation where your spine is overextended, leading to lower back strain or disc injury.</li><li>Keeping your hips square to the opponent: This limits your ability to create angles and leverage, making you susceptible to guard passes and potentially straining your hip flexors.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice establishing the \"worm hook\" and pant grip on a dummy or your own leg. Focus on hip angle and shin placement. (50 reps)</li><li>Partner drill (no resistance): With a compliant partner, practice setting the worm hook and pulling their leg up your body. Focus on hip movement and weight transfer. (25 reps per side)</li><li>Partner drill (light resistance - 25%): Partner attempts to stand up or step out. Practice maintaining the hook and pant grip, adjusting your base. (5 rounds, 1 minute each)</li><li>Partner drill (moderate resistance - 50%): Partner attempts to pass your guard. Practice transitioning between worm guard and other guards, and using the worm hook to create distance. (5 rounds, 1 minute each)</li><li>Partner drill (heavy resistance - 75%): Partner actively tries to pass. Focus on using the worm guard to control their hips and legs for sweep attempts. (3 rounds, 1.5 minutes each)</li><li>Live rolling (90-100%): Implement worm guard in sparring rounds. Focus on establishing the position and attempting sweeps or submissions. (3 rounds, 3 minutes each)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent tries to pass your closed guard by posturing up.</li><li>Opponent is in your open guard and you can isolate one of their legs.</li><li>You are in a Z-guard or butterfly guard and want to transition to a more dynamic open guard.</li><li>PRIMARY COUNTERS:</li><li>Opponent drives forward with weight: Immediately shift your hips to a 45-degree angle away from them, creating space and preventing a forward stack. Use your free hand to push their hip away.</li><li>Opponent tries to pull their leg out: Grip the pant leg tighter and use your \"worm hook\" foot to \"walk\" their knee up your body, keeping their leg trapped. Your other leg can push their hip away.</li><li>Opponent attempts to step around your legs: Use your \"worm hook\" foot to push their hip away and your free leg to \"sweep\" their other leg, disrupting their base and potentially sweeping them.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my hip flexor get tight when I try Worm Guard?",
+   "a": "Your hip flexor likely feels tight because you are not effectively using your \"worm hook\" foot to elevate and control the opponent's leg. Instead of a dynamic lift, you might be relying on passive stretching. Ensure your \"worm hook\" foot is actively pushing their knee up your torso, and your hips are angled to facilitate this movement, rather than just holding the position."
+  },
+  {
+   "q": "How do I use Worm Guard effectively against a much bigger opponent?",
+   "a": "Against a larger opponent, focus on using the \"worm hook\" to control their hip and leg angle, preventing them from using their weight to crush you. Your primary goal is to create a lever. Use your free hand to push their hip away and your \"worm hook\" foot to \"walk\" their leg up your body, creating space for sweeps like the <a href=\"../en/scissor-sweep.html\">Scissor Sweep</a> or tripod sweep. Maintain a strong base by keeping your hips angled."
+  },
+  {
+   "q": "When should I switch from Worm Guard to another guard if my sweep isn't working?",
+   "a": "If your sweep attempt from Worm Guard is stalled or the opponent is successfully defending, recognize the opportunity to transition. If they are posturing up, you can transition to a <a href=\"../en/triangle-choke.html\">Triangle Choke</a> setup. If they are trying to flatten you out, you can use the \"worm hook\" to \"walk\" their leg up and transition to a De La Riva guard or X-guard by adjusting your foot placement and hip angle."
+  }
+ ],
+ "videos": [
+  "w1Mu8lvhoa8"
+ ],
+ "related": [
+  "closed-guard",
+  "open-guard",
+  "half-guard",
+  "spider-guard",
+  "de-la-riva-guard",
+  "x-guard"
+ ],
+ "notes": {},
+ "source_sha1": "cab22928f6e3b9dd8f6aea26703b99cdcf13727b"
+}

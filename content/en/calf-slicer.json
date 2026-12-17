@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "calf-slicer",
+ "lang": "en",
+ "title": "Calf Slicer BJJ: White Belt Guide | BJJ Wiki",
+ "description": "Learn the Calf Slicer in BJJ. Precise biomechanics, white belt warnings, drill progressions, and counters. Essential for beginners.",
+ "noindex": false,
+ "h1": "Calf Slicer: A White Belt's Biomechanical Guide",
+ "category": [
+  "Leg Lock"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Calf Slicer is a leg lock applied from various positions, aiming to hyperextend the calf muscle and Achilles tendon. It forces a tap due to intense pain and potential injury.</p>",
+    "<p>White belts often struggle by applying it with brute force or improper body mechanics, leading to ineffective submission attempts or self-injury.</p>",
+    "<p>The key insight is creating a fulcrum with your shin against the opponent's calf and using your hip pressure to drive their ankle into that fulcrum, compressing the muscle.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Starting Position:</strong> From closed guard, secure both of the opponent's legs within your guard.</li><li><strong>Leg Control:</strong> Isolate one of the opponent's legs by placing your feet on their hips, creating a frame.</li><li><strong>Ankle Grip:</strong> With your hands, grip the opponent's ankle of the isolated leg as if you were shaking their hand, thumb on top.</li><li><strong>Shin Placement:</strong> Bring your free leg's shin across the front of the opponent's calf, just below the knee, creating a fulcrum.</li><li><strong>Hip Drive:</strong> Drive your hips forward and slightly upward, pressing your shin into their calf muscle.</li><li><strong>Ankle Compression:</strong> Simultaneously, pull the opponent's ankle towards your chest, driving it into the fulcrum created by your shin.</li><li><strong>Torso Angle:</strong> Maintain a slightly upright torso, leaning back to create tension through your legs and hips.</li><li><strong>Pressure Application:</strong> Continue to drive your hips forward while maintaining the ankle grip, increasing the compression on the calf muscle.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Incorrect Shin Placement:</strong> Applying the shin too high on the thigh or too low on the shin. This can lead to a knee-bar or ankle-lock type of pressure instead of a calf slicer, potentially hyperextending the knee or spraining the ankle.</li><li><strong>Excessive Hip Extension:</strong> Driving hips too aggressively forward without proper calf pressure. This can cause a hyperextension of the opponent's knee, leading to ACL or MCL tears.</li><li><strong>Lack of Ankle Control:</strong> Not securing a firm grip on the opponent's ankle. This allows them to pull their leg out, negating the pressure and potentially causing your own knee or hip to be exposed to an attack.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Movement (10 reps per side):</strong> Practice isolating one leg from closed guard, placing your feet on the hips, and transitioning to the ankle grip and shin placement without an opponent.</li><li><strong>Partner Assisted (20 reps per side):</strong> With a compliant partner, practice the entire sequence from closed guard, focusing on precise grip and body positioning. Resistance: 0%.</li><li><strong>Light Resistance (10 reps per side):</strong> Partner offers mild resistance to leg isolation. Focus on maintaining control and executing the steps smoothly. Resistance: 25%.</li><li><strong>Adding Hip Pressure (10 reps per side):</strong> Introduce a gentle hip drive to simulate the submission pressure, ensuring the partner feels the intended compression. Resistance: 50%.</li><li><strong>Controlled Submission (5 reps per side):</strong> Attempt the Calf Slicer with controlled pressure, allowing the partner to tap early. Focus on the feeling of the muscle compression. Resistance: 75%.</li><li><strong>Live Rolling Application (3 rounds, focus on transition):</strong> Look for opportunities to transition into the Calf Slicer from closed guard during live rolling. Do not force the submission, prioritize the setup and transition. Resistance: 90-100%.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>From closed guard when the opponent attempts to stack you or drive forward.</li><li>When the opponent is postured up, creating space to isolate a leg.</li><li>During transitions where the opponent's leg becomes exposed, such as when they attempt to pass your guard.</li><li><strong>PRIMARY COUNTERS:</strong></li><li><strong>Leg Escape:</strong> As the shin is placed, immediately drive your hips away and attempt to pull your leg free, creating space to re-establish guard or escape.</li><li><strong>Knee Re-positioning:</strong> If the shin is low on the calf, drive your knee forward and upward to create a wedge, preventing the ankle from being pulled into the fulcrum.</li><li><strong>Hip Pressure Reversal:</strong> If the opponent attempts to hip drive, use your free leg to push against their hip and simultaneously use your arms to push their torso away, disrupting their base and leverage.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my opponent's ankle feel slippery when I try to grip for the Calf Slicer?",
+   "a": "This is common due to sweat or the material of their gi/rashguard. Ensure you are using a \"handshake\" grip with your thumb on top of their ankle bone, not just grabbing the fabric. You can also try to grip lower on the Achilles tendon or use the cuff of your own gi to create friction if needed."
+  },
+  {
+   "q": "How do I apply the Calf Slicer effectively against a much larger opponent from closed guard?",
+   "a": "Against a larger opponent, brute force is less effective. Focus on the biomechanical advantage: isolate their leg with your feet on their hips, creating maximum space. Drive your hips forward with precise timing to compress their calf into your shin fulcrum, rather than trying to muscle their ankle to your chest."
+  },
+  {
+   "q": "Is the Calf Slicer considered a dangerous submission for white belts to learn?",
+   "a": "Yes, it carries a significant risk of injury if applied incorrectly. The primary danger lies in hyperextending the opponent's knee or ankle. It's crucial for white belts to learn it under strict supervision, focus on controlled drilling, and understand the exact pressure points before attempting it live."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "heel-hook",
+  "inside-heel-hook",
+  "outside-heel-hook",
+  "knee-bar",
+  "toe-hold",
+  "closed-guard",
+  "bjj-advanced-leg-lock-systems",
+  "ankle-lock"
+ ],
+ "notes": {},
+ "source_sha1": "9a685089c6c15cd2aab153956a2a95830f0842cf"
+}

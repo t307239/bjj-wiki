@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "slug": "ezekiel-choke",
+ "lang": "en",
+ "title": "Ezekiel Choke BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Ezekiel Choke with this biomechanically precise guide for white belts. Learn grips, execution, warnings, drills, and counters.",
+ "noindex": false,
+ "h1": "Ezekiel Choke: A White Belt's Biomechanical Guide",
+ "category": [
+  "Choke"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Ezekiel Choke is primarily applied from <a href=\"../en/closed-guard.html\">Closed Guard</a>, aiming to secure a submission by constricting the carotid arteries. It can also be initiated from side control or mount.</p>",
+    "<p>White belts often struggle due to poor grip strength, incorrect body positioning, and a tendency to rely on brute force rather than leverage. This leads to ineffective attempts and potential injury.</p>",
+    "<p>The key mechanical insight is using your forearm as a blade and your opponent's gi sleeve as a fulcrum to create leverage and pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Grip:</strong> Right hand enters opponent's right collar with palm facing up, thumb inside. Left hand grips own right wrist with palm facing down (like shaking hands with yourself).</li><li><strong>Position:</strong> From closed guard, establish a strong posture break by pulling opponent's head down and forward.</li><li><strong>Frame:</strong> Ensure your hips are tight against their hips, preventing them from posturing up or creating space.</li><li><strong>Initiation:</strong> Slide your right forearm deep into their collar, ensuring your elbow is slightly lower than their chin.</li><li><strong>Leverage Point:</strong> Your left hand grips your right wrist, creating a rigid structure. This is your primary control point.</li><li><strong>Pressure Application:</strong> Rotate your left forearm outwards (away from your body) while simultaneously driving your right forearm inwards towards their throat.</li><li><strong>Body Alignment:</strong> Keep your back relatively straight, driving your hips slightly forward to increase the choking pressure.</li><li><strong>Completion:</strong> Maintain steady pressure until submission or until you need to transition.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Incorrect Grip &amp; Force:</strong> Grabbing the gi sleeve too loosely with the non-choking hand and attempting to 'pull hard' can lead to ulnar collateral ligament (elbow) strain or hyperextension.</li><li><strong>Over-Arching Back:</strong> Arching your lower back excessively to generate power puts undue stress on the lumbar spine, risking disc compression or facet joint injury.</li><li><strong>Neck Crank Attempt:</strong> Trying to force the choke by driving your head into their neck instead of focusing on the forearm pressure can lead to cervical spine hyperextension or facet joint impingement.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Grip Practice:</strong> Practice forming the Ezekiel Choke grip (right hand in collar, left hand on right wrist) 20 times, focusing on the hand placement and wrist lock.</li><li><strong>Static Closed Guard Practice:</strong> From closed guard, practice breaking posture and sliding the choking arm in, holding the grip for 5 seconds, 15 reps. 0% resistance.</li><li><strong>Controlled Movement Drill:</strong> Partner allows you to secure the grips and apply static pressure without resisting the choke. Hold for 5 seconds, 10 reps. 25% resistance.</li><li><strong>Assisted Choke Drill:</strong> Partner actively tries to defend minimally (e.g., slight frame with arms) while you execute the choke. Hold until they tap or you release. 10 reps. 50% resistance.</li><li><strong>Situational Choke Drill:</strong> Start from closed guard with partner postured. Execute the choke. Partner defends more actively. 10 reps. 75% resistance.</li><li><strong>Live Rolling (Ezekiel Focus):</strong> Attempt the Ezekiel Choke from closed guard during rolling. Focus on correct setup and execution, not necessarily completion. 5-minute rounds, 3 rounds. 90-100% resistance.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>From closed guard, when opponent attempts to posture up or create space.</li><li>From side control, when opponent tries to shrimp away and create a gap.</li><li>From mount, when opponent tries to bridge or frame with their hands.</li><li><strong>PRIMARY COUNTERS:</strong></li><li><strong>Elbow Escape:</strong> If the choking arm is not deep enough, the opponent can bring their elbow to their chin, creating a frame and blocking the choke.</li><li><strong>Posture Up &amp; Frame:</strong> Opponent can regain posture by lifting their head and using their free arm to frame against your shoulder, creating space to disengage.</li><li><strong>Spin Under:</strong> If the choke is loose, the opponent can spin their hips underneath you and attempt to escape to a better position.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try the Ezekiel Choke from guard?",
+   "a": "Wrist pain often occurs because you're gripping your own wrist with excessive flexion or extension, or using too much radial deviation. Ensure your left hand grips your right wrist in a neutral, handshake-like position, and focus on rotating your forearm for pressure, not bending your wrist forcefully."
+  },
+  {
+   "q": "How can I effectively use the Ezekiel Choke against a much larger opponent from closed guard?",
+   "a": "Against a larger opponent, leverage is para<a href=\"../en/mount.html\">Mount</a>. Focus on a deep posture break by pulling their head down and keeping your hips tight. Ensure your choking arm is fully extended into their collar, and use your entire body weight to drive the choke, rather than just arm strength. A solid grip on your own wrist is crucial for leverage."
+  },
+  {
+   "q": "I keep getting my Ezekiel Choke defended easily, what am I doing wrong?",
+   "a": "Defenses are often successful because the setup is too slow or the choke is applied without sufficient tightness. Ensure you break posture effectively before entering the choke. When applying pressure, think of 'squeezing' with your forearms and rotating your body, rather than just pulling. A quick, decisive entry is key."
+  }
+ ],
+ "videos": [
+  "8wLWTw8G0c0"
+ ],
+ "related": [
+  "rear-naked-choke",
+  "triangle-choke",
+  "guillotine-choke",
+  "bow-and-arrow-choke",
+  "darce-choke",
+  "closed-guard",
+  "lapel-choke",
+  "armbar"
+ ],
+ "notes": {},
+ "source_sha1": "6e0beceec730029c7d11c578c571fa33c3ac9e4d"
+}

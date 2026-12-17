@@ -3,7 +3,7 @@
 # 「完璧」と宣言する前に必ず `make verify` を実行する。
 # 5 つの lint が全パスすれば commit 可能、1 つでも fail なら作業未完了。
 
-.PHONY: verify layout verify-slow locale-parity gha-regression scan-ja-english scan-pt-english broken-links sitemap-drift hreflang jsonld dup-titles tab-security dup-meta brand-suffix funnel-cta anchors meta-quotes form-endpoints dup-words ja-body-translation title-html-tags cta-text-locale seo-meta-completeness og-image-encoding description-quality h2-id-clobber zindex-hardcode heading-hierarchy all clean
+.PHONY: verify layout content content-check verify-slow locale-parity gha-regression scan-ja-english scan-pt-english broken-links sitemap-drift hreflang jsonld dup-titles tab-security dup-meta brand-suffix funnel-cta anchors meta-quotes form-endpoints dup-words ja-body-translation title-html-tags cta-text-locale seo-meta-completeness og-image-encoding description-quality h2-id-clobber zindex-hardcode heading-hierarchy all clean
 
 # z262: single-pass file walk (verify_single_pass.py) — 各 HTML を1回だけ読み込み全 per-page check をインライン実行
 # Why: ~4,500 × 55 subprocess reads → ~4,500 reads で I/O ~99% 削減。cross-page check 9本は ThreadPoolExecutor で並列 subprocess。
@@ -14,6 +14,16 @@ verify:
 # 共通レイアウトにそろえる（生成・パッチの後に実行。何度流しても同じ結果）
 layout:
 	@python3 scripts/normalize_layout.py --apply
+
+# 英語ページから本文だけを取り出して content/en/*.json に書く（HTML は変えない）
+content:
+	@python3 scripts/content_source/extract.py --write
+
+# content/en/*.json が今の英語 HTML とずれていないか確かめる
+# Why CI に入れない: enrich_sections の定期実行が HTML を直すため、毎回ずれが出る。元データが正になる段階で CI に入れる
+content-check:
+	@python3 scripts/content_source/extract.py --check
+	@python3 scripts/content_source/extract.py --report --min-coverage 0.95
 
 # 旧来の逐次実行 (デバッグ用。特定 lint のみ確認したい場合はこちらを使う)
 verify-slow: locale-parity gha-regression scan-ja-english scan-pt-english broken-links sitemap-drift hreflang jsonld breadcrumb ui-label lang-switcher breadcrumb-locale h1-brand dup-bjj-prefix ext-noreferrer dup-faq jsonld-url internal-rel tw-img-sync no-meta-keywords analytics-id login-cta-tracking dup-titles tab-security dup-meta brand-suffix funnel-cta anchors meta-quotes form-endpoints dup-words ja-body-translation title-html-tags cta-text-locale seo-meta-completeness dup-related-tech no-nested-p og-locale-completeness mobile-a11y-meta main-tag-present videoobject-when-yt apple-touch-icon-png skip-link pwa-iframe-twitter no-fake-subscriber-claim og-video-when-yt no-generic-h1 thin-content-indexable index-locale-parity no-duplicate-html-id html-quality-minor og-image-encoding description-quality h2-id-clobber zindex-hardcode heading-hierarchy

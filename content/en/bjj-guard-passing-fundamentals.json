@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-passing-fundamentals",
+ "lang": "en",
+ "title": "BJJ Guard Passing Fundamentals: Break, Pass, Control | BJJ App Wiki",
+ "description": "Master BJJ guard passing fundamentals: posture, guard breaks, pressure and speed passing concepts, and passing to side control.",
+ "noindex": false,
+ "h1": "🚧 BJJ Guard Passing Fundamentals",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Learn guard breaking, pressure passing, and speed passing to dominate from top position.</p>"
+   ]
+  },
+  {
+   "heading": "The Three Phases of Guard Passing",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Break:</strong> Disrupt the guard structure (open closed guard, posture up, break grips)</li><li><strong>Pass:</strong> Navigate past the legs to establish a pinning position</li><li><strong>Control:</strong> Establish and maintain a dominant position (side control, mount, back)</li></ol>"
+   ]
+  },
+  {
+   "heading": "Guard Breaking",
+   "id": null,
+   "blocks": [
+    "<h3>Closed Guard Break</h3>",
+    "<p>Posture up with a straight spine. Bring one knee to standing, hand on the same knee, stand up to break guard open. Never hunch forward — this is where you get submitted.</p>",
+    "<h3>Open Guard Management</h3>",
+    "<p>Control the hips. In open guard, if you can control one hip and make it heavy (knee on hip, hand on hip), the guard player loses mobility and your pass becomes much easier.</p>"
+   ]
+  },
+  {
+   "heading": "Pressure Passing",
+   "id": null,
+   "blocks": [
+    "<p>Pressure passing is slow, methodical, and based on removing mobility. Key concepts:</p>",
+    "<ul><li>Close the distance completely — no space for opponent to move</li><li>Stack the guard player to compromise their defensive hip angle</li><li>Use leg-weave or leg-drag to control the legs during the pass</li></ul>"
+   ]
+  },
+  {
+   "heading": "Speed Passing",
+   "id": null,
+   "blocks": [
+    "<p>Speed passing exploits momentary openings or hip transitions. Key passes: torreando, running man, long step. Requires good reading of opponent's weight distribution and fast hip mobility.</p>",
+    "<table><tr><th>Passing Style</th><th>Best Against</th><th>Key Risk</th></tr><tr><td>Pressure (leg drag)</td><td>Active open guard players</td><td>Back takes if slow</td></tr><tr><td>Pressure (knee slice)</td><td>Half guard players</td><td>Triangle if posture breaks</td></tr><tr><td>Speed (torreando)</td><td>Passive guard players</td><td>Guard recovery if not committed</td></tr></table>",
+    "<p><strong>💡 Passing principle:</strong> Don't try to pass — try to remove mobility. When guard players cannot move their hips, the pass is already done.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the easiest guard to pass in BJJ?",
+   "a": "Flat, closed guard with no grips is generally easiest to pass once opened. The most important principle is that all passes become much easier when the guard player is flat on their back with no hip elevation."
+  },
+  {
+   "q": "How do I stop getting my guard pass reversed?",
+   "a": "Commit 100% to each passing attempt. Tentative half-passes are the most reversible. Also, always land in chest-to-chest contact with a good crossface — this prevents the guard player from creating frames to recover."
+  },
+  {
+   "q": "Should I use pressure or speed passing?",
+   "a": "Most high-level grapplers use both — pressure to set up the pass, speed to finish it. Start by building a reliable pressure passing game first (slower, easier to drill) and then add speed concepts when you understand hip control."
+  },
+  {
+   "q": "What is the main goal of guard passing in BJJ?",
+   "a": "The primary objective of guard passing is to advance your position past your opponent's legs and hips, typically to achieve side control, mount, or a dominant pin. This allows you to apply more effective submissions and control."
+  },
+  {
+   "q": "What are the most important elements to focus on when learning guard passing?",
+   "a": "Key elements include maintaining a strong base, controlling your opponent's hips and posture, and using your weight effectively to break their guard. Footwork and understanding common guard types are also crucial."
+  },
+  {
+   "q": "How can I improve my guard passing if I'm struggling to get past my opponent's legs?",
+   "a": "Focus on establishing strong grips to control their legs and hips, and work on breaking their posture to make it harder for them to maintain their guard. Practicing fundamental passes like the knee slice and toreando consistently will build your confidence and effectiveness."
+  }
+ ],
+ "videos": [
+  "ODuQCA88oY4"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide",
+  "bjj-guard-fundamentals-closed",
+  "bjj-pressure-fundamentals",
+  "bjj-knee-on-belly-escape-system"
+ ],
+ "notes": {},
+ "source_sha1": "194abd202691d7d85ee39397cbb2b5ff79708349"
+}

@@ -1,0 +1,121 @@
+{
+ "schema": 1,
+ "slug": "posture",
+ "lang": "en",
+ "title": "Posture in BJJ | BJJ App Wiki",
+ "description": "BJJ posture: how to maintain defensive posture in guard, break grips, and prevent submissions from the top or bottom positions.",
+ "noindex": false,
+ "h1": "Posture in BJJ",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>BJJ posture: how to maintain defensive posture in guard, break grips, and prevent submissions from the top or bottom positions.</p>"
+   ]
+  },
+  {
+   "heading": "How to Execute",
+   "id": null,
+   "blocks": [
+    "<h4><strong>Posture in Closed Guard (Top)</strong></h4>",
+    "<p>Sit upright, not hunched forward. Post one hand on hip, one on knee. Break grips immediately — grips break submissions.</p>",
+    "<h4><strong>Posture in Half Guard (Top)</strong></h4>",
+    "<p>Keep head off center line. Post far arm. Do NOT let them underhook — underhook is the key to most half guard sweeps.</p>",
+    "<h4><strong>Posture on Bottom (Guard)</strong></h4>",
+    "<p>Control the sleeve and collar or double sleeve. Prevent posture to set up sweeps and submissions. Break posture by pulling down on collar with both hands.</p>",
+    "<p>🎓 Learn from the best — use <strong>BJJWIKI</strong> for 20% off</p>",
+    "<h4>White Belt Technique</h4>",
+    "<p><a href=\"white-belt-bjj-guide.html\">📖 See Full Guide → White Belt BJJ Guide</a></p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Posture",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Posture",
+   "id": null,
+   "blocks": [
+    "<h3>Shadow Drill at Full Speed</h3>",
+    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
+    "<h3>Use a Skilled Partner</h3>",
+    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
+    "<h3>Isolate Weak Phases</h3>",
+    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
+    "<h3>Compete in Tournaments</h3>",
+    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
+   ]
+  },
+  {
+   "heading": "Learning Progression for Posture",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start with controlled drilling of the core mechanics at 30% resistance.</li><li>Progress to positional sparring: your partner starts in the relevant position and you practice Posture with moderate resistance.</li><li>Integrate into flow rolling — actively hunt for Posture opportunities without forcing.</li><li>Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li>Record and review footage to identify timing gaps and mechanical errors.</li></ol>"
+   ]
+  },
+  {
+   "heading": "Recommended Drills for Posture",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Isolated Entry Drill</strong> — With a cooperative partner, repeat the entry sequence for Posture 20 times each side. Focus on timing and body positioning.</li><li><strong>Reaction Drill</strong> — Partner resists at 40–60%. Practice recognizing when the Posture window opens and executing within 1–2 seconds.</li><li><strong>Chain Drill</strong> — Link Posture with 2 follow-up attacks. If the primary is defended, flow immediately into the backup without pausing.</li><li><strong>Timed Round</strong> — 3-minute positional round: start in the setup position and apply Posture as many times as possible. Track completions per session.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'How to Execute' involve in this context?",
+   "a": "The how to execute phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "Why is posture so important in BJJ?",
+   "a": "Good posture is the foundation of almost every BJJ technique, both offensively and defensively. It allows you to maintain control, prevent sweeps, and generate power for your attacks."
+  },
+  {
+   "q": "How do I improve my posture when someone is trying to pull guard or sweep me?",
+   "a": "Keep your back straight, chest up, and hips down. Imagine a string pulling you up from the crown of your head while your feet are planted firmly."
+  },
+  {
+   "q": "What are common mistakes people make with posture?",
+   "a": "Common mistakes include hunching over, letting your hips rise too high, or having a rounded back. These create openings for your opponent to attack your base and control your body."
+  },
+  {
+   "q": "Why does my neck hurt so much when I try to maintain good posture in Brazilian Jiu-Jitsu guard?",
+   "a": "Your neck hurts because you're likely overextending your cervical spine, trying to force your head up. Instead, engage your upper back and scapular retractors to pull your shoulders down and back, creating a solid base for your head without straining your neck muscles."
+  },
+  {
+   "q": "How can I improve my posture when someone is on top of me in BJJ, especially if they are much bigger than me?",
+   "a": "To counter a larger opponent's pressure, drive your hips into the mat and actively extend your spine, creating a wedge. Simultaneously, use your lats to pull your opponent's upper body towards you, breaking their connection and making it harder for them to maintain their base."
+  },
+  {
+   "q": "What's the best way to keep my posture upright when I'm in someone's guard in BJJ without them easily sweeping me?",
+   "a": "Maintain a strong, neutral spine by keeping your chest up and shoulders pulled back, creating a stable platform. Drive your weight down through your base, with your feet planted firmly and your hips slightly forward, making it difficult for your opponent to generate the leverage needed for a sweep."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-posture-in-guard",
+  "bjj-defensive-posture-guide",
+  "bjj-posture-break-defense",
+  "bjj-breaking-posture-guard",
+  "bjj-posture-in-closed-guard"
+ ],
+ "notes": {},
+ "source_sha1": "824a92f110c9b9511f49260a75a793d9d5e5ac4c"
+}

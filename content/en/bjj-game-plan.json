@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "slug": "bjj-game-plan",
+ "lang": "en",
+ "title": "BJJ Game Plan: How to Build and Execute a Personal System",
+ "description": "How to develop a BJJ game plan — choose your A-game, identify chains, drill under pressure, and execute consistently in competition.",
+ "noindex": false,
+ "h1": "BJJ Game Plan Development",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>A game plan is your personal BJJ system — the specific positions, submissions, and transitions you own deeply enough to execute reliably under pressure. Developing one transforms you from a reactive grappler into a proactive one who imposes their will regardless of the opponent.</p>"
+   ]
+  },
+  {
+   "heading": "What Is a Game Plan?",
+   "id": null,
+   "blocks": [
+    "<p>A game plan is a small set of deeply understood techniques that form a logical chain: entries → dominant positions → finish setups → finishes. Gordon Ryan's system chains takedown → back take → rear naked choke. Marcelo Garcia's chains underhook wrestling → x-guard → sweep or back take → guillotine or RNC. The specifics are less important than having coherent chains you own at a reflex level.</p>"
+   ]
+  },
+  {
+   "heading": "Choosing Your A-Game",
+   "id": null,
+   "blocks": [
+    "<p>Your A-game should emerge from your athletic profile and what genuinely excites you. Longer-limbed practitioners often favor triangle setups. Explosive, athletic grapplers often succeed with wrestling-based pressure passing. Flexible practitioners develop deep guard systems. Start from what works for your body type and build outward from there.</p>",
+    "<p><strong>💡 Gordon Ryan's Principle:</strong> \"Have one thing that works for every scenario.\" The goal isn't having every technique — it's having one excellent answer to each fundamental grappling problem: takedown, guard pass, back take, finish.</p>"
+   ]
+  },
+  {
+   "heading": "Building the Chain",
+   "id": null,
+   "blocks": [
+    "<p>Design your chain as a flow chart: What's your takedown? → What if they pull guard? → What do you do in their guard? → What happens when you pass? → What's your dominant position finish? Map every link deliberately. Each gap is a training priority.</p>"
+   ]
+  },
+  {
+   "heading": "Drilling Under Pressure",
+   "id": null,
+   "blocks": [
+    "<p>Techniques become game plan components only when they work under resistance. Positional sparring (start in your guard setup every round for 30 minutes) builds the resistance-tested version of your techniques. Drilling in isolation builds the movement pattern; pressure tests build the competitive version.</p>"
+   ]
+  },
+  {
+   "heading": "Game Plan Execution in Competition",
+   "id": null,
+   "blocks": [
+    "<p>Enter every match with your game plan clear in your mind. Immediately work toward your opening (your preferred standup or guard entry). Don't get distracted by what the opponent offers — control the positions you've prepared. Adjust after one full period if the plan isn't working, not mid-scramble.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Game Plan?",
+   "a": "Most practitioners develop functional competency with Game Plan within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Game Plan effective for beginners?",
+   "a": "Yes. Game Plan is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Game Plan?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Game Plan?",
+   "a": "BJJ is a linked system. Game Plan flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "As a complete beginner in BJJ, how can I start developing a simple game plan for my rolling sessions without getting overwhelmed by all the techniques?",
+   "a": "Focus on establishing dominant positions like side control or mount, and then work towards a specific submission from that position, such as an armbar or cross-collar choke. To achieve side control, drive your chest into your opponent's torso while keeping your hips low and your shoulder pressed into their neck, preventing them from bridging or shrimping away."
+  },
+  {
+   "q": "I'm finding it hard to execute techniques when rolling with larger opponents in BJJ; what's a good starting point for a game plan to manage their size advantage?",
+   "a": "Prioritize preventing them from using their weight by maintaining a strong base and controlling their hips. When they attempt to apply pressure, create space by shrimping your hips out and framing with your forearms, then use that space to establish a more advantageous position like guard or to transition to a sweep."
+  },
+  {
+   "q": "When I'm in a bad position during a BJJ roll, like being stuck in someone's guard, how can I develop a basic game plan to escape or improve my situation?",
+   "a": "Your primary goal is to break their control by creating structural disadvantages for them, often by attacking their grips and posture. To escape guard, focus on breaking their leg hooks by posting your feet on their hips and driving forward, then use your hips to create space and shrimp away to a more neutral or dominant position."
+  },
+  {
+   "q": "How do I create a BJJ game plan for a specific opponent?",
+   "a": "Analyze your opponent's known strengths, weaknesses, and common attacks. Tailor your strategy to exploit their vulnerabilities and neutralize their strengths, focusing on positions you're comfortable in and techniques that counter their tendencies."
+  },
+  {
+   "q": "What are the key components of a BJJ game plan?",
+   "a": "A good game plan includes your preferred starting positions, dominant positions you aim to achieve, common submission threats, and escape strategies. It should also consider contingency plans for when things don't go as expected."
+  },
+  {
+   "q": "How often should I update my BJJ game plan?",
+   "a": "Your game plan should be a living document. Update it after each roll or competition, reflecting on what worked, what didn't, and any new techniques or strategies you've learned. Regularly reviewing and adapting is crucial for growth."
+  }
+ ],
+ "videos": [
+  "cUiyPOrOpvE"
+ ],
+ "related": [
+  "bjj-game-plan-development",
+  "bjj-game-plan-building",
+  "bjj-defensive-game-plan",
+  "bjj-advanced-game-plan",
+  "bjj-beginner-game-plan",
+  "bjj-top-game-plan",
+  "bjj-intermediate-game-plan",
+  "bjj-guard-game-plan"
+ ],
+ "notes": {},
+ "source_sha1": "1f53411bfdb29043170e7e2a6d32fcefe89054b9"
+}

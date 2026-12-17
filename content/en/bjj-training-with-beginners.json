@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "slug": "bjj-training-with-beginners",
+ "lang": "en",
+ "title": "Training with Beginners",
+ "description": "Tips for training with beginners while protecting them and advancing yourself",
+ "noindex": false,
+ "h1": "Training with Beginners",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers training with beginners. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master training with beginners through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Training With Beginners?",
+   "a": "Most practitioners develop functional competency with Training With Beginners within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Training With Beginners effective for beginners?",
+   "a": "Yes. Training With Beginners is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Training With Beginners?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Training With Beginners?",
+   "a": "BJJ is a linked system. Training With Beginners flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How do I roll with a complete beginner who doesn't know any techniques?",
+   "a": "Focus on fundamental positional control and maintaining a safe, stable base. Let them explore and try things, but gently guide them away from dangerous positions and towards learning basic escapes or maintaining top position. Your primary goal is their safety and a positive first experience."
+  },
+  {
+   "q": "What's the best way to tap when training with a beginner who might not know how to apply submissions safely?",
+   "a": "Tap early and often, especially if you feel any pressure that seems excessive or uncontrolled. Communicate verbally if you're uncomfortable with their grip or pressure. It's better to give them a tap and a chance to learn than to risk an injury for either of you."
+  },
+  {
+   "q": "Should I go easy on beginners or try to teach them during the roll?",
+   "a": "It's a balance. Go significantly lighter than you would with an experienced partner to ensure their safety and prevent them from getting overwhelmed. You can offer brief, verbal cues or make small adjustments to their position if they're in immediate danger, but avoid complex instruction during live rolling."
+  },
+  {
+   "q": "Why do my shoulders feel like they're going to pop out when a beginner is trying to pass my guard?",
+   "a": "This often happens when a beginner is applying excessive upward pressure with their armpit on your shoulder joint. To counter, actively drive your elbow down and into your hip, creating a stable base and preventing your shoulder from being hyper-extended by their uncontrolled force."
+  },
+  {
+   "q": "How can I avoid getting stuck in bad positions when a beginner is flailing and trying to escape my control?",
+   "a": "When a beginner is flailing, their movements are often uncoordinated and create openings. Instead of resisting their wild movements directly, focus on maintaining your base by keeping your hips heavy and your weight distributed. Use their momentum against them by subtly shifting your weight to follow their escape attempts, maintaining control without expending unnecessary energy."
+  },
+  {
+   "q": "What's the best way to shrimp away from a beginner who's trying to pin me down with their whole body weight?",
+   "a": "To effectively shrimp, initiate the movement by first tucking your chin to your chest to protect your neck. Then, plant your feet firmly on the mat and simultaneously drive your hips away from their weight by extending your legs and bending your knees, creating space to re-establish your guard or escape."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-adaptation-bjj",
+  "bjj-base-and-balance",
+  "bjj-beginners-guide",
+  "bjj-drilling-methodology",
+  "bjj-drilling-vs-rolling",
+  "bjj-for-beginners-guide",
+  "bjj-travel-training",
+  "bjj-transfer-of-training",
+  "bjj-training-with-advanced",
+  "bjj-training-tips"
+ ],
+ "notes": {},
+ "source_sha1": "89bb37f3024023a2fa30342e7302edc86411cafe"
+}

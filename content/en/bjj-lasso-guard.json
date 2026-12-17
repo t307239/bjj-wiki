@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-lasso-guard",
+ "lang": "en",
+ "title": "BJJ Lasso Guard: Control, Sweeps and Submissions | BJJ App Wiki",
+ "description": "Master the BJJ lasso guard: lasso hook mechanics, sweeps, triangle and omoplata entries for gi players.",
+ "noindex": false,
+ "h1": "🌀 BJJ Lasso Guard",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master the BJJ lasso guard: lasso hook mechanics, sweeps, <strong>triangle</strong> and omoplata entries for gi players.</p>",
+    "<p>The lasso guard uses a sleeve <strong>grip</strong> and a leg wrapped around the arm to create a powerful entanglement. It is one of the most effective guards in gi BJJ for controlling the passer.</p>"
+   ]
+  },
+  {
+   "heading": "Lasso Guard Setup",
+   "id": null,
+   "blocks": [
+    "<ul><li>Get collar-and-sleeve grip on the same side.</li><li>Push the sleeve-gripped arm out and thread your leg through the gap, wrapping around from inside to outside.</li><li>Add spider hook on the other side for two-point control.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Core Lasso Attacks",
+   "id": null,
+   "blocks": [
+    "<table><tr><th><strong>Attack</strong></th><th>Entry</th><th>Key Detail</th></tr><tr><td>Lasso <strong>sweep</strong></td><td>Pull collar, kick lasso leg</td><td>Get to the hip first</td></tr><tr><td>Overhead sweep</td><td>Both feet on hips, push</td><td>Pendulum motion</td></tr><tr><td>Triangle</td><td>Remove spider hook, close triangle</td><td>Control the near arm first</td></tr><tr><td>Omoplata</td><td>Extend lasso arm, sit up</td><td>Shoulder lock from leg wrap</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Lasso Guard Passing",
+   "id": null,
+   "blocks": [
+    "<ul><li>Strip the lasso leg by circling your arm upward — not pulling straight.</li><li>Stack once the lasso is removed to prevent recovery.</li><li>Knee slice is the preferred <strong>pass</strong> once lasso is broken.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Lasso Guard",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip <strong>Position</strong></h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the lasso guard in BJJ?",
+   "a": "The lasso guard wraps one leg around the opponent's arm (from inside to outside), creating a strong control. Combined with a sleeve grip and spider hook, it forms a highly effective guard."
+  },
+  {
+   "q": "What are the best attacks from lasso guard?",
+   "a": "The lasso sweep (technical lift), overhead sweep, <strong>triangle choke</strong> and omoplata are the primary attacks from the lasso guard."
+  },
+  {
+   "q": "Is lasso guard good for no-gi ?",
+   "a": "Lasso guard is primarily a gi <strong>technique</strong> because it relies on sleeve and collar grips. In no-gi it transitions to variations using wrist control and the leg entanglement remains, but the control is weaker."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my lasso guard?",
+   "a": "Maintaining a tight grip on their arm and using your legs to control their hips and posture are crucial. Continuously adjust your body positioning to prevent them from establishing a strong base or breaking your grips."
+  },
+  {
+   "q": "What are the common submissions from lasso guard?",
+   "a": "The most common submissions include the triangle choke, omoplata, and armbar. These submissions often arise from controlling your opponent's posture and creating angles to isolate limbs."
+  },
+  {
+   "q": "When is the best time to transition from lasso guard to another guard?",
+   "a": "Transitions are best when your opponent is posturing up aggressively or attempting to pass in a predictable manner. Look for opportunities to switch to a more dominant position like closed guard or butterfly guard if the opportunity presents itself."
+  }
+ ],
+ "videos": [
+  "s4h1d1G6Ghc"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "cd5decfe7d1f664717e5c7c9eb871c465bd4e4f0"
+}

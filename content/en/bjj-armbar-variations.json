@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "slug": "bjj-armbar-variations",
+ "lang": "en",
+ "title": "Armbar Variations Guide | BJJ App Wiki",
+ "description": "All armbar variations in BJJ: standard, flying, inverted, mounted, rear, and spinning armbar — entries, mechanics, and defenses.",
+ "noindex": false,
+ "h1": "💪 Armbar Variations Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The armbar is BJJ's most versatile submission — available from virtually every position. This guide covers all major armbar variations and their specific entries.</p>"
+   ]
+  },
+  {
+   "heading": "Standard Guard Armbar",
+   "id": null,
+   "blocks": [
+    "<p>The guard armbar is the foundation: break posture, create a sharp angle (hip escape to 45°), throw your leg over the neck, lock the arm to your chest with both hands, and bridge your hips upward. Key: perpendicular angle to the arm. The hitchhiker escape is prevented by squeezing knees together and using a cross grip (palm down).</p>"
+   ]
+  },
+  {
+   "heading": "Mounted Armbar",
+   "id": null,
+   "blocks": [
+    "<p>From mount: slide your knee toward their head (technical mount), raise your other knee over the far shoulder, sit back as you collect the arm, and finish. Counter to defense: if they clasp hands, use both hands to break the grip (strip one finger at a time or use the \"Americana to armbar\" switch).</p>"
+   ]
+  },
+  {
+   "heading": "Rear Armbar",
+   "id": null,
+   "blocks": [
+    "<p>From back control with seatbelt: when they defend the rear naked choke with both hands, feed one arm under their defending arm, sit up and extend. Alternatively, step over their shoulder from the seatbelt position. The rear armbar is an underused attack that surprises many opponents.</p>"
+   ]
+  },
+  {
+   "heading": "Inverted Armbar (Reverse Armbar)",
+   "id": null,
+   "blocks": [
+    "<p>Applied when the arm is facing the opposite direction. Common from side control: when they frame with a straight arm, trap it, step over the head, and apply pressure in the reverse direction. Also available from north-south position.</p>"
+   ]
+  },
+  {
+   "heading": "Flying Armbar",
+   "id": null,
+   "blocks": [
+    "<p>An advanced technique used from standing: grip the wrist and tricep, jump your legs over the shoulder while pulling the arm, and finish in the air or on landing. High risk, spectacular when it works. Requires significant coordination and is best used as a surprise technique.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the most common armbar mistake?",
+   "a": "Not getting perpendicular to the arm before extending. If you are parallel to the opponent's body, the armbar puts strain on the shoulder rather than the elbow joint — less effective and easier to escape."
+  },
+  {
+   "q": "How do I stop the hitchhiker escape?",
+   "a": "Three methods: (1) cross grip (palm down, thumb toward you) prevents the rotation, (2) squeeze knees together to eliminate turning room, (3) bridge into them as they turn — carrying them to the ground prevents the full rotation."
+  },
+  {
+   "q": "Can the armbar be used from north-south position?",
+   "a": "Yes — from north-south, when the opponent bridges into you, you can thread the arm and transition to armbar. The north-south kimura and armbar are companion attacks."
+  },
+  {
+   "q": "Why does my opponent's elbow always seem to slip out when I'm trying to finish an armbar from mount, and how can I prevent this in my 💪 Armbar Variations Guide?",
+   "a": "To prevent elbow escape, ensure your chest is firmly pressed against their triceps, creating a strong fulcrum. Simultaneously, drive your hips forward and slightly upward, keeping their elbow locked between your hips and your opposite knee to maximize leverage and prevent slippage."
+  },
+  {
+   "q": "How can I effectively apply an armbar from guard, even when my opponent is much larger and stronger than me, as part of my 💪 Armbar Variations Guide?",
+   "a": "Against a larger opponent, focus on establishing a tight triangle with your legs around their neck and one arm, then use your hips to shrimp out and create an angle. This hip movement isolates their arm and allows you to extend your legs, leveraging your body weight against their shoulder joint for the finish."
+  },
+  {
+   "q": "My shoulder hurts after attempting armbars from side control; what biomechanical adjustments can I make in my 💪 Armbar Variations Guide to protect myself and still get the submission?",
+   "a": "To protect your shoulder, avoid overextending your hips too early; instead, focus on controlling their posture by keeping their arm trapped between your hip and shoulder. When you initiate the extension, ensure your hips drive forward while your shoulders remain relatively stable, preventing your own shoulder from taking the brunt of the force."
+  },
+  {
+   "q": "What are the most common armbar setups from guard?",
+   "a": "The most common armbar setups from guard include the cross-body armbar, the straight armbar, and the triangle armbar. These variations leverage different body positioning and grip fighting to isolate and attack the opponent's arm."
+  },
+  {
+   "q": "How do I prevent my opponent from defending the armbar by stacking?",
+   "a": "To counter stacking, focus on maintaining hip control and using your legs to create a barrier. You can also shift your hips to the side or use a 'grapevines' with your legs to prevent them from driving their weight into you."
+  },
+  {
+   "q": "What's the difference between an armbar and an Americana?",
+   "a": "An armbar attacks the opponent's arm by hyperextending the elbow, typically from a dominant position like guard or mount. An Americana, on the other hand, is a shoulder lock that uses wrist control and leverage to attack the shoulder joint, usually from side control or mount."
+  }
+ ],
+ "videos": [
+  "8JB8r7mA_Zg"
+ ],
+ "related": [
+  "bjj-submission-chain-guide",
+  "bjj-high-percentage-attacks",
+  "bjj-back-attacks-guide",
+  "bjj-guard-types-guide",
+  "bjj-no-gi-concepts",
+  "armbar-vs-kimura",
+  "armbar",
+  "bjj-armbar-details-bjj",
+  "bjj-armbar-finishing-details",
+  "bjj-armbar-from-side-guide",
+  "bjj-armbar-guide"
+ ],
+ "notes": {},
+ "source_sha1": "48574f01503ee7eba8e7db598c64ee778a4c1d55"
+}

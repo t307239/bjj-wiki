@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "slug": "bjj-takedown-to-position",
+ "lang": "en",
+ "title": "Takedown to Dominant Position",
+ "description": "Maintaining control and establishing dominant position after takedown",
+ "noindex": false,
+ "h1": "Takedown to Dominant Position",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers everything you need to know about Takedown to Dominant Position. Learn from fundamentals to advanced applications in a structured, progressive manner.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles",
+   "id": null,
+   "blocks": [
+    "<ul><li>Precise positioning forms the foundation of all techniques</li><li>Timing and reading your opponent's reactions are critical</li><li>Consistent practice builds technical fluency</li><li>Safety always comes first in training</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Positioning</h3>",
+    "<p>Master the correct body positioning, distance, and balance before attempting any technique.</p>",
+    "<h3>Timing</h3>",
+    "<p>Recognize the ideal moment to execute the technique when your opponent is vulnerable and off-balance.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Execute the technique cleanly and always respect your partner's tap—training is mutual learning.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes to Avoid",
+   "id": null,
+   "blocks": [
+    "<ul><li>Forcing techniques without proper positional setup</li><li>Ignoring your partner's discomfort signals</li><li>Training beyond your current physical capacity</li></ul>",
+    "<p><strong>💡 Pro Tip:</strong> Drill this technique at least 5 times per session to build the muscle memory required for automatic execution.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Takedown To Position",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles' involve in this context?",
+   "a": "The core principles phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Step-by-Step Guide' involve in this context?",
+   "a": "The step-by-step guide phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Common Mistakes to Avoid' involve in this context?",
+   "a": "The common mistakes to avoid phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What are the most common mistakes when transitioning from a takedown to a dominant position in BJJ?",
+   "a": "Common mistakes include overcommitting to the takedown and losing balance, failing to secure a strong grip after the takedown, and not immediately establishing control to prevent the opponent from escaping or sweeping. Always focus on maintaining your base and connecting your hips to your opponent's."
+  },
+  {
+   "q": "How can I improve my hip connection after a successful takedown to prevent my opponent from creating space?",
+   "a": "After the takedown, actively drive your hips into your opponent's hips or torso. This connection is crucial for maintaining control and preventing them from using their legs to shrimp or create distance. Think of it as 'gluing' yourself to them."
+  },
+  {
+   "q": "What are some good dominant positions to aim for after a takedown, and how do I transition to them smoothly?",
+   "a": "Common dominant positions include side control, mount, and back control. The transition depends on the takedown; for example, after a double leg, you might aim for side control by circling your hips. Always anticipate your next move and keep your weight distributed effectively to maintain pressure."
+  },
+  {
+   "q": "When I try to shoot for a double leg takedown, I often end up on my knees and my opponent just pushes me over, what am I doing wrong biomechanically?",
+   "a": "You're likely not driving with your hips and legs. Ensure your lead leg is planted firmly and you are extending your hips and driving forward with your rear leg, keeping your chest up and head in a strong, forward position to maintain balance and power."
+  },
+  {
+   "q": "How can I effectively transition from a failed single leg takedown attempt to a more dominant position without getting swept or put in a bad spot?",
+   "a": "When your single leg fails, immediately circle your hips towards your opponent's leg and drop your base. This allows you to either secure a leg entanglement like a leg drag or transition to a front headlock position by driving your shoulder into their face and securing a grip."
+  },
+  {
+   "q": "What's the most important body mechanic to remember when trying to take down a much heavier opponent in BJJ?",
+   "a": "The key is to use their weight against them by getting underneath their center of gravity and driving upwards with your legs and hips. Focus on a low, powerful penetration step and ensure your hips are driving forward and upward, not just your arms, to unbalance and lift them."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-arm-drag-takedown",
+  "bjj-clinch-to-takedown",
+  "bjj-collar-tie-takedowns",
+  "bjj-double-leg-takedown-system",
+  "bjj-double-leg-takedown",
+  "bjj-high-crotch-takedown"
+ ],
+ "notes": {},
+ "source_sha1": "41b0fda2fd52dea7d1aa4c4773344ae14a0da8f6"
+}

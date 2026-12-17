@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "shrimp-escape",
+ "lang": "en",
+ "title": "BJJ Shrimp Escape: White Belt Biomechanical Guide",
+ "description": "Master the BJJ Shrimp Escape with this precise, biomechanically accurate guide for white belts. Learn exact movements, avoid injuries, and improve your escapes.",
+ "noindex": false,
+ "h1": "Shrimp Escape: A White Belt's Biomechanical Guide",
+ "category": [
+  "Escape"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Shrimp Escape is a fundamental BJJ movement used to create space and escape unfavorable positions, most commonly from bottom of <a href=\"../en/closed-guard.html\">Closed Guard</a> or side control. White belts often struggle by pushing away instead of creating a true frame, losing their base.</p>",
+    "<p>The key insight is understanding that you are not trying to push your opponent off; you are creating a fulcrum with your hips and extending your body to slide away.</p>",
+    "<p>This technique relies on hip mobility and a strong posterior chain engagement to generate the necessary space for a positional change or escape.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Assume a supine position with knees bent, feet flat on the mat. Opponent is in your guard (closed guard example).</li><li>Establish 'frames' by placing forearms between your hips and the opponent's hips, pushing slightly to create initial space. Do NOT grip opponent's gi here.</li><li>Flex your feet, digging them into the mat for traction. Your knees should remain relatively close to your chest.</li><li>Simultaneously, drive your left foot backward and to your left, while pivoting your hips to the right. Your left knee will point towards your left shoulder.</li><li>As your left foot drives back and your hips pivot, your right hip lifts off the mat. This creates an 'L' shape with your body, your right leg bent and your left leg extended.</li><li>Continue to slide your hips to the right, moving your entire body laterally away from the opponent. Your left leg acts as the driving force, pushing off the mat.</li><li>Maintain the frames with your arms to prevent the opponent from closing the distance again as you move. Your head should remain looking towards your opponent's hips.</li><li>Once sufficient space is created (approximately one arm's length), bring your right leg back to a defensive guard position (e.g., closed guard or open guard), or transition to a technical stand-up if applicable.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to push the opponent directly away with straight legs: This can strain the lower back and shoulders, as it lacks the hip mechanics. The correct movement is to drive off the foot and pivot the hips.</li><li>Over-extending the knees or hips: This can lead to ligamentous tears in the knee or hip joint, particularly if the opponent applies downward pressure. Maintain a controlled flexion in your joints.</li><li>Not establishing frames: Allowing the opponent to maintain tight control negates the escape. Always use your forearms to create a consistent, albeit small, space before initiating the shrimp. This prevents joint compression.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo Hip Movement: Practice the hip pivot and leg extension motion without a partner. Focus on the feeling of driving off the foot and sliding the hips. (50 reps)</li><li>Static Frame and Shrimp: Have a partner lie on top of you in closed guard. Practice establishing frames and performing the shrimp motion without them resisting. (20 reps per side)</li><li>Light Resistance Shrimp: Partner maintains a light grip. Execute the shrimp escape, focusing on maintaining frames and creating space. (30 reps per side, 25% resistance)</li><li>Guard Retention Shrimp: Partner attempts to break guard. Shrimp away to re-establish your guard. (40 reps per side, 50% resistance)</li><li>Side Control Escape Drill: Partner is in side control. Practice shrimping out to your guard. (30 reps per side, 75% resistance)</li><li>Live Rolling - Escape Focus: During rolling, prioritize using the shrimp escape when you are put in a bad position. (5 minute rounds, 90-100% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When an opponent has established a tight closed guard and is controlling your posture.</li><li>When an opponent is attempting to pass your guard from a dominant position like half guard or side control.</li><li>When you are stuck in a bad position and need to create immediate space to recover guard or escape.</li><li>PRIMARY COUNTERS:</li><li>Opponent maintains frames and follows your lateral movement: Your counter is to continue driving with your foot and hips, widening the angle of your shrimp to create more space. If they are still too close, transition to a technical stand-up or different escape.</li><li>Opponent attempts a 'stack pass' as you shrimp: As you shrimp, if they begin to stack, drop your hips back down to the mat and use your legs to create a frame and push their weight away, then re-attempt the shrimp or transition to a sweep.</li><li>Opponent grabs your ankle as you shrimp: If they grab your ankle, use your free leg to kick their grabbing arm away or trap it, then continue your shrimp motion. If they secure a strong grip, you may need to switch to a different escape like a technical stand-up.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my lower back hurt when I try to shrimp escape from guard?",
+   "a": "Your lower back is likely hurting because you are trying to push with your entire body instead of using your hips and feet as levers. Ensure your feet are firmly planted on the mat, and you are driving off your foot while simultaneously pivoting your hips. This biomechanical engagement shifts the force to your posterior chain, not your lumbar spine."
+  },
+  {
+   "q": "How do I shrimp escape from side control against a much bigger opponent?",
+   "a": "Against a larger opponent in <a href=\"../en/side-control.html\">Side Control</a>, the frames are even more critical. Use your forearms to create as much space as possible between your hips and their chest. Drive off your foot with maximum force, aiming to get your hips past their center of gravity. Focus on a powerful, explosive lateral movement to create the necessary distance to recover guard."
+  },
+  {
+   "q": "When is the best time to shrimp escape versus just trying to push my opponent away?",
+   "a": "You should shrimp escape when you need to create significant lateral space and change your body's angle relative to the opponent. Simply pushing them away is ineffective as it doesn't utilize your hip mechanics. The shrimp allows you to slide your hips out, creating a gap to either recover guard or initiate a sweep, which a direct push cannot achieve."
+  }
+ ],
+ "videos": [
+  "D0rTw8IfJDE"
+ ],
+ "related": [
+  "bridge-and-roll",
+  "elbow-knee-escape",
+  "closed-guard",
+  "guard-pass",
+  "side-control"
+ ],
+ "notes": {},
+ "source_sha1": "f6ec3bbf5284405766232f6d4bd71c4343897bae"
+}

@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "slug": "bjj-competition-nerves-management",
+ "lang": "en",
+ "title": "Managing Competition Nerves: Guide",
+ "description": "Manage competition anxiety — breathing, mindset, preparation, and performance.",
+ "noindex": false,
+ "h1": "Managing Competition Nerves: Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 4,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Understanding Nervousness",
+   "id": null,
+   "blocks": [
+    "<p>Nervousness before competition is normal and healthy. It shows you care about performing well. Channel this energy into focused preparation.</p>"
+   ]
+  },
+  {
+   "heading": "Breathing Techniques",
+   "id": null,
+   "blocks": [
+    "<ul><li>Box breathing: 4 counts in, 4 hold, 4 out, 4 hold</li><li>Deep belly breathing 15 minutes before match</li><li>Control breathing when you get nervous</li></ul>"
+   ]
+  },
+  {
+   "heading": "Preparation & Practice",
+   "id": null,
+   "blocks": [
+    "<p>Train the techniques you'll use. Drill your opening sequences. Spar hard in training so competition feels natural.</p>"
+   ]
+  },
+  {
+   "heading": "Mindset",
+   "id": null,
+   "blocks": [
+    "<p>Focus on executing your game plan, not on winning or losing. Think about the techniques you want to use. Stay present and avoid imagining worst-case scenarios.</p>"
+   ]
+  },
+  {
+   "heading": "Post-Match",
+   "id": null,
+   "blocks": [
+    "<p>Win or lose, remember that competition is just training at a higher level. Debrief with your coach and plan improvements for next time.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Competition Nerves Management?",
+   "a": "Most practitioners develop functional competency with Competition Nerves Management within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Competition Nerves Management effective for beginners?",
+   "a": "Yes. Competition Nerves Management is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Competition Nerves Management?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Competition Nerves Management?",
+   "a": "BJJ is a linked system. Competition Nerves Management flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What's the best way to stop my hands from shaking uncontrollably before my first BJJ competition match so I don't mess up my grip fighting?",
+   "a": "To combat hand shaking, focus on controlled, deep diaphragmatic breathing; inhale deeply through your nose, expanding your belly, and exhale slowly through your mouth, consciously relaxing your shoulders and arms to reduce sympathetic nervous system activation. Engage your core by slightly bracing your abdominal muscles, which provides a stable base and helps to ground your entire body, including your extremities."
+  },
+  {
+   "q": "How can I prevent my mind from racing with worst-case scenarios right before I step onto the mats for my BJJ competition, and how does this affect my transitions?",
+   "a": "Counteract racing thoughts by practicing a pre-match mental rehearsal routine: visualize successful execution of specific techniques, focusing on the feel of your body mechanics and your opponent's reactions, rather than the outcome. This focused visualization primes your neuromuscular pathways for efficient movement and can override anxious thought patterns, allowing for smoother transitions by reducing cognitive load."
+  },
+  {
+   "q": "My legs feel like jelly and I can't generate power for sweeps when I'm nervous for my BJJ competition; what specific muscle activation can I focus on to fix this?",
+   "a": "To stabilize your legs and generate power, consciously engage your gluteal muscles by squeezing them together, which provides a strong posterior chain foundation for hip extension and drive. Simultaneously, maintain a strong posterior pelvic tilt by drawing your navel towards your spine, creating a stable base that allows for efficient transfer of force from your legs through your hips for sweeps."
+  },
+  {
+   "q": "How can I stop my hands from shaking before a BJJ match?",
+   "a": "Focus on controlled breathing exercises like box breathing (inhale for 4, hold for 4, exhale for 4, hold for 4). Also, try some light dynamic stretching to release physical tension, which often manifests as shaky hands."
+  },
+  {
+   "q": "What if I freeze up during my BJJ match due to nerves?",
+   "a": "Remind yourself of your training and the muscle memory you've built. If you feel overwhelmed, take a brief moment to reset, take a deep breath, and focus on the immediate next step, like maintaining a solid base or securing a grip."
+  },
+  {
+   "q": "How do I deal with the pressure of performing in front of an audience?",
+   "a": "Visualize success and focus on your own performance rather than the spectators. Remember that most people in the audience are supportive of the athletes and are there to enjoy the sport."
+  }
+ ],
+ "videos": [
+  "JR5VL8Y3anc"
+ ],
+ "related": [
+  "bjj-adcc-rules-complete",
+  "adcc-rules",
+  "bjj-competition-anxiety-guide",
+  "bjj-belt-system",
+  "bjj-bottom-game-mastery",
+  "bjj-time-management-bjj",
+  "bjj-stress-management-bjj",
+  "bjj-distance-management-bjj",
+  "bjj-distance-management"
+ ],
+ "notes": {},
+ "source_sha1": "fda47eff63b3762f41fe4ec7ac084fe2d90c29de"
+}

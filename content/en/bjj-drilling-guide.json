@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-drilling-guide",
+ "lang": "en",
+ "title": "BJJ Drilling Guide: Solo & Partner Drilling | BJJ App Wiki",
+ "description": "Complete BJJ drilling guide: solo drilling routines, partner drilling methods, how much to drill vs. spar, and the best drills for technique development.",
+ "noindex": false,
+ "h1": "🔁 BJJ Drilling Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Complete BJJ drilling guide: solo drilling routines, partner drilling methods, how much to drill vs. spar, and the best drills for technique development.</p>"
+   ]
+  },
+  {
+   "heading": "Why Drilling Works",
+   "id": null,
+   "blocks": [
+    "<p>Sparring tests techniques you already own. Drilling builds ownership. The goal of drilling is to engrave a movement pattern deeply enough that it emerges under pressure without conscious thought — <em>unconscious competence</em>.</p>",
+    "<p><strong>💡 The rep threshold:</strong> Research on motor learning suggests a movement pattern requires 300–500 correct repetitions to become automatic. One class rep won't cut it.</p>"
+   ]
+  },
+  {
+   "heading": "Solo Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Solo drilling can be done anywhere — your bedroom, a hotel, a small mat space. It trains body mechanics without needing a partner.</p>",
+    "<h3>Essential Solo Drills</h3>",
+    "<ul><li><strong>Shrimp (hip escape):</strong> The foundation of all guard retention. 50 reps daily.</li><li><strong>Technical standup:</strong> Getting to your feet safely from the ground. 20 reps each side.</li><li><strong>Shot drill:</strong> Level change + shoot for a takedown. 20 reps.</li><li><strong>Granby roll:</strong> Inverted movement for guard retention and turtle escapes. 20 reps.</li><li><strong>Bridge (upa):</strong> Explosive hip drive — essential for mount escapes. 20 reps.</li><li><strong>Shooting breakfalls:</strong> Forward roll + dive into double leg. Safety first.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Partner Drilling",
+   "id": null,
+   "blocks": [
+    "<h3>Compliance Drilling (0% resistance)</h3>",
+    "<p>Partner cooperates fully. Focus is on precision and form — not speed. Purpose: ingrain the correct movement pattern.</p>",
+    "<h3>Flow Drilling (30–50% resistance)</h3>",
+    "<p>Partner gives light resistance, making you work for the technique without going all-out. Purpose: develop sensitivity and timing.</p>",
+    "<h3>Positional Drilling (70–80% resistance)</h3>",
+    "<p>Both partners are active. One tries to complete a technique, the other resists. You're approaching sparring intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Drilling vs. Sparring Ratio",
+   "id": null,
+   "blocks": [
+    "<p>A common imbalance: 90% sparring, 10% drilling. A more effective ratio for developing new techniques:</p>",
+    "<ul><li><strong>Learning a new technique:</strong> 70% drilling, 30% positional/live sparring</li><li><strong>Solidifying a technique:</strong> 50/50</li><li><strong>Testing/competition prep:</strong> 30% drilling, 70% sparring</li></ul>"
+   ]
+  },
+  {
+   "heading": "Sample 20-Minute Solo Drilling Routine",
+   "id": null,
+   "blocks": [
+    "<ul><li>2 min: Shrimp + reverse shrimp (50 reps each direction)</li><li>2 min: Technical standup (20 each side)</li><li>2 min: Bridge drill (20 reps)</li><li>2 min: Granby rolls (20 each direction)</li><li>4 min: Guard recovery drill (shrimp + frame + recover guard)</li><li>4 min: Focus technique (whatever you're working in class)</li><li>4 min: Shadowgrappling (visualize an opponent, move through scenarios)</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many times a week should I drill?",
+   "a": "Aim for daily solo drilling (even 10–15 minutes) and partner drilling 2–3 times per week. Consistency beats intensity — 10 minutes daily is more effective than 2 hours once a week."
+  },
+  {
+   "q": "Can drilling replace sparring?",
+   "a": "No — drilling and sparring serve different functions. Drilling builds the pattern; sparring tests it under pressure. You need both. Without sparring, your techniques won't work when it matters. Without drilling, you'll never own them deeply enough to use under pressure."
+  },
+  {
+   "q": "What's the best way to drill a technique I keep forgetting in sparring?",
+   "a": "Drill it immediately after seeing it used against you. The emotional context of being tapped makes the memory stick. Also, drill the entry as much as the technique itself — most techniques fail at the entry, not the finish."
+  },
+  {
+   "q": "What is the main goal of BJJ drilling?",
+   "a": "The main goal of BJJ drilling is to build muscle memory and refine technique through repetition. It allows practitioners to execute movements smoothly and efficiently without having to think about each individual step."
+  },
+  {
+   "q": "How often should I drill BJJ techniques?",
+   "a": "Consistent drilling is key for progress. Aim to drill a few times a week, even if it's just for 10-15 minutes, to reinforce what you've learned in class and build a solid foundation."
+  },
+  {
+   "q": "What's the difference between drilling and sparring?",
+   "a": "Drilling is a controlled, repetitive practice of specific techniques without resistance. Sparring, on the other hand, involves live rolling with a resisting opponent to test techniques under pressure and develop timing and strategy."
+  }
+ ],
+ "videos": [
+  "fm4bYEJR84E"
+ ],
+ "related": [
+  "bjj-drilling-methodology",
+  "bjj-drilling-partner-guide",
+  "bjj-drilling-routines-bjj",
+  "bjj-drilling-vs-rolling",
+  "bjj-partner-drilling-guide",
+  "bjj-partner-drills"
+ ],
+ "notes": {},
+ "source_sha1": "9f6e5c00c5adec60b55a7850e64965a3206bf176"
+}

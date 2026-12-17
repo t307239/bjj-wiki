@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "north-south",
+ "lang": "en",
+ "title": "North-South Position: BJJ White Belt Guide",
+ "description": "Master the North-South position in BJJ. This guide provides biomechanically precise instructions for white belts, focusing on safety and control.",
+ "noindex": false,
+ "h1": "North-South: A White Belt's Biomechanical Guide",
+ "category": [
+  "Position"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>North-South is a dominant control position where you are perpendicular to your opponent's body, facing their head. It allows for powerful submissions and transitions to other advantageous positions.</p>",
+    "<p>White belts often struggle by losing the connection, allowing the opponent to escape or bridge effectively. Poor weight distribution and incorrect framing are common pitfalls.</p>",
+    "<p>The key is maintaining a tight base and controlling the opponent's hips, preventing them from turning into you or creating space. Pressure is derived from superior skeletal alignment, not brute force.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From side control, transition your body perpendicular to the opponent's torso. Your chest should be over their upper chest/shoulder area.</li><li>Place your left knee (if controlling from the right side) on the mat, aligned with their hip line, creating a stable base.</li><li>Extend your right leg back, foot flat on the mat, providing a secondary point of contact for balance. Your hips should be slightly lower than your shoulders.</li><li>Secure a cross-collar grip with your right hand, thumb inside the lapel, pulling their head towards your chest. Your forearm should be tight against their neck.</li><li>With your left hand, grip their opposite hip or belt line, preventing them from shrimping or turning into you. Your elbow should be tucked.</li><li>Drive your chest into their chest, creating forward pressure. Your shoulders should be slightly higher than your hips.</li><li>Keep your head pressed into their shoulder or neck area, discouraging them from bridging or turning.</li><li>Maintain a wide base with your knees and feet, ensuring stability against their attempts to create space.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Incorrectly placing your knee too far forward, near their head: This can hyper-extend the opponent's neck if you apply downward pressure, risking cervical spine injury. Always keep your knee aligned with their hip or further back.</li><li>Allowing your hips to rise too high, creating a gap: This enables the opponent to bridge effectively, potentially causing knee or ankle sprains if they roll over you. Keep your hips low and maintain chest-to-chest contact.</li><li>Gripping too loosely on the collar or hip: This allows the opponent to escape frames or create space for a turn, increasing the risk of shoulder dislocation or elbow hyperextension during their escape attempts. Always maintain a firm, controlling grip.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice transitioning from side control to North-South, focusing on hip angles and base placement without a partner. (5 reps each side)</li><li>Static positioning drill: Assume North-South position on a compliant partner. Focus on achieving the correct grips and maintaining pressure. (5 sets of 30 seconds)</li><li>Controlled transition drill: Start in side control. Your partner resists slightly as you transition to North-South. Focus on maintaining control throughout. (5 reps each side, 25% resistance)</li><li>Grip and frame drill: Your partner attempts to create space or turn. You practice maintaining your grips and frames to prevent escapes. (10 reps, 50% resistance)</li><li>Submission setup drill: From a stable North-South position, practice initiating a North-South choke or transitioning to an armbar. (5 reps each side, 75% resistance)</li><li>Live rolling: Implement North-South during rolling. Focus on achieving the position and maintaining control before attempting submissions. (3 rounds, 90% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>After successfully passing a guard and settling into side control, you can transition to North-South.</li><li>When your opponent attempts to shrimp away from side control, you can often advance to North-South.</li><li>If your opponent is turtled and you are behind them, you can often move to a North-South orientation.</li><li>PRIMARY COUNTERS:</li><li>Hip Escape (Shrimping): If the opponent is too far away, the primary counter is to shrimp your hips away and create space to recover guard. This is most effective if the North-South attacker's base is too narrow.</li><li>Bridging: If the attacker's weight is too high and their base is too narrow, a well-timed bridge can create enough space to turn and recover guard. This requires good timing and momentum.</li><li>Turning into the attacker: If the attacker is not maintaining a tight chest-to-chest connection, the opponent can turn into them, often leading to a scramble or recovery of guard.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my neck hurt when I try to hold North-South?",
+   "a": "Your neck likely hurts because you are using your neck muscles to bear the opponent's weight and pressure, rather than your skeletal structure. Ensure your chest is firmly on their upper chest and your head is positioned to support your frame, not carry their load. Maintain a wide, stable base with your knees and feet to distribute weight effectively."
+  },
+  {
+   "q": "How do I maintain North-South against a bigger opponent who keeps trying to buck me off?",
+   "a": "Against a larger opponent, focus on superior skeletal alignment and a wider base. Drive your chest into their chest and hips, using your body weight to pin them. Ensure your knee is aligned with their hip and your back leg is providing solid support. A strong cross-collar grip pulling their head towards you also helps control their movement and prevents them from generating explosive upward force."
+  },
+  {
+   "q": "I keep losing North-South. When is the best time to try and transition to it?",
+   "a": "The most opportune moments to transition to North-South are when you have established dominant <a href=\"../en/side-control.html\">Side Control</a> and the opponent is either flat on their back or attempting to shrimp away. If they are actively trying to create space by shrimping, you can often advance your hips and chest to achieve the perpendicular orientation before they can fully recover their guard. This transition requires a commitment to closing the distance and controlling their hips."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "mount",
+  "back-mount",
+  "side-control",
+  "knee-on-belly",
+  "s-mount",
+  "north-south-choke",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "c3c97780ade764ee5e78685461cacf795e689959"
+}

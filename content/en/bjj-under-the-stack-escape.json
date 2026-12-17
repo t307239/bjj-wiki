@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "bjj-under-the-stack-escape",
+ "lang": "en",
+ "title": "Escaping While Being Stacked",
+ "description": "Guard recovery from stacked closed guard and half guard positions",
+ "noindex": false,
+ "h1": "Escaping While Being Stacked",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers everything you need to know about Escaping While Being Stacked. Learn from fundamentals to advanced applications in a structured, progressive manner.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles",
+   "id": null,
+   "blocks": [
+    "<ul><li>Precise positioning forms the foundation of all techniques</li><li>Timing and reading your opponent's reactions are critical</li><li>Consistent practice builds technical fluency</li><li>Safety always comes first in training</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Positioning</h3>",
+    "<p>Master the correct body positioning, distance, and balance before attempting any technique.</p>",
+    "<h3>Timing</h3>",
+    "<p>Recognize the ideal moment to execute the technique when your opponent is vulnerable and off-balance.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Execute the technique cleanly and always respect your partner's tap—training is mutual learning.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes to Avoid",
+   "id": null,
+   "blocks": [
+    "<ul><li>Forcing techniques without proper positional setup</li><li>Ignoring your partner's discomfort signals</li><li>Training beyond your current physical capacity</li></ul>",
+    "<p><strong>💡 Pro Tip:</strong> Drill this technique at least 5 times per session to build the muscle memory required for automatic execution.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Under The Stack Escape",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles' involve in this context?",
+   "a": "The core principles phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Step-by-Step Guide' involve in this context?",
+   "a": "The step-by-step guide phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Common Mistakes to Avoid' involve in this context?",
+   "a": "The common mistakes to avoid phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What is the main goal when escaping a stack pass in BJJ?",
+   "a": "The primary goal is to relieve the pressure and create space to either recover guard or establish a dominant position. You want to avoid getting flattened out and controlled."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me in the first place?",
+   "a": "Proactive defense is key. Maintain a strong base, keep your hips active, and use your frames to prevent your opponent from getting their weight directly over you. Early recognition and adjustment are crucial."
+  },
+  {
+   "q": "What are the common mistakes people make when trying to escape a stack?",
+   "a": "Common mistakes include panicking and flailing, giving up the hips, or attempting to push straight up against the stacker's weight. Instead, focus on creating angles and using leverage."
+  },
+  {
+   "q": "Why does my neck hurt so much when I'm being stacked in BJJ and how can I stop it?",
+   "a": "Your neck hurts because you're allowing your opponent to drive their hips directly into your upper chest and throat, compressing your cervical spine. To prevent this, immediately tuck your chin to your chest and try to create a wedge with your elbows and forearms pressed into their hips, preventing further forward pressure."
+  },
+  {
+   "q": "How can I effectively escape a stack when my opponent is much bigger and heavier than me in Brazilian Jiu-Jitsu?",
+   "a": "Against a larger opponent, focus on using your hips to create space by bridging hard and driving your hips towards their hips, while simultaneously attempting to post your feet on the mat for leverage. Once you create even a small amount of space, drive your knees towards your chest to create a shrimp-like motion, allowing you to escape to the side."
+  },
+  {
+   "q": "What is the best way to prevent getting completely flattened out and losing my guard when someone stacks me in BJJ?",
+   "a": "To prevent being flattened, actively use your forearm and elbow on the side of their hip that is closest to your head to create a barrier, preventing them from driving their weight directly down. Simultaneously, use your other arm to grip their far leg or hip, and drive your own hips up and away to regain a more advantageous angle and prevent the complete collapse of your guard."
+  }
+ ],
+ "videos": [
+  "QaAiRq870tY"
+ ],
+ "related": [
+  "bjj-back-escape-counter-guide",
+  "bjj-back-escape-guide",
+  "bjj-back-escape-roll-guide",
+  "bjj-back-escape-seat-belt-guide",
+  "bjj-back-escape-system",
+  "bjj-back-escape-to-turtle"
+ ],
+ "notes": {},
+ "source_sha1": "b945e29c94f06a99688f2bec0faf96e40ea71f9f"
+}

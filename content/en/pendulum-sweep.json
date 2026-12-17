@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "slug": "pendulum-sweep",
+ "lang": "en",
+ "title": "Pendulum Sweep BJJ: White Belt Biomechanical Guide",
+ "description": "Learn the Pendulum Sweep in BJJ from a black belt instructor. Precise biomechanics, injury prevention, and drills for white belts.",
+ "noindex": false,
+ "h1": "Pendulum Sweep: A White Belt's Biomechanical Guide",
+ "category": [
+  "Sweep"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Pendulum Sweep begins from <a href=\"../en/closed-guard.html\">Closed Guard</a>, aiming to invert your opponent and sweep them to your side. White belts often fail by relying on brute force or poor hip positioning. The key is to use your hips to create leverage and your legs to drive the sweep, not just pull with your arms.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Secure a cross-collar grip with your right hand and a sleeve grip (left wrist) with your left hand.</li><li>Sit up, bringing your hips forward and slightly to your left, creating an angle.</li><li>With your right foot, hook your opponent's left hip crease, keeping your knee slightly bent.</li><li>Drive your left knee forward, aiming it towards your opponent's left armpit, creating a wedge.</li><li>Simultaneously, pull your opponent's collar towards your right shoulder and their sleeve towards your left hip.</li><li>As you pull, begin to rock your hips back and to your left, lifting your opponent's base.</li><li>Use your right foot to push off their hip and sweep their leg out to your left as you continue the hip rotation.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to sweep by just yanking the collar and sleeve without hip movement can strain your shoulders and elbows, leading to rotator cuff tears or tendonitis. Keep your pulling motion controlled and integrated with hip drive.</li><li>Driving your knee directly into your opponent's abdomen instead of their hip crease can cause abdominal pain or rib injuries. Aim your knee precisely at the hip joint line.</li><li>Letting your supporting leg extend fully when rocking back can hyperextend your knee, risking ACL or meniscus tears. Maintain a slight bend in your supporting knee throughout the movement.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the hip movement and leg hook placement without a partner (50 reps).</li><li>Solo drill: Practice the pulling motion with your grips, synchronizing with hip movement (50 reps).</li><li>Partner drill (passive): Opponent lies on their back, you practice the entire sweep motion with no resistance (10 reps per side).</li><li>Partner drill (light resistance): Opponent offers minimal resistance to your grips and hip drive (25% resistance, 5 reps per side).</li><li>Partner drill (controlled): Opponent actively tries to prevent the sweep but allows you to complete the motion (50% resistance, 5 reps per side).</li><li>Live rolling: Attempt the sweep in a controlled sparring match (100% resistance, focus on execution, not success rate).</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent has established a tight closed guard and is posturing up.</li><li>Opponent is attempting to pass your guard but hasn't secured a dominant position.</li><li>You have good control of your opponent's posture and can create an angle.</li><li>PRIMARY COUNTERS:</li><li>Opponent flattens out and prevents hip elevation: If your opponent flattens their back, immediately transition to a hip bump sweep by driving your hips up and to the side.</li><li>Opponent bases out and prevents the sweep: If your opponent widens their base and resists the sweep, maintain your grips and attempt to transition to an armbar by pulling their arm across your body.</li><li>Opponent regains posture and switches base: If your opponent successfully regains posture, release your collar grip and use your sleeve grip to drag them forward, setting up a triangle choke or omoplata.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my back hurt when I try the Pendulum Sweep?",
+   "a": "Your back is likely hurting because you are relying too much on a rounded back and pulling with your arms. The Pendulum Sweep requires a strong, stable base with your hips elevated and a driving motion. Focus on arching your lower back slightly and using your glutes and hamstrings to drive your hips forward and up, rather than just yanking with your upper body."
+  },
+  {
+   "q": "How can I Pendulum Sweep a much larger opponent?",
+   "a": "Against a larger opponent, focus on superior grip fighting and creating angles. Secure strong sleeve and collar grips, and use your legs to control their hips and legs more effectively. Instead of a direct pull, think of using their weight against them by rocking their base off-center and then sweeping. Emphasize precise timing and leverage over pure strength."
+  },
+  {
+   "q": "When is the best time to initiate the Pendulum Sweep in BJJ?",
+   "a": "The optimal time is when your opponent is posturing up slightly, offering a moment of instability. If they are too low and flat, the sweep is difficult; if they are too high and stable, you won't have the leverage. Look for opportunities when they are attempting to improve their position or when you have just recovered guard and they are trying to re-establish control."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "scissor-sweep",
+  "flower-sweep",
+  "hip-bump-sweep",
+  "tripod-sweep",
+  "elevator-sweep",
+  "closed-guard"
+ ],
+ "notes": {},
+ "source_sha1": "33ed9284141c8d49074cd79824c835c3542b5d3c"
+}

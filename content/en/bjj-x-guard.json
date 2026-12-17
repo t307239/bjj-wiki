@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-x-guard",
+ "lang": "en",
+ "title": "BJJ X-Guard: Complete Sweeping System | BJJ App Wiki",
+ "description": "Master BJJ X-guard: entry, single leg X variation, sweeps and elevation mechanics.",
+ "noindex": false,
+ "h1": "✖️ BJJ X-Guard Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Entry, single leg X variation, sweeps and elevation mechanics of the X-guard.</p>"
+   ]
+  },
+  {
+   "heading": "X-Guard Fundamentals",
+   "id": null,
+   "blocks": [
+    "<p>X-guard gives you tremendous leverage from the bottom position. Developed primarily by Marcelo Garcia, the X-guard lets you control a standing opponent and sweep them in multiple directions.</p>"
+   ]
+  },
+  {
+   "heading": "X-Guard Entry",
+   "id": null,
+   "blocks": [
+    "<ol><li>From butterfly guard, when opponent stands, shoot under them</li><li>Place one hook behind the near knee, one behind the near hip</li><li>Create upward elevation pressure to break their base</li><li>Choose your sweep direction based on their reaction</li></ol>"
+   ]
+  },
+  {
+   "heading": "X-Guard Sweeps",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Sweep</th><th>How to Execute</th><th>When It Works</th></tr><tr><td>Back Sweep (Dump)</td><td>Push both legs back and up</td><td>When they lean forward</td></tr><tr><td>Front Sweep</td><td>Push legs forward over your head</td><td>When they lean back</td></tr><tr><td>Stand Up</td><td>Release hooks, shoot to single leg</td><td>When they posture up</td></tr></table>",
+    "<p><strong>💡 Pro Tip:</strong> The key to X-guard is the elevation. Get their weight on you first, THEN choose the sweep direction. Sweeping without elevation fails against good balance.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in X Guard",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is X-guard in BJJ?",
+   "a": "X-guard is a guard position where you are under your opponent with one hook behind their knee and one behind their hip, forming an \"X\" shape. It creates powerful leverage for sweeps."
+  },
+  {
+   "q": "What is the difference between X-guard and single leg X?",
+   "a": "In X-guard both hooks are on the same leg. In single leg X (also called ashi garami), one hook is on the calf and one on the hip, providing better leg lock entry options."
+  },
+  {
+   "q": "What are the best sweeps from X-guard?",
+   "a": "The back sweep (dump), the front sweep and the stand-up to single leg are the three main X-guard sweeps. The key is breaking your opponent's base with upward elevation before sweeping."
+  },
+  {
+   "q": "What are the main advantages of using X-Guard in BJJ?",
+   "a": "X-Guard offers excellent control over your opponent's base and posture, making it difficult for them to pass. It also provides numerous submission and sweep opportunities by isolating limbs and creating leverage."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me when I'm in X-Guard?",
+   "a": "Maintaining a strong grip on your opponent's leg and hip is crucial. Actively use your free leg to push against their hip or knee, creating distance and preventing them from collapsing on top of you."
+  },
+  {
+   "q": "What are common attacks from X-Guard, and how do I transition between them?",
+   "a": "Common attacks include the ankle lock, the banana split, and various sweeps like the single leg X sweep. Transitioning smoothly involves adjusting your grips and body positioning to exploit openings as your opponent reacts."
+  }
+ ],
+ "videos": [
+  "4sEveMOIpqo"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "189481c8dcc49d2421e6991fe8a6999d9dc1a378"
+}

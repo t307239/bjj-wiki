@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "slug": "bjj-worm-guard-guide",
+ "lang": "en",
+ "title": "BJJ Worm Guard Guide — Lapel Control System and Sweeps",
+ "description": "Complete guide to BJJ worm guard — the lapel wrap mechanics, off-balancing the opponent, and the sweep and back take sequences.",
+ "noindex": false,
+ "h1": "",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": "What Is Worm Guard?",
+   "id": null,
+   "blocks": [
+    "<p>Worm guard, developed by Keenan Cornelius, uses the opponent's lapel (gi jacket hem) threaded under the leg to create an extreme control position. The lapel wrap locks their arm and hip in a mechanical disadvantage that is extremely difficult to escape and creates powerful off-balancing force.</p>"
+   ]
+  },
+  {
+   "heading": "Establishing Worm Guard",
+   "id": null,
+   "blocks": [
+    "<p>From De La Riva guard or open guard: reach under your own leg and grab the opponent's lapel, thread it under your leg, and pass it to your other hand (now behind their knee). The lapel wraps around their leg and controls their arm through the jacket.</p>",
+    "<h3>Entry Requirements</h3>",
+    "<ul><li>Start from DLR or a collar-sleeve grip position</li><li>The lapel must pass completely under your thigh</li><li>Control the lapel tightly — slack creates escape routes</li><li>Pair with a collar grip to complete the control system</li></ul>"
+   ]
+  },
+  {
+   "heading": "Off-Balancing from Worm Guard",
+   "id": null,
+   "blocks": [
+    "<p>With the lapel and collar grip established, extend your legs to create forward-diagonal force. The opponent cannot base forward because the lapel restricts their arm. This creates a unique off-balance angle that most passers cannot counter.</p>"
+   ]
+  },
+  {
+   "heading": "Sweeps from Worm Guard",
+   "id": null,
+   "blocks": [
+    "<p>The back roll sweep: when they base backward, use both feet to elevate and roll them overhead. The lapel prevents their arm from posting. The diagonol sweep: elevate one side while pulling the other direction with the collar grip.</p>",
+    "<p><strong>🥋 Pro Tip:</strong> Worm guard is gi-specific and has no direct no-gi equivalent. However, the concept of lapel-based control has spawned multiple systems (Gubber guard, squid guard) — learning the worm guard principle transfers to all lapel-based guards.</p>"
+   ]
+  },
+  {
+   "heading": "Back Take from Worm Guard",
+   "id": null,
+   "blocks": [
+    "<p>When the sweep is partially resisted, use the control to roll to the side and take the back. The lapel maintains an arm trap during the transition, making back retention easier than most other back take methods.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is worm guard legal in all competitions?",
+   "a": "Worm guard uses the lapel and is only applicable in gi BJJ. It is legal in IBJJF competition but some organizations restrict lapel-based guards. Check the specific ruleset before competing."
+  },
+  {
+   "q": "How do I enter worm guard?",
+   "a": "Start from De La Riva or open guard. Reach under your thigh to grab their lapel, thread it under your leg, and pass it to your other hand. The lapel must wrap completely under your leg to create proper control."
+  },
+  {
+   "q": "Who invented worm guard?",
+   "a": "Worm guard was developed and popularized by Keenan Cornelius. He has won multiple major competitions with worm guard and has published extensive instructional content on the system."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my legs when I'm in worm guard?",
+   "a": "Maintaining tight lapel control is crucial to prevent passes. Constantly adjust your grips and use your free leg to block hip escapes and maintain distance. If they try to stack you, use your lapel grip to pull them forward and create space."
+  },
+  {
+   "q": "What are the main sweep options from worm guard, and when should I use them?",
+   "a": "Common sweeps include the 'worm sweep' (lifting their leg and sweeping), the 'technical stand-up sweep' (using the lapel to pull them down as you stand), and the 'spin under' sweep. Use the worm sweep when they are postured up, the technical stand-up when they are trying to pass low, and the spin under when they are trying to pressure forward."
+  },
+  {
+   "q": "How can I transition to a back take from worm guard effectively?",
+   "a": "The most common back take involves using your lapel grip to pull your opponent's head and shoulder down, then stepping your leg over their back as you transition. Alternatively, you can use the lapel to create an opening for a 'sit-up' sweep that leads directly to the back."
+  },
+  {
+   "q": "How do I stop my opponent from passing my legs when I'm trying to set up a sweep from BJJ Worm Guard using lapel control?",
+   "a": "To prevent passes, maintain a tight grip on your opponent's lapel with one hand, anchoring it to your hip. Simultaneously, use your other leg's foot to hook their ankle or shin, creating a strong frame that prevents them from squaring their hips and driving forward."
+  },
+  {
+   "q": "What is the most effective way to transition to a back take from BJJ Worm Guard when my opponent is posturing up and trying to escape the lapel control?",
+   "a": "As they posture, use your lapel grip to pull their upper body towards you, creating an angle. Simultaneously, unhook your bottom leg from their ankle and swing it around to secure their hip, driving your shoulder into their back to establish the dominant back control position."
+  },
+  {
+   "q": "When is the right time to initiate a sweep from BJJ Worm Guard, and what specific body movement should I focus on to generate power?",
+   "a": "Initiate the sweep when your opponent's weight is forward and they are committed to a forward pressure. To generate power, simultaneously drive your hips upwards and away from them while pulling their lapel towards your opposite hip, creating a lever action that lifts their base and allows you to invert."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "75c9fd4ff3c1effccfd8f4b97231560a3acd6dd1"
+}

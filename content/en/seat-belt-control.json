@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "seat-belt-control",
+ "lang": "en",
+ "title": "Seat Belt Control BJJ: White Belt Biomechanics",
+ "description": "Master Seat Belt Control in BJJ with this biomechanically precise guide for white belts. Learn grips, weight distribution, and injury prevention.",
+ "noindex": false,
+ "h1": "Seat Belt Control: A White Belt's Biomechanical Guide",
+ "category": [
+  "Position"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Seat Belt Control is typically achieved from the <a href=\"../en/back-mount.html\">Back Mount</a> or when transitioning to it, aiming to secure a dominant position for chokes and submissions.</p>",
+    "<p>White belts often struggle by overextending their base or failing to connect their hips to their opponent's, creating escape opportunities.</p>",
+    "<p>The core principle is creating a \"seat belt\" with your arms to control the opponent's torso, driving your chest into their back for maximum pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From back mount, secure your feet in an \"S\"-grip or hooks. Your opponent's back should be facing you.</li><li>Place your right arm over the opponent's left shoulder, reaching across their chest. This is the \"seat belt\" arm.</li><li>Grip your own left bicep with your right hand, creating a powerful \"seat belt\" grip. Ensure your right forearm presses into the opponent's carotid artery.</li><li>Wrap your left arm under the opponent's right armpit, securing a \"seat belt\" grip on their right hip or pants with your left hand.</li><li>Drive your chest into the opponent's upper back, keeping your sternum in contact with their shoulder blades.</li><li>Align your hips directly behind the opponent's hips, creating a tight connection. Your pelvis should be level with theirs.</li><li>Maintain a wide base with your knees, pressing them into the opponent's hips to prevent them from turning in or escaping.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Gripping too loosely with the \"seat belt\" arm: This allows the opponent to create space by shrugging their shoulder, potentially leading to a defense. The correct action is to maintain constant pressure with the forearm across the neck and grip your own bicep firmly.</li><li>Allowing hips to drift away from the opponent's: This breaks the connection and creates space for the opponent to hip escape or turn. The correct action is to actively drive your pelvis into their hips, maintaining contact.</li><li>Overextending your base and lifting your hips off the opponent: This makes you unstable and vulnerable to sweeps or reversals. The correct action is to keep your hips low and connected to their back, driving your weight downwards.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the grip sequence and hip connection without a partner. Focus on the feeling of driving your chest into your own back (simulating opponent's back) and connecting your hips. (50 reps)</li><li>Partner drill (no resistance): With a compliant partner, practice securing the Seat Belt Control from a controlled back mount position. Focus on proper grip and hip connection. (20 reps per side)</li><li>Partner drill (light resistance): Your partner offers minimal resistance, allowing you to focus on maintaining the grip and weight distribution. (20 reps per side)</li><li>Transition drill: Start from a neutral position and practice transitioning to Seat Belt Control on a partner who is trying to defend passively. (15 reps per side)</li><li>Live rolling (limited): During live rolling, focus specifically on achieving and maintaining Seat Belt Control for 30-second intervals. (5 rounds)</li><li>Live rolling (full intent): Integrate Seat Belt Control into your regular rolling practice, aiming to secure the position and transition to submissions. (10 minutes)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When you have successfully taken the opponent's back.</li><li>During transitions from other positions where you can secure the back.</li><li>When the opponent is turtled and you can establish a strong grip from behind.</li><li>PRIMARY COUNTERS:</li><li>For the opponent: Hip escape by driving hips away and creating space. This is achieved by actively pushing their hips with your own.</li><li>For the opponent: \"Bridge and roll\" by arching your back and attempting to roll them over your head. This requires a strong core and precise timing.</li><li>For the opponent: \"Uncle Barry\" (turning into the attacker) by dropping your shoulder and turning into their pressure, creating a scramble or guard recovery.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my shoulder hurt when I try to grip my own bicep for Seat Belt Control?",
+   "a": "This often happens if you are reaching too far and overextending your shoulder joint. Ensure your \"seat belt\" arm's forearm is pressing into the opponent's carotid artery, and your grip on your bicep is firm but not strained. Focus on keeping your elbow relatively close to your body when making the grip."
+  },
+  {
+   "q": "How can I maintain Seat Belt Control against a much larger opponent?",
+   "a": "Against a larger opponent, the key is to maximize your connection and minimize their leverage. Drive your chest into their upper back and keep your hips glued to theirs. Use your legs to \"S\"-grip their thighs for stability, preventing them from creating space or bridging effectively."
+  },
+  {
+   "q": "When is the best time to switch from Seat Belt Control to a submission like a Rear Naked Choke?",
+   "a": "You transition to a submission when you have established a secure Seat Belt Control with good hip-to-hip connection and you feel the opponent is unable to create significant space. Look for opportunities when their head is slightly turned away, allowing you to slide your choking arm into position for the <a href=\"../en/rear-naked-choke.html\">Rear Naked Choke</a>."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "mount",
+  "back-mount",
+  "side-control",
+  "north-south",
+  "knee-on-belly",
+  "rear-naked-choke",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "ba0552ce3c75f578130ff9911b31957a406765b9"
+}

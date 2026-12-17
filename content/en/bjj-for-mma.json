@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "slug": "bjj-for-mma",
+ "lang": "en",
+ "title": "BJJ for MMA: How to Adapt Your Grappling for the Cage | BJJ App Wiki",
+ "description": "Adapt BJJ for MMA: clinch to takedown, ground and pound awareness, submissions under strikes, and what changes when punches are added.",
+ "noindex": false,
+ "h1": "🥊 BJJ for MMA",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Adapt BJJ for MMA: clinch to takedown, ground and pound awareness, submissions under strikes, and what changes when punches are added.</p>"
+   ]
+  },
+  {
+   "heading": "How MMA Changes BJJ Fundamentals",
+   "id": null,
+   "blocks": [
+    "<p>BJJ in MMA operates in the same positions but with different priorities. Punches from mount are more immediately dangerous than submissions. Turtle position is a striking target. Every open position exposes you to ground and pound.</p>"
+   ]
+  },
+  {
+   "heading": "BJJ Positions in MMA Context",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Position</th><th>BJJ Context</th><th>MMA Priority Change</th></tr><tr><td>Mount</td><td>Submission first</td><td>Ground and pound first, sub as finish</td></tr><tr><td>Guard (bottom)</td><td>Sweep or submit</td><td>Avoid strikes, sweep ASAP, don't stay long</td></tr><tr><td>Side control (top)</td><td>Advance to mount</td><td>Ground and pound, punish to create arm bar</td></tr><tr><td>Back control</td><td>RNC hunt</td><td>Same — RNC is even more dominant in MMA</td></tr><tr><td>Half guard (bottom)</td><td>Sweep or kimura</td><td>Stand up ASAP — striking danger in half guard</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Key BJJ for MMA Principles",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Clinch to takedown:</strong> Double leg and body lock takedowns must be part of your MMA BJJ</li><li><strong>Avoid turtling:</strong> Turtle = free punches for opponent. Always face or stand up</li><li><strong>Short circuits:</strong> In MMA, the fastest submissions from dominant positions — not the longest setup chains</li></ul>",
+    "<p><strong>💡 Pro Tip:</strong> The submission that works best in MMA is the rear naked choke — no grips required, works the same as in BJJ, and cannot be punched out of. Prioritize back control development.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in For Mma",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for For Mma",
+   "id": null,
+   "blocks": [
+    "<h3>Shadow Drill at Full Speed</h3>",
+    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
+    "<h3>Use a Skilled Partner</h3>",
+    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
+    "<h3>Isolate Weak Phases</h3>",
+    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
+    "<h3>Compete in Tournaments</h3>",
+    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which BJJ submissions work best in MMA?",
+   "a": "The rear naked choke is the highest-percentage MMA submission. Triangle and guillotine work well due to high-percentage entries. Heel hooks work in no-gi MMA rulesets. Armbars work but require tighter execution to prevent the opponent posturing out."
+  },
+  {
+   "q": "How does BJJ guard change in MMA?",
+   "a": "Guard becomes a dangerous position in MMA — you are eating punches while trying to sweep or submit. Closed guard is safer than open guard but still risky. The goal from bottom guard in MMA is to sweep, stand up, or submit as quickly as possible, not to play extended guard games."
+  },
+  {
+   "q": "How much BJJ do I need for MMA?",
+   "a": "You need enough BJJ to avoid being submitted, to take someone down when you want to, and to submit opponents when you have dominant position. This typically means solid blue-to-purple belt fundamentals with MMA-specific modifications rather than sport BJJ guard complexity."
+  },
+  {
+   "q": "How do I transition from a BJJ takedown to striking in MMA?",
+   "a": "The key is to maintain control and create openings. After securing a takedown, immediately look to establish dominant position and then use your free hand or body to create space for a strike, or transition to a dominant grappling position that sets up a striking opportunity."
+  },
+  {
+   "q": "What are the most effective BJJ submissions for MMA?",
+   "a": "Submissions that are high-percentage and don't leave you overly exposed are best. Chokes like the rear-naked choke and guillotine, and armbars from dominant positions are generally more practical in MMA than complex leg locks."
+  },
+  {
+   "q": "How do I defend against strikes while in a BJJ grappling exchange?",
+   "a": "Always keep your hands up to protect your head and body, even when you're focused on a takedown or submission. Use your forearms and elbows to block or parry incoming strikes, and be aware of your opponent's striking range as you engage in grappling."
+  }
+ ],
+ "videos": [
+  "eG8Kh47AAiM"
+ ],
+ "related": [
+  "bjj-for-mma-guide",
+  "bjj-mma-crossover",
+  "bjj-mma-guard-work"
+ ],
+ "notes": {},
+ "source_sha1": "2bae399247763b910ac60209a277f7854c834dd4"
+}

@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "slug": "elevator-sweep",
+ "lang": "en",
+ "title": "Elevator Sweep BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Elevator Sweep in BJJ with this biomechanically precise guide for white belts. Learn grips, weight transfer, and injury prevention.",
+ "noindex": false,
+ "h1": "Elevator Sweep: A White Belt's Biomechanical Guide",
+ "category": [
+  "Sweep"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Elevator Sweep is initiated from <a href=\"../en/closed-guard.html\">Closed Guard</a>, aiming to unbalance your opponent and transition to a superior position. White belts often struggle by relying on brute force rather than leverage and precise body mechanics. The core concept is creating a fulcrum with your hips to lift and rotate your opponent's base.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Grips:</strong> Secure a deep collar grip with your right hand, thumb inside, and a sleeve grip on your opponent's left sleeve with your left hand.</li><li><strong>Hip Elevation:</strong> Simultaneously, drive your hips upwards towards the ceiling while keeping your knees bent and feet flat on the mat, creating a strong base.</li><li><strong>Weight Transfer:</strong> Shift your weight onto your right elbow and shoulder, allowing your hips to rise higher.</li><li><strong>Leg Action:</strong> Extend your left leg, using your foot on their hip as a pivot point, while simultaneously driving your right knee towards their left armpit.</li><li><strong>Rotation:</strong> As your hips elevate, use your collar grip to pull their upper body towards you, initiating a rotational force.</li><li><strong>Sweep Execution:</strong> Continue lifting with your hips and pulling with your arms, guiding their weight to shift over their left leg.</li><li><strong>Post-Sweep Transition:</strong> As they fall, immediately drive your hips forward and up, bringing your right knee inside their guard to establish side control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Incorrect Hip Drive:</strong> Attempting to lift the opponent by arching your back and pushing with your feet instead of driving your hips vertically. This can strain your lumbar spine and lead to lower back injury.</li><li>The correct movement is a powerful hip extension upwards, like a bridge.</li><li><strong>Over-Extension of Knee:</strong> Extending the sweeping leg too far and locking out the knee joint while the opponent is still stable. This puts excessive stress on the ACL and meniscus.</li><li>Keep a slight bend in the sweeping knee and focus on the hip lift.</li><li><strong>Arm Tearing Grips:</strong> Grabbing the collar or sleeve with a death grip and twisting your wrist unnaturally to create leverage. This can result in wrist sprains or tendonitis.</li><li>Maintain a strong, stable grip and focus on generating force from your core and hips.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Hip Bridge &amp; Grip Practice:</strong> Practice the hip elevation and grip placement without a partner. 20 reps.</li><li><strong>Partnered Static Elevator Sweep:</strong> With a willing partner in your closed guard, practice the entire movement without resistance. Focus on the mechanics. 5 reps per side.</li><li><strong>Light Resistance Elevator Sweep:</strong> Partner offers minimal resistance, allowing you to feel the timing of the hip lift and pull. 5 reps per side.</li><li><strong>Controlled Resistance Elevator Sweep:</strong> Partner actively tries to prevent the sweep but doesn't resist with full force. Focus on adapting to slight pressure. 5 reps per side.</li><li><strong>Medium Resistance Elevator Sweep:</strong> Partner offers moderate resistance, simulating a real sweep attempt. 5 reps per side.</li><li><strong>Live Rolling (Sparring) with Focus:</strong> Attempt the Elevator Sweep during live rolling, prioritizing technique over success. 3-5 attempts within a 3-minute round.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is postured high over your closed guard, creating space to elevate your hips.</li><li>When your opponent is reaching down to grip your pants or gi, offering an opportunity for a collar grip.</li><li>When your opponent settles into a low, tight guard pass posture, making it difficult for them to base out.</li><li>PRIMARY COUNTERS:</li><li><strong>The Stack Pass:</strong> If the sweeper's hips are too low, the opponent can stack their weight directly onto the sweeper's chest, crushing their base. The defense involves the sweeper immediately lowering their hips and framing with their arms.</li><li><strong>The Hip Escape &amp; Re-Guard:</strong> As the opponent attempts the lift, the defender can hip escape their base out to the side, breaking the angle and making the sweep ineffective. The sweeper must anticipate this and adjust their pull or transition to a different sweep.</li><li><strong>The Knee Shield:</strong> If the sweeper's left knee is not driving towards the opponent's armpit, the opponent can plant their right knee inside the sweeper's guard, creating a strong barrier. The sweeper needs to ensure their knee penetrates to the armpit to prevent this.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to do the Elevator Sweep from closed guard?",
+   "a": "Wrist pain often stems from gripping the opponent's collar or sleeve with an over-flexed wrist, especially when pulling. Instead of just pulling, focus on using your entire body's momentum to generate the lift and rotation. Keep your wrists straight and engaged from your forearm, channeling the force from your hips and back, not just your wrist joints."
+  },
+  {
+   "q": "How can I perform the Elevator Sweep against a much bigger opponent in BJJ?",
+   "a": "Against a larger opponent, the Elevator Sweep relies even more on precise timing and leverage. Focus on getting a deep collar grip and securing their sleeve to control their posture. When you drive your hips up, ensure your left knee drives forcefully into their armpit to break their base and create the necessary angle for the lift. Don't try to muscle them; use their weight against them."
+  },
+  {
+   "q": "I keep getting stuck in closed guard after trying the Elevator Sweep, what am I doing wrong?",
+   "a": "Failing to transition effectively after the sweep attempt often means you're not committing to the next step. As you lift and rotate, immediately drive your hips forward and up, bringing your right knee inside their guard to establish a strong base. Don't pause to admire your sweep; your goal is to immediately advance your position to <a href=\"../en/side-control.html\">Side Control</a> or mount before they can recover their guard."
+  }
+ ],
+ "videos": [
+  "5F-G3YUnNOM"
+ ],
+ "related": [
+  "scissor-sweep",
+  "flower-sweep",
+  "hip-bump-sweep",
+  "pendulum-sweep",
+  "tripod-sweep",
+  "closed-guard"
+ ],
+ "notes": {},
+ "source_sha1": "676e396fb19756dd948c65e85452f2b1e779437e"
+}

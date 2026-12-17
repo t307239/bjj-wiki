@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "guillotine-choke",
+ "lang": "en",
+ "title": "Guillotine Choke BJJ: White Belt Guide | BJJ Wiki",
+ "description": "Master the Guillotine Choke with this biomechanically precise guide for white belts. Learn safe execution, common errors, and effective counters.",
+ "noindex": false,
+ "h1": "Guillotine Choke: A White Belt's Biomechanical Guide",
+ "category": [
+  "Choke"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Guillotine Choke is a submission that attacks the carotid arteries from the front, typically initiated from standing or during transitions when the opponent's head is exposed.</p>",
+    "<p>White belts often fail due to a lack of understanding of leverage and a tendency to rely on brute strength, leading to ineffective attempts and potential injury.</p>",
+    "<p>The key mechanical insight is using your body weight and hip position to create a fulcrum, amplifying the pressure of your forearm on the neck.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From a standing position, secure a high collar grip with your right hand, fingers deep inside the opponent's gi collar.</li><li>Simultaneously, step your left foot forward, planting it slightly wider than shoulder-width for a stable base.</li><li>Drive your hips forward and slightly down, creating a forward lean.</li><li>Bring your left arm under the opponent's chin, hooking your bicep to your right forearm.</li><li>Wrap your left hand around the back of the opponent's head, interlocking your fingers or securing a gable grip.</li><li>Arch your back and pull your hips forward and up, driving your chest into their throat.</li><li>Continue to squeeze by flexing your arms and driving your hips forward, maintaining a stable base.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Gripping too low on the collar and pulling straight back: This can strain the opponent's neck ligaments and place excessive pressure on their cervical spine, risking a hyperextension injury.</li><li>Squeezing with only arm strength without hip drive: This is inefficient and can lead to forearm fatigue and ineffective pressure, while also potentially causing shoulder impingement.</li><li>Letting the opponent stack you by not maintaining hip pressure: This allows the opponent to apply counter-pressure, potentially leading to a knee injury for you if they fall awkwardly on your leg.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo grip and body positioning drill: Practice the collar grip and arm placement without a partner. (50 reps, 0% resistance)</li><li>Partnered static execution drill: With a compliant partner, execute the Guillotine steps slowly, focusing on hip drive and chest pressure. (20 reps per side, 25% resistance)</li><li>Controlled transition drill: Practice initiating the Guillotine from a common transition (e.g., opponent shoots for a takedown). (15 reps per side, 50% resistance)</li><li>Light pressure drilling: Partner offers minimal resistance, allowing you to feel the choke engage. (10 reps per side, 75% resistance)</li><li>Flow drilling: Integrate the Guillotine into a sequence of movements with a partner, allowing for natural reactions. (5 rounds, 90% resistance)</li><li>Live rolling: Apply the Guillotine when the opportunity arises during sparring. (3 rounds, 100% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When the opponent attempts a forward-facing takedown (e.g., double leg).</li><li>When the opponent is postured up in your closed guard, exposing their neck.</li><li>During transitions when the opponent is reaching for your legs or attempting to pass.</li><li>PRIMARY COUNTERS:</li><li>The \"Stack Pass\": If the opponent is attempting to stack you, instead of pulling, drive your hips into them and use your legs to create distance, then transition to a guard pass.</li><li>The \"Escape to Guard\": If the Guillotine is not fully locked, the opponent can attempt to loosen the grip by arching their back and stepping their hips away, creating space to re-establish their guard.</li><li>The \"Roll-Through Escape\": The opponent can try to roll their head to the side of the choke, using their own momentum to alleviate pressure and escape.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my forearm hurt when I try to do a Guillotine Choke?",
+   "a": "Forearm pain often stems from using only your arms to squeeze without engaging your hips and chest. This creates excessive strain on the forearm muscles and tendons. To fix this, focus on driving your hips forward and up, creating a fulcrum with your chest against the opponent's throat, which amplifies the pressure biomechanically."
+  },
+  {
+   "q": "How can I Guillotine Choke a bigger opponent effectively?",
+   "a": "Against a larger opponent, leverage is para<a href=\"../en/mount.html\">Mount</a>. Ensure your collar grip is deep and secure, and your arm is fully under their chin. Drive your hips forward and squeeze with your chest and back, not just your arms. Maintain a tight grip on their head to prevent them from creating space."
+  },
+  {
+   "q": "When is the best time to attempt a Guillotine Choke against someone in my guard?",
+   "a": "The optimal time to attempt a Guillotine from guard is when the opponent postures up, exposing their neck. If they are driving down heavily, they are less likely to be caught. Look for moments when they are reaching for your legs or attempting to break your guard, as this often creates the necessary opening."
+  }
+ ],
+ "videos": [
+  "G78NsFPLMo4"
+ ],
+ "related": [
+  "rear-naked-choke",
+  "triangle-choke",
+  "bow-and-arrow-choke",
+  "ezekiel-choke",
+  "darce-choke",
+  "closed-guard",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "4dd2313d95e4d6b0be98313063f1f2b46d9467c8"
+}

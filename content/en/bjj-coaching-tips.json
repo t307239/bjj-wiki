@@ -1,0 +1,121 @@
+{
+ "schema": 1,
+ "slug": "bjj-coaching-tips",
+ "lang": "en",
+ "title": "BJJ Coaching Tips | BJJ App Wiki",
+ "description": "BJJ coaching tips: how to teach techniques effectively, structure class time, give feedback, and develop student retention and progression.",
+ "noindex": false,
+ "h1": "📚 BJJ Coaching Tips",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Great BJJ coaching goes beyond knowing techniques — it requires understanding how people learn, how to structure information, and how to create an environment where students progress consistently.</p>"
+   ]
+  },
+  {
+   "heading": "Class Structure Template",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Phase</th><th>Time</th><th>Content</th></tr><tr><td>Warm-up</td><td>10 min</td><td>Movement prep + topic-specific drills</td></tr><tr><td>Technique 1</td><td>15 min</td><td>Show, explain, drill (partner × 5 min)</td></tr><tr><td>Technique 2</td><td>15 min</td><td>Connecting application or counter</td></tr><tr><td>Positional sparring</td><td>15 min</td><td>Start from taught positions</td></tr><tr><td>Free sparring</td><td>20 min</td><td>Open rounds</td></tr><tr><td>Q&amp;A//cool-down</td><td>5 min</td><td>Address student questions</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Effective Teaching Principles",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Principle</th><th>Application</th></tr><tr><td>Show before explaining</td><td>Demo first — words after movement</td></tr><tr><td>Use chunking</td><td>Max 3 details per technique</td></tr><tr><td>Connect to context</td><td>\"We use this when...\" framing</td></tr><tr><td>Give positive-specific feedback</td><td>\"Good hip escape timing\" not \"good job\"</td></tr><tr><td>Create theme weeks</td><td>7-day focus on one position accelerates learning</td></tr></table>",
+    "<p><strong>Pro Tip:</strong> The best coaching cue is one that the student can immediately verify — \"can you feel your elbow touching your hip?\" is infinitely more useful than \"tighten your guard.\"</p>"
+   ]
+  },
+  {
+   "heading": "FAQ",
+   "id": null,
+   "blocks": [
+    "<h4>🥋 Level Up Your BJJ</h4>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Coaching Tips",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Coaching Tips",
+   "id": null,
+   "blocks": [
+    "<h3>Shadow Drill at Full Speed</h3>",
+    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
+    "<h3>Use a Skilled Partner</h3>",
+    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
+    "<h3>Isolate Weak Phases</h3>",
+    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
+    "<h3>Compete in Tournaments</h3>",
+    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
+   ]
+  },
+  {
+   "heading": "Learning Progression for Coaching Tips",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start with controlled drilling of the core mechanics at 30% resistance.</li><li>Progress to positional sparring: your partner starts in the relevant position and you practice Coaching Tips with moderate resistance.</li><li>Integrate into flow rolling — actively hunt for Coaching Tips opportunities without forcing.</li><li>Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li>Record and review footage to identify timing gaps and mechanical errors.</li></ol>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do my shoulders feel strained and sore after trying to do the 📚 BJJ Coaching Tips mount escape?",
+   "a": "This often happens when you're trying to push your opponent away with straight arms, creating leverage against your shoulder joint. Instead, focus on driving your hips into the mat and using your elbows to create a 'frame' by keeping them bent at roughly 90 degrees, pushing into their hips or thighs."
+  },
+  {
+   "q": "How can I effectively use 📚 BJJ Coaching Tips to prevent my opponent from passing my guard when they are much larger than me?",
+   "a": "Against a bigger opponent, prioritize keeping your hips mobile and your knees tight to your chest to maintain a strong base. Utilize your feet on their hips to create distance and angle your body, preventing them from establishing a dominant side control position by keeping your frame active."
+  },
+  {
+   "q": "What is the correct body positioning for 📚 BJJ Coaching Tips when trying to submit from side control, and why am I struggling to finish?",
+   "a": "Ensure your hips are heavy and pressed into your opponent's body, creating a strong base and limiting their movement. Your chest should be pressed down on their sternum, and your shoulder should be driving into their neck or collarbone to control their head and prevent them from bridging or turning."
+  },
+  {
+   "q": "What are the most important things to focus on when I'm first learning BJJ?",
+   "a": "Prioritize understanding fundamental concepts like base, posture, and pressure. Don't try to learn too many techniques at once; focus on mastering a few core moves and drilling them consistently."
+  },
+  {
+   "q": "How can I improve my BJJ without always having a coach present?",
+   "a": "Drill techniques solo, visualize rolling scenarios, and watch instructional videos from reputable sources. If possible, find a training partner to practice with and give each other feedback."
+  },
+  {
+   "q": "What's the best way to deal with feeling overwhelmed when learning new techniques?",
+   "a": "Break down complex techniques into smaller, manageable steps. Focus on understanding the 'why' behind each movement, not just the 'how,' which will make it easier to recall and adapt."
+  }
+ ],
+ "videos": [
+  "dFO1aYcVuYU"
+ ],
+ "related": [
+  "bjj-coaching-principles",
+  "bjj-online-coaching-guide",
+  "bjj-sparring-tips",
+  "bjj-training-tips",
+  "bjj-masters-bjj-tips",
+  "bjj-teaching-coaching-guide",
+  "bjj-rolling-tips"
+ ],
+ "notes": {},
+ "source_sha1": "c7c0fc653a9d7a8bfceee5d526fb4f65fe4e2dda"
+}

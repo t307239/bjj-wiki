@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "slug": "bjj-leg-lock-entry-systems",
+ "lang": "en",
+ "title": "BJJ Leg Lock Entry Systems — Complete Guide to Ashi Garami, Saddle & Outside Heel",
+ "description": "Learn the primary leg lock entry systems in BJJ including ashi garami, the saddle position, and outside heel hook entries from standing and guard.",
+ "noindex": false,
+ "h1": "BJJ Leg Lock Entry Systems — Complete Guide to Ashi Garami, Saddle & Outside Heel",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Leg locks have revolutionized modern grappling. Success in the leg lock game starts before the submission — it begins with mastering the entry systems that give you reliable, safe positions from which to attack.</p>"
+   ]
+  },
+  {
+   "heading": "The Three Pillars of Leg Lock Entries",
+   "id": null,
+   "blocks": [
+    "<p>Most leg lock attacks flow from three positional families: ashi garami (single leg X, standard ashi), the saddle (inside heel hook position), and outside ashi (outside heel hook position). Each has distinct entry paths and positional controls.</p>"
+   ]
+  },
+  {
+   "heading": "Entry from Guard",
+   "id": null,
+   "blocks": [
+    "<p>The most common entry paths come from open guard — particularly DLR, single leg X, and seated guard. Learning to transition from these guard positions into leg entanglements requires hip movement, grip control, and understanding of the knee line.</p>"
+   ]
+  },
+  {
+   "heading": "Standing and Scramble Entries",
+   "id": null,
+   "blocks": [
+    "<p>Leg locks also appear in scrambles and from standing. Picking up a leg during a scramble, entering via a failed takedown, or using an imanari roll are all valid entry paths that reward drilling and positional familiarity.</p>"
+   ]
+  },
+  {
+   "heading": "FAQ",
+   "id": null,
+   "blocks": [
+    "<h3>Are leg locks legal for white belts in competition?</h3>",
+    "<p>Straight ankle locks are typically legal at white belt in IBJJF and similar organizations. Heel hooks and knee reaping are generally restricted to higher belts or specific no-gi rulesets. Always verify with your specific competition ruleset before competing.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Leg Lock Entry Systems",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What's the main difference between Ashi Garami and Saddle?",
+   "a": "Ashi Garami is a foundational leg entanglement where you control both of your opponent's legs with yours, often leading to a straight ankle lock. The Saddle is a more dynamic position where you isolate one of your opponent's legs, typically with your leg between their legs, setting up heel hooks and other variations."
+  },
+  {
+   "q": "When is it safe to transition between different leg lock entries?",
+   "a": "Transitions are safest when you have a dominant control position and your opponent cannot easily escape or counter. Always prioritize maintaining control of the leg you're attacking and ensure you're not exposing yourself to sweeps or submissions before moving to a new entanglement."
+  },
+  {
+   "q": "How can I avoid getting my own leg trapped when attacking?",
+   "a": "Awareness and proper framing are key. Keep your hips active and use your free leg to create space and prevent your opponent from trapping it. Always be mindful of your opponent's counter-attacks and be ready to adjust your position."
+  },
+  {
+   "q": "As a beginner, I'm struggling to understand how to transition smoothly between Ashi Garami, Saddle, and Outside Heel Hook entries without giving up my position in BJJ Leg Lock Entry Systems — Complete Guide to Ashi Garami, Saddle & Outside Heel. What's the key biomechanical principle to maintain control?",
+   "a": "The key is to maintain hip control and leg separation. When transitioning, ensure your hips stay connected to your opponent's hips, preventing them from easily turning into you or escaping. Simultaneously, use your free leg to actively control their hips or push their other leg away, creating the necessary space and angle for the next submission entry."
+  },
+  {
+   "q": "When trying to execute an Outside Heel Hook from the Saddle position as outlined in BJJ Leg Lock Entry Systems — Complete Guide to Ashi Garami, Saddle & Outside Heel, I often find my opponent can escape by turning their hips into me. How can I biomechanically prevent this hip turn and secure the submission?",
+   "a": "To prevent the hip turn, you must create a strong rotational counter-pressure with your own body. Drive your chest into their hip and simultaneously use your shoulder to block their hip from turning into you. This creates a fulcrum, allowing you to isolate their heel and apply the hook effectively by extending your hips and pulling their heel towards your body."
+  },
+  {
+   "q": "I'm a smaller grappler and worry about my opponent using their size to power out of my Ashi Garami attempts as described in BJJ Leg Lock Entry Systems — Complete Guide to Ashi Garami, Saddle & Outside Heel. What biomechanical adjustments can I make to maintain control against a larger opponent?",
+   "a": "Against a larger opponent, focus on leveraging your body's structure to create tighter control and minimize their power. Keep your hips glued to their hips to prevent them from bridging effectively, and use your legs to create a strong 'trap' around their attacking leg, ensuring your shin is across their ankle and your hamstring is tight to their thigh. This structural integrity limits their ability to generate force and escape."
+  }
+ ],
+ "videos": [
+  "tW8IkM5iZnk"
+ ],
+ "related": [
+  "ankle-lock",
+  "best-bjj-leg-locks",
+  "bjj-advanced-leg-lock-systems",
+  "bjj-ankle-lock-guide",
+  "bjj-body-lock-guide",
+  "bjj-body-lock-pass-guide"
+ ],
+ "notes": {},
+ "source_sha1": "63a6d6c5dfb5ea7bd0651d7596b02ac24e0c9443"
+}

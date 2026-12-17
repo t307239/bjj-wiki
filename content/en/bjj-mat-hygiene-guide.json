@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "slug": "bjj-mat-hygiene-guide",
+ "lang": "en",
+ "title": "Mat Hygiene: Skin Health & Prevention",
+ "description": "Complete guide to mat hygiene — ringworm prevention, skin care, and illness management.",
+ "noindex": false,
+ "h1": "Mat Hygiene: Skin Health & Prevention",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Pre-Roll Preparation",
+   "id": null,
+   "blocks": [
+    "<ul><li>Shower before training when possible</li><li>Keep fingernails and toenails short</li><li>Use clean gi, rash <strong>guard</strong>, and shorts</li></ul>"
+   ]
+  },
+  {
+   "heading": "Ringworm Prevention",
+   "id": null,
+   "blocks": [
+    "<p>Ringworm is a fungal infection common in BJJ. Prevent it by showering immediately after training, keeping skin dry, and avoiding touching your face.</p>"
+   ]
+  },
+  {
+   "heading": "Post-Training Care",
+   "id": null,
+   "blocks": [
+    "<p>Wash gi and rash guards after every session. Avoid direct contact with infected teammates. Clean any cuts or scrapes immediately with soap and water.</p>"
+   ]
+  },
+  {
+   "heading": "Skin Conditions",
+   "id": null,
+   "blocks": [
+    "<p>If you develop suspicious rashes, bumps, or infections, take a break from training and see a dermatologist. Don't roll sick.</p>"
+   ]
+  },
+  {
+   "heading": "Gym Responsibility",
+   "id": null,
+   "blocks": [
+    "<p>Most gyms clean mats regularly, but ask about their cleaning protocol. Report any cleanliness issues to your coach.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Mat Hygiene Guide?",
+   "a": "Most practitioners develop functional competency with Mat Hygiene Guide within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Mat Hygiene Guide effective for beginners?",
+   "a": "Yes. Mat Hygiene Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Mat Hygiene Guide?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Mat Hygiene Guide?",
+   "a": "BJJ is a linked system. Mat Hygiene Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What are the most common skin infections in BJJ and how can I prevent them?",
+   "a": "The most common skin infections are ringworm, staph (including MRSA), and impetigo. Prevention is key and involves showering immediately after training, keeping your gi clean, and covering any open wounds."
+  },
+  {
+   "q": "How often should I wash my BJJ gi and rashguard?",
+   "a": "You should wash your gi and rashguard after every single training session. Bacteria and fungi thrive in sweat and can easily spread on mats if gear isn't cleaned regularly."
+  },
+  {
+   "q": "What's the best way to deal with minor cuts and scrapes before and after training?",
+   "a": "Always cover any open cuts or scrapes with a waterproof bandage before training to prevent the spread of germs. After training, clean the wound thoroughly and apply an antiseptic ointment."
+  },
+  {
+   "q": "What are the best ways to prevent getting ringworm or staph infections from the BJJ mats as a complete beginner?",
+   "a": "To prevent skin infections, always shower immediately after training using an antibacterial soap, focusing on scrubbing all skin folds and extremities. Ensure your gi and rashguard are washed thoroughly after every session to eliminate lingering bacteria and fungi."
+  },
+  {
+   "q": "How can I keep my skin healthy and avoid rashes or irritation from the constant friction of the BJJ mats and uniforms?",
+   "a": "Apply a thin layer of petroleum jelly or a specialized anti-chafing balm to areas prone to friction, like the neck, armpits, and inner thighs, before training. Wearing a well-fitting rashguard made of moisture-wicking material will also create a barrier, reducing direct skin-to-fabric friction."
+  },
+  {
+   "q": "My skin feels really dry and itchy after BJJ classes, what specific actions can I take to improve my skin health on the mats?",
+   "a": "After showering, apply a good quality, fragrance-free moisturizer to your skin to replenish lost moisture and support your skin barrier's natural defenses. Staying hydrated by drinking plenty of water throughout the day also contributes to overall skin health and resilience."
+  }
+ ],
+ "videos": [
+  "9ef8kEeif9o"
+ ],
+ "related": [
+  "bjj-mat-etiquette",
+  "bjj-open-mat",
+  "bjj-hygiene-guide",
+  "bjj-mat-culture-etiquette",
+  "bjj-mat-time-importance"
+ ],
+ "notes": {},
+ "source_sha1": "0387b4fb1f270a98e96a6871dc82f3b81d74d566"
+}

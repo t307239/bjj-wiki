@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "back-defense",
+ "lang": "en",
+ "title": "BJJ Back Defense: A White Belt's Biomechanical Guide",
+ "description": "Master BJJ back defense with this biomechanically precise guide for white belts. Learn grips, weight distribution, and injury prevention.",
+ "noindex": false,
+ "h1": "Back Defense: A White Belt's Biomechanical Guide",
+ "category": [
+  "Defense"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Back defense starts when your opponent has secured hooks from behind, aiming to regain a safe position or prevent chokes. White belts often panic, leading to uncontrolled movements and increased vulnerability.</p>",
+    "<p>The key insight is to create a frame and break their posture, preventing them from tightening the choke or improving their control.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Opponent secures hooks: One leg inside your thigh crease, the other outside. Their chest is tight against your back.</li><li>Create frame: Place your forearm from the elbow to the wrist firmly against their sternum, creating a wedge.</li><li>Hip angle: Rotate your hips 45 degrees away from the side of the attacking hook.</li><li>Weight transfer: Shift your weight onto your hips, driving them down and to the side.</li><li>Head and shoulder pressure: Drive your head into their chest, and use your shoulder to push into their neck.</li><li>Break posture: Use your frame and hip movement to create space and break their tight connection.</li><li>Exit: Once posture is broken, peel their hooks off and move to a safe guard position like closed-guard.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Flailing arms: Randomly swinging arms can lead to your own arm being isolated for an armbar or your opponent tightening a choke.</li><li>Cervical spine hyperextension: Trying to arch your neck backward excessively to escape can injure the cervical vertebrae and ligaments.</li><li>Correct response: Maintain a tight frame and focus on hip movement and posture breaking, keeping your neck neutral.</li><li>Falling backward: Giving up your base and falling backward with your opponent's pressure can lead to spinal compression or neck injury.</li><li>Correct response: Keep your base wide and low, driving your hips into the mat to resist their backward pull.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice creating the frame and hip angle without a partner. (10 reps per side)</li><li>Partner drill (no resistance): Partner secures back mount. You practice creating the frame, hip angle, and breaking their posture. (10 reps per side)</li><li>Partner drill (light resistance): Partner attempts to maintain back control. You focus on the frame and hip movement to create space. (50% resistance, 2 minutes)</li><li>Partner drill (moderate resistance): Partner attempts to secure a choke while you defend with frame and hip escapes. (75% resistance, 3 minutes)</li><li>Live rolling: Focus solely on defending the back when taken. Aim to survive or escape to guard. (90% resistance, 5 minutes)</li><li>Live rolling: Integrate back defense into your rolling strategy, attempting to escape to guard or a dominant position. (100% resistance, 5 minutes)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent has secured hooks and is actively attacking your neck.</li><li>Opponent is flattening you out from the back.</li><li>Opponent is trying to transition to a dominant position from the back.</li><li>PRIMARY COUNTERS:</li><li>Frame and Hip Escape: Place your forearm against their sternum, rotate hips 45 degrees away, and drive hips down and to the side to create space.</li><li>Turtle and Shrimp: If they have a very tight grip, tuck your chin, turn onto your hands and knees, and shrimp your hips away to break their connection.</li><li>Elbow Escape to Guard: Once space is created by framing, peel one hook off and bring your knee inside to establish a guard (e.g., closed guard).</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my neck hurt when someone has my back in BJJ?",
+   "a": "Neck pain often occurs because you're letting your opponent control your head and neck without creating a frame. They are pulling your head down and forward, compressing your cervical spine. To fix this, focus on driving your head into their chest and using your forearm to create a strong wedge (frame) against their sternum, preventing their head from sinking in."
+  },
+  {
+   "q": "How do I defend my back against a much larger opponent in BJJ?",
+   "a": "Against a larger opponent, leverage and precise body mechanics are crucial. Focus on creating a strong, unyielding frame with your forearm against their chest. Instead of trying to push them off, use your hips to create angles and space, making yourself a smaller target. Think about 'shrimping' your hips away to break their connection, rather than trying to muscle out."
+  },
+  {
+   "q": "When should I try to escape my opponent's back control versus just surviving?",
+   "a": "You should aim to escape when you feel a clear space or an opening created by your frame and hip movement. If they are constantly flattening you out or their choke is very tight, survival is para<a href=\"../en/mount.html\">Mount</a>. However, once you feel a slight disconnect or have created even a small amount of space by breaking their posture, that's your cue to actively peel a hook and transition to a guard position."
+  }
+ ],
+ "videos": [
+  "i0x5QOmDp8A"
+ ],
+ "related": [
+  "guard-retention",
+  "hip-escape",
+  "frame",
+  "sprawl",
+  "back-mount",
+  "rear-naked-choke",
+  "closed-guard"
+ ],
+ "notes": {},
+ "source_sha1": "33f0e54fef0ef07e350e49e64ffdd68ec5eb806c"
+}

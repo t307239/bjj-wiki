@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "slug": "bjj-open-guard-concepts",
+ "lang": "en",
+ "title": "BJJ Open Guard Concepts: Grips, Frames & Hips | BJJ App Wiki",
+ "description": "Master open guard concepts in BJJ: grips, framing, hip movement, guard retention and transitioning between open guard variations.",
+ "noindex": false,
+ "h1": "🌐 Open Guard Concepts: The Foundation",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master the universal concepts behind all BJJ open guards: grips, frames, hips and transitions.</p>"
+   ]
+  },
+  {
+   "heading": "What Makes Open Guard Work",
+   "id": null,
+   "blocks": [
+    "<p>Open guard is any guard where your legs are not locked around the opponent. Success depends on three things: grip control, framing to create space, and constant hip movement to prevent passing.</p>"
+   ]
+  },
+  {
+   "heading": "Universal Open Guard Principles",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Principle</th><th>How to Apply</th></tr><tr><td>Grip First</td><td>Control sleeve/wrist before moving hips. Gripless guard = instant pass.</td></tr><tr><td>Hip Movement</td><td>Never stay square. Constantly angle away from pressure.</td></tr><tr><td>Frames</td><td>Use knees, shins, and arms to create distance before they close it.</td></tr><tr><td>Level Changing</td><td>Make your guard multi-level — high (spider/lasso) to low (De La Riva/X).</td></tr><tr><td>Guard Retention</td><td>When passed, shrimp back immediately. Don't accept bad positions.</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Guard Transitions Map",
+   "id": null,
+   "blocks": [
+    "<p>Open guard mastery means knowing when to transition: De La Riva → berimbolo; spider → triangle; lasso → omoplata; butterfly → X-guard. Chain your guards so there's always a next move when one fails.</p>"
+   ]
+  },
+  {
+   "heading": "Open Guard in No-Gi",
+   "id": null,
+   "blocks": [
+    "<p>Without grips, open guard relies on body control: knees to chest, wrist control, and underhooks. Butterfly, single-leg X, and 50/50 are the most viable no-gi open guards.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best open guard for beginners?",
+   "a": "Butterfly guard and De La Riva are the most beginner-friendly open guards. They teach fundamental hip movement and transitions to other positions."
+  },
+  {
+   "q": "How do I stop getting my open guard passed?",
+   "a": "Prioritize grip fighting — if they break your grips, immediately reframe with your knees and shrimp. Don't remain flat on your back."
+  },
+  {
+   "q": "What open guard works best in competition?",
+   "a": "De La Riva and spider guard are competition staples in gi. Single-leg X and butterfly dominate in no-gi. Choose based on your best sweeps and submission chains."
+  },
+  {
+   "q": "What is the main goal of open guard?",
+   "a": "The primary goal of open guard is to prevent your opponent from passing your legs, while simultaneously creating opportunities to sweep or submit them. It's about controlling distance and maintaining active engagement."
+  },
+  {
+   "q": "How do I stop my opponent from passing my guard?",
+   "a": "You stop passes by using your legs and hips to create frames, control grips, and shift your weight. Actively pushing, pulling, and repositioning your legs is key to maintaining your guard."
+  },
+  {
+   "q": "What are the basic types of open guard?",
+   "a": "Common open guards include the Spider Guard, Lasso Guard, De La Riva Guard, and Butterfly Guard. Each offers different control points and attacking angles, but the core concepts of distance management and grip fighting apply to all."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "20049b9033337a8ce01c1b7aba92a52f69263caa"
+}

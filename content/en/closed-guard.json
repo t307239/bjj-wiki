@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "slug": "closed-guard",
+ "lang": "en",
+ "title": "Closed Guard BJJ: White Belt Biomechanics Guide",
+ "description": "Master Closed Guard in BJJ. Learn precise biomechanics, common white belt errors, and effective drills from a black belt instructor.",
+ "noindex": false,
+ "h1": "Closed Guard: A White Belt's Biomechanical Blueprint",
+ "category": [
+  "Guard"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Closed Guard is a foundational BJJ position where you secure your opponent between your legs, controlling their upper body. It's a strong defensive and offensive platform for sweeps and submissions.</p>",
+    "<p>White belts often struggle by creating space or allowing their hips to be stacked, losing the essential structural integrity. This leads to them being easily passed or controlled.</p>",
+    "<p>The core mechanical principle is maintaining a tight, connected structure with your legs, using your shins and ankles to create a \"frame\" that prevents your opponent from posturing up or driving forward.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Entry:</strong> From a standing or kneeling position, initiate a hip escape and bring your legs up to secure around your opponent's waist.</li><li><strong>Leg Lock:</strong> Cross your ankles behind your opponent's lower back, ensuring your shins are perpendicular to their spine. This creates a \"closed\" structure.</li><li><strong>Hip Angle:</strong> Tuck your hips under your opponent's, creating a slight anterior tilt. Avoid letting your hips fall away, which creates space.</li><li><strong>Upper Body Control:</strong> Grip your opponent's collar (lapel grip) or sleeves with both hands. Pull them down towards your chest to break their posture.</li><li><strong>Weight Distribution:</strong> Keep your weight distributed evenly, allowing for quick hip escapes. Your base should be wide enough for stability but narrow enough for mobility.</li><li><strong>Knee Drive:</strong> Drive your knees slightly inward, tightening the grip around their waist. This reinforces the structural integrity of the guard.</li><li><strong>Shin Pressure:</strong> Apply constant, subtle pressure with your shins against your opponent's hips and torso. This discourages forward movement and posture.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Incorrect Ankle Crossing:</strong> Crossing ankles too high on the back can lead to hyperextension of the opponent's knees or your own ankles if they shift weight incorrectly. The correct position is crossing ankles at the lower lumbar/sacrum region.</li><li><strong>Over-Extension of Knees:</strong> Pushing knees outwards to create space or force submission attempts can strain your MCL and ACL. Maintain a slight inward bend and focus on hip pressure.</li><li><strong>Allowing Hip Separation:</strong> Letting your hips fall away from your opponent's to \"look\" for a submission opens a direct path for a guard pass. Keep your hips tightly connected and drive them forward into your opponent.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Leg Control:</strong> Practice closing and opening your guard, focusing on the ankle cross and hip tuck. (50 reps)</li><li><strong>Partnered Guard Close:</strong> Partner stands or kneels. Practice closing your guard and securing grips without resistance. (25 reps)</li><li><strong>Posture Break Drill:</strong> With closed guard secured, practice pulling your partner down to break their posture. Focus on hip and grip engagement. (25 reps)</li><li><strong>Controlled Hip Escape:</strong> Partner applies light forward pressure. Practice maintaining guard while performing controlled hip escapes to adjust angles. (50 reps, 25% resistance)</li><li><strong>Sweep Setup Drill:</strong> Practice initiating a basic sweep (e.g., scissor sweep) from closed guard, focusing on the setup mechanics. Partner offers minimal resistance. (25 reps, 50% resistance)</li><li><strong>Live Rolling (Guard Retention Focus):</strong> Engage in light rolling, prioritizing maintaining closed guard and preventing guard passes. (3 x 2-minute rounds, 75% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>When your opponent is within arm's reach and attempting to establish dominant control.</li><li>When you are on your back and need to regain a stable, offensive position.</li><li>When your opponent attempts a forward pressure pass and you can intercept their hips.</li><li><strong>PRIMARY COUNTERS:</strong></li><li><strong>Guard Pass (e.g., Toreando Pass):</strong> If your opponent attempts to circle their hips away, create space with a hip escape and transition to a different guard or attempt a sweep.</li><li><strong>Stack Pass:</strong> If your opponent drives forward and attempts to stack you, use your legs to push their hips away and create space to recover your guard or transition.</li><li><strong>Knee Slice Pass:</strong> If your opponent attempts to drive a knee across your body, use your top leg to push their knee away and your bottom leg to maintain the hook, creating an angle for a sweep.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my lower back hurt when I try to maintain Closed Guard?",
+   "a": "Lower back pain usually stems from an anterior pelvic tilt that is too extreme or from allowing your hips to fall too far away from your opponent. Ensure your hips are tucked under, creating a neutral or slightly posterior tilt. Focus on driving your knees inward to engage your hamstrings and glutes, which supports your lumbar spine."
+  },
+  {
+   "q": "Is it always good to keep my legs completely locked in Closed Guard?",
+   "a": "While a tight lock is crucial, \"completely locked\" can sometimes mean rigid. You need to maintain the structural integrity of the lock but also retain the ability to move your hips and legs dynamically for sweeps and submissions. The key is a strong, connected frame with subtle, controlled movements, not a static, unyielding posture."
+  }
+ ],
+ "videos": [
+  "otskR_OjuBU"
+ ],
+ "related": [
+  "open-guard",
+  "half-guard",
+  "spider-guard",
+  "de-la-riva-guard",
+  "berimbolo",
+  "guard-pass",
+  "scissor-sweep",
+  "triangle-choke"
+ ],
+ "notes": {},
+ "source_sha1": "42457961c4f8b411592ed1bfa3185580756bde24"
+}

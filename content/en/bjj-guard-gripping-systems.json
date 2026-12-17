@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-gripping-systems",
+ "lang": "en",
+ "title": "Guard Gripping Systems: Framework",
+ "description": "Master guard gripping systems for controlling opponents and executing transitions effectively.",
+ "noindex": false,
+ "h1": "Guard Gripping Systems: Framework",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 3,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Effective guard work depends on intelligent gripping. Different grips create different mechanical advantages and control options.</p>"
+   ]
+  },
+  {
+   "heading": "Grip Hierarchy",
+   "id": null,
+   "blocks": [
+    "<p>Establish primary grips first, then add secondary grips for control depth. Grip sequencing determines whether your opponent can pass.</p>"
+   ]
+  },
+  {
+   "heading": "Maintaining Grips",
+   "id": null,
+   "blocks": [
+    "<p>Keep your grip tension consistent. Too loose and your opponent escapes; too tight and you exhaust your forearms.</p>"
+   ]
+  },
+  {
+   "heading": "Key Techniques",
+   "id": null,
+   "blocks": [
+    "<ul><li>Collar-sleeve grip</li><li>Sleeve-sleeve grip</li><li>Collar-collar grip</li><li>Grip sequencing</li><li>Anti-grip counters</li></ul>"
+   ]
+  },
+  {
+   "heading": "Frequently Asked Questions",
+   "id": null,
+   "blocks": [
+    "<p><strong>How many grips do I need to maintain guard?</strong></p>",
+    "<p>Minimum 2-3 active grips to maintain control. More grips provide better security but can fatigue your hands. Rotate grips strategically to manage stamina.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Guard Gripping Systems",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When I try to establish a frame with my arms in guard, why does my opponent seem to just push through it and land on top of me?",
+   "a": "Your opponent is likely bypassing your frame because your elbows are too far away from your body, creating a large lever for them to break. To establish a strong frame, keep your elbows tucked close to your ribs and your forearms extended outwards, creating a solid, immovable barrier."
+  },
+  {
+   "q": "How can I use my guard gripping systems framework to prevent a much larger and stronger opponent from passing my guard easily?",
+   "a": "Against a larger opponent, focus on creating strong, wide frames with your forearms and hands, pressing into their biceps and shoulders to maintain distance. Utilize your hips to shrimp away and create angles, ensuring your frames remain engaged to prevent their weight from collapsing onto you."
+  },
+  {
+   "q": "My wrists and forearms get really tired and sore when I try to maintain a strong guard gripping system framework, is there a better way to hold it?",
+   "a": "Wrist and forearm fatigue often stems from actively pushing against your opponent's force. Instead, think of your frames as solid, non-moving structures by engaging your lats and core to support your arms, allowing your larger muscle groups to bear the load rather than just your smaller forearm muscles."
+  }
+ ],
+ "videos": [
+  "2XfbkVNKg80"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "45ce6e8ba088d65520f7acd65ac29a19a5f943da"
+}

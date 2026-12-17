@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "slug": "bjj-north-south-position",
+ "lang": "en",
+ "title": "BJJ North-South Position: Control and Submissions | BJJ App Wiki",
+ "description": "Master BJJ north-south position: control, the north-south choke and kimura entries.",
+ "noindex": false,
+ "h1": "🧭 BJJ North-South Position Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Control mechanics, north-south choke, kimura entries and transition options.</p>"
+   ]
+  },
+  {
+   "heading": "North-South Position Fundamentals",
+   "id": null,
+   "blocks": [
+    "<p>North-south gives you head-side control and access to some of the most powerful chokes and shoulder locks in BJJ. Many grapplers skip this position — mastering it gives you a significant edge.</p>"
+   ]
+  },
+  {
+   "heading": "North-South Control Keys",
+   "id": null,
+   "blocks": [
+    "<ul><li>Keep chest-to-chest pressure like in side control</li><li>Block their far hip with your knee to prevent bridging</li><li>Keep your weight distributed — don't let them create space</li></ul>"
+   ]
+  },
+  {
+   "heading": "North-South Choke Details",
+   "id": null,
+   "blocks": [
+    "<ol><li>From north-south, post one arm on the mat next to their far shoulder</li><li>Slide your other arm under their near arm and behind their neck</li><li>Bring your shoulder/bicep into the side of their neck</li><li>Grip hands together and drop your shoulder weight</li><li>Hip pressure combined with shoulder pressure completes the choke</li></ol>",
+    "<p><strong>⚠️ Common Mistake:</strong> Trying to choke from directly on top. The north-south choke works best when you are slightly off to the side of the arm you're attacking.</p>",
+    "<p><strong>💡 Pro Tip:</strong> The north-south choke works even better if you catch them during the transition from side control — when they try to recover, they often walk right into it.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in North South Position",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the north-south position?",
+   "a": "North-south is a top control position where you are face-down on top of your opponent with your head pointing toward their legs and your legs near their head — the opposite direction of side control."
+  },
+  {
+   "q": "How do I apply the north-south choke?",
+   "a": "From north-south, slide one arm under their near arm, and drive your shoulder/bicep into the side of their neck. Cinch tight and hip pressure completes the choke."
+  },
+  {
+   "q": "How do I enter the north-south from side control?",
+   "a": "From side control, underhook the near arm and walk around the head in small steps while maintaining chest pressure. You arrive at north-south naturally without giving space."
+  },
+  {
+   "q": "What are the main goals when attacking from North-South?",
+   "a": "The primary goals are to secure control, prevent escapes, and set up submissions like the kimura, armbar, or triangle choke. Maintaining a strong, tight base is crucial to keep your opponent from bridging or turning."
+  },
+  {
+   "q": "How do I prevent my opponent from escaping the North-South position?",
+   "a": "To prevent escapes, focus on maintaining heavy hips and chest pressure directly on your opponent's torso. Control their head and arms to limit their movement and create opportunities for your attacks."
+  },
+  {
+   "q": "What are common mistakes beginners make in North-South?",
+   "a": "Common mistakes include being too far away, allowing the opponent space to bridge or shrimp, and not controlling the opponent's head or arms. This lack of control makes it easy for them to escape or reverse the position."
+  }
+ ],
+ "videos": [
+  "A9PAlXwclPI"
+ ],
+ "related": [
+  "bjj-411-position-guide",
+  "bjj-bad-position-survival",
+  "bjj-crossbody-position",
+  "bjj-crucifix-position-system",
+  "bjj-crucifix-position",
+  "bjj-dog-bar-position"
+ ],
+ "notes": {},
+ "source_sha1": "9ecb1f63802ab7314cfbbcff74a3d35b1183d3af"
+}

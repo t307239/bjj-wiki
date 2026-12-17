@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "slug": "purple-belt-bjj-guide",
+ "lang": "en",
+ "title": "Purple Belt BJJ Guide — Building a Complete Game | BJJ App Wiki",
+ "description": "Purple belt BJJ guide: what to focus on, technical priorities, how long to brown belt, and avoiding the most common purple belt mistakes.",
+ "noindex": false,
+ "h1": "Purple Belt BJJ Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Purple belt is where BJJ starts feeling like <em>yours</em>. You've survived white and blue belt attrition — now it's time to build a complete game and start thinking like a coach.</p>",
+    "<p>⏱️ Average Time at Blue Belt: <strong>2–4 years</strong> | Total BJJ experience: <strong>4–7 years</strong></p>"
+   ]
+  },
+  {
+   "heading": "🥋 What Changes at Purple Belt",
+   "id": null,
+   "blocks": [
+    "<p>You're expected to have a complete game — offense and defense from multiple positions. Purple belts are often asked to help teach lower belts, which forces a deeper understanding of mechanics.</p>"
+   ]
+  },
+  {
+   "heading": "🔑 Technical Priorities",
+   "id": null,
+   "blocks": [
+    "<ul><li><a href=\"leg-locks.html\">Leg lock fundamentals</a> — heel hooks, reaping concepts, entering the leg entanglement</li><li><a href=\"guard-passing.html\">Systematic guard passing</a> — not just one pass, but a connected passing game</li><li><a href=\"back-control.html\">Back control offense</a> — multiple ways to take and finish from the back</li><li>Pressure passing — knee slide, torreando, body-lock passing</li><li>Wrestle-up sequences from bottom positions</li></ul>"
+   ]
+  },
+  {
+   "heading": "💡 The Purple Belt Trap to Avoid",
+   "id": null,
+   "blocks": [
+    "<p>Purple belts often get addicted to complexity — trying every new technique from social media. The fix: <strong>depth over breadth</strong>. Master 5 techniques completely rather than half-knowing 50.</p>"
+   ]
+  },
+  {
+   "heading": "❓ FAQ",
+   "id": null,
+   "blocks": [
+    "<p>How long does purple belt take?</p>",
+    "<p>Purple belt typically lasts 2–4 years before brown. Total BJJ time is usually 4–7 years. Purple is where many practitioners find their long-term game.</p>",
+    "<p>What should purple belts focus on?</p>",
+    "<p>Systematizing your game: connected passing, a reliable submission chain, and starting leg lock entries. Also begin mentoring lower belts — teaching accelerates your own understanding.</p>",
+    "<p>How hard is it to get a purple belt?</p>",
+    "<p>Purple belt requires consistent training for 3–5+ years and demonstrating a well-rounded game. It is the first belt many consider \"advanced\" and marks a significant shift in how training partners engage with you.</p>"
+   ]
+  },
+  {
+   "heading": "🥋 Advanced Purple Belt Techniques",
+   "id": null,
+   "blocks": [
+    "<p><a href=\"heel-hook.html\">Heel Hook— Powerful leg lock</a><a href=\"kneebar.html\">Kneebar— Straight knee submission</a><a href=\"calf-slicer.html\">Calf Slicer— Compression leg lock</a><a href=\"50-50-guard.html\">50/50 Guard— Leg entanglement position</a><a href=\"lasso-guard.html\">Lasso Guard— Sleeve and leg control</a><a href=\"bjj-de-la-riva-system.html\">De La Riva Guard— Outside leg hooking guard</a><a href=\"deep-half-guard.html\">Deep Half Guard— Under-the-leg half guard</a><a href=\"north-south-choke.html\">North-South Choke— Chest-to-face choke</a><a href=\"baseball-choke.html\">Baseball Choke— Collar choke from top</a></p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Purple Belt Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my neck hurt so much when I'm trying to escape side control in Purple Belt BJJ?",
+   "a": "Neck pain during side control escapes often stems from extending your cervical spine to create space, which is biomechanically inefficient and strains the neck muscles. Instead, focus on tucking your chin to your chest and driving your shoulder into the opponent's hip, using your thoracic spine to bridge and create leverage."
+  },
+  {
+   "q": "How can I prevent my training partners from easily passing my guard when I'm still learning Purple Belt BJJ techniques?",
+   "a": "Guard passing often succeeds when your hips are too far away or your knees are too close together, creating easy entry points. Maintain a tight guard by keeping your knees actively pressing into your opponent's hips and your feet connected to their inner thighs, using your hamstrings to control their distance and angle."
+  },
+  {
+   "q": "What's the best way to avoid getting armbarred from the guard as a beginner in Purple Belt BJJ?",
+   "a": "Armbars are often successful when your elbows are flared out, creating a straight line from your shoulder to your wrist. To defend, immediately tuck your elbow to your ribs and create a strong 'frame' with your forearm against your opponent's bicep, then use your free arm to peel their hips away and establish a reguard."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-belt-promotion-guide",
+  "bjj-belt-promotion-tips",
+  "bjj-black-belt-guide",
+  "bjj-black-belt-mindset",
+  "bjj-blue-belt-game",
+  "bjj-purple-belt-guide",
+  "bjj-purple-belt-requirements",
+  "bjj-purple-belt-refinement",
+  "bjj-purple-belt-curriculum",
+  "white-belt-bjj-guide",
+  "blue-belt-bjj-guide"
+ ],
+ "notes": {},
+ "source_sha1": "fd26a49d898b185ed313b69477caf7e7889ecff7"
+}

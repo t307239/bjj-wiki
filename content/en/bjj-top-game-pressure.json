@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "slug": "bjj-top-game-pressure",
+ "lang": "en",
+ "title": "BJJ Top Game Pressure Passing | BJJ App Wiki",
+ "description": "Develop crushing top game pressure in BJJ: weight distribution, smash passing, maintaining dominant positions, and grinding opponents down.",
+ "noindex": false,
+ "h1": "⬇️ BJJ Top Game Pressure Passing",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Develop crushing top game pressure in BJJ: weight distribution, smash passing, maintaining dominant positions, and grinding opponents down.</p>"
+   ]
+  },
+  {
+   "heading": "The Pressure Passing Philosophy",
+   "id": null,
+   "blocks": [
+    "<p>Pressure passing dominates BJJ by using weight, friction, and psychological attrition. Instead of speed or athleticism, pressure players win by making opponents carry their weight — literally. Over time, the bottom player gasps while the top player breathes.</p>"
+   ]
+  },
+  {
+   "heading": "Fundamentals of Pressure Passing",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Chest pressure:</strong> Drop your full chest weight onto theirs — not leaning, but settling.</li><li><strong>Elbow-to-knee contact:</strong> Kill space between your elbow and their knee to prevent hip movement.</li><li><strong>Head position:</strong> Cross-face their head away to prevent bridging and turning.</li><li><strong>No gripping the mat:</strong> Keep hands on the opponent; your legs provide base.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Key Pressure Passes",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Pass</th><th>Setup</th><th>Key Detail</th></tr><tr><td>Over-Under Pass</td><td>One arm over their leg, one under</td><td>Drop hip to mat, slide through</td></tr><tr><td>Smash Pass (Half Guard)</td><td>Flatten them from half guard</td><td>Hip to hip, kill the underhook</td></tr><tr><td>Headquarters Position</td><td>Knee in middle, control nearside hip</td><td>Transition to knee cut or torreando</td></tr></table>",
+    "<p><strong>💡 Elite secret:</strong> The goal isn't to pass quickly — it's to make them quit defending. Pressure passers want their opponent exhausted before the pass completes.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Top Game Pressure",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is pressure passing in BJJ?",
+   "a": "Pressure passing uses your body weight to flatten, pin, and exhaust your opponent rather than using speed to go around their guard. It's dominant in the gi and effective in no-gi."
+  },
+  {
+   "q": "How do I develop better top pressure?",
+   "a": "Train with heavy partners, focus on eliminating space between you and your opponent, and consciously place your weight through your hips and chest rather than your hands."
+  },
+  {
+   "q": "Is pressure passing effective against flexible guard players?",
+   "a": "Very effective — flexibility becomes less useful when someone is smashing you flat. Pressure passing is specifically designed to neutralize athletic, flexible guard players."
+  },
+  {
+   "q": "How do I maintain pressure without getting swept when passing?",
+   "a": "Focus on keeping your weight distributed low and forward, driving your hips towards your opponent's hips. Always maintain a strong connection, whether it's with your chest, shoulder, or knee, to prevent them from creating space and bridging."
+  },
+  {
+   "q": "What are common mistakes beginners make with pressure passing?",
+   "a": "A common mistake is lifting their hips too high, which creates space and allows the opponent to recover guard. Another is relying solely on strength instead of proper body mechanics and leverage, which can lead to fatigue and less effective pressure."
+  },
+  {
+   "q": "How can I transition from a failed pressure pass attempt without losing position?",
+   "a": "If your initial pass is stuffed, don't disengage completely. Instead, use the momentum to transition to a different pass or to secure a dominant top position like side control or knee-on-belly. Think of it as a continuous flow, not a series of isolated attempts."
+  }
+ ],
+ "videos": [
+  "X4ytemCCRPk"
+ ],
+ "related": [
+  "bjj-ashi-from-passing",
+  "bjj-folding-pass-guide",
+  "bjj-knee-cut-details",
+  "bjj-knee-slice-pass-system",
+  "bjj-long-step-pass-guide",
+  "bjj-pressure-top-game",
+  "bjj-top-game-guide",
+  "bjj-pressure-pressure-game-guide",
+  "bjj-top-game-system",
+  "bjj-top-game-plan",
+  "bjj-top-game-fundamentals"
+ ],
+ "notes": {},
+ "source_sha1": "1c6282b303bcdf2bada27e617c7d7f7195f254b7"
+}

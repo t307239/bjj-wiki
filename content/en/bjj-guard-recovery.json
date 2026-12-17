@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-recovery",
+ "lang": "en",
+ "title": "BJJ Guard Recovery: Return to Guard After Being Passed | BJJ App Wiki",
+ "description": "Master BJJ guard recovery: re-guarding after the pass, turtle recovery, granby roll and reactive framing.",
+ "noindex": false,
+ "h1": "🔄 BJJ Guard Recovery",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ guard recovery: re-guarding after the pass, turtle recovery, granby roll and reactive framing.</p>",
+    "<p>Guard recovery is the ability to return to guard after being passed. It is one of the highest-value defensive skills in BJJ — a good guard recovery means being passed costs almost nothing.</p>"
+   ]
+  },
+  {
+   "heading": "Recovery Windows",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Stage</th><th>Recovery Option</th><th>Technique</th></tr><tr><td>Pass in progress</td><td>Best — high success</td><td>Frame + shrimp to knee</td></tr><tr><td>Pass completed (chest)</td><td>Good</td><td>Granby roll, bridge to turtle</td></tr><tr><td>Mounted / back taken</td><td>Harder</td><td>Upa, elbow-knee, seat-belt strip</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Core Recovery Techniques",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Frame and shrimp:</strong> Block the hip with forearm, shrimp away and insert knee for half or full guard.</li><li><strong>Granby roll:</strong> Under side control, roll over shoulder to reach turtle or recover guard.</li><li><strong>Bridge to turtle:</strong> Bridge explosively, come to all fours, look for underhook.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Guard Recovery Mindset",
+   "id": null,
+   "blocks": [
+    "<ul><li>Don't give up when passed — recovery is part of the game.</li><li>React immediately: the longer you wait in side control, the harder recovery becomes.</li><li>Turtle is a mid-point, not a final destination — always work to recover guard from turtle.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Guard Recovery",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is guard recovery in BJJ?",
+   "a": "Guard recovery is the set of techniques used to return to a guard position after the opponent has passed or is in the process of passing. It relies on early framing, hip movement and reading the passer."
+  },
+  {
+   "q": "What is the difference between guard retention and guard recovery?",
+   "a": "Guard retention is preventing the pass before it happens. Guard recovery is returning to guard after the pass has occurred. Both skills are essential — retention is earlier in the chain."
+  },
+  {
+   "q": "What is the granby roll?",
+   "a": "The granby roll is an inversion technique where you roll over one shoulder to recover guard or reach turtle when the opponent has side control or is passing. It uses the momentum of the pass to create recovery."
+  },
+  {
+   "q": "What is the most important thing to remember when recovering guard?",
+   "a": "The most crucial element is to maintain hip connection and prevent your opponent from establishing dominant control. Always aim to create space and re-establish your legs between you and them."
+  },
+  {
+   "q": "How can I stop my opponent from passing my guard when I'm on my back?",
+   "a": "Focus on framing with your arms and legs to create distance. Use your feet to push off their hips or shoulders to prevent them from getting close enough to pass."
+  },
+  {
+   "q": "What if my opponent is really heavy and strong, making it hard to recover guard?",
+   "a": "In this situation, prioritize using your legs to create space and shrimp out. Even a small amount of space can allow you to bring your knees back in and re-establish your guard."
+  }
+ ],
+ "videos": [
+  "ce_0XT1BBQA"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "a4bf4121dc6a414be860e3c35af8b1d14f253c52"
+}

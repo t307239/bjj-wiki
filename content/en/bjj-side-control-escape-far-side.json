@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "slug": "bjj-side-control-escape-far-side",
+ "lang": "en",
+ "title": "Side Control Escape Far Side | BJJ App Wiki",
+ "description": "Escape side control toward the far side using proper weight distribution and footwork.",
+ "noindex": false,
+ "h1": "Side Control Escape Far Side",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Escape side control toward the far side using proper weight distribution and footwork. This comprehensive guide covers fundamental and advanced techniques used by elite competitors worldwide.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the foundational principles is essential for developing proficiency in this technique:</p>",
+    "<ul><li>Proper body positioning and weight distribution</li><li><strong>Grip</strong> control and hand placement sequencing</li><li>Hip movement and momentum generation</li><li>Timing and rhythm development</li><li><strong>Pressure</strong> management and control principles</li></ul>"
+   ]
+  },
+  {
+   "heading": "Technical Setup",
+   "id": null,
+   "blocks": [
+    "<p>Master the setup phase with attention to detail and precise positioning:</p>",
+    "<ul><li>Entry positioning and grip establishment</li><li>Control point development and sequencing</li><li>Pressure application and weight distribution</li><li>Transition mechanics and flow systems</li><li>Defense and counter-positioning strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Advanced Applications",
+   "id": null,
+   "blocks": [
+    "<p>Develop higher-level proficiency through advanced applications and combinations:</p>",
+    "<ul><li>Competition-proven combinations and sequences</li><li>Pressure-based control systems</li><li>Advanced grip variations and modifications</li><li><strong>No-gi</strong> adaptations and transitions</li><li>High-level timing and sensitivity development</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training and Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Build proficiency through structured training and deliberate <strong>drilling</strong>:</p>",
+    "<ul><li>Solo drilling progressions and exercises</li><li>Partner drilling systems and setups</li><li>Positional <strong>sparring</strong> protocols</li><li>Flow <strong>rolling</strong> and free sparring integration</li><li>Competition preparation strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes and Corrections",
+   "id": null,
+   "blocks": [
+    "<p>Avoid typical errors that limit effectiveness and create vulnerabilities:</p>",
+    "<ul><li>Improper body positioning and alignment</li><li>Inadequate grip control and hand placement</li><li>Incorrect weight distribution and pressure</li><li>Poor timing and rhythm development</li><li>Defensive vulnerabilities and counter-positioning</li></ul>",
+    "<p>Consistent practice of these techniques develops the muscle memory and sensitivity needed for reliable performance under pressure.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles' involve in this context?",
+   "a": "The core principles phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Technical Setup' involve in this context?",
+   "a": "The technical setup phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Advanced Applications' involve in this context?",
+   "a": "The advanced applications phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Training and Drilling' involve in this context?",
+   "a": "The training and drilling phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What's the most common mistake when escaping far side side control?",
+   "a": "The most common mistake is not establishing a strong hip connection or allowing the opponent to maintain heavy chest-to-chest pressure. This prevents you from creating the necessary space to shrimp and recover guard."
+  },
+  {
+   "q": "How do I prevent my opponent from crushing me in far side side control?",
+   "a": "Focus on creating frames with your arms and hips to prevent them from sinking their weight too deep. Actively push their hips away with your leg and try to get your knee inside to create space."
+  },
+  {
+   "q": "When should I use the far side escape versus a near side escape?",
+   "a": "The far side escape is generally preferred when your opponent is postured up and controlling your far hip, making it difficult to turn in. The near side escape is better when they are more on top of you and you can more easily turn towards them."
+  },
+  {
+   "q": "Why can't I seem to get my hips under my opponent when I try the far side side control escape, and they just keep their weight on me?",
+   "a": "To effectively execute the far side escape, you must drive your hips *towards* your opponent's hips, creating a wedge with your hip bone. This hip-to-hip connection leverages your posterior chain to generate upward pressure, preventing them from maintaining their chest-to-chest pressure and allowing you to shrimp out."
+  },
+  {
+   "q": "My opponent's knee is digging into my ribs during the far side side control escape, and it hurts. How do I create space to shrimp away?",
+   "a": "When their knee is digging in, your primary goal is to create space by framing with your far arm. Extend your arm straight, placing your forearm or hand on their hip or thigh, and actively push to create a gap. Simultaneously, drive your hips towards their hip to initiate the shrimp, using the created space to move your hips out."
+  },
+  {
+   "q": "I keep getting stuck in far side side control when my opponent is much larger than me. How can I generate enough force to escape?",
+   "a": "Against a larger opponent, focus on using their weight against you by driving your hips towards their center of mass, making it harder for them to maintain their base. Then, instead of just shrimping, use a powerful, explosive hip thrust combined with a push from your far arm on their hip to create momentum and create the necessary space to get your hips clear."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-back-escape-counter-guide",
+  "bjj-back-escape-guide",
+  "bjj-back-escape-roll-guide",
+  "bjj-back-escape-seat-belt-guide",
+  "bjj-back-escape-system",
+  "bjj-back-escape-to-turtle"
+ ],
+ "notes": {},
+ "source_sha1": "cd2f5f5d61d6207ed5f03c96168c4d837d8148d5"
+}

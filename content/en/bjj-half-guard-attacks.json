@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-half-guard-attacks",
+ "lang": "en",
+ "title": "BJJ Half Guard Attacks: Sweeps and Submissions from Below | BJJ App Wiki",
+ "description": "Master BJJ half guard attacks: underhook system, sweeps and back take options.",
+ "noindex": false,
+ "h1": "⚡ BJJ Half Guard Attacks Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Underhook system, sweeps, back take options and submission setups from half guard.</p>"
+   ]
+  },
+  {
+   "heading": "Half Guard: Offense from a Defensive Position",
+   "id": null,
+   "blocks": [
+    "<p>Half guard is often entered as a defensive position, but it contains a full system of sweeps, back takes and submissions. The underhook is the dividing line between offense and defense in half guard.</p>"
+   ]
+  },
+  {
+   "heading": "The Underhook System",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Win the underhook:</strong> Hip escape to create space, then fight the arm under</li><li><strong>Frame on the shoulder:</strong> Keep their weight off you with the underhook</li><li><strong>Face-down principle:</strong> With the underhook, turn to face down — this is the \"dog fight\" position</li></ul>"
+   ]
+  },
+  {
+   "heading": "Half Guard Sweeps",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Sweep</th><th>Position</th><th>Key Detail</th></tr><tr><td>Dog Fight Sweep</td><td>Dog fight (underhook)</td><td>Drive through with shoulder, kick out back leg</td></tr><tr><td>Old School Sweep</td><td>Underhook, back to mat</td><td>Reach for far ankle, hip escape, drive through</td></tr><tr><td>Homer Simpson</td><td>Underhook, facing down</td><td>Shoot the leg out, hook the knee, elevate</td></tr></table>",
+    "<p><strong>💡 Pro Tip:</strong> If you can't get the underhook, don't try to attack. Survive and recover guard. Half guard without the underhook is a losing position — focus on the underhook battle first.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Half Guard Attacks",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the most important position in half guard?",
+   "a": "The underhook is the single most important element in half guard offense. With an underhook, you can take the back, execute the dog fight sweep, or work up to single leg. Without the underhook, you are stuck on defense."
+  },
+  {
+   "q": "What are the best sweeps from half guard?",
+   "a": "The dog fight sweep (use underhook to force the scramble, sweep them backward), the old school sweep (underhook, hip escape, drive through), and the lockdown sweep are the most effective half guard sweeps."
+  },
+  {
+   "q": "How do I take the back from half guard?",
+   "a": "With the underhook secured, hip escape to create space, reach for their far knee or hip, and walk your body to their back side. Insert the seatbelt and transition to full back control."
+  },
+  {
+   "q": "What are the most common mistakes when attacking from half guard?",
+   "a": "A frequent error is not controlling the opponent's base and posture, allowing them to stack or pass easily. Another common mistake is overcommitting to one attack without establishing proper control, leaving yourself vulnerable to sweeps or submissions."
+  },
+  {
+   "q": "How do I transition between different half guard attacks effectively?",
+   "a": "Effective transitions rely on maintaining control of your opponent's hips and legs. Use your underhook to keep them close, and your free leg to create space or initiate the next move, always looking to improve your position before attacking."
+  },
+  {
+   "q": "What are the key principles for maintaining a strong half guard when being attacked?",
+   "a": "The core principle is to keep your opponent's weight off you by using your knee shield and hip pressure to create space. Control their hips and head to prevent them from posturing up or driving forward for a pass, and always look for opportunities to reverse or escape."
+  }
+ ],
+ "videos": [
+  "ZqsGp9fWi3Y"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "5fe24920b39ea496f3710cffdf18ce7a375c72ac"
+}

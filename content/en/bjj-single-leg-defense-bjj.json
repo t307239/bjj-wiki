@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "slug": "bjj-single-leg-defense-bjj",
+ "lang": "en",
+ "title": "Single Leg Defense in BJJ | Complete Guide",
+ "description": "Master single leg defense techniques, sprawls, whizzers & counters. Learn how top wrestlers stop takedowns.",
+ "noindex": false,
+ "h1": "Single Leg Defense in BJJ",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": "Understanding Single Leg Defense",
+   "id": null,
+   "blocks": [
+    "<p>The single leg takedown is one of the most fundamental attacks in wrestling and BJJ. Learning proper defense against it is critical for all levels. A strong single leg defense combines technical positioning, timing, and proper weight distribution.</p>"
+   ]
+  },
+  {
+   "heading": "The Sprawl: Foundation of Defense",
+   "id": null,
+   "blocks": [
+    "<h3>Recognize the Threat</h3>",
+    "<p>Identify when your opponent shoots for a single leg. Watch for their head drop and forward movement.</p>",
+    "<h3>Sprawl Explosively</h3>",
+    "<p>Push your hips back and extend your legs behind you. This removes your legs from their grasp and creates distance.</p>",
+    "<h3>Control the Head</h3>",
+    "<p>Post your hands on their back or shoulder. Control their head to prevent them from advancing.</p>",
+    "<h3>Defend Sideway</h3>",
+    "<p>Turn perpendicular to their body. This prevents them from getting chest-to-chest.</p>"
+   ]
+  },
+  {
+   "heading": "The Whizzer Counter",
+   "id": null,
+   "blocks": [
+    "<p>Once you've sprawled, the whizzer (overhook) is your best tool. Hook their arm and rotate your hips into them to prevent the takedown.</p>"
+   ]
+  },
+  {
+   "heading": "Weight Distribution Keys",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Stay tall:</strong> Never collapse onto their shot</li><li><strong>Post hands early:</strong> Catch them as they shoot, not after</li><li><strong>Move your feet:</strong> Step back and to the side to create angles</li><li><strong>Keep your base:</strong> Maintain a wide, stable stance</li></ul>",
+    "<p><strong>Pro Tip:</strong> Practice your sprawl timing constantly. The best single leg defense happens before they fully commit to the shot. Drill the movement until it's automatic.</p>"
+   ]
+  },
+  {
+   "heading": "Advanced Variations",
+   "id": null,
+   "blocks": [
+    "<p>Once you master the basic sprawl, explore advanced defenses like the front headlock counter, underhook repositioning, and the knee slice escape if they do complete the takedown.</p>"
+   ]
+  },
+  {
+   "heading": "Training Recommendations",
+   "id": null,
+   "blocks": [
+    "<ul><li>Drill sprawls at 50% intensity with a partner</li><li>Practice against different shot angles</li><li>Combine with upper body defense (underhook/overhook)</li><li>Roll with wrestlers to refine your timing</li><li>Build leg strength to prevent being buckled</li></ul>",
+    "<p>Single leg defense is one of the most critical survival skills in BJJ. Master it early and you'll avoid countless takedowns throughout your grappling career.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What's the most important thing to do when someone shoots for a single leg?",
+   "a": "Your primary goal is to establish a strong base and prevent them from getting a good grip on your leg. Immediately widen your stance and try to 'stuff' their head down to break their posture."
+  },
+  {
+   "q": "How do I stop a single leg takedown if they've already grabbed my leg?",
+   "a": "Once they have your leg, focus on controlling their head and posture. Use your free leg to create distance or even hook their leg, and try to circle away from their grip to break their balance."
+  },
+  {
+   "q": "What are some common mistakes beginners make when defending a single leg?",
+   "a": "A common mistake is panicking and trying to pull their leg straight up, which often makes it easier for the attacker to drive forward. Another error is not establishing a solid base, leading to being easily swept or taken down."
+  },
+  {
+   "q": "I keep getting taken down when I try to sprawl for a single leg defense in BJJ, what am I doing wrong with my hips?",
+   "a": "Your hips are likely not dropping low enough and your weight isn't being driven into your opponent's shoulders; instead of just pushing back, actively drive your hips down and forward to create a solid base and pressure, making it difficult for them to lift your leg."
+  },
+  {
+   "q": "When defending a single leg takedown in BJJ, how can I prevent my opponent from getting their head to the inside and finishing the takedown?",
+   "a": "To prevent the inside head position, focus on actively framing with your forearm against their head and neck, while simultaneously driving your shoulder into their bicep to create space and prevent them from circling their head to the inside."
+  },
+  {
+   "q": "How do I effectively transition from a failed single leg defense in BJJ to a better position instead of just getting swept?",
+   "a": "If your sprawl is failing, immediately transition to a 'guillotine' or 'front headlock' grip by reaching across their neck and trapping their head while simultaneously stepping your leg back to a more stable base. This allows you to control their posture and potentially transition to a better defensive or offensive position."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "back-defense",
+  "bjj-arm-defense-guide",
+  "bjj-armbar-defense-guide",
+  "bjj-ashi-garami-defense",
+  "bjj-back-take-defense",
+  "bjj-breaking-leg-defense"
+ ],
+ "notes": {},
+ "source_sha1": "09053d3cffe31977e728b3b5325514a130280c26"
+}

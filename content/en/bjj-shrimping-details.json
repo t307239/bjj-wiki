@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "slug": "bjj-shrimping-details",
+ "lang": "en",
+ "title": "Shrimping Technique Details",
+ "description": "Detailed breakdown of shrimping mechanics, hip movement, and applications",
+ "noindex": false,
+ "h1": "Shrimping Technique Details",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers shrimping technique details. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master shrimping technique details through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Shrimping Details?",
+   "a": "Most practitioners develop functional competency with Shrimping Details within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Shrimping Details effective for beginners?",
+   "a": "Yes. Shrimping Details is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Shrimping Details?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Shrimping Details?",
+   "a": "BJJ is a linked system. Shrimping Details flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "Why is shrimping important in BJJ?",
+   "a": "Shrimping is a fundamental movement that creates space between you and your opponent. This space is crucial for escaping bad positions, setting up sweeps, and transitioning to more dominant positions."
+  },
+  {
+   "q": "How do I generate power when shrimping?",
+   "a": "Power comes from your hips and core. Drive your hips away from your opponent by pushing off your feet and contracting your abdominal muscles, creating a fluid, explosive motion."
+  },
+  {
+   "q": "What if I can't get enough distance when shrimping?",
+   "a": "Ensure your knees are bent and your feet are flat on the mat to get good leverage. Try to push off your opponent's hips or legs if they are too close, and focus on a strong hip drive rather than just pushing with your arms."
+  },
+  {
+   "q": "Why do my hips feel stuck and I can't effectively shrimp out from underneath someone in Brazilian Jiu-Jitsu?",
+   "a": "Your hips are likely stuck because you're not creating enough space by driving your knees towards your chest and simultaneously extending your hips away from your opponent. Ensure you're lifting your hips off the mat by engaging your glutes and core, then pushing your feet away while keeping your knees bent and tucked."
+  },
+  {
+   "q": "How can I use the shrimping technique to create space when a heavier opponent is completely crushing me on the bottom in BJJ?",
+   "a": "To shrimp effectively against a heavier opponent, focus on creating a strong frame with your forearms against their hips or shoulders to prevent them from sinking their weight further. Then, explosively drive your hips away by extending one leg and tucking the other knee towards your chest, using the momentum generated to create distance."
+  },
+  {
+   "q": "What is the correct foot placement and hip movement to make my shrimping technique more powerful and efficient in Brazilian Jiu-Jitsu?",
+   "a": "Place your feet hip-width apart with your knees bent, then independently lift your hips by driving through your feet and simultaneously tucking one knee towards your chest while extending the opposite leg. This creates a powerful, asymmetrical push-off that propels your hips laterally away from pressure."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-armbar-details-bjj",
+  "bjj-omoplata-details",
+  "bjj-bridging-details",
+  "bjj-guillotine-details",
+  "bjj-kimura-details-bjj",
+  "bjj-underhook-half-details"
+ ],
+ "notes": {},
+ "source_sha1": "eda7b1ffd20f53179a78b38fca5dc251697b06d4"
+}

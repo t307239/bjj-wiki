@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "backtake",
+ "lang": "en",
+ "title": "BJJ Back Take: White Belt Biomechanical Guide",
+ "description": "Master the BJJ back take with this biomechanically precise guide for white belts. Learn exact grips, weight shifts, and avoid common injuries.",
+ "noindex": false,
+ "h1": "Back Take: A White Belt's Biomechanical Guide",
+ "category": [
+  "Transition"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The back take is a transition from a compromised position to achieving dominant control of your opponent's back. It's a fundamental step towards securing submissions like the rear-naked choke.</p>",
+    "<p>White belts often fail due to a lack of understanding of leverage and body positioning, leading to frantic movements and missed opportunities.</p>",
+    "<p>The key insight is using your opponent's momentum and structure against them, creating angles to secure the hooks and control their hips.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From side control, establish a seatbelt grip: right hand over the opponent's left shoulder, thumb inside the collar; left hand under the opponent's right armpit, gripping their left collar.</li><li>Drive your chest into their shoulder, creating pressure and forcing them to react.</li><li>Initiate a \"hip bump\" motion: pivot your hips to your left, bringing your right knee towards their left hip.</li><li>Simultaneously, swing your left leg over their body, aiming to hook their left leg with your left ankle on the outside of their thigh.</li><li>As your left leg hooks, drive your hips forward and slightly up, creating space to bring your right leg into position.</li><li>Secure your right leg \"hook\" by placing your right ankle on the outside of their right thigh, creating a \"figure four\" leg entanglement around their hips.</li><li>Arch your back and pull their upper body towards you with the seatbelt grip, compressing their body and securing the two-on-one leg control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Gripping too loosely on the collar and attempting to \"pull\" the opponent's head towards you can strain your neck ligaments and cause a hyperextension injury.</li><li>Instead, maintain a firm grip and use your chest and shoulder pressure to control their posture before initiating the transition.</li><li>Throwing your leg over the opponent's body without establishing a secure hook can lead to your knee or ankle being trapped and twisted, causing ligament tears (ACL/MCL).</li><li>Ensure your hook is established with your ankle on the outside of their thigh before committing your weight, creating a stable frame.</li><li>Trying to \"climb\" over the opponent's shoulder without proper hip rotation can result in a shoulder dislocation or rotator cuff tear as their body resists.</li><li>Focus on pivoting your hips first to create the necessary angle before attempting to move your legs.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the hip bump and leg swing motion without a partner, focusing on the hip angle and knee direction. (50 reps)</li><li>Partner drilling (no resistance): With a compliant partner, practice the exact grip exchanges and hip movements to secure the hooks. (20 reps per side)</li><li>Partner drilling (light resistance): Partner actively tries to prevent the transition but offers minimal resistance to your weight shifts. (15 reps per side)</li><li>Controlled rolling (25% resistance): Partner focuses on defending the initial side control position, allowing you to practice the setup and transition without being immediately countered.</li><li>Controlled rolling (50% resistance): Partner actively attempts to defend the back take, forcing you to refine your body mechanics and timing. (5 minutes)</li><li>Live rolling (75% resistance): Apply the back take against a resisting opponent, focusing on executing the technique under pressure. (5 minutes)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When you have established side control and the opponent is trying to shrimp away, creating a gap.</li><li>When the opponent turtles up from side control, exposing their back.</li><li>When transitioning from a failed guard pass, you can momentarily secure the back.</li><li>PRIMARY COUNTERS:</li><li>If the opponent starts to roll to their side: Immediately follow their roll, maintaining your hooks and controlling their upper body to prevent them from escaping.</li><li>If the opponent \"posts\" their arm to prevent you from getting the second hook: Use your seatbelt grip to pull their arm across their body, creating the space needed to secure the hook.</li><li>If the opponent \"sprawls\" their hips back aggressively: Drive your chest into their hips and use your legs to \"walk\" your hooks tighter, preventing them from creating distance.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my back hurt when I try to take the back from side control?",
+   "a": "Your back pain likely stems from overextending your lumbar spine to try and \"reach\" for the opponent's back. Instead of arching, focus on using your hips to drive forward and pivot, bringing your legs to the hooks. The seatbelt grip should be used to pull their upper body into your compressed frame, not to yank them off balance."
+  },
+  {
+   "q": "How do I take the back against a much larger and stronger opponent?",
+   "a": "Against a larger opponent, leverage is para<a href=\"../en/mount.html\">Mount</a>. Do not try to muscle the transition. Focus on creating sharp angles with your hips and using their own weight against them. The initial hip bump motion is crucial for creating the necessary space to secure your hooks before they can use their size to stifle your movement."
+  },
+  {
+   "q": "When is the best time to transition to the back take from side control?",
+   "a": "The optimal time is when the opponent is actively trying to escape or improve their position, often by shrimping away or attempting to bridge. These movements create momentary imbalances and openings. Do not force the back take if they are completely squared up and stable; instead, work to improve your <a href=\"../en/side-control.html\">Side Control</a> first."
+  }
+ ],
+ "videos": [
+  "9qr_VWb_FWU"
+ ],
+ "related": [
+  "arm-drag",
+  "granby-roll",
+  "technical-standup",
+  "stand-in-base",
+  "closed-guard",
+  "side-control",
+  "rear-naked-choke"
+ ],
+ "notes": {},
+ "source_sha1": "65cf6b515891069eb6448c16f34c506765a6d586"
+}

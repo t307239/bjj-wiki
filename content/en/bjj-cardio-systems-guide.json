@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "slug": "bjj-cardio-systems-guide",
+ "lang": "en",
+ "title": "BJJ Cardio Systems Guide | BJJ App Wiki",
+ "description": "Master aerobic and anaerobic conditioning for BJJ: HIIT, steady state, and sport-specific energy systems.",
+ "noindex": false,
+ "h1": "BJJ Cardio Systems Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Conditioning is foundational to BJJ performance. Effective cardio training addresses the sport's unique energy systems: matches demand both aerobic base and anaerobic power, requiring specific conditioning protocols.</p>"
+   ]
+  },
+  {
+   "heading": "BJJ Energy Systems",
+   "id": null,
+   "blocks": [
+    "<p><strong>Aerobic System</strong> (low-moderate intensity, 2+ minutes). Provides steady-state energy for extended matches and recovery between intense exchanges. A strong aerobic base reduces fatigue accumulation.</p>",
+    "<p><strong>Anaerobic System</strong> (high intensity, 10-90 seconds). Powers explosive takedowns, submission attempts, and escapes. Critical for competition where bursts of intensity are frequent.</p>",
+    "<p><strong>Phosphocreatine System</strong> (maximum intensity, 0-10 seconds). Powers initial explosiveness in matches. Recovers quickly between rounds if aerobic base is strong.</p>"
+   ]
+  },
+  {
+   "heading": "Steady-State Cardio Protocol",
+   "id": null,
+   "blocks": [
+    "<p>2-3 times weekly, perform 20-40 minute sessions at 60-75% max heart rate. Examples: running, cycling, rowing, swimming. Builds aerobic capacity and supports recovery between sparring sessions. Run or cycle at a conversational pace—if you can't talk, intensity is too high.</p>"
+   ]
+  },
+  {
+   "heading": "High-Intensity Interval Training (HIIT)",
+   "id": null,
+   "blocks": [
+    "<p>1-2 times weekly, alternate intense work and recovery: 30 seconds maximum effort, 30 seconds active recovery, repeat 8-12 rounds. Examples: sprint intervals, assault bike, rowing machine intervals. Develops anaerobic power and teaches your body to recover quickly under fatigue.</p>"
+   ]
+  },
+  {
+   "heading": "Competition-Specific Conditioning",
+   "id": null,
+   "blocks": [
+    "<p>Replicate match conditions in training. Perform 5-minute intense rolling intervals separated by 1-minute rest (mimicking competition pacing). Do 3-4 rounds. This conditions both energy systems and practices managing fatigue in competition.</p>"
+   ]
+  },
+  {
+   "heading": "Sport-Specific Circuit Training",
+   "id": null,
+   "blocks": [
+    "<p>Combine BJJ movements with conditioning: sprawls, shrimp escapes, takedown entries, bridge holds, bear crawls. Perform 40 seconds of work, 20 seconds rest, 8-10 exercises, 3 rounds. Builds conditioning while maintaining movement quality.</p>"
+   ]
+  },
+  {
+   "heading": "Periodizing Conditioning",
+   "id": null,
+   "blocks": [
+    "<p>During base phase, emphasize aerobic work (steady-state). As competition approaches, shift toward anaerobic work (HIIT and competition-specific intervals). During peak week, reduce conditioning volume but maintain intensity and movement quality.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "As a complete beginner in BJJ, I'm getting winded incredibly fast during sparring. What are the specific breathing techniques I should focus on to improve my BJJ cardio systems guide?",
+   "a": "Focus on diaphragmatic breathing, often called belly breathing. When you exhale, actively engage your abdominal muscles to push the air out, creating a deeper and more efficient breath. This allows for better oxygen exchange and helps regulate your heart rate, preventing premature fatigue during BJJ cardio systems guide."
+  },
+  {
+   "q": "I find myself gassing out very quickly when trying to maintain top pressure in side control during BJJ cardio systems guide. What specific body mechanics can I adjust to conserve energy and improve my BJJ cardio systems guide?",
+   "a": "Instead of muscling your weight down, focus on sinking your hips and using your body's natural leverage. Drive your shoulder into their chest and use your hips to create a stable base, allowing your opponent's weight to work against them. This shifts the effort from muscular exertion to positional control, significantly improving your BJJ cardio systems guide."
+  },
+  {
+   "q": "When I attempt submissions like an armbar from guard, I feel my heart rate spike and I can't finish because I'm out of breath. How can I better manage my BJJ cardio systems guide during submission attempts?",
+   "a": "Prioritize establishing a strong, stable position before initiating the submission, ensuring your hips are tight and your base is secure. Exhale forcefully as you commit to the final extension of the armbar, using that controlled exhalation to power the movement and conserve oxygen. This coordinated breath and movement conserves energy and maximizes your submission effectiveness within your BJJ cardio systems guide."
+  },
+  {
+   "q": "What is BJJ cardio and why is it important?",
+   "a": "BJJ cardio refers to your ability to maintain intensity and effectiveness during grappling exchanges. Good BJJ cardio is crucial for preventing fatigue, executing techniques, and enduring longer rolls, ultimately leading to better performance and learning."
+  },
+  {
+   "q": "How can I improve my BJJ cardio specifically for rolling?",
+   "a": "Focus on high-intensity interval training (HIIT) that mimics the bursts of effort in BJJ, such as sprints or burpees. Incorporate consistent drilling of techniques at a faster pace and practice live rolling with a focus on maintaining a steady, controlled pace rather than explosive bursts."
+  },
+  {
+   "q": "Are there specific exercises that are best for BJJ cardio?",
+   "a": "Yes, exercises like wrestling, swimming, and cycling build excellent aerobic and anaerobic capacity. Bodyweight circuits, plyometrics, and even dedicated grappling-specific conditioning drills can directly translate to improved performance on the mats."
+  }
+ ],
+ "videos": [
+  "Jekd1ruohpw"
+ ],
+ "related": [
+  "bjj-energy-systems",
+  "bjj-gi-choke-systems",
+  "bjj-scramble-systems",
+  "bjj-cardio-training-bjj",
+  "bjj-cardio-training-guide",
+  "bjj-cardio-training",
+  "bjj-takedown-entry-systems",
+  "bjj-submission-defense-systems"
+ ],
+ "notes": {},
+ "source_sha1": "22b7cd113a75fc543619c830527f4bd290e28a6b"
+}

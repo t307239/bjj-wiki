@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-recovery-science",
+ "lang": "en",
+ "title": "BJJ Recovery Science | BJJ App Wiki",
+ "description": "Science-based BJJ recovery — active recovery, cold therapy, nutrition timing, HRV monitoring, and protocols that let you train more without burning out.",
+ "noindex": false,
+ "h1": "BJJ Recovery Science",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": "Active Recovery vs. Passive Rest",
+   "id": null,
+   "blocks": [
+    "<p>Active recovery (light movement — walking, cycling, yoga) accelerates recovery by increasing blood flow and reducing soreness without adding training stress. Passive rest (complete inactivity) is appropriate after illness or injury. For healthy BJJ practitioners, light active recovery on rest days outperforms complete inactivity.</p>"
+   ]
+  },
+  {
+   "heading": "Nutrition Timing for Recovery",
+   "id": null,
+   "blocks": [
+    "<p>The post-training nutrition window (30–60 minutes after training) is when protein synthesis rates are highest. 20–40g of protein with fast-digesting carbohydrates accelerates muscle repair. Hydration after BJJ is critical — the average BJJ session depletes 1–2L of fluid through sweat. Electrolyte replacement matters more than pure water volume.</p>"
+   ]
+  },
+  {
+   "heading": "Cold Therapy and Heat Therapy",
+   "id": null,
+   "blocks": [
+    "<p>Cold therapy (ice bath, cold shower) reduces acute inflammation and soreness — useful for next-day training frequency. Heat therapy (sauna, hot bath) improves blood flow and relaxes muscle tissue — useful for mobility and recovery. Cold before competition may blunt performance. Heat before competition improves mobility.</p>"
+   ]
+  },
+  {
+   "heading": "HRV Monitoring for Training Load",
+   "id": null,
+   "blocks": []
+  },
+  {
+   "heading": "Common Mistakes in Recovery Science",
+   "id": null,
+   "blocks": []
+  },
+  {
+   "heading": "Rushing the Setup",
+   "id": null,
+   "blocks": [
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>"
+   ]
+  },
+  {
+   "heading": "Using Strength Over Technique",
+   "id": null,
+   "blocks": [
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>"
+   ]
+  },
+  {
+   "heading": "Skipping Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Ignoring Defensive Reactions",
+   "id": null,
+   "blocks": [
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the most underrated recovery tool for BJJ?",
+   "a": "Sleep. 8–9 hours of sleep per night dramatically outperforms any recovery modality, supplement, or technology. Growth hormone release, muscle repair, and neural recovery all peak during deep sleep phases. No amount of ice baths compensates for chronic sleep deprivation."
+  },
+  {
+   "q": "Why do my shoulders feel so tight and sore after a BJJ class, especially when I'm trying to recover from a submission attempt?",
+   "a": "Shoulder tightness often stems from prolonged isometric contractions of the rotator cuff and deltoid muscles, particularly when bracing against pressure or attempting to escape a joint lock. To recover, focus on actively relaxing these muscles by consciously dropping your shoulders away from your ears and allowing your arms to hang loosely at your sides, promoting blood flow and reducing muscular tension."
+  },
+  {
+   "q": "How can I effectively use my hips to recover guard after being passed, instead of just trying to push the opponent off with my arms?",
+   "a": "Effective hip recovery involves actively bridging your hips towards the opponent's center of gravity, creating space to re-insert your legs. By driving your hips up and under their weight, you can disrupt their balance and simultaneously begin to frame with your forearms against their hips or chest to create the necessary distance for your legs to sweep back in and establish guard."
+  },
+  {
+   "q": "My lower back aches after BJJ, especially when I'm stuck in a bad position. What specific movements can help me recover and prevent this?",
+   "a": "Lower back pain during recovery often occurs from hyperextension or prolonged spinal flexion under pressure. To alleviate this, focus on gentle spinal decompression by lying on your back with your knees bent and feet flat on the floor, then gently rocking your hips side to side to release tension in the lumbar region. Additionally, practicing controlled cat-cow stretches can improve spinal mobility and reduce stiffness."
+  },
+  {
+   "q": "How many rest days do I need for BJJ?",
+   "a": "Two rest days per week is optimal for most practitioners training 3–5 days. One full rest day plus one active recovery day works well. More than 3 consecutive training days without a recovery day accumulates injury risk significantly."
+  },
+  {
+   "q": "Does ice baths actually help BJJ recovery?",
+   "a": "Ice baths reduce acute soreness and enable next-day training frequency. The evidence on long-term adaptation blunting is mixed — ice baths may reduce some strength adaptation if used immediately after every strength training session. For BJJ recovery between training days, the benefits outweigh the costs."
+  }
+ ],
+ "videos": [
+  "uEbLOMqH-Yg"
+ ],
+ "related": [
+  "bjj-active-recovery-bjj",
+  "bjj-recovery-optimization-guide",
+  "bjj-recovery-protocols",
+  "bjj-conditioning-science",
+  "bjj-guard-recovery-no-gi",
+  "bjj-sleep-recovery",
+  "bjj-recovery-protocols-bjj",
+  "bjj-recovery-protocol-bjj",
+  "bjj-recovery-methods"
+ ],
+ "notes": {
+  "faq_answers_from_jsonld": 2
+ },
+ "source_sha1": "21bf2ae006ccbc1ece98955c6a40f7327f39a746"
+}

@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "slug": "bjj-rear-naked-choke",
+ "lang": "en",
+ "title": "BJJ Rear Naked Choke: Mechanics and Back Position | BJJ App Wiki",
+ "description": "Master the BJJ rear naked choke: mechanics, seatbelt grip, hook control and finish details.",
+ "noindex": false,
+ "h1": "🤗 BJJ Rear Naked Choke Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 3,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Seatbelt grip, hook control, finishing mechanics and common mistakes of the rear naked choke.</p>"
+   ]
+  },
+  {
+   "heading": "The King of Back Attacks",
+   "id": null,
+   "blocks": [
+    "<p>The rear naked choke (RNC) is the most reliable finishing submission from back control. It works in both gi and no-gi, on all body types, and is virtually impossible to escape when applied correctly with proper back control.</p>"
+   ]
+  },
+  {
+   "heading": "Back Control Setup",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Seatbelt:</strong> Over-under grip around the torso — top arm over the shoulder, bottom arm under the armpit</li><li><strong>Hooks:</strong> Both feet inserted between their thighs and hips, pushing their hips forward</li><li><strong>Angle:</strong> Stay slightly to the side, not directly behind — this prevents them rolling toward you</li></ul>"
+   ]
+  },
+  {
+   "heading": "RNC Finishing Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Pull their head back with your rear hand (pull the chin back)</li><li>Slide the choke arm under the chin when they expose it</li><li>Lock figure-4: choke-arm hand grabs the other arm's bicep, that arm's hand goes behind their head</li><li>Squeeze the elbows together and apply hip pressure</li></ol>",
+    "<p><strong>⚠️ Important:</strong> The RNC is a blood choke, not an air choke. It works by compressing the carotid arteries. The figure-4 placement is critical — arm in front (blood choke) vs arm over (ineffective).</p>",
+    "<p><strong>💡 Pro Tip:</strong> If they tuck their chin, don't force the arm in. Use your bottom arm in the seatbelt to push their elbow up, which forces them to raise their chin to defend — then slide the choke arm in.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Rear Naked Choke",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the rear naked choke?",
+   "a": "The rear naked choke (RNC, mata leão in Portuguese) is a blood choke applied from back control. You wrap one arm around the neck, the other arm supports behind their head in a figure-4, and you squeeze to compress the carotid arteries."
+  },
+  {
+   "q": "How do I set up the rear naked choke?",
+   "a": "From back control with seatbelt, move your top arm to attack the neck. Slide it under the chin first, then bring the figure-4 behind the head. Squeeze your elbow toward your knee while pushing their head forward with your rear arm."
+  },
+  {
+   "q": "Why can't I finish the rear naked choke?",
+   "a": "Common issues: (1) chin tucking — pull their head back with the rear arm before the choke arm goes in, (2) no figure-4 — hand behind head is essential for leverage, (3) squeezing with arms only — use your whole body, roll slightly to add pressure."
+  },
+  {
+   "q": "How do I get my arm under their chin for the Rear Naked Choke?",
+   "a": "The key is to get your bicep to the carotid artery and your forearm behind their head. This often involves adjusting your grip and using your shoulder to create space, then sliding your arm through."
+  },
+  {
+   "q": "What's the difference between a Rear Naked Choke and a bulldog choke?",
+   "a": "The Rear Naked Choke (RNC) uses your arm to constrict the carotid arteries, while a bulldog choke typically involves a grip around the neck and chest, often with your forearm across the throat."
+  },
+  {
+   "q": "My opponent keeps turning into me when I try the RNC, what can I do?",
+   "a": "If they turn in, you can use it to your advantage by switching to a body triangle or securing a better position on their back. Focus on maintaining control of their hips and preventing them from facing you."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "anaconda-choke",
+  "arm-triangle-choke",
+  "baseball-choke",
+  "bjj-anaconda-choke-guide",
+  "bjj-anaconda-choke",
+  "bjj-baseball-bat-choke-guide"
+ ],
+ "notes": {},
+ "source_sha1": "42d975c35d8dd66f67446afc8ae970e7e3cf6da2"
+}

@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "slug": "bjj-passing-systems-complete",
+ "lang": "en",
+ "title": "Complete BJJ Passing Systems Guide | BJJ App Wiki",
+ "description": "Master complete BJJ passing systems: pressure passing, speed passing, leg drag, knee cut, toreando, and how to build a complete passing game.",
+ "noindex": false,
+ "h1": "Complete BJJ Passing Systems Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "brown",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master complete BJJ passing systems: pressure passing, speed passing, leg drag, knee cut, toreando, and how to build a complete passing game.</p>",
+    "<p>A complete passing game means having answers to every guard variation and being able to switch between passing styles based on your opponent's reactions. This guide covers the major passing systems and how to combine them.</p>"
+   ]
+  },
+  {
+   "heading": "The Two Passing Philosophies",
+   "id": null,
+   "blocks": [
+    "<p>All guard passing falls into two philosophies:</p>",
+    "<ul><li><strong>Pressure passing</strong> — use weight, tightness, and slow advancement. Best against flexible guards and tall opponents.</li><li><strong>Speed/movement passing</strong> — use fast angles, footwork, and explosive movement. Best against heavy pressure guards.</li></ul>",
+    "<p>Elite passers can use both. When pressure fails, transition to speed; when speed fails, slow down into pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Passing System 1: Stack & Smash",
+   "id": null,
+   "blocks": [
+    "<p>Best against open guard, DLR, and flexible guards. Stack your opponent's legs and pass over the top.</p>",
+    "<ul><li>Control the legs: two-on-one grip on near leg, elbow under far leg</li><li>Drive their knee toward their chest, killing their hip mobility</li><li>Walk around while maintaining the stack</li><li>Establish underhook or cross-face to secure side control</li></ul>"
+   ]
+  },
+  {
+   "heading": "Passing System 2: Knee Cut",
+   "id": null,
+   "blocks": [
+    "<p>The knee cut is the most versatile pass in BJJ — works from seated, standing, or after a failed stack.</p>",
+    "<ul><li>Establish cross-grip on far lapel or far hip</li><li>Knee slides between partner's thighs</li><li>Hip down, connect, drive through</li><li>Redirect to back step or torreando if blocked</li></ul>"
+   ]
+  },
+  {
+   "heading": "Passing System 3: Toreando",
+   "id": null,
+   "blocks": [
+    "<p>Excellent against seated open guard and collar-sleeve. Grab both pants at the knee/ankle, redirect the legs aside, pass.</p>",
+    "<p><strong>Key detail:</strong> The redirect must be sudden — a slow redirect gives time to recover guard. Drive the legs sharply to the mat on one side while your body goes the other way.</p>"
+   ]
+  },
+  {
+   "heading": "Passing System 4: Leg Drag",
+   "id": null,
+   "blocks": [
+    "<p>One of the most effective modern passes. Control one leg, drag it across your centerline, establish side body.</p>",
+    "<ul><li>Control outside of partner's near leg at the knee</li><li>Drag their leg across as you step to the side</li><li>Establish the leg triangle (scissors) to control their hip</li><li>Convert to back take or pass to side control</li></ul>"
+   ]
+  },
+  {
+   "heading": "Switching Between Systems",
+   "id": null,
+   "blocks": [
+    "<p>The mark of an advanced passer is fluid switching between systems in the same pass attempt. Train the transitions between passes as carefully as the passes themselves.</p>"
+   ]
+  },
+  {
+   "heading": "Passing by Guard Type",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Closed guard:</strong> Break open → immediate toreando or leg drag</li><li><strong>Half guard:</strong> Underhook + head control → knee cut through</li><li><strong>Spider guard:</strong> Clear grips → toreando while rising</li><li><strong>DLR:</strong> Stack → smash pass or step over the hook</li><li><strong>Butterfly:</strong> Post and sprawl → knee cut from the side</li></ul>"
+   ]
+  },
+  {
+   "heading": "FAQ",
+   "id": null,
+   "blocks": []
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many passes do I need to know?",
+   "a": "You need depth more than breadth. Master 2–3 passes completely before adding more. A deep knee cut beats a shallow knowledge of 10 passes."
+  },
+  {
+   "q": "Should I use pressure or speed passing?",
+   "a": "Develop both. Start with one that suits your build (bigger players often prefer pressure) but train the other to avoid being predictable."
+  },
+  {
+   "q": "What's the best pass for competition?",
+   "a": "The pass you drill the most. Competition reliability comes from repetition, not from which pass is theoretically \"best\"."
+  },
+  {
+   "q": "What's the difference between a pressure pass and a speed pass?",
+   "a": "Pressure passing focuses on controlling your opponent's hips and base with your weight, slowly suffocating their space and forcing openings. Speed passing relies on explosive movements, quick transitions, and overwhelming your opponent before they can establish a solid defense."
+  },
+  {
+   "q": "How do I deal with someone who turtles really well?",
+   "a": "Against a strong turtle, you need to focus on breaking down their posture and creating angles to attack their hips or back. Look for opportunities to get your knee inside, use your shoulder to drive into their back, or even transition to a kimura grip to force them to move."
+  },
+  {
+   "q": "What are the most common mistakes beginners make when trying to pass guards?",
+   "a": "Common mistakes include being too static, not attacking the opponent's grips effectively, and rushing the pass without establishing control. It's crucial to maintain constant pressure, break grips with purpose, and have a clear plan for each guard you encounter."
+  }
+ ],
+ "videos": [
+  "pn59xw1z9nE"
+ ],
+ "related": [
+  "bjj-ashi-from-passing",
+  "bjj-back-step-pass",
+  "bjj-bullfighter-pass-guide",
+  "bjj-cartwheel-pass-technique",
+  "bjj-counter-leg-drag-pass",
+  "bjj-counter-pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "8aeddded3b2fcacfbe742e69e1bdb2a62e08e452"
+}

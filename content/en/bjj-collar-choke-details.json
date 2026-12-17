@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-collar-choke-details",
+ "lang": "en",
+ "title": "Collar Choke Mechanics",
+ "description": "Detailed mechanics of collar chokes including grip and pressure angles",
+ "noindex": false,
+ "h1": "Collar Choke Mechanics",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers collar choke mechanics. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master collar choke mechanics through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Collar Choke Details?",
+   "a": "Most practitioners develop functional competency with Collar Choke Details within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Collar Choke Details effective for beginners?",
+   "a": "Yes. Collar Choke Details is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Collar Choke Details?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Collar Choke Details?",
+   "a": "BJJ is a linked system. Collar Choke Details flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "Why does my neck feel strained and not the opponent's when I try to apply a Collar Choke in Brazilian Jiu-Jitsu?",
+   "a": "This often happens when you're relying too much on neck flexion or twisting, which strains your own cervical spine. True collar choke mechanics involve using your shoulders and upper back to drive your elbows inward, compressing the carotid arteries against the trapezius muscles, creating the choke rather than directly squeezing the neck."
+  },
+  {
+   "q": "How can I generate more power for a Collar Choke against a much larger opponent in BJJ if my arms aren't as long?",
+   "a": "Focus on creating a tight grip with your thumbs inside the collar and driving your hips forward and up. The power comes from the hip drive and the posterior chain, not just arm strength; use your body weight and leverage by sinking your chest towards their chest as you initiate the choke."
+  },
+  {
+   "q": "I feel like I'm just grabbing my opponent's gi when I attempt a Collar Choke; how do I get the right angle to actually choke them?",
+   "a": "Ensure your gripping hand is deep enough to get the fabric near the sternocleidomastoid muscle, and your choking arm's elbow should be lower than your gripping arm's elbow. This creates a slight downward angle that allows your forearm to apply pressure to the carotid artery, rather than just pulling fabric."
+  },
+  {
+   "q": "How do I get a good grip for a collar choke?",
+   "a": "For most collar chokes, you want to grip the thickest part of the opponent's gi collar, just below the lapel. Your fingers should be inside the collar, and your thumb on the outside, creating a strong pinching grip."
+  },
+  {
+   "q": "What's the most common mistake beginners make with collar chokes?",
+   "a": "A common mistake is using too much arm strength instead of body mechanics. The choke is applied by driving your body weight and hips into the choke, not by simply squeezing with your arms."
+  },
+  {
+   "q": "How can I avoid giving up my back when setting up a collar choke?",
+   "a": "When setting up a collar choke, especially from the mount or side control, maintain good positional control and keep your weight heavy. Be mindful of your opponent's hips and try to prevent them from turning into you or creating space to escape."
+  }
+ ],
+ "videos": [
+  "SO2GHyRwmKU"
+ ],
+ "related": [
+  "anaconda-choke",
+  "arm-triangle-choke",
+  "baseball-choke",
+  "bjj-anaconda-choke-guide",
+  "bjj-anaconda-choke",
+  "bjj-baseball-bat-choke-guide"
+ ],
+ "notes": {},
+ "source_sha1": "52944155de3e672b41b5d27240f0cd696b2bc3bb"
+}

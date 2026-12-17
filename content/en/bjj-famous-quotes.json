@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "slug": "bjj-famous-quotes",
+ "lang": "en",
+ "title": "Famous BJJ Quotes: Wisdom from the Mats | BJJ App Wiki",
+ "description": "Inspirational and philosophical BJJ quotes from Hélio Gracie, Roger Gracie, Gordon Ryan, Rickson Gracie and other legends of Brazilian Jiu-Jitsu.",
+ "noindex": false,
+ "h1": "💬 Famous BJJ Quotes: Wisdom from the Mats",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Inspirational BJJ quotes from Hélio Gracie, Rickson Gracie, Gordon Ryan and the legends who shaped the art.</p>"
+   ]
+  },
+  {
+   "heading": "Quotes on the Philosophy of BJJ",
+   "id": null,
+   "blocks": [
+    "<p>\"A black <strong>belt</strong> is a white belt who never quit.\" — often attributed to Hélio Gracie. \"Always assume your opponent is going to be bigger, stronger, and faster than you. So that when they're not, you'll win.\" — Hélio Gracie. \"Jiu-Jitsu is for the protection of the individual. The older, the weaker, the smaller man.\" — Hélio Gracie.</p>"
+   ]
+  },
+  {
+   "heading": "Quotes on Training and Improvement",
+   "id": null,
+   "blocks": [
+    "<p>\"Train hard and make your coach proud. But also be humble and let your teammates make you better.\" — Marcelo Garcia. \"There are no losers in the gym — only students at different points in their journey.\" — Traditional BJJ wisdom. \"Leave your ego at the door. Every day you train, every day is the same. You work hard.\" — John Danaher.</p>"
+   ]
+  },
+  {
+   "heading": "Quotes on Competition and Mental Game",
+   "id": null,
+   "blocks": [
+    "<p>\"Losing is just a step on the way to winning.\" — Ricardo Libório. \"You have to fight. You can't give up. You have to fight to the end.\" — Rickson Gracie. \"The mat is a place of honesty. It tells you exactly where you are.\" — various instructors. \"<strong>Pressure</strong> makes diamonds.\" — common in BJJ and combat sports.</p>"
+   ]
+  },
+  {
+   "heading": "Modern Era Quotes",
+   "id": null,
+   "blocks": [
+    "<p>\"<strong>Position</strong> before <strong>submission</strong>, but submission before survival. Survive first.\" — paraphrase from multiple black belts. \"BJJ is chess, but chess where you have to carry the board and the pieces at the same time.\" — Gordon Ryan. \"The gentle art is not about being gentle — it's about using efficiency instead of brute force.\" — common modern teaching.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Famous Quotes",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over <strong>Technique</strong></h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
+    "<h3>Skipping <strong>Drilling</strong></h3>",
+    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who said 'position before submission'?",
+   "a": "The principle is widely attributed to Hélio Gracie and the foundational Gracie Jiu-Jitsu curriculum. The exact phrasing varies, but the concept appears throughout early BJJ teaching: establish dominant position before hunting for submissions."
+  },
+  {
+   "q": "What is the most famous Rickson Gracie quote?",
+   "a": "Rickson is known for 'BJJ is life, life is BJJ' and 'A man who dares to waste one hour of time has not discovered the value of life' (misattributed to him from Darwin). His most authentic documented statement is about the connection between training and personal development."
+  },
+  {
+   "q": "What do BJJ instructors say about tapping?",
+   "a": "Consistent theme across all lineages: tapping is intelligence, not weakness. Common phrasing: 'Tap early, tap often,' 'A tap is a gift from your training partner,' and 'Protecting your body is a skill.' These reflect the BJJ culture of sustainable long-term training."
+  },
+  {
+   "q": "What is the most important BJJ quote for beginners?",
+   "a": "A highly impactful quote for beginners is 'Tap early, tap often.' This emphasizes the importance of safety and learning from mistakes without ego. It's crucial for developing good habits and avoiding injury."
+  },
+  {
+   "q": "How can BJJ quotes help me improve my technique?",
+   "a": "BJJ quotes often distill complex concepts into memorable phrases, offering mental shortcuts and philosophical guidance. Reflecting on quotes like ' Jiu-Jitsu is like a second language' can encourage you to think about the nuances of the art beyond just physical movements."
+  },
+  {
+   "q": "Are there BJJ quotes that deal with the mental aspect of the sport?",
+   "a": "Absolutely. Many quotes focus on perseverance and overcoming adversity. For example, 'The only way to learn Jiu-Jitsu is to do Jiu-Jitsu' highlights the necessity of consistent mat time and pushing through challenging moments to achieve growth."
+  }
+ ],
+ "videos": [
+  "0U-uUbVimxk"
+ ],
+ "related": [
+  "bjj-failed-sweep-recovery",
+  "bjj-faq",
+  "bjj-ezekiel-from-mount",
+  "bjj-feel-in-bjj",
+  "bjj-ezekiel-choke-guide",
+  "bjj-feint-techniques-bjj"
+ ],
+ "notes": {},
+ "source_sha1": "a563df2317be5dcc3b431d7e86e3df921e10b6bd"
+}

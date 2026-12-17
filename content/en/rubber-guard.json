@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "rubber-guard",
+ "lang": "en",
+ "title": "Rubber Guard BJJ: White Belt Biomechanical Guide",
+ "description": "Master Rubber Guard from a BJJ black belt. Learn precise mechanics, injury prevention, and drills for white belts.",
+ "noindex": false,
+ "h1": "Rubber Guard: A White Belt's Biomechanical Blueprint",
+ "category": [
+  "Guard"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Rubber Guard is a dynamic <a href=\"../en/closed-guard.html\">Closed Guard</a> variation that isolates and attacks an opponent's leg to create leverage and control.</p>",
+    "<p>White belts often struggle due to a lack of understanding of the intricate weight shifts and hip mechanics required for stability.</p>",
+    "<p>The key insight is using your shin as a lever to control hip distance and create angles for submissions, not just to trap a leg.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Grip:</strong> Secure a Collar Grip (opponent's gi collar, typically the lapel opposite your trapped leg side) with your non-trapped leg hand.</li><li><strong>Leg Trap:</strong> Place the foot of your trapped leg on the outside of your opponent's hip, ensuring your shin is perpendicular to their torso.</li><li><strong>Hip Angle:</strong> Rotate your hips 45 degrees away from the side of your trapped leg, creating an off-angle.</li><li><strong>Frame Creation:</strong> Use your free leg's shin and ankle to create a strong frame against your opponent's shoulder or chest.</li><li><strong>Weight Transfer:</strong> Shift your weight onto your hips, driving them forward to pinch your trapped leg's knee towards your opponent's head.</li><li><strong>Control Point:</strong> Maintain pressure with your free leg's foot on their hip, preventing them from easily posturing up.</li><li><strong>Submission Setup:</strong> From this position, you can transition to various attacks like triangle chokes or armbars by adjusting hip angle and leg pressure.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Incorrect Knee Angle:</strong> Extending your trapped leg's knee directly towards your opponent's face without hip rotation can hyperextend your own knee joint, risking ACL/MCL tears.</li><li><strong>Excessive Spinal Flexion:</strong> Trying to 'hug' your opponent's head with your trapped leg while maintaining a flat back puts immense strain on your lumbar spine, risking disc compression injuries.</li><li><strong>Gripping Too Low:</strong> Grabbing the opponent's pants too low on the thigh allows them to easily break your leg grip and pass your guard, leading to uncontrolled scrambles and potential ankle/knee injuries for you.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Hip Mobility:</strong> Practice hip escapes and rotations without a partner, focusing on the 45-degree angle. 10 reps each side.</li><li><strong>Static Guard Configuration:</strong> From closed guard, practice isolating one leg by placing your foot on the opponent's hip and establishing the collar grip. Hold for 10 seconds, 5 reps.</li><li><strong>Controlled Leg Trap:</strong> With a partner providing minimal resistance (0%), practice trapping their leg and establishing the Rubber Guard position. Focus on hip angle and frame. 5 reps each side.</li><li><strong>Guided Transitions:</strong> Partner offers light resistance (25%). Practice transitioning from Rubber Guard to a triangle choke setup, focusing on maintaining hip control. 3 reps each side.</li><li><strong>Submission Flow:</strong> Partner offers moderate resistance (50%). Practice completing the triangle choke from the Rubber Guard setup, emphasizing correct body mechanics. 3 reps each side.</li><li><strong>Live Drilling (Limited Scope):</strong> In live rolling, focus *only* on achieving and holding the Rubber Guard position for 30 seconds against a resisting opponent (75% resistance), then resetting.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>When your opponent is postured up inside your closed guard, creating space.</li><li>When your opponent attempts a guard pass by driving their weight forward.</li><li>When you have a strong collar grip and can control their posture.</li><li><strong>PRIMARY COUNTERS:</strong></li><li><strong>Guard Pass (Stack Pass):</strong> If your opponent tries to stack you, drive your hips forward and use your free leg to push their shoulder away, maintaining your base.</li><li><strong>Leg Escape:</strong> If your opponent tries to pry your trapped leg off their hip, use your free leg to create a strong frame on their chest and hips, preventing them from closing the distance.</li><li><strong>Posture Control:</strong> If your opponent tries to break your collar grip, use your free hand to establish a grip on their wrist or elbow to maintain control and prevent them from posturing.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I try to set up Rubber Guard?",
+   "a": "Your knee likely hurts because you are trying to force the leg trap without proper hip rotation. Instead of pushing your shin directly into the opponent's hip, focus on rotating your hips 45 degrees away from the trapped leg side. This allows your shin to lie across their hip more comfortably and biomechanically soundly, reducing stress on your knee joint."
+  },
+  {
+   "q": "How can I use Rubber Guard effectively against a much bigger opponent?",
+   "a": "Against a larger opponent, leverage is key. Focus on using your shin as a lever to control their hip distance and your collar grip to break their posture. Instead of trying to lift them, use your hips to drive *into* them, creating an off-angle. This makes it harder for them to use their weight advantage and easier for you to set up submissions like the triangle."
+  },
+  {
+   "q": "When should I transition from closed guard to Rubber Guard?",
+   "a": "Transition to Rubber Guard when your opponent is postured up, meaning they are standing or sitting tall, and you have a strong collar grip. If they are flat on their back or trying to squeeze you, it's not the ideal time. The moment they create space by posturing, you can use that to trap their leg and establish the Rubber Guard control."
+  }
+ ],
+ "videos": [
+  "Fc6XSyk79uU"
+ ],
+ "related": [
+  "closed-guard",
+  "open-guard",
+  "half-guard",
+  "spider-guard",
+  "de-la-riva-guard",
+  "triangle-choke",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "bf43439a5fb5ec8b625e23f8c455fe74d687ad1a"
+}

@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-types-guide",
+ "lang": "en",
+ "title": "Complete Guide to BJJ Guard Types | BJJ App Wiki",
+ "description": "Every BJJ guard explained: closed guard, open guards, half guard, lapel guards and more. Which to learn first and how each fits your game.",
+ "noindex": false,
+ "h1": "🛡️ Complete Guide to BJJ Guard Types",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 3,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Every BJJ guard explained: closed guard, open guards, half guard, lapel guards and more. Which to learn first and how each fits your game.</p>"
+   ]
+  },
+  {
+   "heading": "Why Your Guard Choice Matters",
+   "id": null,
+   "blocks": [
+    "<p>Your guard is your primary defensive weapon and offensive platform when on the bottom. The guard you develop shapes your entire BJJ game — your sweeps, submissions, and transitions all flow from it. Choosing the right guards to specialize in early will save years of unfocused development.</p>"
+   ]
+  },
+  {
+   "heading": "Fundamental Guards (Learn First)",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Guard</th><th>Best For</th><th>Key Techniques</th></tr><tr><td><a href=\"closed-guard.html\">Closed Guard</a></td><td>All levels — fundamental control</td><td>Armbar, triangle, hip bump sweep, guillotine</td></tr><tr><td><a href=\"half-guard.html\">Half Guard</a></td><td>Defensive players, beginners</td><td>Deep half, lockdown, sweep to single leg</td></tr><tr><td><a href=\"side-control.html\">Side Control Recovery</a></td><td>All levels</td><td>Bridge, shrimp, guard recovery</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Open Guards (Intermediate)",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Guard</th><th>Style</th><th>Key Techniques</th></tr><tr><td><a href=\"butterfly-guard.html\">Butterfly Guard</a></td><td>Active, scramble-based</td><td>Butterfly sweep, back take, X-guard entry</td></tr><tr><td><a href=\"de-la-riva-guard.html\">De La Riva Guard</a></td><td>Leg entanglement</td><td>DLR sweep, berimbolo, back take</td></tr><tr><td><a href=\"spider-guard.html\">Spider Guard</a></td><td>Gi only, flexible players</td><td>Lasso sweep, triangle setup, omoplata</td></tr><tr><td><a href=\"lasso-guard.html\">Lasso Guard</a></td><td>Gi only, long limbs</td><td>Pendulum sweep, triangle, omoplata</td></tr><tr><td><a href=\"bjj-sit-up-guard-guide.html\">Sit-Up Guard</a></td><td>Takedown entries</td><td>Single leg entry, back take, high crotch</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Advanced Guards",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Guard</th><th>Notes</th></tr><tr><td><a href=\"x-guard.html\">X-Guard</a></td><td>Powerful sweeping platform. High commitment.</td></tr><tr><td><a href=\"50-50-guard.html\">50/50 Guard</a></td><td>Leg lock entry. Dominant in no-gi and heel hook rulesets.</td></tr><tr><td><a href=\"worm-guard.html\">Worm Guard</a></td><td>Gi lapel guard. Complex but highly effective.</td></tr><tr><td><a href=\"bjj-inverted-guard-bjj.html\">Inverted Guard</a></td><td>Berimbolo and back take system.</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "No-Gi Guards",
+   "id": null,
+   "blocks": [
+    "<p><strong>ℹ️ No-gi considerations:</strong> Without gi grips, guards that rely on sleeve/collar grips don't work. Focus on guards with body/leg control.</p>",
+    "<ul><li><strong>Butterfly Guard:</strong> Works identically in no-gi — underhooks replace grips.</li><li><strong>Single Leg X / Ashi Garami:</strong> The foundation of modern leg lock systems.</li><li><strong>Half Guard:</strong> Underhook-based half guard translates perfectly.</li><li><strong>Seated Guard / Paw Guard:</strong> Effective against standing opponents in no-gi competition.</li></ul>"
+   ]
+  },
+  {
+   "heading": "How to Choose Your Guard",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Body type:</strong> Longer legs → spider/lasso/triangle. Flexible hips → inverted/berimbolo. Explosive hips → butterfly/X-guard.</li><li><strong>Game style:</strong> Prefer submissions from bottom → closed guard / spider. Prefer sweeps and scrambles → butterfly / DLR.</li><li><strong>Ruleset:</strong> IBJJF competition → spider/lasso/DLR. No-gi / ADCC → butterfly / ashi garami systems.</li><li><strong>Start with 1–2:</strong> Master closed guard and one open guard before adding more. Depth beats breadth.</li></ol>",
+    "<p><strong>💡 The compound interest effect:</strong> Every guard shares underlying principles — hip movement, frames, angles. Getting really good at closed guard makes every other guard easier to learn.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What's the best guard for beginners?",
+   "a": "Closed guard is the best starting point for most beginners. It provides control, is forgiving of mistakes, and teaches the core principles (frames, posture breaking, hip engagement) that transfer to all other guards."
+  },
+  {
+   "q": "Which guards work best for leg locks?",
+   "a": "Ashi garami (single leg X), 50/50 guard, and saddle/inside heel hook position are the primary leg lock platforms. These dominate no-gi and ADCC-ruleset competition."
+  },
+  {
+   "q": "Can I use spider guard in no-gi?",
+   "a": "Spider guard specifically requires sleeve grips and doesn't work in no-gi. However, the underlying principles (extending with legs, breaking posture, creating angles) transfer to lasso hooks and bicep control in no-gi."
+  },
+  {
+   "q": "What's the difference between open guard and closed guard in BJJ?",
+   "a": "Closed guard involves having your legs wrapped around your opponent's waist, controlling their hips and posture. Open guard, on the other hand, allows for more space and uses your legs and feet to create distance and attack angles."
+  },
+  {
+   "q": "Which guard is best for beginners to learn first?",
+   "a": "Closed guard is generally recommended for beginners as it provides a strong defensive base and teaches fundamental control principles. It's easier to learn how to break posture and set up submissions from here."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my guard?",
+   "a": "Guard retention is key and involves using your legs and hips to constantly re-establish frames and prevent your opponent from getting past your knees. Maintaining good hip mobility and understanding common passing angles will greatly improve your defense."
+  }
+ ],
+ "videos": [
+  "tWUkxvM8ppA"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "a7cbc9f7c55f520ec8ff1875e92908003a98da5e"
+}

@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "lapel-choke",
+ "lang": "en",
+ "title": "Lapel Choke BJJ: White Belt Guide | BJJ Wiki",
+ "description": "Master the Lapel Choke in BJJ. This biomechanically precise guide for white belts covers execution, common injuries, drills, and counters.",
+ "noindex": false,
+ "h1": "Lapel Choke: A White Belt's Biomechanical Guide",
+ "category": [
+  "Choke"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Lapel Choke is initiated from the <a href=\"../en/closed-guard.html\">Closed Guard</a> position, aiming to submit the opponent by restricting blood flow to the brain.</p>",
+    "<p>White belts often struggle due to a lack of understanding of leverage and grip pressure, leading to ineffective attempts and wasted energy.</p>",
+    "<p>The key to a successful Lapel Choke lies in creating a tight seal around the neck with the lapel, combined with controlled hip pressure and arm extension.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish a closed guard: Knees are hooked behind opponent's hips, shins crossed. Pelvis is tilted slightly forward.</li><li>Grip the opponent's gi lapel: Use your right hand to grip the opponent's left lapel, thumb inside the collar, fingers outside. Your grip should be firm but not strained.</li><li>Grip the opposite lapel: Use your left hand to grip the opponent's right lapel, thumb inside, fingers outside. Ensure both grips are at a similar height on the collar.</li><li>Create space with hips: Arch your back slightly and push your hips forward, creating a small gap between your torso and the opponent's chest. This allows for better lapel placement.</li><li>Insert the lapels: Slide the gripped lapels deep into the opponent's collar, ensuring they are against the sides of their neck.</li><li>Tighten the grip and pull: With both hands, simultaneously pull the lapels towards your body and slightly downwards, tightening the choke. Your elbows should remain relatively close to your body.</li><li>Apply hip pressure: As you tighten the choke, drive your hips upwards towards the opponent's chest. This increases the compression on the carotid arteries.</li><li>Maintain head control: Keep your head pressed against the opponent's shoulder to prevent them from posturing up or creating space.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Gripping too low on the lapel: This can lead to the lapel slipping out and offers no choking pressure. The correct grip is high on the collar, near the opponent's shoulders.</li><li>Forcing the choke with arm strength alone: This strains the shoulders and elbows, risking rotator cuff tears or bicep tendonitis. Instead, use hip elevation and controlled pulling.</li><li>Allowing opponent to posture up: If the opponent can straighten their back, they create space, negating the choke and potentially injuring your neck. Maintain tight head control and hip pressure.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo grip and lapel insertion drill: Practice grabbing and inserting lapels on a dummy or partner without any resistance. (50 reps)</li><li>Closed guard lapel grip and hip movement drill: From closed guard, practice establishing lapel grips and then practicing the hip arch and forward drive without applying choke pressure. (30 reps)</li><li>Controlled lapel choke setup on a compliant partner: Partner remains still, you practice grip, insertion, and initial tightening. (25% resistance, 20 reps)</li><li>Lapel choke from closed guard with light resistance: Partner offers minimal resistance to your setup, allowing you to feel the mechanics. (50% resistance, 15 reps)</li><li>Lapel choke from closed guard with moderate resistance: Partner attempts to defend by posturing or shrugging. Focus on maintaining your grips and hip pressure. (75% resistance, 10 reps)</li><li>Live rolling: Integrate the Lapel Choke into sparring, focusing on timing and recognizing opportunities. (100% resistance, 5 minutes per round)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent is postured down in your closed guard, presenting a tight neck.</li><li>Opponent attempts to stack you in your closed guard, creating a compressed target.</li><li>You have established a strong closed guard and control over the opponent's posture.</li><li>PRIMARY COUNTERS:</li><li>Stacking Defense: Opponent straightens their back and drives forward, creating space. You must maintain hip pressure and potentially transition to a sweep or submission defense.</li><li>Grip Release: Opponent uses their hands to pry your lapel grips open. You need to maintain strong thumb-inside grips and use your body to prevent them from breaking your hold.</li><li>Posture Up: Opponent actively fights to stand up or create space by shrugging their shoulders. You must use your legs to keep them low and drive your hips forward.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try the Lapel Choke?",
+   "a": "Wrist pain often stems from gripping the lapel too tightly with your fingers extended or from using excessive forearm pronation. Ensure your thumbs are inside the collar for better support and your wrists remain in a neutral position. Focus on pulling with your back and shoulders, not just your forearms, to alleviate wrist strain."
+  },
+  {
+   "q": "How do I apply the Lapel Choke effectively against a much bigger opponent?",
+   "a": "Against a larger opponent, leverage becomes para<a href=\"../en/mount.html\">Mount</a>. Ensure your closed guard is tight and your hips are actively driving forward to create the necessary compression. Don't rely solely on pulling; use your body weight and hip elevation to cinch the choke. Aim to get the lapels as deep as possible for maximum effect."
+  },
+  {
+   "q": "When is the best time to transition from a failed Lapel Choke attempt?",
+   "a": "If your opponent successfully defends by posturing up or creating significant space, your Lapel Choke attempt is likely over. Instead of forcing it, use the moment to transition to a sweep, like a scissor sweep, or attempt an <a href=\"../en/armbar.html\">Armbar</a> if their posture is compromised. Recognizing the failure and transitioning quickly is crucial."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "rear-naked-choke",
+  "triangle-choke",
+  "guillotine-choke",
+  "bow-and-arrow-choke",
+  "ezekiel-choke",
+  "closed-guard",
+  "cross-collar-choke"
+ ],
+ "notes": {},
+ "source_sha1": "415d0c1b10557bd7cfd6bc7f98c4701057e82025"
+}

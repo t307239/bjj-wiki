@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "slug": "bjj-sprawl-defense-guide",
+ "lang": "en",
+ "title": "Sprawl Defense Guide: Preventing Takedowns from Standing",
+ "description": "Learn sprawl defense techniques to prevent takedowns in BJJ. Master hip positioning and weight distribution for effective takedown defense.",
+ "noindex": false,
+ "h1": "Sprawl Defense Guide: Preventing Takedowns from Standing",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Understanding the Sprawl",
+   "id": null,
+   "blocks": [
+    "<p>The sprawl is a fundamental defensive movement used to prevent takedowns when your opponent shoots for your legs. By sprawling, you extend your legs backward while keeping your upper body heavy on your opponent, preventing them from completing the takedown.</p>"
+   ]
+  },
+  {
+   "heading": "The Mechanics of a Proper Sprawl",
+   "id": null,
+   "blocks": [
+    "<h3>Hip Extension</h3>",
+    "<p>The most critical element of the sprawl is hip extension. As your opponent shoots, quickly extend your hips backward and downward. This movement keeps your hips above theirs, preventing the takedown setup.</p>",
+    "<h3>Weight Distribution</h3>",
+    "<p>Once you've extended your hips, press your upper body weight forward and down onto your opponent. This weight prevents them from elevating your legs and driving forward for the takedown.</p>",
+    "<h3>Leg Positioning</h3>",
+    "<p>Your legs should extend straight back. Keep them tight and controlled. Overextending or spreading your legs too wide creates opportunities for leg lock attacks.</p>"
+   ]
+  },
+  {
+   "heading": "Timing the Sprawl",
+   "id": null,
+   "blocks": [
+    "<h3>Early Detection</h3>",
+    "<p>The best sprawls happen when you detect the shot early. Watch for level changes and shifting weight that indicates an incoming takedown attempt. The earlier you sprawl, the more effective it is.</p>",
+    "<h3>Explosive Response</h3>",
+    "<p>The sprawl isn't a slow movement. It's an explosive hip extension that happens almost simultaneously with your opponent's shot. This explosiveness is what prevents the takedown.</p>"
+   ]
+  },
+  {
+   "heading": "Sprawl Variations",
+   "id": null,
+   "blocks": [
+    "<h3>Knee Sprawl</h3>",
+    "<p>For shots that reach very deep, you can sprawl with your knees hitting the ground. This creates extreme back pressure and makes it nearly impossible to complete the takedown.</p>",
+    "<h3>Angled Sprawl</h3>",
+    "<p>Against shots from the side, you can angle your body away from the shot while sprawling. This takes away the linear path for the takedown.</p>"
+   ]
+  },
+  {
+   "heading": "Post-Sprawl Positioning",
+   "id": null,
+   "blocks": [
+    "<p>After successfully sprawling, you have several options:</p>",
+    "<ul><li>Front headlock control: Control the neck to prevent reset</li><li>Shoulder pressure: Keep heavy pressure to limit their options</li><li>Hand control: Control their arms or hands to prevent re-shot</li></ul>",
+    "<p><strong>Pro Tip:</strong> The sprawl is most effective when paired with good distance management. Keep appropriate distance and use angle changes to make shots less effective before you even need to sprawl.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the most important part of a sprawl?",
+   "a": "The most crucial element of a sprawl is driving your hips down and back, creating a strong base and preventing your opponent from securing a takedown. Simultaneously, you need to spread your legs wide to maintain balance and control."
+  },
+  {
+   "q": "How do I sprawl effectively against a double leg?",
+   "a": "When you see a double leg attempt, immediately drop your hips low, extending one leg back and driving it into the mat while the other leg follows. Your goal is to sprawl your weight over your opponent's hips and shoulders, cutting off their momentum."
+  },
+  {
+   "q": "What if my opponent is faster than me and gets their hands on my legs?",
+   "a": "Even if they secure a grip, don't panic. Continue to drive your hips down and back, and use your legs to push their head down and away. Focus on maintaining your base and looking for opportunities to circle out or transition to a better position."
+  },
+  {
+   "q": "Why do I feel like my hips are too low and I can't effectively sprawl to stop a double leg takedown in Brazilian Jiu-Jitsu?",
+   "a": "Your hips are likely too low because you are not actively driving them down and backward. To fix this, focus on a powerful hip extension, pushing your glutes behind you while simultaneously dropping your chest towards the mat, creating a stable base that your opponent cannot penetrate."
+  },
+  {
+   "q": "How can I adjust my sprawl defense to be more effective when a much bigger opponent tries to shoot for my legs in BJJ?",
+   "a": "Against a larger opponent, your sprawl needs to emphasize weight distribution and leverage. Instead of just dropping straight down, initiate a slight backward step with one leg to create space, then drive your hips back and down with maximum force, allowing your body weight to press into their shoulders and head."
+  },
+  {
+   "q": "What is the correct foot placement when I sprawl to prevent my opponent from grabbing my legs in Brazilian Jiu-Jitsu?",
+   "a": "Your feet should land slightly wider than shoulder-width apart, with your toes pointed slightly outward to create a stable platform and prevent your ankles from being easily swept. As you sprawl, your feet should drive backward and outward, creating a wide base that makes it difficult for your opponent to secure a grip on your legs."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "back-defense",
+  "bjj-arm-defense-guide",
+  "bjj-armbar-defense-guide",
+  "bjj-ashi-garami-defense",
+  "bjj-back-take-defense",
+  "bjj-breaking-leg-defense"
+ ],
+ "notes": {},
+ "source_sha1": "ad1a2f7698a227c9c062d9ca64611331392fd1d3"
+}

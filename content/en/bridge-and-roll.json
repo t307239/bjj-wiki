@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "bridge-and-roll",
+ "lang": "en",
+ "title": "BJJ Bridge and Roll: White Belt Escape Guide",
+ "description": "Master the BJJ Bridge and Roll escape with this biomechanically precise guide for white belts. Learn grips, movement, and injury prevention.",
+ "noindex": false,
+ "h1": "Bridge and Roll: A White Belt's Biomechanical Escape Guide",
+ "category": [
+  "Escape"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Bridge and Roll is a fundamental escape from bottom positions, most commonly the guard when your opponent is postured up. It aims to reverse the position, putting you on top.</p>",
+    "<p>White belts often fail by trying to muscle the movement or by not understanding the weight transfer required. This leads to ineffective attempts and potential injury.</p>",
+    "<p>The key is to create a powerful base with your feet and hips, then use a controlled hip extension to generate the leverage for the roll.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Starting Position:</strong> Bottom of guard, opponent postured up, hands gripping your collar or shoulders.</li><li><strong>Grip Adjustment:</strong> Ensure your hands are free or grip opponent's arms/hips to prevent them from stacking.</li><li><strong>Foot Placement:</strong> Place both feet flat on the mat, knees bent, shins perpendicular to the mat, creating a stable base.</li><li><strong>Hip Elevation:</strong> Drive your hips upwards, lifting your glutes off the mat. This creates space and leverage.</li><li><strong>Weight Shift (Bridge):</strong> Shift your weight onto your heels and the balls of your feet, pushing your hips towards your opponent's hips.</li><li><strong>Initiate the Roll:</strong> Simultaneously, drive your knees towards your chest and arch your back, initiating a rolling motion over your shoulder.</li><li><strong>Target Shoulder:</strong> Choose the shoulder on the side of the opponent's weight that is most forward.</li><li><strong>Completion:</strong> As you roll, extend your legs to create distance and immediately begin to establish a dominant top position like side-control or mount.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Neck Hyperextension:</strong> Attempting to bridge too high without proper hip elevation can cause the neck to hyperextend, leading to cervical spine strain or disc injury. The correct movement involves driving hips up first, then rolling.</li><li><strong>Wrist Sprain:</strong> Gripping too tightly on an opponent's gi or limb during the bridge can lead to a sudden torque on the wrist if they resist, causing ligamentous sprain. Maintain a relaxed but firm grip, focusing on body mechanics over grip strength.</li><li><strong>Knee Valgus Collapse:</strong> Rolling with knees caving inward (valgus stress) can damage the medial collateral ligament (MCL) or anterior cruciate ligament (ACL). Keep knees tracking over your toes during the hip drive and roll.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Hip Bridge:</strong> Lying on your back, practice lifting your hips off the mat as high as possible, holding for 3 seconds. (20 reps, 0% resistance)</li><li><strong>Solo Hip Bridge with Knee Drive:</strong> Add the motion of driving knees towards the chest after the hip lift. (20 reps, 0% resistance)</li><li><strong>Partner Assisted Bridge:</strong> With a partner lying on top, practice the hip bridge. Partner provides minimal downward pressure. (15 reps, 25% resistance)</li><li><strong>Partner Assisted Bridge and Roll (Slow):</strong> Partner assists by guiding the roll and providing minimal pressure. Focus on the body mechanics. (10 reps, 50% resistance)</li><li><strong>Controlled Bridge and Roll:</strong> Partner provides light pressure. You execute the bridge and roll with intention, but without full commitment. (15 reps, 75% resistance)</li><li><strong>Live Rolling Bridge and Roll:</strong> Attempt the bridge and roll during live rolling. Focus on applying the learned mechanics. (10 attempts, 90-100% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>Opponent is postured up in your closed guard, creating space.</li><li>Opponent is attempting a stack pass from your guard.</li><li>You feel your guard is about to be passed and need to create immediate space and a scramble.</li><li><strong>PRIMARY COUNTERS (Defenses against the Bridge and Roll):</strong></li><li><strong>Stacking Defense:</strong> If the opponent attempts to bridge and roll, immediately drive your weight forward and down onto their hips and chest, preventing hip elevation and space creation. This is a \"smash\" to counter their \"lift\".</li><li><strong>Weight Distribution Shift:</strong> If you feel the roll coming, shift your weight to the side they are rolling towards, creating a base and preventing them from completing the rotation. This requires good balance and reaction.</li><li><strong>Grip Control:</strong> Maintain strong grips on the opponent's arms or gi to control their body and prevent them from generating the necessary leverage for the roll. If they break grips, immediately re-establish control.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my lower back hurt when I try to bridge and roll in BJJ?",
+   "a": "Lower back pain during the bridge and roll often stems from insufficient hip elevation and excessive lumbar arching. Instead of just arching your back, focus on driving your hips forcefully upwards first. This engages your glutes and hamstrings, taking the strain off your lower back and creating better leverage for the roll."
+  },
+  {
+   "q": "How can I effectively bridge and roll against a much larger and heavier opponent in BJJ?",
+   "a": "Against a larger opponent, raw bridging power is less effective. Focus on timing and creating a small window of opportunity. When they posture up, use your feet on their hips to create a slight angle, then bridge and roll with explosive hip extension and a quick, committed roll. The goal is to use their weight against them by creating leverage."
+  },
+  {
+   "q": "Should I always try to bridge and roll when someone is postured up in my guard?",
+   "a": "Not always. The bridge and roll is most effective when the opponent is actively posturing up and has their weight forward. If they are maintaining a tight, low base, or if you have strong grips that prevent them from posturing, other escapes like hip escapes or <a href=\"../en/triangle-choke.html\">Triangle Choke</a>s might be more appropriate. Assess their posture and weight distribution."
+  }
+ ],
+ "videos": [
+  "T-gP-2ClEZM"
+ ],
+ "related": [
+  "shrimp-escape",
+  "elbow-knee-escape",
+  "closed-guard",
+  "guard-pass",
+  "side-control"
+ ],
+ "notes": {},
+ "source_sha1": "c3941d99a42e1c39acfd786ed1698e2b1dda998f"
+}

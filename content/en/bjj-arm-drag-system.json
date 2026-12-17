@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "slug": "bjj-arm-drag-system",
+ "lang": "en",
+ "title": "Arm Drag System: BJJ Back Takes & Takedowns",
+ "description": "Complete arm drag system for BJJ — arm drag to back take, single leg, duck under entries, and arm drag from guard and standing.",
+ "noindex": false,
+ "h1": "Arm Drag System: BJJ Back Takes & Takedowns",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The arm drag is one of the most versatile techniques in BJJ and wrestling. By redirecting the opponent's arm across their body, you create an opening to take their back, shoot a single leg, or enter a duck under — all from the same fundamental action.</p>"
+   ]
+  },
+  {
+   "heading": "Arm Drag Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>The arm drag uses a 2-on-1 grip on their arm to redirect their momentum. You grab their wrist and pull it toward your centerline while stepping behind them.</p>",
+    "<ul><li>Grab their wrist with your same-side hand</li><li>Your other hand grabs their tricep/upper arm</li><li>Pull their arm across your body diagonally</li><li>Step behind them simultaneously</li></ul>"
+   ]
+  },
+  {
+   "heading": "Standing Arm Drag",
+   "id": null,
+   "blocks": [
+    "<p>From a collar tie or wrist control, create a momentum opening and execute the arm drag to step behind and take the back or enter a single leg.</p>",
+    "<ol><li>Control their wrist and tricep</li><li>Use a pushing action to create their forward reaction</li><li>As they react back, pull the arm drag diagonally</li><li>Step behind and establish seat belt control</li></ol>",
+    "<p><strong>💡 Pro Tip:</strong> The arm drag works on reaction. You can create the reaction artificially by pushing first — when they push back, pull the arm drag.</p>"
+   ]
+  },
+  {
+   "heading": "Arm Drag from Butterfly Guard",
+   "id": null,
+   "blocks": [
+    "<p>From butterfly guard, control one of their arms and create an arm drag. Rise up to their back as you execute the drag, establishing back control while still on the mat.</p>"
+   ]
+  },
+  {
+   "heading": "Arm Drag to Single Leg",
+   "id": null,
+   "blocks": [
+    "<p>Instead of stepping behind after the drag, step to their side and shoot a single leg. Their arm drag momentum means they cannot sprawl effectively.</p>"
+   ]
+  },
+  {
+   "heading": "Arm Drag from Turtle",
+   "id": null,
+   "blocks": [
+    "<p>From the turtle position, shoot an arm drag on the near arm and roll to your back to create a sweep or to take the back from below.</p>"
+   ]
+  },
+  {
+   "heading": "Defending the Arm Drag",
+   "id": null,
+   "blocks": [
+    "<p>Circle toward the arm being dragged (step with the same leg), and use a whizzer or sprawl to break the back take. Preventing the second step is crucial.</p>",
+    "<p>See also: <a href=\"bjj-duck-under-guide.html\">Duck Under Guide</a>, <a href=\"bjj-russian-tie-guide.html\">Russian Tie Guide</a>, <a href=\"bjj-arm-drag.html\">Arm Drag Basics</a>, <a href=\"bjj-back-control-system.html\">Back Control System</a></p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When I try to do the Arm Drag System for a back take, why does my opponent always seem to pull their arm back and escape before I can secure the position?",
+   "a": "This often happens because you're not creating a strong enough connection with your pulling arm. Ensure your bicep is glued to their elbow joint and your grip is tight on their wrist or forearm, preventing them from straightening their arm and creating space to escape."
+  },
+  {
+   "q": "How can I effectively use the Arm Drag System to take the back of a much larger and stronger opponent in BJJ?",
+   "a": "Against a larger opponent, focus on using their own weight against them by driving your shoulder into their chest as you pull their arm across your body. This off-balancing action, combined with a strong hip connection, will allow you to initiate the rotation for the back take, rather than relying solely on brute strength."
+  },
+  {
+   "q": "What is the correct way to transition from the Arm Drag System to a takedown if I can't get the back, and my opponent is still standing?",
+   "a": "If the back take isn't available, as you pull their arm across, step your lead leg deep between their legs while simultaneously driving your shoulder into their chest. This creates a powerful lever to unbalance them forward, allowing you to finish with a single leg or double leg takedown by dropping your hips low and finishing the drive."
+  },
+  {
+   "q": "How do I transition from an arm drag to a takedown?",
+   "a": "After securing the arm drag, use the opponent's off-balance posture to step in deep and drive forward. Depending on their reaction, you can transition into a single leg, double leg, or even a trip."
+  },
+  {
+   "q": "What if my opponent tries to pull their arm back from the arm drag?",
+   "a": "If they resist, don't force it. Instead, use their resistance to your advantage by pulling them forward and into your hips. This can create an opening for a sweep or a takedown."
+  },
+  {
+   "q": "How can I use the arm drag to get to the back?",
+   "a": "Once you have a strong arm drag, you can use it to pull your opponent towards you and spin behind them. Control their posture and hips to maintain your position and secure the back mount."
+  }
+ ],
+ "videos": [
+  "e_c7G5T_ZR8"
+ ],
+ "related": [],
+ "notes": {},
+ "source_sha1": "abfa2f9d883200f5d1852a89d7927e121ceb1462"
+}

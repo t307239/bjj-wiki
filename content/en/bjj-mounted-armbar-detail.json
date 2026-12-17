@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-mounted-armbar-detail",
+ "lang": "en",
+ "title": "Mounted Armbar Details",
+ "description": "Master the technical details of the mounted armbar submission including grip angles and escape defense",
+ "noindex": false,
+ "h1": "Mounted Armbar Details",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers mounted armbar details. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master mounted armbar details through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Mounted Armbar Detail?",
+   "a": "Most practitioners develop functional competency with Mounted Armbar Detail within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Mounted Armbar Detail effective for beginners?",
+   "a": "Yes. Mounted Armbar Detail is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Mounted Armbar Detail?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Mounted Armbar Detail?",
+   "a": "BJJ is a linked system. Mounted Armbar Detail flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me during a mounted armbar?",
+   "a": "To counter stacking, keep your hips down and away from your opponent's hips. You can also bring your knees tighter to their chest, creating a strong base and making it harder for them to drive their weight forward."
+  },
+  {
+   "q": "What if my opponent turns into me while I'm setting up the mounted armbar?",
+   "a": "If they turn into you, you can use that momentum to transition to a kimura or even an americana. Alternatively, you can continue to drive your hips forward and adjust your grip to maintain control for the armbar."
+  },
+  {
+   "q": "My opponent is defending by putting their free hand on my hip. How do I get past that?",
+   "a": "You can use your free leg to either hook their hip and pull it away, or you can step over their head and use your shin to push their defending hand off. Once their hand is clear, re-establish your grip and continue with the armbar."
+  },
+  {
+   "q": "Why does my opponent's arm slip out when I try to finish the Mounted Armbar, even though I have my legs locked?",
+   "a": "This often happens because you're not driving your hips forward into their shoulder and keeping your chest tight to their chest. Ensure your hips are elevated and pressing into their upper back, creating a fulcrum, while your chest remains glued to their face to prevent them from creating space."
+  },
+  {
+   "q": "How can I generate more leverage to finish the Mounted Armbar when my opponent is much larger and stronger than me?",
+   "a": "Focus on creating a strong fulcrum by driving your hips up and over their shoulder, almost as if you're trying to bridge them. Simultaneously, bring your opposite knee across their face and tuck it firmly, preventing them from turning into you and allowing you to extend your hips for the finish."
+  },
+  {
+   "q": "What is the correct angle to attack from the mounted position for a Mounted Armbar to be most effective?",
+   "a": "You want to shift your weight to one side, creating a 45-degree angle relative to your opponent's torso, so your hips are perpendicular to their shoulders. This allows you to isolate their arm effectively and prevents them from posturing up or bridging out easily."
+  }
+ ],
+ "videos": [
+  "GshEzcqlUbY"
+ ],
+ "related": [
+  "back-mount",
+  "bjj-arm-triangle-from-mount",
+  "bjj-armbar-from-mount-details",
+  "bjj-armbar-from-mount-guide",
+  "bjj-back-to-mount-transition",
+  "bjj-cross-collar-from-mount"
+ ],
+ "notes": {},
+ "source_sha1": "10b2b2ff6a484e9d27042dc703c07ab502de2f1e"
+}

@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "slug": "stand-in-base",
+ "lang": "en",
+ "title": "Stand In Base BJJ: White Belt Biomechanical Guide",
+ "description": "Master Stand In Base in BJJ. A white belt's biomechanically precise guide to this crucial transition, minimizing injury risk.",
+ "noindex": false,
+ "h1": "Stand In Base: A White Belt's Biomechanical Guide",
+ "category": [
+  "Transition"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Stand In Base is a transition from a seated guard position to a stable, upright stance, ready to advance or attack. White belts often struggle by not establishing a solid base, leading to instability and submission attempts. The key is to create a tripod of support using your hands and feet, keeping your hips low and weight centered.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From a seated guard (e.g., closed guard), secure two overhooks on your opponent's arms or shoulders.</li><li>Place your feet flat on the mat, hip-width apart, knees bent to 90 degrees.</li><li>Simultaneously lift your hips slightly off the mat while driving your knees forward.</li><li>Drive your hands into the mat, fingers spread, creating a stable base.</li><li>Shift your weight forward over your hands, maintaining a straight line from your shoulders to your hips.</li><li>Bring your feet closer together, maintaining the 90-degree knee bend.</li><li>Drive your opponent forward and down, collapsing their base, while maintaining your own upright posture.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Lumbar Spine Hyperextension: Attempting to stand by arching your back excessively without hip drive can lead to lumbar disc compression and facet joint sprains. The correct movement involves hinging at the hips and driving knees forward, not just lifting the torso.</li><li>Wrist Sprains/Fractures: Placing weight directly onto wrists at an acute angle without proper hand placement (fingers spread, weight distributed evenly) can cause hyperextension injuries. Always ensure your hands are flat on the mat, fingers pointing forward or slightly outward, with weight distributed across the entire palm.</li><li>Knee Valgus Collapse: Standing too quickly with legs extended or knees caving inward (valgus stress) can damage the ACL and MCL ligaments. Maintain a bent knee position (90 degrees) and ensure your knees track over your toes, not inward.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the hip lift and knee drive from seated guard, focusing on hip height and knee angle (20 reps).</li><li>Solo drill: Practice placing hands on the mat and driving forward, ensuring a stable base without standing (20 reps).</li><li>Partner drill (no resistance): With a compliant partner, practice the full Stand In Base motion, focusing on the sequence and weight transfer (10 reps).</li><li>Partner drill (light resistance): Partner offers minimal resistance, allowing you to feel the weight transfer and base creation (5 reps).</li><li>Partner drill (moderate resistance): Partner actively tries to prevent the stand-up, requiring you to use your base and drive (5 reps).</li><li>Live rolling (controlled): Attempt Stand In Base during positional sparring, focusing on establishing a solid base before driving (2 rounds).</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is in your closed guard and you have established double overhooks.</li><li>When your opponent attempts a guard pass from a seated position and you can secure grips.</li><li>When you have successfully swept your opponent and are transitioning to a standing pass.</li><li>PRIMARY COUNTERS:</li><li>Leg Sweep Defense: If your opponent attempts to sweep your legs by stepping on your hips or shins, immediately drive your feet wider and lower your hips to the mat to re-establish a solid base.</li><li>Hip Clamp Counter: If your opponent tries to clamp down on your hips to prevent you from standing, use your knees to create space and drive forward, breaking their grip.</li><li>Pull-Down Defense: If your opponent tries to pull you down as you stand, use your overhooks to control their posture and drive your hips forward, making it difficult for them to gain leverage.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to Stand In Base from closed guard?",
+   "a": "Wrist pain during Stand In Base is usually due to improper weight distribution and hand placement. You might be placing weight directly on your palms with fingers too close together or at an acute angle, leading to hyperextension. Ensure your fingers are spread wide, your hands are flat on the mat, and your weight is distributed evenly across your entire palm, creating a stable, strong base."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "arm-drag",
+  "granby-roll",
+  "backtake",
+  "technical-standup",
+  "closed-guard",
+  "guard-pass",
+  "hip-bump-sweep"
+ ],
+ "notes": {},
+ "source_sha1": "67219ce1abf1bacf0ea12a21dce9a17d75197776"
+}

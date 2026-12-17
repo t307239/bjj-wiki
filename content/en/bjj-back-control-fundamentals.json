@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-back-control-fundamentals",
+ "lang": "en",
+ "title": "BJJ Back Control: The Most Dominant Position in Grappling | BJJ App Wiki",
+ "description": "Master BJJ back control: body triangle vs hooks, seat-belt grip, choke setups and how to maintain control.",
+ "noindex": false,
+ "h1": "🎯 BJJ Back Control Fundamentals",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ back control: body <strong>triangle</strong> vs hooks, seat-<strong>belt</strong><strong>grip</strong>, choke setups and how to maintain control.</p>",
+    "<p>Back control is worth 4 points in competition for good reason — it is the most dominant position in BJJ. Understanding seat-belt mechanics, body triangle vs hooks, and choke setups is essential.</p>"
+   ]
+  },
+  {
+   "heading": "Back Control Mechanics",
+   "id": null,
+   "blocks": [
+    "<ul><li>Seat-belt grip: one arm over shoulder, one under armpit — hands connect at the chest.</li><li>Hooks: both heels hook inside the opponent's thighs, pushing the knees together to prevent <strong>escape</strong>.</li><li>Body triangle: lock the feet in a figure-four around the waist when hooks are being stripped.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Choke Setups from Back",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Choke</th><th>Gi / <strong>No-Gi</strong></th><th>Entry</th></tr><tr><td><strong>Rear naked choke</strong></td><td>Both</td><td>Top arm goes around the neck, bottom arm supports</td></tr><tr><td>Bow-and-arrow</td><td>Gi only</td><td>Deep collar grip + pull opponent's knee</td></tr><tr><td>Rear triangle</td><td>Both</td><td>Top arm blocked, close rear triangle from seat-belt</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Maintaining Back Control",
+   "id": null,
+   "blocks": [
+    "<ul><li>Keep your chest glued to their back — don't let space develop.</li><li>Move with the opponent: if they go left, you go left.</li><li>When they strip a hook, immediately move to body triangle.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Back Control Fundamentals",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before <strong>submission</strong>.</p>",
+    "<h3>Using Strength Over <strong>Technique</strong></h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
+    "<h3>Skipping <strong>Drilling</strong></h3>",
+    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is back control so dominant in BJJ?",
+   "a": "Back control is dominant because the person on top can <strong>attack</strong> with chokes while the bottom person can only defend — there are almost no direct counter-attacks from this position."
+  },
+  {
+   "q": "Hooks or body triangle — which is better?",
+   "a": "Hooks allow more flexibility and transition options. The body triangle is tighter and more controlling but requires hip flexibility. Use hooks as the default and body triangle when the opponent is escaping."
+  },
+  {
+   "q": "What is the seat-belt grip?",
+   "a": "The seat-belt grip has one arm over the shoulder (top arm) and one arm under the armpit (bottom arm), with hands connected. It controls the upper body and sets up rear naked choke entries."
+  },
+  {
+   "q": "What are the most important things to focus on when getting to someone's back?",
+   "a": "Prioritize securing both hooks first, ensuring your feet are inside their hips. Then, focus on maintaining a tight body triangle or seatbelt grip to prevent them from escaping."
+  },
+  {
+   "q": "How do I stop my opponent from turning into me when I have their back?",
+   "a": "Keep your weight heavy and your hips close to their hips. Use your chest to push into their back and your legs to control their hips, limiting their ability to rotate."
+  },
+  {
+   "q": "What are the basic goals once I have dominant back control?",
+   "a": "Your primary goals are to prevent escapes and set up submissions like the rear-naked choke. Maintain control, adjust your position, and patiently wait for the right opportunity to attack."
+  }
+ ],
+ "videos": [
+  "CFDVh9EVgPA"
+ ],
+ "related": [
+  "back-control",
+  "back-take",
+  "backtake",
+  "bjj-arm-drag-to-back",
+  "bjj-arm-trap-from-back",
+  "bjj-armbar-from-back"
+ ],
+ "notes": {},
+ "source_sha1": "151873dc7c0c9473c195c6fd7796d7d3a2022d52"
+}

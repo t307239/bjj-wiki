@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "slug": "bjj-competition-day-nutrition",
+ "lang": "en",
+ "title": "Competition Day Nutrition",
+ "description": "Complete competition day nutrition strategy from morning through weigh-in",
+ "noindex": false,
+ "h1": "Competition Day Nutrition",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers competition day nutrition. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master competition day nutrition through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Competition Day Nutrition?",
+   "a": "Most practitioners develop functional competency with Competition Day Nutrition within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Competition Day Nutrition effective for beginners?",
+   "a": "Yes. Competition Day Nutrition is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Competition Day Nutrition?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Competition Day Nutrition?",
+   "a": "BJJ is a linked system. Competition Day Nutrition flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What should I eat the morning of a BJJ competition if I'm a beginner white belt and get nervous?",
+   "a": "Focus on easily digestible carbohydrates like oatmeal or a banana to provide sustained energy without upsetting your stomach. Avoid heavy proteins or fats that take longer to digest, which can lead to sluggishness and discomfort during matches. Small, frequent sips of water are also crucial to stay hydrated without feeling bloated."
+  },
+  {
+   "q": "How can I stay energized throughout a BJJ tournament if I have multiple matches and tend to fade?",
+   "a": "In between matches, consume small portions of quick-release carbohydrates such as fruit snacks or energy gels to replenish glycogen stores efficiently. This provides an immediate energy boost without a significant insulin spike and crash. Ensure you are also rehydrating with electrolyte-enhanced water to maintain optimal muscle function."
+  },
+  {
+   "q": "What are some good post-competition meal ideas for a white belt to help with recovery?",
+   "a": "Prioritize a combination of lean protein and complex carbohydrates within 30-60 minutes of your last match to aid muscle repair and replenish energy. Examples include grilled chicken with sweet potato or a protein shake with a piece of fruit. This helps reduce muscle soreness and kickstarts the recovery process."
+  },
+  {
+   "q": "What should I eat the morning of a competition?",
+   "a": "Focus on easily digestible carbohydrates and a small amount of protein. Think oatmeal with fruit, a banana with a small amount of peanut butter, or a sports drink. Avoid heavy, greasy foods that can cause stomach upset."
+  },
+  {
+   "q": "How much water should I drink on competition day?",
+   "a": "Stay consistently hydrated throughout the day, but don't chug large amounts right before your matches. Sip water regularly, and consider an electrolyte drink if you're sweating heavily or it's a hot environment. Urine color is a good indicator; aim for pale yellow."
+  },
+  {
+   "q": "Is it okay to have caffeine before a BJJ competition?",
+   "a": "For many, a moderate amount of caffeine can provide a performance boost. However, it's crucial to know your own tolerance and avoid overconsumption, which can lead to jitters or anxiety. If you're not used to caffeine, it's best to skip it on competition day."
+  }
+ ],
+ "videos": [
+  "PMqiFT3wU5c"
+ ],
+ "related": [
+  "bjj-adcc-rules-complete",
+  "adcc-rules",
+  "bjj-competition-anxiety-guide",
+  "bjj-belt-system",
+  "bjj-bottom-game-mastery",
+  "bjj-nutrition-guide",
+  "bjj-nutrition-timing",
+  "bjj-nutrition-science",
+  "bjj-diet-nutrition",
+  "bjj-pre-training-nutrition",
+  "bjj-post-training-nutrition"
+ ],
+ "notes": {},
+ "source_sha1": "ffb68429671a47f94d9245f76e30cf065499f352"
+}

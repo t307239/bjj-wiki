@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "bjj-neck-training",
+ "lang": "en",
+ "title": "BJJ Neck Training | BJJ App Wiki",
+ "description": "Neck training for BJJ: strengthen cervical muscles to resist chokes, prevent injury, and maintain posture under pressure.",
+ "noindex": false,
+ "h1": "🦴 BJJ Neck Training",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>A strong neck is your first line of defense against chokes and cranks. Neck training is one of the most overlooked — and highest-return — investments a BJJ athlete can make.</p>"
+   ]
+  },
+  {
+   "heading": "Why Neck Strength Matters in BJJ",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Scenario</th><th>Neck Role</th></tr><tr><td>Rear naked choke defense</td><td>Tuck chin, resist arm bar</td></tr><tr><td>Guillotine defense</td><td>Posture recovery under load</td></tr><tr><td>Sprawl and scramble</td><td>Head position under pressure</td></tr><tr><td>Takedown defense</td><td>Head pressure vs double leg</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Neck Training Exercises",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Exercise</th><th>Direction</th><th>Sets/Reps</th></tr><tr><td>Isometric neck press</td><td>All 4 directions</td><td>3 × 10s each</td></tr><tr><td>Neck bridges</td><td>Posterior</td><td>3 × 30s</td></tr><tr><td>Band neck flexion</td><td>Anterior</td><td>3 × 15</td></tr><tr><td>Wrestler's bridge</td><td>Full range</td><td>3 × 10</td></tr><tr><td>Chin tucks</td><td>Cervical retraction</td><td>3 × 15</td></tr></table>",
+    "<p><strong>Pro Tip:</strong> Start isometric presses with very light self-resistance. The neck responds quickly — 4 weeks of daily chin tucks creates measurable choke resistance improvement.</p>",
+    "<p><strong>Warning:</strong> Never train neck while it's sore. Cervical injuries can sideline you for months. Build slowly and tap early when in a neck crank position.</p>"
+   ]
+  },
+  {
+   "heading": "FAQ",
+   "id": null,
+   "blocks": [
+    "<h4>🥋 Level Up Your BJJ</h4>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Neck Training",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Neck Training",
+   "id": null,
+   "blocks": [
+    "<h3>Shadow Drill at Full Speed</h3>",
+    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
+    "<h3>Use a Skilled Partner</h3>",
+    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
+    "<h3>Isolate Weak Phases</h3>",
+    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
+    "<h3>Compete in Tournaments</h3>",
+    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are the benefits of neck training in BJJ?",
+   "a": "Neck training strengthens the muscles around your neck, which can help prevent injuries from chokes and improve your ability to resist submissions. It also contributes to overall neck stability and can enhance your grappling performance."
+  },
+  {
+   "q": "How do I start neck training safely?",
+   "a": "Begin with gentle exercises like isometric neck holds and slow, controlled range-of-motion movements. Always listen to your body and avoid any sharp pain. Gradually increase intensity and duration as your neck gets stronger."
+  },
+  {
+   "q": "Can neck training help me escape submissions?",
+   "a": "Yes, a stronger neck can provide a better base to resist and potentially escape certain submissions, particularly chokes. It helps you maintain structural integrity and create space to work your defenses."
+  },
+  {
+   "q": "Why does my neck feel sore and strained after trying to resist neck cranks in BJJ?",
+   "a": "Neck cranks often target the cervical spine by forcefully extending or flexing the neck, placing immense pressure on the ligaments and muscles. When you resist by tensing your neck muscles unilaterally, you create uneven forces that can lead to muscle strains and joint irritation."
+  },
+  {
+   "q": "How can I effectively use my body to protect my neck during BJJ submissions like guillotines or rear-naked chokes?",
+   "a": "To protect your neck, focus on tucking your chin tightly to your chest, creating a smaller target and engaging your trapezius muscles to absorb pressure. Simultaneously, drive your hips forward and create space by framing with your hands, preventing the opponent from fully compressing your carotid arteries."
+  },
+  {
+   "q": "What are some common mistakes white belts make when trying to strengthen their necks for BJJ that lead to injury?",
+   "a": "A common mistake is using jerky, uncontrolled movements with excessive neck extension or flexion, which can hyperextend or hyperflex the cervical spine. Another error is relying solely on static neck holds without incorporating dynamic movements that build resilience through a full range of motion and proper spinal alignment."
+  }
+ ],
+ "videos": [
+  "psNRaTzL0H4"
+ ],
+ "related": [
+  "bjj-neck-spine-injury-guide",
+  "bjj-neck-ties-guide",
+  "peruvian-necktie"
+ ],
+ "notes": {},
+ "source_sha1": "e07589823238e0ffebdec8b100469f4493b6fcf3"
+}

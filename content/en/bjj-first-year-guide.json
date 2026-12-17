@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "slug": "bjj-first-year-guide",
+ "lang": "en",
+ "title": "BJJ First Year Guide: What to Expect & How to Survive | BJJ App Wiki",
+ "description": "Survive your first year of BJJ: what to expect, how to progress, common beginner mistakes, and how to avoid quitting before it clicks.",
+ "noindex": false,
+ "h1": "🥋 BJJ First Year Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Survive your first year of BJJ: what to expect, how to progress, common beginner mistakes, and how to avoid quitting before it clicks.</p>"
+   ]
+  },
+  {
+   "heading": "What to Expect in Your First Year",
+   "id": null,
+   "blocks": [
+    "<p>Your first year of BJJ will be the most humbling and most rewarding year of training you'll ever have. You will get tapped — constantly, by people half your size. You will feel lost, confused, and frustrated. You will also experience breakthroughs that feel unlike anything else in sport.</p>",
+    "<p><strong>ℹ️ The BJJ curve:</strong> Progress in BJJ is not linear. Expect 6–8 weeks of feeling completely lost, followed by sudden moments of \"clicking\" where techniques start to make sense. Trust the process.</p>"
+   ]
+  },
+  {
+   "heading": "Month-by-Month Roadmap",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Month</th><th>Focus</th><th>What to Expect</th></tr><tr><td>1–2</td><td>Survival &amp; positions</td><td>Getting tapped constantly. Learn position names, how to tap safely.</td></tr><tr><td>3–4</td><td>Basic escapes</td><td>First \"aha\" moments. Upa and shrimp start working occasionally.</td></tr><tr><td>5–6</td><td>Basic attacks</td><td>First taps on other white belts. Guard retention improving.</td></tr><tr><td>7–9</td><td>Game development</td><td>Recognizing patterns. Starting to have a \"game\" — preferred positions.</td></tr><tr><td>10–12</td><td>Blue belt prep</td><td>Consistent, starting to help newer white belts. Blue belt on horizon.</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "The 5 Things That Will Make or Break Your First Year",
+   "id": null,
+   "blocks": [
+    "<h3>1. Show Up Consistently</h3>",
+    "<p>Three times a week beats seven times a week for one month then burning out. Consistent attendance — even twice a week — compounds over 12 months. One year of twice-a-week training is ~100 classes. That's enough to earn a blue belt if you're focused.</p>",
+    "<h3>2. Tap Early and Often</h3>",
+    "<p>Your ego is your biggest enemy. Holding out on a tap to \"see if you can escape\" leads to injuries — and injuries stop training. Tap the moment you feel a submission tightening. Then ask the person how they got there.</p>",
+    "<h3>3. Learn to Survive Before You Attack</h3>",
+    "<p>White belts who try to attack before they can survive are building on sand. Every minute you spend working escapes pays dividends for years. Prioritize: survive → escape → attack.</p>",
+    "<h3>4. Ask Questions</h3>",
+    "<p>After every round, ask one question: \"How did you get me with that?\" Most training partners will happily show you. This turns every tap into a learning moment instead of a failure.</p>",
+    "<h3>5. Don't Compare Yourself to Others</h3>",
+    "<p>Some people progress faster. Athletes with wrestling backgrounds will dominate you for months. That's irrelevant. Your only competition is last month's version of yourself.</p>"
+   ]
+  },
+  {
+   "heading": "Common First-Year Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Using too much strength:</strong> Strength masks technique gaps and causes injuries. When you're muscling through — you're not learning BJJ, you're doing a different sport.</li><li><strong>Skipping the fundamentals:</strong> Advanced guards and leg locks are exciting. But without solid closed guard and basic passes, they're built on nothing.</li><li><strong>Inconsistent attendance:</strong> Missing two weeks resets more than it seems. Consistency is the single biggest predictor of first-year success.</li><li><strong>Not drilling:</strong> One class rep won't engrave a movement. Drill at home, arrive early, stay late.</li><li><strong>Quitting at the \"valley\":</strong> Around month 3–4, many beginners quit. Progress feels invisible but it's happening beneath the surface. Push through this valley.</li></ul>",
+    "<p><strong>💡 The blue belt milestone:</strong> The average time to blue belt is 12–18 months of consistent training. A blue belt means you've proven you understand the fundamentals and can apply them under pressure. It doesn't mean you're \"good\" — it means you've survived the hardest part of BJJ.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in First Year Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to get a blue belt?",
+   "a": "The average is 12–18 months of consistent training (2–3 times per week). Some people get it faster, some take 2 years. The belt comes when your instructor sees that you understand and can apply the fundamentals consistently — there's no shortcut."
+  },
+  {
+   "q": "Is BJJ hard for beginners with no martial arts experience?",
+   "a": "Yes — but that's normal. BJJ has a steeper learning curve than most martial arts in the first 3–6 months because the positions and movements are completely unfamiliar. Almost everyone feels lost at first. The people who succeed are the ones who keep showing up anyway."
+  },
+  {
+   "q": "How many times a week should I train as a beginner?",
+   "a": "2–3 times per week is ideal for most beginners. This gives enough frequency to build momentum and retain what you learn, while allowing your body to recover. Training more is fine if your body handles it, but quality beats quantity — showing up tired and mentally checked out gives little benefit."
+  },
+  {
+   "q": "What are the most important things to focus on in my first year of BJJ?",
+   "a": "In your first year, prioritize learning fundamental positions like guard, side control, and mount, and focus on escaping bad positions. Develop a solid understanding of basic sweeps and submissions from these positions. Consistency in attendance and listening to your instructors are paramount."
+  },
+  {
+   "q": "How do I avoid getting injured as a beginner in BJJ?",
+   "a": "Always tap early and often, especially when you're unsure or in a compromising position. Communicate with your training partners about your limits and avoid muscling techniques; focus on leverage instead. Warm up properly before every class and cool down afterwards."
+  },
+  {
+   "q": "What are some common mistakes beginners make in BJJ?",
+   "a": "A common mistake is trying to do too much too soon, attempting advanced techniques before mastering the basics. Another is not tapping when they should, leading to potential injuries. Many beginners also struggle with maintaining good posture and base, making them easy to sweep or submit."
+  }
+ ],
+ "videos": [
+  "Jekd1ruohpw"
+ ],
+ "related": [
+  "bjj-first-year-bjj",
+  "bjj-first-competition-guide",
+  "bjj-offense-first-bjj",
+  "bjj-three-year-bjj"
+ ],
+ "notes": {},
+ "source_sha1": "a5a64dc00db3f81e3df89d8f32ffba572218f526"
+}

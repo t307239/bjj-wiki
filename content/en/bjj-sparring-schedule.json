@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "slug": "bjj-sparring-schedule",
+ "lang": "en",
+ "title": "BJJ Sparring Schedule: How Often to Roll and Recover | BJJ App Wiki",
+ "description": "Optimize your BJJ sparring schedule: how many times per week to roll, intensity management, and balancing hard rounds with technical drilling.",
+ "noindex": false,
+ "h1": "📅 BJJ Sparring Schedule Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Optimize your rolling frequency, intensity management, and recovery balance.</p>"
+   ]
+  },
+  {
+   "heading": "The Rolling Frequency Question",
+   "id": null,
+   "blocks": [
+    "<p>How much sparring is optimal? The answer depends on your goals, your recovery capacity, your training age, and what else you are doing in life. There is no universal answer — but there are principles that guide the decision.</p>"
+   ]
+  },
+  {
+   "heading": "Sparring Frequency by Level",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Level</th><th>Recommended Rolling</th><th>Drilling Ratio</th></tr><tr><td>White belt (0-6 mo)</td><td>3-4 sessions/week, 2-3 rounds each</td><td>60% drilling, 40% rolling</td></tr><tr><td>White belt (6mo+)</td><td>3-5 sessions/week, 3-5 rounds</td><td>50/50</td></tr><tr><td>Blue belt</td><td>4-5 sessions/week, 4-6 rounds</td><td>40% drilling, 60% rolling</td></tr><tr><td>Purple+</td><td>5-6 sessions/week, 5-8 rounds</td><td>30% drilling, 70% rolling</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Hard vs. Technical Rounds",
+   "id": null,
+   "blocks": [
+    "<p>Not all rolling is equal. A healthy sparring diet includes:</p>",
+    "<ul><li><strong>Hard rounds (70% effort):</strong> Against similar or better partners, going competitive</li><li><strong>Technical rounds (40% effort):</strong> Against lower belts, focusing on specific techniques</li><li><strong>Flow rolling (20% effort):</strong> Continuous movement, no resistance, idea exploration</li></ul>"
+   ]
+  },
+  {
+   "heading": "Recovery Indicators",
+   "id": null,
+   "blocks": [
+    "<p><strong>⚠️ Reduce training volume if you experience:</strong> Persistent joint soreness (not muscle soreness), sleep disruption, motivational crashes, injury accumulation, or performance declining session-to-session.</p>"
+   ]
+  },
+  {
+   "heading": "Weekly Schedule Template",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Day</th><th>Session Type</th></tr><tr><td>Monday</td><td>Technical class + 3 hard rounds</td></tr><tr><td>Tuesday</td><td>Rest or solo drilling</td></tr><tr><td>Wednesday</td><td>Open mat — 5 technical rounds</td></tr><tr><td>Thursday</td><td>Technical class + 2 hard rounds</td></tr><tr><td>Friday</td><td>Rest</td></tr><tr><td>Saturday</td><td>Competition training or open mat</td></tr><tr><td>Sunday</td><td>Rest</td></tr></table>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is 5 days of BJJ per week too much?",
+   "a": "For most people with full-time jobs, 5 days of hard training is too much for sustainable long-term progress. 3-4 quality sessions with good recovery beats 5-6 sessions with chronic fatigue. Listen to your body — if performance is declining week over week, reduce volume."
+  },
+  {
+   "q": "Should I roll every class?",
+   "a": "Not necessarily. Some classes are better used for focused drilling of a technique you learned, especially as a white or blue belt. Deliberate drilling time is often more valuable than additional rolling time for beginners."
+  },
+  {
+   "q": "How do I avoid getting burned out from too much BJJ?",
+   "a": "Vary intensity — never go 100% effort every round. Build in planned rest days. Include flow rolling and positional drilling in your week. If you feel the joy leaving your training, take 3-5 days completely off — it resets motivation consistently."
+  },
+  {
+   "q": "How often should I spar in BJJ?",
+   "a": "As a beginner, aim to spar at least once or twice a week. This allows you to consistently apply what you're learning in a live setting and build foundational experience."
+  },
+  {
+   "q": "What's the best way to prepare for sparring?",
+   "a": "Focus on drilling the techniques you learned in class. Mentally review common positions and transitions, and go into sparring with a clear, simple objective, like maintaining top control or escaping a bad position."
+  },
+  {
+   "q": "Should I go hard or light when sparring as a beginner?",
+   "a": "As a beginner, prioritize learning and safety over intensity. Focus on understanding movement, defense, and applying techniques correctly. Light, controlled sparring is crucial for developing good habits and avoiding injury."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "sparring-simulator",
+  "bjj-sparring-tips",
+  "bjj-training-schedule",
+  "bjj-sparring-partners-bjj",
+  "bjj-positional-sparring-guide",
+  "bjj-positional-sparring"
+ ],
+ "notes": {},
+ "source_sha1": "5a4e8e263f749938dc63286d1c171a09219b355e"
+}

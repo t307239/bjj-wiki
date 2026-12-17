@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-half-guard-fundamentals",
+ "lang": "en",
+ "title": "BJJ Half Guard Fundamentals: The Swiss Army Knife Guard | BJJ App Wiki",
+ "description": "Master BJJ half guard: the flat half guard, deep half, lockdown, sweeps, back takes and why it works at every level.",
+ "noindex": false,
+ "h1": "🔄 BJJ Half Guard Fundamentals",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 3,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ half guard: the flat half guard, deep half, lockdown, sweeps, back takes and why it works at every level.</p>",
+    "<p>Half guard is one of the most versatile positions in BJJ — usable in both gi and no-gi, effective for beginners and black belts alike. It offers a stable defensive position with strong offensive options.</p>"
+   ]
+  },
+  {
+   "heading": "Half Guard Positions",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Variation</th><th>Key Feature</th><th>Best For</th></tr><tr><td>Flat half guard</td><td>Underhook battle</td><td>Sweeps, back takes</td></tr><tr><td>Deep half guard</td><td>Under the hips</td><td>Far-leg sweeps</td></tr><tr><td>Z-guard (knee shield)</td><td>Knee as frame</td><td>Blocking passes</td></tr><tr><td>Lockdown</td><td>Leg control</td><td>Stalling, framing</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Key Half Guard Attacks",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Old school sweep:</strong> Underhook + leg lift to take the back or recover guard.</li><li><strong>Back take:</strong> Get underhook, post to knees, take the back.</li><li><strong>Dog fight position:</strong> From knees, both players competing — strong for sweep or back take.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Half Guard Passing Tips (Top Player)",
+   "id": null,
+   "blocks": [
+    "<ul><li>Kill the underhook first before advancing.</li><li>Crossface heavily to flatten the bottom player.</li><li>Knee slide or smash pass once the underhook is denied.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Half Guard Fundamentals",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is half guard good for beginners?",
+   "a": "Yes — half guard is one of the best starting guards for beginners because it is stable, hard to pass quickly, and teaches the fundamental BJJ concepts of underhooks, hip movement and framing."
+  },
+  {
+   "q": "What is the difference between half guard and deep half guard?",
+   "a": "In standard half guard you control one of the opponent's legs between yours. In deep half guard you go deeper under the opponent, controlling their far leg, which opens specific sweeps."
+  },
+  {
+   "q": "What is the lockdown in half guard?",
+   "a": "The lockdown is a leg entanglement where the bottom person hooks the opponent's ankle with a figure-four leg position, creating a strong control that limits their movement."
+  },
+  {
+   "q": "What is the main goal when I'm in half guard?",
+   "a": "The primary goal in half guard is to control your opponent's hips and prevent them from passing your legs. From this position, you'll look to establish dominant grips and work towards sweeps or submissions."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my half guard?",
+   "a": "Key to preventing the pass is maintaining hip control and keeping your legs between you and your opponent. Actively use your bottom leg to frame and push their hips away, while your top leg hooks their leg to limit their movement."
+  },
+  {
+   "q": "What are some basic sweeps from half guard?",
+   "a": "Common beginner sweeps include the 'underhook sweep' where you secure an underhook and use your legs to trip them, and the 'knee tap sweep' where you use your top leg to attack their knee and unbalance them."
+  }
+ ],
+ "videos": [
+  "15kus9CLg2s"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "6a80b3755b508b1162bdd8b577e798c821501689"
+}

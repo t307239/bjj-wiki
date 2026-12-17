@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "slug": "bjj-choose-gym",
+ "lang": "en",
+ "title": "How to Choose a BJJ Gym: Red Flags & What to Look For | BJJ App Wiki",
+ "description": "How to choose the right BJJ academy: what to look for in an instructor, class structure, culture, red flags and how to evaluate before joining.",
+ "noindex": false,
+ "h1": "🏫 How to Choose a BJJ Gym: Red Flags & Must-Haves",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>How to choose the right BJJ academy: instructor quality, culture, class structure and red flags to avoid.</p>"
+   ]
+  },
+  {
+   "heading": "The Most Important Factor: The Instructor",
+   "id": null,
+   "blocks": [
+    "<p>The instructor shapes everything — culture, safety, technical quality. Look for: verifiable lineage and <strong>belt</strong>; teaching experience (not just competitive experience); positive demeanor toward beginners; and willingness to answer your questions transparently. A world champion instructor who ignores beginners is worse than a purple belt who invests in every student.</p>"
+   ]
+  },
+  {
+   "heading": "What to Evaluate on Your First Visit",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Factor</th><th>What to Look For</th></tr><tr><td>Mat cleanliness</td><td>Mats should be cleaned daily. Smell-test counts.</td></tr><tr><td><strong>Sparring</strong> culture</td><td>Watch a sparring round. Are students controlling intensity or ego-<strong>rolling</strong>?</td></tr><tr><td>Beginner treatment</td><td>Are new students paired with experienced partners who help, not smash?</td></tr><tr><td>Class structure</td><td>Warm-up → <strong>technique</strong> → <strong>drilling</strong> → sparring. Structured classes build better students.</td></tr><tr><td>Community</td><td>Do students stay after class and talk? Good culture shows in informal interactions.</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Red Flags to Walk Away From",
+   "id": null,
+   "blocks": [
+    "<p>Instructors who claim black belt without verifiable lineage. Required long-term contracts before trying a free class. Culture of injuring or humiliating new students. No mat cleaning protocol. Instructors who promise fast belt promotions. Mandatory 'joining fees' before any trial class.</p>"
+   ]
+  },
+  {
+   "heading": "Gi vs. No-Gi Focused Schools",
+   "id": null,
+   "blocks": [
+    "<p>Some schools are 100% gi, some 100% no-gi, most offer both. If you have a specific goal (MMA, self-<strong>defense</strong>, sport BJJ), match the school's focus accordingly. Neither is objectively better — both develop excellent grapplers. Try both before committing to one.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Choose Gym",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many classes should I try before joining a gym?",
+   "a": "Most reputable academies offer 1-2 free trial classes. Use both. Also try classes at 2-3 different schools in your area before committing. The community and instructor matter more than price or location."
+  },
+  {
+   "q": "What questions should I ask before joining a BJJ gym?",
+   "a": "Ask: What's the instructor's lineage? What's the promotion criteria? Is sparring mandatory? What's the monthly cost and contract length? Do you have beginner-friendly classes separate from advanced?"
+  },
+  {
+   "q": "Is it worth paying more for a better BJJ school?",
+   "a": "Generally yes. Your investment is your time, not just money. Training at a lower-quality school for 2 years produces less improvement than training at a higher-quality school for 1 year. Quality instruction is worth the premium."
+  },
+  {
+   "q": "What's the most important factor when choosing a BJJ gym?",
+   "a": "The most crucial factor is the quality of instruction and the overall atmosphere. A good instructor will prioritize safety and proper technique, while a positive environment fosters learning and community."
+  },
+  {
+   "q": "Should I worry about the number of students at a BJJ gym?",
+   "a": "While a larger gym might offer more class times, a smaller gym can sometimes provide more personalized attention. Focus on the instructor-to-student ratio during classes and whether you feel you're getting enough guidance."
+  },
+  {
+   "q": "How can I tell if a BJJ gym has a good culture?",
+   "a": "Observe the interactions between students and instructors. Look for signs of respect, encouragement, and a willingness to help each other. Avoid gyms where there's excessive ego or bullying."
+  }
+ ],
+ "videos": [
+  "yPF8VJjIhAA"
+ ],
+ "related": [
+  "bjj-gym-culture-guide",
+  "bjj-home-gym",
+  "bjj-opening-gym-guide",
+  "bjj-gym-etiquette"
+ ],
+ "notes": {},
+ "source_sha1": "0fb3d5f2b59bd90609b12d6015cf79d09eabd4b8"
+}

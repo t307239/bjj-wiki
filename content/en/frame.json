@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "frame",
+ "lang": "en",
+ "title": "BJJ Frame: White Belt Biomechanics & Defense Guide",
+ "description": "Master the BJJ Frame! Learn precise biomechanics, grips, and common white belt errors to defend effectively. Essential for beginners.",
+ "noindex": false,
+ "h1": "BJJ Frame: A White Belt's Biomechanical Defense Guide",
+ "category": [
+  "Defense"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Frame is a defensive concept used to create space and prevent an opponent from advancing their position or securing a submission.</p>",
+    "<p>White belts often fail by using their arms passively or flailing, leading to lost position or injury.</p>",
+    "<p>The key is using your limbs as rigid levers, anchored by your core, to push against your opponent's body.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From closed guard, establish a grip on your opponent's collar with your right hand and their right sleeve with your left hand.</li><li>Extend your left arm, creating a straight line from your shoulder to your wrist, pushing against their right shoulder or chest.</li><li>Simultaneously, drive your left hip into the mat, creating a slight angle away from your opponent.</li><li>Keep your right arm bent at 90 degrees, elbow tucked, using it to stabilize your posture and maintain connection.</li><li>Actively engage your core muscles, keeping your back straight and your hips close to the ground.</li><li>Your right leg should be pressing against your opponent's left hip, preventing them from easily posturing up.</li><li>To create space, simultaneously extend your left arm further and slightly lift your hips, pushing them away.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Bent Arm Collapse:</strong> A white belt might keep their framing arm bent and push with bicep strength. This risks elbow hyperextension (valgus stress) if the opponent drives forward, damaging the ulnar collateral ligament (UCL).</li><li><strong>Wrist Flexion Failure:</strong> Grasping with a loose wrist and trying to push. This can lead to wrist sprains (radiocarpal or midcarpal joints) from sudden impact or torque, as the carpal bones are not properly aligned.</li><li><strong>Lack of Core Engagement:</strong> Relying solely on arm push without engaging the core. This allows the opponent to easily break the frame by driving their hips through, potentially leading to knee or hip hyperextension for the defender.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Isometric Hold:</strong> From closed guard, practice establishing the frame and holding the position for 30 seconds. (10 reps, 0% resistance)</li><li><strong>Partner Posture Control:</strong> With a compliant partner, practice the frame to prevent them from posturing up. Focus on maintaining the push. (10 reps per side, 25% resistance)</li><li><strong>Space Creation Drill:</strong> Practice extending the frame to create space and then re-establishing guard. (10 reps per side, 50% resistance)</li><li><strong>Guard Retention Against Hip Push:</strong> Partner attempts to drive hips forward. Practice using the frame to resist and maintain guard. (10 reps per side, 75% resistance)</li><li><strong>Transition Drilling:</strong> Practice framing, creating space, and transitioning to an open guard sweep (e.g., scissor sweep). (5 reps per side, 90% resistance)</li><li><strong>Live Rolling Application:</strong> Focus on using the frame defensively when your guard is being attacked. (5 minutes, 100% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>When an opponent is inside your closed guard and trying to pass.</li><li>When an opponent is in your open guard and attempting to advance their hips.</li><li>As a primary tool to reset guard after a failed sweep or submission attempt.</li><li><strong>PRIMARY COUNTERS:</strong></li><li><strong>Elbow Frame:</strong> Place your forearm directly against the opponent's chest or shoulder, elbow bent at 90 degrees. This is a powerful, rigid lever.</li><li><strong>Palm Frame:</strong> Use the palm of your hand, fingers spread, pushing into the opponent's sternum or bicep. This allows for quick adjustments.</li><li><strong>Knee Frame:</strong> For open guards, your knee can act as a frame against the opponent's hip or thigh, preventing them from closing the distance.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to frame in BJJ?",
+   "a": "Wrist pain during framing often occurs from gripping with too much flexion or extension at the wrist joint. Ensure your framing hand is neutral, with your forearm and hand forming a straight line. Actively push with the heel of your palm and engage your forearm muscles, rather than just bending your wrist."
+  },
+  {
+   "q": "How can I use the frame effectively against a much bigger opponent?",
+   "a": "Against a larger opponent, leverage becomes even more critical. Focus on using your entire body, not just your arms. Anchor your framing arm from the shoulder, engage your core to create a stable base, and use your hips to drive. Think of your arm as a rigid rod, not a soft noodle, pushing against their strongest points."
+  },
+  {
+   "q": "When should I stop framing and try to sweep or submit instead?",
+   "a": "Framing is primarily a defensive tool to maintain space and prevent advancement. You transition from framing to offense when you've successfully created enough space and distance to launch a sweep or submission attempt. Look for openings where the opponent is off-balance or has committed to a specific attack, making them vulnerable."
+  }
+ ],
+ "videos": [
+  "CZSqGpSvuVc"
+ ],
+ "related": [
+  "guard-retention",
+  "hip-escape",
+  "sprawl",
+  "back-defense",
+  "closed-guard",
+  "guard-pass",
+  "armbar"
+ ],
+ "notes": {},
+ "source_sha1": "600917a4235f7e3bba5ccd891814eb71da4c0f8e"
+}

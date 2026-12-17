@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "slug": "bjj-positional-drilling-system",
+ "lang": "en",
+ "title": "BJJ Positional Drilling System | BJJ App Wiki",
+ "description": "Build a systematic positional drilling practice: how to design drills, choose positions, measure progress, and translate drilling to live rolling.",
+ "noindex": false,
+ "h1": "BJJ Positional Drilling System",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Build a systematic positional drilling practice: how to design drills, choose positions, measure progress, and translate drilling to live rolling.</p>",
+    "<p>Positional drilling is the bridge between technique class and live rolling. A systematic approach turns drilling from a warmup into a primary training tool.</p>"
+   ]
+  },
+  {
+   "heading": "What is Positional Drilling?",
+   "id": null,
+   "blocks": [
+    "<p>Positional drilling is repetitive practice of specific positions with defined rules. Unlike flow rolling (free movement) or drilling (fixed reps), positional drilling has one player attacking and one defending with realistic resistance.</p>"
+   ]
+  },
+  {
+   "heading": "Building Your Position Library",
+   "id": null,
+   "blocks": [
+    "<p>Organize your drilling around position families:</p>",
+    "<ul><li><strong>Guard work</strong> — closed guard, open guard, half guard</li><li><strong>Passing work</strong> — standing pass, knee cut, pressure pass</li><li><strong>Top control</strong> — side control, mount, back</li><li><strong>Submission chains</strong> — arm attacks, leg attacks, chokes</li></ul>"
+   ]
+  },
+  {
+   "heading": "The 5-Minute Rule",
+   "id": null,
+   "blocks": [
+    "<p>Each positional drill should last a minimum of 5 minutes per person. Short drilling builds muscle memory but not the problem-solving skills needed in live rolling. At 5+ minutes, you start encountering the same defensive reactions repeatedly and learning to solve them.</p>",
+    "<p><strong>Format:</strong> 5 min attacking → 1 min rest → 5 min defending → switch partners. Total: ~25 minutes per position.</p>"
+   ]
+  },
+  {
+   "heading": "Progressive Resistance",
+   "id": null,
+   "blocks": [
+    "<p>Drill with escalating resistance:</p>",
+    "<ol><li><strong>Compliance (0%)</strong> — partner allows all movements, building muscle memory</li><li><strong>Soft resistance (30%)</strong> — partner resists realistically but doesn't try to escape</li><li><strong>Hard resistance (70%)</strong> — partner actively tries to escape, you must solve problems</li><li><strong>Live (100%)</strong> — full sparring from position</li></ol>"
+   ]
+  },
+  {
+   "heading": "Measuring Progress",
+   "id": null,
+   "blocks": [
+    "<p>Track your drilling effectiveness:</p>",
+    "<ul><li>Count successful passes/sweeps per 5 minutes</li><li>Note which defenses repeatedly stop you</li><li>Record new variations you discover</li></ul>"
+   ]
+  },
+  {
+   "heading": "Translation to Live Rolling",
+   "id": null,
+   "blocks": [
+    "<p>After drilling a position, take it into positional sparring immediately. Start every round from that position. The drilling benefit compounds when the live application follows within the same session.</p>"
+   ]
+  },
+  {
+   "heading": "FAQ",
+   "id": null,
+   "blocks": []
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much of class time should be drilling?",
+   "a": "25–40% of class time on positional drilling is a strong development formula. More than 50% and students miss the problem-solving of live rolling."
+  },
+  {
+   "q": "Should I drill the same position repeatedly?",
+   "a": "Yes — drilling the same position weekly for 6–8 weeks produces significantly more skill gain than rotating to new positions every week."
+  },
+  {
+   "q": "Can I drill alone?",
+   "a": "Solo drilling (movement patterns, shrimping, bridges) is valuable but cannot replace partner drilling for realistic resistance practice."
+  },
+  {
+   "q": "What is positional drilling in BJJ?",
+   "a": "Positional drilling is a training method where you repeatedly practice specific positions and transitions without resistance. The goal is to build muscle memory and perfect the mechanics of each movement."
+  },
+  {
+   "q": "Why is positional drilling important for beginners?",
+   "a": "For beginners, positional drilling is crucial for understanding the fundamental concepts of control and movement. It helps solidify basic techniques and build a strong foundation before introducing more complex strategies."
+  },
+  {
+   "q": "How can I make positional drilling more effective?",
+   "a": "Focus on perfect execution of each movement, even if it feels slow at first. Pay attention to your body mechanics, weight distribution, and the angles you're creating. Drill with a partner who can provide feedback."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-411-position-guide",
+  "bjj-bad-position-survival",
+  "bjj-crossbody-position",
+  "bjj-crucifix-position-system",
+  "bjj-crucifix-position",
+  "bjj-dog-bar-position"
+ ],
+ "notes": {},
+ "source_sha1": "a00b775af1e135ab6366f7f7ce6cf72be24f7e7f"
+}

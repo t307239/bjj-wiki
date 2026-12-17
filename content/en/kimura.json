@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "kimura",
+ "lang": "en",
+ "title": "Kimura BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Kimura BJJ joint lock! This guide provides precise biomechanics, injury prevention, drills, and counters for white belts.",
+ "noindex": false,
+ "h1": "Kimura: A White Belt's Biomechanical Guide",
+ "category": [
+  "Joint Lock"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Kimura is a powerful shoulder lock typically initiated from <a href=\"../en/closed-guard.html\">Closed Guard</a> or side control, aiming to hyperextend the opponent's shoulder joint.</p>",
+    "<p>White belts often struggle by muscling the submission, neglecting proper body positioning and grip integrity, leading to failed attempts and potential injury.</p>",
+    "<p>The key is to control the opponent's posture and arm, creating a stable platform to apply rotational pressure on the shoulder capsule.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From closed guard, secure your opponent's wrist with your near-side hand (e.g., right hand grabs opponent's right wrist).</li><li>Pass your far-side arm (left arm) *under* the opponent's attacking arm, gripping your own right wrist with your left hand, forming a \"figure-four\" grip.</li><li>Pull your opponent's arm across their body towards your opposite hip, keeping their elbow bent at approximately 90 degrees.</li><li>Shift your hips to your right (if attacking opponent's right arm), creating a slight angle away from their body.</li><li>Drive your left hip down and forward, creating downward pressure on their shoulder blade.</li><li>Maintain a tight figure-four grip, ensuring your knuckles are facing upwards and your elbows are tucked in.</li><li>Rotate your hips and torso counter-clockwise (if attacking opponent's right arm), applying outward pressure on their forearm to extend the shoulder joint.</li><li>Keep your back straight and your base wide to maintain control and prevent them from posturing up.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Applying upward pressure on the opponent's arm while their elbow is extended: This can cause a rotator cuff tear or a biceps tendon rupture due to excessive tensile force on the joint.</li><li>Gripping the opponent's elbow instead of their wrist: This allows them to escape by straightening their arm, and can lead to wrist sprains for you if they resist strongly.</li><li>Tensing your body and trying to \"pull hard\": This telegraphs your intentions, allows the opponent to counter your force with their own, and can strain your own shoulder or back muscles.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo grip practice: Perform the figure-four grip and body positioning 10 times per side, focusing on the grip transition and hip angle, 0% resistance.</li><li>Partnered grip and control drill: With a compliant partner, practice securing the figure-four grip and maintaining control of the arm for 30 seconds, 5 reps per side, 25% resistance.</li><li>Controlled Kimura setup: From closed guard, practice the setup and body positioning without applying pressure. Partner offers no resistance, focusing on flow, 5 reps per side, 50% resistance.</li><li>Slow-motion Kimura application: Apply the Kimura with a compliant partner, stopping before any pressure is applied. Partner taps early, 5 reps per side, 75% resistance.</li><li>Live drilling with Kimura focus: Attempt the Kimura from closed guard during rolling. Partner defends passively, allowing you to work the setup and finish, 3 rounds, 90% resistance.</li><li>Live rolling with Kimura attempts: Integrate the Kimura into your regular rolling. Partner actively defends, working on your timing and transitions, 5 minutes, 100% resistance.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is posturing down in your closed guard, allowing you to isolate an arm.</li><li>When you have established a strong cross-collar grip and can use it to help control their arm.</li><li>When your opponent is trying to pass your guard and leaves an arm exposed.</li><li>PRIMARY COUNTERS:</li><li>Escape by \"shrimping\" your hips away: If your opponent has your arm in a figure-four, quickly move your hips perpendicular to their attacking arm and attempt to straighten your arm and create space.</li><li>\"Stacking\" your opponent: If they are attempting the Kimura from guard, drive your weight forward and down onto their chest, collapsing their posture and breaking their grip.</li><li>\"Walking\" your arm out: If they have the grip but haven't applied significant pressure, try to walk your elbow towards their body, creating slack and allowing you to pull your arm free.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to do a Kimura from closed guard?",
+   "a": "Your wrist likely hurts because you are gripping the opponent's wrist too tightly with your own fingers, or you are allowing your wrist to bend unnaturally to achieve the figure-four. Instead, focus on gripping their wrist with your palm and thumb, and keep your own wrist straight and strong. The figure-four grip should be formed by your forearm and bicep, not by bending your wrist excessively."
+  },
+  {
+   "q": "How do I Kimura against a bigger opponent when they have strong posture control?",
+   "a": "Against a bigger opponent, focus on breaking their posture first. Use your legs to pull their head down towards your chest, and use your grips to control their arms and prevent them from posturing up. Once their posture is compromised, isolate an arm and apply the Kimura. Don't try to muscle it; use leverage and their own weight against them by controlling their structure."
+  },
+  {
+   "q": "When is the best time to transition from a failed Kimura attempt to another submission?",
+   "a": "If your opponent successfully defends your Kimura by stacking or escaping, don't force it. As they defend, they often create openings. For example, if they stack, you might transition to a triangle choke. If they pull their arm out, you might secure a grip for an <a href=\"../en/armbar.html\">Armbar</a> or sweep. The key is to immediately recognize the defensive movement and flow into a counter-submission or sweep."
+  }
+ ],
+ "videos": [
+  "-OoSucz81BM"
+ ],
+ "related": [
+  "armbar",
+  "americana",
+  "omoplata",
+  "wrist-lock",
+  "straight-armbar",
+  "closed-guard",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "73f359c29188e6a9d6cadcd66f6dc64d783d4cdc"
+}

@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "bjj-back-control-complete",
+ "lang": "en",
+ "title": "Back Control: Complete System & Dominance",
+ "description": "Master back control — hooks, submissions, control maintenance, and escape prevention.",
+ "noindex": false,
+ "h1": "Back Control: Complete System & Dominance",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>Back control is one of the most dominant positions in BJJ, offering multiple submission options and excellent control.</p>"
+   ]
+  },
+  {
+   "heading": "Hook Mechanics",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>High hooks:</strong> Feet inside their legs near the knees</li><li><strong>Low hooks:</strong> Feet outside their legs near the ankles</li><li><strong>Seatbelt grip:</strong> Control both sides of the torso</li></ul>"
+   ]
+  },
+  {
+   "heading": "Submission Threats",
+   "id": null,
+   "blocks": [
+    "<p>From back control, you can attack with rear naked chokes, bow and arrow chokes, and back armbars. Your opponent must defend constantly.</p>"
+   ]
+  },
+  {
+   "heading": "Control Maintenance",
+   "id": null,
+   "blocks": [
+    "<p>Keep your hips low and maintain distance. Stay connected with your hooks and prevent your opponent from turning into you.</p>"
+   ]
+  },
+  {
+   "heading": "Escape Prevention",
+   "id": null,
+   "blocks": [
+    "<p>When your opponent rolls, maintain your back control and adjust your positioning to stay on top.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I feel like I'm losing my grip and balance when I try to establish Back Control: Complete System & Dominance, especially against someone who is wiggling a lot?",
+   "a": "When your opponent wiggles, they are creating torque against your hooks. To maintain control, actively drive your heels into their hips and pull your knees towards your chest, creating a stable base. Simultaneously, use your chest and upper back to maintain constant pressure, preventing them from creating space to escape."
+  },
+  {
+   "q": "How can I prevent my opponent from turning their head into me and making it difficult to lock up my Back Control: Complete System & Dominance?",
+   "a": "To counter head turns, focus on controlling the shoulder line of your opponent. As they turn their head, use your choking arm to frame against their shoulder and prevent them from rotating their torso. Simultaneously, use your other arm to secure their far arm or shoulder, limiting their ability to create leverage and escape."
+  },
+  {
+   "q": "What are the key body mechanics to prevent my opponent from escaping my Back Control: Complete System & Dominance by bridging or rolling?",
+   "a": "To prevent a bridge or roll, keep your hips low and your weight distributed forward, driving your chest into their back. Your hooks should actively dig into their inner thighs, preventing them from generating upward momentum. Maintain a tight seatbelt grip, pulling their far shoulder towards your chest to neutralize their rotational power."
+  },
+  {
+   "q": "How do I maintain back control against a skilled opponent trying to escape?",
+   "a": "Maintaining back control against advanced opponents requires constant pressure adjustments and anticipating their movements. Focus on keeping your hooks tight, controlling their hips, and using your chest to deny them space to bridge or turn."
+  },
+  {
+   "q": "What are the most common mistakes beginners make when trying to establish back control?",
+   "a": "Beginners often struggle with maintaining a secure grip, leading to easy escapes. They might also overcommit to one side, leaving themselves vulnerable to sweeps or transitions. It's crucial to practice maintaining a balanced and connected position."
+  },
+  {
+   "q": "How can I transition from back control to a submission effectively?",
+   "a": "Once you have dominant back control, look for opportunities to secure your opponent's neck for a choke like a rear-naked choke. Alternatively, you can use your control to set up leg locks or transition to other dominant positions if they defend the choke."
+  }
+ ],
+ "videos": [
+  "CFDVh9EVgPA"
+ ],
+ "related": [
+  "back-control",
+  "back-take",
+  "backtake",
+  "bjj-arm-drag-to-back",
+  "bjj-arm-trap-from-back",
+  "bjj-armbar-from-back"
+ ],
+ "notes": {},
+ "source_sha1": "11df762618a15f84591c903c7c7c311c298ab9b3"
+}

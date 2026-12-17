@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-passing-from-standing",
+ "lang": "en",
+ "title": "Passing From Standing | BJJ App Wiki",
+ "description": "Master guard passing techniques from standing position using proper grip and leg placement.",
+ "noindex": false,
+ "h1": "Passing From Standing",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master guard passing techniques from standing position using proper grip and leg placement. This comprehensive guide covers fundamental and advanced techniques used by elite competitors worldwide.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the foundational principles is essential for developing proficiency in this technique:</p>",
+    "<ul><li>Proper body positioning and weight distribution</li><li>Grip control and hand placement sequencing</li><li>Hip movement and momentum generation</li><li>Timing and rhythm development</li><li><strong>Pressure</strong> management and control principles</li></ul>"
+   ]
+  },
+  {
+   "heading": "Technical Setup",
+   "id": null,
+   "blocks": [
+    "<p>Master the setup phase with attention to detail and precise positioning:</p>",
+    "<ul><li>Entry positioning and grip establishment</li><li>Control point development and sequencing</li><li>Pressure application and weight distribution</li><li>Transition mechanics and flow systems</li><li>Defense and counter-positioning strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Advanced Applications",
+   "id": null,
+   "blocks": [
+    "<p>Develop higher-level proficiency through advanced applications and combinations:</p>",
+    "<ul><li>Competition-proven combinations and sequences</li><li>Pressure-based control systems</li><li>Advanced grip variations and modifications</li><li><strong>No-gi</strong> adaptations and transitions</li><li>High-level timing and sensitivity development</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training and Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Build proficiency through structured training and deliberate <strong>drilling</strong>:</p>",
+    "<ul><li>Solo drilling progressions and exercises</li><li>Partner drilling systems and setups</li><li>Positional <strong>sparring</strong> protocols</li><li>Flow <strong>rolling</strong> and free sparring integration</li><li>Competition preparation strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes and Corrections",
+   "id": null,
+   "blocks": [
+    "<p>Avoid typical errors that limit effectiveness and create vulnerabilities:</p>",
+    "<ul><li>Improper body positioning and alignment</li><li>Inadequate grip control and hand placement</li><li>Incorrect weight distribution and pressure</li><li>Poor timing and rhythm development</li><li>Defensive vulnerabilities and counter-positioning</li></ul>",
+    "<p>Consistent practice of these techniques develops the muscle memory and sensitivity needed for reliable performance under pressure.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles' involve in this context?",
+   "a": "The core principles phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Technical Setup' involve in this context?",
+   "a": "The technical setup phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Advanced Applications' involve in this context?",
+   "a": "The advanced applications phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Training and Drilling' involve in this context?",
+   "a": "The training and drilling phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "How do I stop my opponent from sprawling when I try to pass?",
+   "a": "Anticipate the sprawl by keeping your weight low and driving forward. Use your head and shoulder to pressure their hips, and consider using a knee-cut pass where your knee can get under their hips to prevent the sprawl."
+  },
+  {
+   "q": "What's the best way to deal with a strong guard player when passing from standing?",
+   "a": "Focus on breaking their grips and establishing strong control of their legs. Once their guard is compromised, you can begin to implement your chosen passing strategy, like a knee slice or toreando pass."
+  },
+  {
+   "q": "How can I maintain balance when my opponent is trying to sweep me?",
+   "a": "Keep your base wide and your weight distributed. Be ready to adjust your hips and base to counter their movements, and always maintain a connection to their body to feel their weight shifts."
+  },
+  {
+   "q": "Why do I feel like I'm losing my balance when I try to pass guard from a standing position in BJJ?",
+   "a": "You're likely overextending your base by placing your weight too far forward, making you unstable. To fix this, keep your hips low and directly over your feet, maintaining a solid tripod base with your hands on the mat or your opponent's knees for support."
+  },
+  {
+   "q": "How can I effectively pass someone's guard when they are significantly bigger than me and I'm standing up?",
+   "a": "Against a larger opponent, focus on utilizing their weight against them by off-balancing them. Drive your shoulder into their hip while simultaneously pulling their knee towards their opposite shoulder, creating an angle to step around their legs."
+  },
+  {
+   "q": "What's the best way to prevent my opponent from sweeping me when I'm trying to pass their guard from a standing position?",
+   "a": "To prevent sweeps, maintain constant pressure and control of your opponent's hips and legs. Keep your hips low and drive forward, ensuring your weight is distributed to control their center of gravity and prevent them from generating upward momentum."
+  }
+ ],
+ "videos": [
+  "WSPUKov9Weg"
+ ],
+ "related": [
+  "bjj-ashi-from-passing",
+  "bjj-back-step-pass",
+  "bjj-bullfighter-pass-guide",
+  "bjj-cartwheel-pass-technique",
+  "bjj-counter-leg-drag-pass",
+  "bjj-counter-pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "c2ed3a6435c0fb7e5d49a395601598f8f2d03add"
+}

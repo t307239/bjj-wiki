@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "slug": "bjj-arm-drag",
+ "lang": "en",
+ "title": "BJJ Arm Drag: The Most Versatile Back Take Entry | BJJ App Wiki",
+ "description": "Master the BJJ arm drag: two-on-one mechanics, back take from arm drag, takedown entries and guard transitions.",
+ "noindex": false,
+ "h1": "↗️ BJJ Arm Drag",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master the BJJ arm drag: two-on-one mechanics, back take from arm drag, <strong>takedown</strong> entries and <strong>guard</strong> transitions.</p>",
+    "<p>The arm drag is one of the most versatile techniques in BJJ — it works from guard, seated <strong>position</strong>, standing clinch and even turtle. It creates a direct route to the back by exposing the opponent's back in a split second.</p>"
+   ]
+  },
+  {
+   "heading": "Arm Drag Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Get two-on-one: <strong>grip</strong> the wrist with one hand, grip above the elbow with the other.</li><li>Pull the arm diagonally across their body (toward their far hip).</li><li>Step or move behind them as the back is exposed.</li><li>Secure the back or shoot a takedown.</li></ol>"
+   ]
+  },
+  {
+   "heading": "Arm Drag Entries by Position",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Position</th><th>Entry</th><th>Follow-up</th></tr><tr><td><strong>Butterfly guard</strong></td><td>Two-on-one + hook push</td><td>Back take or single leg X</td></tr><tr><td>Standing</td><td>Inside tie → two-on-one</td><td>Back take or double leg</td></tr><tr><td>Turtle (bottom)</td><td>Underhook → two-on-one</td><td>Come to <strong>base</strong>, take back</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Countering the Arm Drag",
+   "id": null,
+   "blocks": [
+    "<ul><li>Step back before they clear your back — don't turn in.</li><li>Keep your elbow close to your body — two-on-one is harder to establish on a tight arm.</li><li>Re-establish head control if they complete the drag.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Arm Drag",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before <strong>submission</strong>.</p>",
+    "<h3>Using Strength Over <strong>Technique</strong></h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
+    "<h3>Skipping <strong>Drilling</strong></h3>",
+    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Arm Drag",
+   "id": null,
+   "blocks": [
+    "<h3>Shadow Drill at Full Speed</h3>",
+    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
+    "<h3>Use a Skilled Partner</h3>",
+    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
+    "<h3>Isolate Weak Phases</h3>",
+    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
+    "<h3>Compete in Tournaments</h3>",
+    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is an arm drag in BJJ?",
+   "a": "An arm drag uses a two-on-one grip to pull the opponent's arm across their body, creating an exposed back that you can take. It works in virtually every position and range in BJJ."
+  },
+  {
+   "q": "How do I arm drag from guard?",
+   "a": "From butterfly or seated guard, get a two-on-one grip on the opponent's wrist and elbow. Pull their arm across your body while pushing with your foot (if in butterfly). As their back is exposed, move to take the back or take a takedown."
+  },
+  {
+   "q": "What follows an arm drag?",
+   "a": "Back take is the primary option. If they resist by pulling back, shoot a double or single leg. If they turn into you, go to front headlock or <strong>guillotine</strong> position."
+  },
+  {
+   "q": "What is the main goal of the arm drag in BJJ?",
+   "a": "The primary goal of the arm drag is to break your opponent's posture and create an angle to attack their back or transition to a dominant position. It's a fundamental control and setup technique."
+  },
+  {
+   "q": "How do I prevent my opponent from defending the arm drag?",
+   "a": "To prevent defense, focus on a strong grip and a quick, decisive pull. Simultaneously, drive your shoulder into their chest and step your outside leg to create the necessary angle and pressure."
+  },
+  {
+   "q": "What are common follow-up techniques after a successful arm drag?",
+   "a": "A successful arm drag often leads to a back take, such as a seatbelt grip and rolling into their back. You can also use it to transition to a side control or mount position if they defend the back take."
+  }
+ ],
+ "videos": [
+  "e_c7G5T_ZR8"
+ ],
+ "related": [
+  "bjj-arm-collection-bjj",
+  "arm-drag",
+  "bjj-armbar-details-bjj",
+  "bjj-armbar-finishing-details",
+  "bjj-armbar-omoplata-chain",
+  "bjj-arm-drag-to-back",
+  "bjj-arm-drag-takedown",
+  "bjj-arm-drag-system",
+  "bjj-arm-drag-guard",
+  "bjj-collar-drag-guide"
+ ],
+ "notes": {},
+ "source_sha1": "291fb731f8d809282d913eb0d4460ea6baa0de29"
+}

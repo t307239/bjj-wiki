@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "slug": "wrist-lock",
+ "lang": "en",
+ "title": "BJJ Wrist Lock: White Belt Biomechanical Guide",
+ "description": "Master the BJJ Wrist Lock with this precise biomechanical guide for white belts. Learn safe execution, common errors, and effective drills from a black.",
+ "noindex": false,
+ "h1": "Wrist Lock: A White Belt's Biomechanical Guide",
+ "category": [
+  "Joint Lock"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Wrist Lock is a joint lock applied to the opponent's wrist, typically from guard or <a href=\"../en/side-control.html\">Side Control</a>, aiming to hyperextend or hyperflex the joint for a tap. White belts often fail by applying excessive force or incorrect angles, leading to injury and ineffective submissions. Success hinges on isolating the opponent's wrist and controlling their forearm's rotation, not brute strength.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Assume closed guard with opponent's arm between your legs.</li><li>Secure a \"baseball grip\" on the opponent's wrist: your palm on their palm, fingers wrapped around their wrist.</li><li>Place your other hand's thumb on the back of their hand, fingers cupping their knuckles.</li><li>Tighten your legs to control their posture and prevent them from posturing up.</li><li>Angle your hips slightly to your left (if attacking their right arm), creating a stable base.</li><li>Apply upward pressure with your thumbs and a slight inward rotation of your forearms, simultaneously pulling their elbow towards your chest.</li><li>Extend your hips slightly, creating a lever arm that pivots on your grip, hyperextending their wrist.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Applying \"pull hard\" to the wrist without proper grip and body mechanics can lead to hyperextension of the metacarpals and phalanges, causing fractures.</li><li>Instead of pulling, focus on isolating the wrist and creating a fulcrum with your thumbs and forearms.</li><li>Grabbing the opponent's hand too loosely and attempting to \"twist it\" can result in ulnar collateral ligament (UCL) tears in their wrist.</li><li>Ensure a firm \"baseball grip\" and control the forearm to dictate the movement, not just the hand.</li><li>Trying to \"muscle\" the lock by pushing their elbow away while pulling their wrist can torque the elbow joint, potentially causing ligament damage.</li><li>Keep their elbow relatively close to your chest and use hip extension to drive the lock.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the \"baseball grip\" and thumb placement on your own hand, feeling the pressure points. (20 reps)</li><li>Partner drill (0% resistance): With a cooperative partner, practice the grip and the initial hip angle setup without any pressure. (10 reps per side)</li><li>Partner drill (25% resistance): Apply the grip and hip angle. Partner offers minimal resistance to your setup. (10 reps per side)</li><li>Partner drill (50% resistance): Execute the full motion, focusing on the biomechanical lever action. Partner offers slight resistance to posture or arm movement. (10 reps per side)</li><li>Partner drill (75% resistance): Apply the technique as if in a live roll, but partner will tap early to any perceived pressure. (5 reps per side)</li><li>Live rolling (90% resistance): Attempt the wrist lock in sparring, but be prepared to immediately disengage if the opponent defends effectively or if you feel you are losing control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When opponent's arm is extended from closed guard and they are posturing up.</li><li>When opponent is turtled and their arm is accessible from side control or mount.</li><li>When opponent attempts a submission from a compromised position and leaves their wrist exposed.</li><li>PRIMARY COUNTERS:</li><li>\"Palm-to-Palm\" Defense: If your wrist is being attacked, cup your free hand over the attacking hand and press your palms together, creating a strong frame to resist extension.</li><li>\"Elbow Pull\" Defense: If the lock is being applied, retract your elbow towards your body while simultaneously trying to turn your fist in the direction of the lock, reducing the lever.</li><li>\"Wrist Rotation\" Defense: If the lock is applied, try to rotate your fist in the direction of the lock (e.g., if they are hyperextending, try to bend your wrist further in that direction momentarily to escape the tightest point).</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to do a BJJ Wrist Lock?",
+   "a": "Your wrist is likely hurting because you are applying pressure incorrectly. Instead of focusing on hyperextending your own wrist, you should be using your thumbs and forearms to create a fulcrum point on the opponent's wrist, while using your hip extension to create the lever. This transfers the pressure to their wrist joint, not your own."
+  },
+  {
+   "q": "How can I apply a Wrist Lock against a much bigger opponent?",
+   "a": "Against a bigger opponent, leverage is para<a href=\"../en/mount.html\">Mount</a>. You must isolate their wrist and forearm completely, preventing them from using their size to muscle out. Focus on a tight \"baseball grip\" and use your entire body weight, particularly hip extension, to create the bending force, rather than relying on upper body strength."
+  },
+  {
+   "q": "When is the best time to try a Wrist Lock in BJJ?",
+   "a": "The ideal time is when the opponent's arm is extended and relatively isolated, making it difficult for them to defend by bringing their other hand or body into play. Positions like when they are posturing up from your <a href=\"../en/closed-guard.html\">Closed Guard</a>, or if they expose a wrist while attempting to pass or escape a submission, are prime opportunities."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "armbar",
+  "kimura",
+  "americana",
+  "omoplata",
+  "straight-armbar",
+  "closed-guard",
+  "bjj-joint-lock-mechanics"
+ ],
+ "notes": {},
+ "source_sha1": "9b5f8c1fb6c689dfeadb918f7e0abc34af5cbc4a"
+}

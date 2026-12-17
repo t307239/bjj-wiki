@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "back-take",
+ "lang": "en",
+ "title": "Back Take | BJJ App Wiki",
+ "description": "How to take the back in BJJ: seat belt grip, body triangle, rear naked choke finish. The most dominant position in grappling.",
+ "noindex": false,
+ "h1": "Back Take",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>How to take the back in BJJ: seat belt grip, body triangle, rear naked choke finish. The most dominant position in grappling.</p>"
+   ]
+  },
+  {
+   "heading": "How to Execute",
+   "id": null,
+   "blocks": [
+    "<h4><strong>Secure Seat Belt Grip</strong></h4>",
+    "<p>Wrap one arm over shoulder, one under armpit. Clasp hands. This is your control before the finish.</p>",
+    "<h4><strong>Body Triangle or Hooks</strong></h4>",
+    "<p>Use hooks (feet inside thighs) or body triangle. Body triangle is harder to shake; hooks give more mobility.</p>",
+    "<h4><strong>Attack the Neck</strong></h4>",
+    "<p>Drop your head to prevent the chin tuck. Attack with rear naked choke or bow and arrow choke from top.</p>",
+    "<p>🎓 Learn from the best — use <strong>BJJWIKI</strong> for 20% off</p>",
+    "<h4>Blue Belt Technique</h4>",
+    "<p><a href=\"blue-belt-bjj-guide.html\">📖 See Full Guide → Blue Belt BJJ Guide</a></p>",
+    "<p>⚡ Strength &amp; Conditioning</p>",
+    "<p>Build explosive power for this technique:</p>",
+    "<p><a href=\"bjj-strength-training.html\">💪 Strength Training Guide →</a></p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Back Take",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Back Take",
+   "id": null,
+   "blocks": [
+    "<h3>Shadow Drill at Full Speed</h3>",
+    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
+    "<h3>Use a Skilled Partner</h3>",
+    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
+    "<h3>Isolate Weak Phases</h3>",
+    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
+    "<h3>Compete in Tournaments</h3>",
+    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
+   ]
+  },
+  {
+   "heading": "Learning Progression for Back Take",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start with controlled drilling of the core mechanics at 30% resistance.</li><li>Progress to positional sparring: your partner starts in the relevant position and you practice Back Take with moderate resistance.</li><li>Integrate into flow rolling — actively hunt for Back Take opportunities without forcing.</li><li>Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li>Record and review footage to identify timing gaps and mechanical errors.</li></ol>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'How to Execute' involve in this context?",
+   "a": "The how to execute phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "Why does my neck hurt when I try to get the back mount in BJJ?",
+   "a": "Neck pain often stems from not securing your hooks properly; your opponent's head should be controlled by your chest, and your knees should be digging into their hips, not just dangling behind them. Ensure your hips are tight to their back, creating a strong base and preventing them from posturing up and creating leverage against your neck."
+  },
+  {
+   "q": "How can I effectively take the back against a much bigger opponent in Brazilian Jiu-Jitsu?",
+   "a": "Against a larger opponent, focus on using their weight against them by getting your hips underneath their center of gravity as you transition. Instead of trying to lift, aim to peel their arm off your body and slide your hips to their side, using your shoulder as a wedge to create space and then driving your knees into their hips to secure the position."
+  },
+  {
+   "q": "What's the best way to prevent my opponent from escaping when I have their back in BJJ?",
+   "a": "To prevent escapes, maintain a tight seatbelt grip with your arms, ensuring your knuckles are touching your own bicep to create a strong, unyielding control. Simultaneously, keep your hooks deeply embedded in their inner thighs, actively squeezing your knees together to prevent them from creating space to turn or shrimp out."
+  },
+  {
+   "q": "How do I prevent my opponent from escaping the back take?",
+   "a": "Maintaining tight body control is crucial. Keep your hooks in deep and your chest glued to their back, limiting their movement and ability to turn into you."
+  },
+  {
+   "q": "What's the best way to secure the back if my opponent is turtled?",
+   "a": "When they turtle, focus on establishing a strong seatbelt grip and then work to get your hooks in. From there, you can either transition to a choke or look to flatten them out."
+  },
+  {
+   "q": "I keep losing the back take when I transition. What am I doing wrong?",
+   "a": "Often, the issue is a loss of connection during the transition. Make sure you maintain pressure and keep your hips close as you shift your weight and secure your hooks on the other side."
+  }
+ ],
+ "videos": [
+  "e_c7G5T_ZR8"
+ ],
+ "related": [
+  "back-control",
+  "backtake",
+  "bjj-arm-drag-to-back",
+  "bjj-arm-trap-from-back",
+  "bjj-armbar-from-back",
+  "bjj-back-attacks-advanced"
+ ],
+ "notes": {},
+ "source_sha1": "fa3cbb9ab0b315ac08869aef6bd8e04e21e62e13"
+}

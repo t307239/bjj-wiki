@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "slug": "bjj-long-step-pass",
+ "lang": "en",
+ "title": "Long Step Pass Guide: Footwork & Positioning",
+ "description": "Long step pass mechanics — foot placement, level control, hip transition, finishes and variations, defending the long step pass.",
+ "noindex": false,
+ "h1": "Long Step Pass Guide: Footwork & Positioning",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The long step pass is a footwork-focused guard passing technique that uses wide, controlled steps to move around the opponent's guard while maintaining distance and control. It emphasizes positioning and distance management over pure pressure and is effective at high belt levels.</p>"
+   ]
+  },
+  {
+   "heading": "Core Concept",
+   "id": null,
+   "blocks": [
+    "<p>Rather than using pressure to compress the guard, the long step pass uses footwork and hip positioning to create angles and distance from the opponent's guard attacks. It requires more technical execution than pressure-based passes but provides more options once established.</p>"
+   ]
+  },
+  {
+   "heading": "Initiating Long Step",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start in passing position with stance control</li><li>Break posture and control one of opponent's legs or hips</li><li>Take a wide step to the side, moving your hips away from center</li><li>As you step, your body angle changes relative to the opponent</li><li>Complete the step by driving your hips into side control</li></ol>"
+   ]
+  },
+  {
+   "heading": "Step Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>The step is the critical technical element. It must be wide and controlled — not reckless. As you step, you're creating an angle where the opponent cannot establish hooks or leverage for sweeps. The step should feel like you're moving your whole body sideways, not just your foot.</p>"
+   ]
+  },
+  {
+   "heading": "Controlling Distance",
+   "id": null,
+   "blocks": [
+    "<p>Throughout the pass, maintain distance from the opponent's guard attacks. Keep your hips slightly back and your posture upright. This makes it harder for the opponent to catch your leg for foot lock or sweep opportunities. Many leg lock entries happen from long step failures where the passer gets too close.</p>"
+   ]
+  },
+  {
+   "heading": "Common Finishes",
+   "id": null,
+   "blocks": [
+    "<h3>Side Control</h3>",
+    "<p>The most common finish. Complete your step and drive your hip into side control.</p>",
+    "<h3>Knee on Belly</h3>",
+    "<p>From the passing line, transition to knee on belly if the opponent turns away from you.</p>",
+    "<p><strong>⚡ Pro Tip:</strong> The long step pass is particularly effective against experienced guard players who expect pressure passes. The footwork-based approach catches them off-guard because they're expecting compression, not angular movement.</p>"
+   ]
+  },
+  {
+   "heading": "Frequently Asked Questions",
+   "id": null,
+   "blocks": [
+    "<p><strong>Is long step risky for leg locks?</strong></p>",
+    "<p>Yes, potentially. The long step pass exposes your leg during the stepping motion, making it vulnerable to foot lock entries. To mitigate, keep your hips back and be aware of the opponent's hand placement during your step. Move decisively to minimize exposure time.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I feel like I'm losing my balance when I try to initiate the Long Step Pass and my opponent pushes back?",
+   "a": "When your opponent pushes back, you're likely not maintaining a strong base. Ensure your hips are lower than your opponent's hips, and actively drive your weight through your lead leg's heel, keeping your supporting knee bent and grounded to prevent your base from rising and becoming unstable."
+  },
+  {
+   "q": "How can I effectively keep my opponent from shrimping away when I'm setting up the Long Step Pass and my foot is near their hip?",
+   "a": "To prevent shrimping, use your passing leg's knee to actively pressure and control the space near their hip, preventing them from creating distance. Simultaneously, your opposite hand should grip their far leg's ankle or pant cuff, creating a strong anchor that limits their hip mobility."
+  },
+  {
+   "q": "What's the correct way to transition my hips after I've stepped over my opponent's legs during the Long Step Pass to avoid getting swept?",
+   "a": "Immediately after stepping over, drive your hips down and forward, creating a heavy pressure that pins their legs. Your chest should be in contact with their chest, and your lead leg's knee should be driving into their hip to prevent them from hip escaping or bridging."
+  }
+ ],
+ "videos": [
+  "Xcn3QSSiGck"
+ ],
+ "related": [
+  "bjj-ashi-from-passing",
+  "bjj-back-step-pass",
+  "bjj-bullfighter-pass-guide",
+  "bjj-cartwheel-pass-technique",
+  "bjj-counter-leg-drag-pass",
+  "bjj-counter-pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "fc04994e12ae86567d299d97c807a2eeb9b6fd48"
+}

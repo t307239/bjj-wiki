@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-half-guard-system",
+ "lang": "en",
+ "title": "BJJ Half Guard System: Complete Guide | BJJ App Wiki",
+ "description": "Master the BJJ half guard system: deep half, lockdown, underhook half guard, sweeps, submissions, and how to pass the half guard.",
+ "noindex": false,
+ "h1": "🔀 BJJ Half Guard System Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master the BJJ half guard system: deep half, lockdown, underhook half guard, sweeps, submissions, and how to pass the half guard.</p>"
+   ]
+  },
+  {
+   "heading": "Why Half Guard Is One of the Best Guards in BJJ",
+   "id": null,
+   "blocks": [
+    "<p>Half guard is often dismissed as an \"accidental\" guard — something you land in when a full guard pass fails. In reality, half guard is a sophisticated, high-percentage guard with its own complete sweep and submission system. Many elite competitors build their entire game around it.</p>"
+   ]
+  },
+  {
+   "heading": "Half Guard Variants",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Variant</th><th>Position</th><th>Primary Goal</th></tr><tr><td>Basic Half Guard</td><td>Knee shield + frame</td><td>Prevent pass, recover guard</td></tr><tr><td>Underhook Half Guard</td><td>Deep underhook on far side</td><td>Come to knees / single leg / back</td></tr><tr><td>Deep Half Guard</td><td>Head under their thigh, arm around far leg</td><td>High-percentage sweeps</td></tr><tr><td>Lockdown Half Guard</td><td>Figure-4 on their leg (lockdown)</td><td>Control, whip-ups, electric chair</td></tr><tr><td>Z-Guard (Knee Shield)</td><td>Knee as a frame against their hip</td><td>Keep distance, recover open guard</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Best Sweeps from Half Guard",
+   "id": null,
+   "blocks": [
+    "<h3>Underhook Half Guard Sweep (Homer Simpson)</h3>",
+    "<ol><li>Get an underhook on their far side.</li><li>Force them to base their hand.</li><li>Lock your inside leg, rotate, come to top.</li></ol>",
+    "<h3>Deep Half Guard Sweep</h3>",
+    "<ol><li>Drive your head under their thigh while gripping their far ankle.</li><li>Bridge and roll toward them — use their own weight.</li><li>Come to top position as they roll.</li></ol>",
+    "<h3>Lockdown Electric Chair</h3>",
+    "<ol><li>Apply lockdown on their leg.</li><li>Frame on their hip, create angle.</li><li>\"Electric chair\" — force their leg straight and sweep them over.</li></ol>"
+   ]
+  },
+  {
+   "heading": "Submissions from Half Guard",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Kimura:</strong> Deep half position gives excellent kimura entries on the near arm.</li><li><strong>Guillotine:</strong> When they shoot for a pass and expose their neck — snap on a guillotine entry.</li><li><strong>Straight ankle lock:</strong> From lockdown, when you create space, their ankle is exposed.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Passing Half Guard (Top)",
+   "id": null,
+   "blocks": [
+    "<h3>Knee Slice Pass</h3>",
+    "<p>The most common half guard pass. Drive your knee through their legs while blocking their knee shield with your shoulder. Land in side control.</p>",
+    "<h3>Smash Pass (Twister Side Control)</h3>",
+    "<p>Flatten them, sprawl with your hips, drive their knee to the mat, and swim your leg free.</p>",
+    "<p><strong>⚠️ The underhook battle:</strong> Whoever wins the underhook in half guard usually wins the position. If they get an underhook, kill it immediately by getting your own underhook or using a whizzer (over-hook).</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is half guard good for beginners?",
+   "a": "Yes — especially the knee shield/Z-guard variant. It's more forgiving than open guards because you have more control over the distance, and it teaches fundamental concepts (framing, underhooks, hip movement) that transfer to all guards."
+  },
+  {
+   "q": "What's the best sweep from half guard?",
+   "a": "The underhook sweep is the highest-percentage for most practitioners because it's reliable against all opponents. The deep half guard sweep is extremely powerful but requires more drilling to set up correctly."
+  },
+  {
+   "q": "How do I stop my half guard from being passed?",
+   "a": "The key is maintaining your knee shield (don't let them flatten it) and constantly fighting for the underhook. If you lose both your knee shield and the underhook battle, your half guard will be passed consistently."
+  },
+  {
+   "q": "What are the main goals of a half guard player?",
+   "a": "The primary goals are to control your opponent's weight, prevent them from passing, and create opportunities to sweep or submit. You want to establish a strong base and prevent them from achieving a dominant top position."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my half guard?",
+   "a": "Focus on maintaining tight hip control and using your legs to create frames and off-balancing angles. Always be ready to shrimp or adjust your position to prevent them from flattening you out or getting their knee through."
+  },
+  {
+   "q": "What are some common sweeps from half guard?",
+   "a": "Popular sweeps include the underhook sweep (using your underhook to lift and roll them), the knee tap sweep (using your knee to disrupt their base), and the lockdown sweep (using your legs to control their hips and create leverage). The specific sweep depends on their weight distribution and your available grips."
+  }
+ ],
+ "videos": [
+  "I6MItk9heAk"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "8406d274a58f0f7d5db492ad33676a18a74fa582"
+}

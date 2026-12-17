@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "bjj-mount-arm-attacks",
+ "lang": "en",
+ "title": "Arm Attacks from Mount Position",
+ "description": "Armbar, kimura, and arm triangle setups from mount",
+ "noindex": false,
+ "h1": "Arm Attacks from Mount Position",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers everything you need to know about Arm Attacks from Mount Position. Learn from fundamentals to advanced applications in a structured, progressive manner.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles",
+   "id": null,
+   "blocks": [
+    "<ul><li>Precise positioning forms the foundation of all techniques</li><li>Timing and reading your opponent's reactions are critical</li><li>Consistent practice builds technical fluency</li><li>Safety always comes first in training</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Positioning</h3>",
+    "<p>Master the correct body positioning, distance, and balance before attempting any technique.</p>",
+    "<h3>Timing</h3>",
+    "<p>Recognize the ideal moment to execute the technique when your opponent is vulnerable and off-balance.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Execute the technique cleanly and always respect your partner's tap—training is mutual learning.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes to Avoid",
+   "id": null,
+   "blocks": [
+    "<ul><li>Forcing techniques without proper positional setup</li><li>Ignoring your partner's discomfort signals</li><li>Training beyond your current physical capacity</li></ul>",
+    "<p><strong>💡 Pro Tip:</strong> Drill this technique at least 5 times per session to build the muscle memory required for automatic execution.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Mount Arm Attacks",
+   "id": null,
+   "blocks": [
+    "<h3>Sitting Too High</h3>",
+    "<p>Mounting high on the chest gives your partner room to bridge and roll. Sit low — hips near the belt line — and sprawl your weight through your knees.</p>",
+    "<h3>Reaching Forward Too Early</h3>",
+    "<p>Leaning forward to grab the collar before establishing hooks invites the upa escape. Secure weight distribution before attacking.</p>",
+    "<h3>Neglecting Hip Control</h3>",
+    "<p>Without controlling the hips through knee pressure and foot hooks, escapes become trivially easy. Drive knees inward and maintain active pressure.</p>",
+    "<h3>Abandoning Base</h3>",
+    "<p>Losing base while attacking submissions allows reversals. Keep your base wide, weight centered, and never over-commit to a single attack.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles' involve in this context?",
+   "a": "The core principles phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Step-by-Step Guide' involve in this context?",
+   "a": "The step-by-step guide phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Common Mistakes to Avoid' involve in this context?",
+   "a": "The common mistakes to avoid phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "How do I prevent my opponent from bridging out of my armbar from mount?",
+   "a": "To prevent bridging, maintain tight hip pressure and control their shoulders. Keep your weight forward, and if they try to bridge, use your legs to shrimp your hips back slightly and re-establish control."
+  },
+  {
+   "q": "What's the best way to transition to an armbar if my opponent is defending the americana from mount?",
+   "a": "If they defend the americana, you can often transition to an armbar by shifting your weight, isolating an arm, and falling to the side. Focus on trapping their arm between your legs and hips as you fall."
+  },
+  {
+   "q": "My opponent keeps turning into me when I try to attack their arm from mount. How do I stop this?",
+   "a": "When they turn in, use your chest and shoulder to block their hips and prevent them from creating space. You can also use your legs to 'hug' their hips to keep them pinned and control their movement."
+  },
+  {
+   "q": "When I try to do an armbar from mount, why does my opponent always seem to escape by turning their hips towards me?",
+   "a": "Your opponent is likely escaping by using their hips to create space and relieve pressure. To counter this, ensure your hips are heavy and glued to their torso, and as you extend your legs for the armbar, maintain chest-to-chest contact to prevent them from turning into you."
+  },
+  {
+   "q": "How can I effectively finish an Americana (keylock) from mount if my opponent is strong and keeps their elbow tucked in tight?",
+   "a": "To counter a tucked elbow, focus on isolating their arm by using your opposite arm to grip their wrist and pull it across your body, creating a straight line. Then, drive your shoulder into their elbow joint while simultaneously using your hips to press down, forcing extension and leverage on the shoulder."
+  },
+  {
+   "q": "I feel like I'm not getting enough leverage for a kimura from mount and my opponent can easily defend it, what am I doing wrong biomechanically?",
+   "a": "You're likely not creating enough of a fulcrum with your body. Ensure you're pinning their elbow to the mat with your knee and using your opposite arm to secure their wrist. Then, instead of just pulling, drive your hips forward and slightly arch your back, creating a strong lever that forces their shoulder into a painful rotation."
+  }
+ ],
+ "videos": [
+  "iUap4TaYVQc"
+ ],
+ "related": [
+  "back-mount",
+  "bjj-arm-triangle-from-mount",
+  "bjj-armbar-from-mount-details",
+  "bjj-armbar-from-mount-guide",
+  "bjj-back-to-mount-transition",
+  "bjj-cross-collar-from-mount"
+ ],
+ "notes": {},
+ "source_sha1": "7a786dd965b48d8b50567694f8f6d817d1cabfd6"
+}

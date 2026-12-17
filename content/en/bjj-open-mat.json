@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "slug": "bjj-open-mat",
+ "lang": "en",
+ "title": "BJJ Open Mat Guide | BJJ App Wiki",
+ "description": "Everything about BJJ open mat: etiquette, how to make the most of unstructured sparring time, who to roll with, and what to work on.",
+ "noindex": false,
+ "h1": "🥋 BJJ Open Mat Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Everything about BJJ open mat: etiquette, how to make the most of unstructured sparring time, who to roll with, and what to work on.</p>"
+   ]
+  },
+  {
+   "heading": "What Is Open Mat?",
+   "id": null,
+   "blocks": [
+    "<p>Open mat is a session with no instructor-led technique or drilling. Mats are open, partners choose each other, and everyone trains at their own pace. Some gyms hold open mat weekly; others offer it as a drop-in option for students from other schools.</p>"
+   ]
+  },
+  {
+   "heading": "Open Mat Etiquette",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Ask, don't demand:</strong> Approach someone and say \"Would you like to roll?\" — accept a \"no\" gracefully.</li><li><strong>Match your partner's intensity:</strong> If a higher belt rolls light with you, don't go 100%.</li><li><strong>Tap early, tap often:</strong> Open mat is not the place to ego-protect submissions. Tap and learn.</li><li><strong>No coaching during the roll:</strong> Save feedback for after the round, not during.</li><li><strong>Clean gear:</strong> Wash your gi/rash guard. Open mat brings people from various schools.</li><li><strong>Respect the clock:</strong> When time is called, stop — don't keep going for \"just one more second\".</li></ul>"
+   ]
+  },
+  {
+   "heading": "Who Should You Roll With at Open Mat?",
+   "id": null,
+   "blocks": [
+    "<h3>Higher Belts</h3>",
+    "<p>Rolling with higher belts reveals your gaps. You'll be submitted — that's the point. Pay attention to <em>how</em> they get to those positions, not just the submissions themselves.</p>",
+    "<h3>Same Level</h3>",
+    "<p>Competitive rolls where both people are pushing. Good for competition prep and testing techniques under pressure.</p>",
+    "<h3>Lower Belts</h3>",
+    "<p>Rolling with lower belts lets you work specific techniques without full pressure. Try to set up that armbar from mount 10 times rather than just winning.</p>"
+   ]
+  },
+  {
+   "heading": "What to Work on at Open Mat",
+   "id": null,
+   "blocks": [
+    "<p><strong>💡 Have a plan:</strong> Walking into open mat with \"I'm going to work my guard passing tonight\" is 10× more productive than just rolling with no goal.</p>",
+    "<ul><li>Weak areas: If you always get your guard passed from the same side, work that.</li><li>New techniques from recent classes — try them in live rolling.</li><li>A specific submission entry chain you want to build.</li><li>Defensive drilling: give up bad positions and practice escaping.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Visiting Other Gyms' Open Mats",
+   "id": null,
+   "blocks": [
+    "<p>Many gyms welcome visiting students. If you visit another school's open mat:</p>",
+    "<ul><li>Introduce yourself to the instructor first.</li><li>Be humble — you're a guest. Even if you're a higher belt, roll controlled.</li><li>Don't go hard against beginners at a gym you're visiting.</li><li>Leave your ego at the door — getting tapped by a local is normal.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can white belts go to open mat?",
+   "a": "Yes — open mat is great for white belts. Be upfront about your experience level when asking to roll, and most training partners will adjust their intensity appropriately."
+  },
+  {
+   "q": "Is open mat good for competition prep?",
+   "a": "Absolutely. Open mat lets you choose training partners who simulate your competition category, and you can work specific scenarios repeatedly without a class structure limiting your time."
+  },
+  {
+   "q": "How long should I stay at open mat?",
+   "a": "Quality over quantity. 4–6 good rounds with intentional focus is more productive than 12 exhausted rounds with no goal. Listen to your body and stop before you're too fatigued to learn."
+  },
+  {
+   "q": "What is BJJ open mat and why should I go?",
+   "a": "Open mat is a dedicated time at your academy where students of all levels can come to roll (spar) with each other. It's an excellent opportunity to practice techniques learned in class, test your skills against different body types and styles, and get extra mat time without the pressure of a formal class."
+  },
+  {
+   "q": "What should I bring to open mat?",
+   "a": "You'll need your gi (if training gi), a water bottle to stay hydrated, and potentially a small towel. Some people also bring a change of clothes for after training. Most importantly, bring a positive attitude and a willingness to learn and roll."
+  },
+  {
+   "q": "How should I behave during open mat?",
+   "a": "Be respectful of everyone on the mats. Tap early and often if you're caught in a submission. Communicate with your rolling partners, especially if you're trying a new technique or if something feels uncomfortable. Avoid ego-driven rolling; the goal is to improve, not to 'win' every roll."
+  }
+ ],
+ "videos": [
+  "ADYhZC2tBrg"
+ ],
+ "related": [
+  "bjj-mat-etiquette",
+  "open-guard",
+  "bjj-mat-hygiene-guide",
+  "bjj-mat-culture-etiquette",
+  "bjj-open-guard-mastery",
+  "bjj-open-guard-transitions",
+  "bjj-open-guard-passing"
+ ],
+ "notes": {},
+ "source_sha1": "38e616d19f5a803bcf4948e3593df1982906a983"
+}

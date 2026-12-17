@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "slug": "bjj-takedown-wrestling-fundamentals",
+ "lang": "en",
+ "title": "BJJ Takedown Wrestling Fundamentals | BJJ App Wiki",
+ "description": "Master BJJ takedown fundamentals: double leg, single leg, level change, hand fighting, and how to safely practice wrestling for BJJ practitioners.",
+ "noindex": false,
+ "h1": "🤼 BJJ Takedown Wrestling Fundamentals",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ takedown fundamentals: double leg, single leg, level change, hand fighting, and how to safely practice wrestling for BJJ practitioners.</p>"
+   ]
+  },
+  {
+   "heading": "Why Wrestling Matters in BJJ",
+   "id": null,
+   "blocks": [
+    "<p>Guard pulling is common in sport BJJ, but takedowns score 2 points and give top position — a significant advantage. For self-defense, takedowns are essential. For competition, even basic wrestling knowledge forces opponents to respect you in the stand-up phase.</p>"
+   ]
+  },
+  {
+   "heading": "Fundamental Takedowns for BJJ",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Takedown</th><th>Setup</th><th>Key Detail</th></tr><tr><td>Double Leg</td><td>Level change + penetration step</td><td>Head outside, drive through</td></tr><tr><td>Single Leg</td><td>Post their leg, lift outside</td><td>Knee on mat, stand to finish</td></tr><tr><td>Foot Sweep</td><td>Off-balance, sweep plant foot</td><td>Direction of off-balance = direction of sweep</td></tr><tr><td>Snap Down</td><td>Snap head/neck down, spin behind</td><td>Fast rotation to back control</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "The Level Change",
+   "id": null,
+   "blocks": [
+    "<p>Every successful takedown starts with a level change — dropping your hips and changing elevation before shooting. A telegraph-free level change is the foundation of wrestling; without it, shots are easily defended.</p>"
+   ]
+  },
+  {
+   "heading": "Hand Fighting and Penetration",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Tie-ups:</strong> Collar tie (back of head), underhook, wrist control</li><li><strong>Penetration step:</strong> Lead foot drives between their legs, knee points to mat</li><li><strong>Finish direction:</strong> Drive through them or past them — never stop moving forward</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Should BJJ practitioners learn wrestling?",
+   "a": "Absolutely — wrestling adds takedowns, scramble skills, and top pressure that pure BJJ training lacks. Even basic wrestling knowledge (double leg + sprawl) transforms your game significantly."
+  },
+  {
+   "q": "What is the best takedown for BJJ?",
+   "a": "The double leg is the most versatile. The single leg is lower risk. For gi, the foot sweep works beautifully due to the grip advantage. Choose based on your body type and sparring experience."
+  },
+  {
+   "q": "How do I practice takedowns safely?",
+   "a": "Start slow with cooperative drilling, practice on crash mats if available, and learn to fall properly (breakfall/ukemi). Communicate with training partners about pace and intensity before takedown rounds."
+  },
+  {
+   "q": "What is the most fundamental wrestling takedown for BJJ?",
+   "a": "The most fundamental takedown is often considered the double leg takedown. It's a powerful and versatile move that teaches you how to control your opponent's hips and drive through for the finish."
+  },
+  {
+   "q": "How do I avoid getting sprawled on during a double leg takedown?",
+   "a": "To avoid a sprawl, you need to get your hips low and drive forward aggressively. Maintaining head position on the inside of your opponent's hips and keeping your base solid are crucial to prevent them from countering."
+  },
+  {
+   "q": "What are the key principles of a good BJJ takedown?",
+   "a": "Key principles include establishing a strong base, controlling your opponent's posture and balance, and driving through with your hips and legs. Always aim to finish the takedown with control and position."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-arm-drag-takedown",
+  "bjj-clinch-to-takedown",
+  "bjj-collar-tie-takedowns",
+  "bjj-double-leg-takedown-system",
+  "bjj-double-leg-takedown",
+  "bjj-high-crotch-takedown"
+ ],
+ "notes": {},
+ "source_sha1": "c5d521b347d3fa2efc4670121b6dd16822b9e6f0"
+}

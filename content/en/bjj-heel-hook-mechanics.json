@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "slug": "bjj-heel-hook-mechanics",
+ "lang": "en",
+ "title": "BJJ Heel Hook Mechanics: Safe Practice and Finishing Details | BJJ App Wiki",
+ "description": "Learn BJJ heel hook mechanics: inside and outside heel hook, finishing details and safety.",
+ "noindex": false,
+ "h1": "⚡ BJJ Heel Hook Mechanics Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "brown",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Inside heel hook, outside heel hook, finishing details and safe practice guidelines.</p>"
+   ]
+  },
+  {
+   "heading": "Understanding Heel Hooks",
+   "id": null,
+   "blocks": [
+    "<p>Heel hooks are among the most effective and most dangerous submissions in BJJ. Unlike knee bars or toe holds, they attack the knee ligaments in ways that can cause injury before significant pain — making tap timing critical.</p>"
+   ]
+  },
+  {
+   "heading": "Inside vs Outside Heel Hook",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Type</th><th>Position</th><th>Joint Attacked</th><th>Legality</th></tr><tr><td>Inside Heel Hook</td><td>You are inside their legs</td><td>Medial knee (MCL, meniscus)</td><td>Legal: brown/black (IBJJF)</td></tr><tr><td>Outside Heel Hook</td><td>You are outside their legs</td><td>Lateral knee, ACL</td><td>Legal: brown/black (IBJJF)</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Heel Hook Finishing Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Control the leg with body lock (legs locked around their thigh)</li><li>Cup the heel with your inside arm, elbow pointing up</li><li>Lock your hands together (seatbelt grip)</li><li>Rotate internally (toward your own body) using your entire body</li><li>The rotation attacks the ligaments — do NOT crank, rotate slowly</li></ol>",
+    "<p><strong>⚠️ Safety First:</strong> Heel hooks have injured world-class athletes who misjudged the finishing pace. Always use controlled rotation in training and stop immediately at the tap.</p>",
+    "<p><strong>💡 Pro Tip:</strong> Learn to defend heel hooks before learning to attack. Understanding how to remove the leg, break the grip and escape is more important than the submission itself.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Heel Hook Mechanics",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between inside and outside heel hook?",
+   "a": "Inside heel hook: you are on the inside of your opponent's leg with the heel pointed toward you, attacking the medial knee structures. Outside heel hook: you are on the outside of the leg, attacking the lateral knee and ACL."
+  },
+  {
+   "q": "Why are heel hooks considered dangerous?",
+   "a": "Heel hooks attack the knee ligaments (ACL, MCL, LCL) and can cause injury before significant pain — unlike many other submissions. This is why they are restricted in beginner and intermediate competition divisions."
+  },
+  {
+   "q": "How do I apply a heel hook safely in training?",
+   "a": "Use slow, controlled rotation. Never crank. Look for your partner to tap and stop immediately. Practice the position and entry without applying finishing pressure until you have proper mat awareness."
+  },
+  {
+   "q": "What is the primary goal of heel hook mechanics?",
+   "a": "The primary goal is to isolate and apply torque to the opponent's ankle joint, specifically targeting the ligaments around the heel. This is achieved by controlling the foot and creating a rotational force that can lead to a submission."
+  },
+  {
+   "q": "How do I avoid injuring myself when practicing heel hooks?",
+   "a": "Always drill with a qualified partner who understands the submission and knows how to tap early and clearly. Never force the submission; let your partner tap. Focus on control and technique over raw power, especially when learning."
+  },
+  {
+   "q": "What are the key body positioning elements for a successful heel hook?",
+   "a": "Key elements include controlling the opponent's hips to prevent them from turning, maintaining a strong base to avoid being swept, and positioning your body to maximize leverage on the foot. Your legs should create a 'figure four' or similar structure to control the ankle and apply the rotation."
+  }
+ ],
+ "videos": [
+  "Twkyo0A09Q8"
+ ],
+ "related": [
+  "bjj-heel-hook-entries",
+  "bjj-heel-hook-entry-guide",
+  "bjj-heel-hook-finish-details",
+  "bjj-heel-hook-finish-guide",
+  "bjj-heel-hook-from-top",
+  "bjj-heel-hook-safety-guide"
+ ],
+ "notes": {},
+ "source_sha1": "d80eaacc227da7a81381c060626c1062ff54184b"
+}

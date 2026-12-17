@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-nogi-submissions",
+ "lang": "en",
+ "title": "No-Gi Submissions BJJ | Guillotine, D'Arce, Heel Hooks & More",
+ "description": "Essential no-gi submissions: guillotine variations, D'Arce choke, anaconda, heel hooks, kimura, and RNC without the gi.",
+ "noindex": false,
+ "h1": "No-Gi Submissions BJJ",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Essential no-gi submissions: guillotine variations, D'Arce choke, anaconda, heel hooks, <strong>kimura</strong>, and RNC without the gi.</p>"
+   ]
+  },
+  {
+   "heading": "Introduction",
+   "id": null,
+   "blocks": [
+    "<p>This guide provides a comprehensive breakdown of no-gi submissions bjj with practical drills, conceptual frameworks, and training protocols suitable for all experience levels from white <strong>belt</strong> through black belt.</p>"
+   ]
+  },
+  {
+   "heading": "Key Techniques",
+   "id": null,
+   "blocks": [
+    "<p>The technical foundations of no-gi submissions bjj require consistent <strong>drilling</strong> and mat time. Break each element into isolated components, drilling each movement pattern until it becomes instinctive before combining into full sequences.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips",
+   "id": null,
+   "blocks": [
+    "<p>Integrate this material gradually into your training. Start with low-resistance drilling, then introduce positional <strong>sparring</strong>, and finally apply in live <strong>rolling</strong>. Track your progress over 4-6 week blocks.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<p>Avoid rushing through the learning process. The most common mistake is attempting advanced variations before mastering fundamental mechanics. Build a strong foundation first.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Nogi Submissions?",
+   "a": "Most practitioners develop functional competency with Nogi Submissions within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Nogi Submissions effective for beginners?",
+   "a": "Yes. Nogi Submissions is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Nogi Submissions?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Nogi Submissions?",
+   "a": "BJJ is a linked system. Nogi Submissions flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What are the main differences between gi and no-gi submissions?",
+   "a": "In no-gi, you lose the grips provided by the gi, forcing you to rely more on body control, leverage, and direct pressure. Submissions that heavily utilize gi grips, like lapel chokes, become impossible or require significant adaptation."
+  },
+  {
+   "q": "How do I maintain control without the gi?",
+   "a": "Focus on establishing strong shoulder and hip pressure, using your legs for control (e.g., leg pins, hooks), and maintaining a tight connection to your opponent's body. Wrist control and head control become even more crucial for preventing escapes."
+  },
+  {
+   "q": "What are some fundamental no-gi submissions a blue belt should focus on?",
+   "a": "A blue belt should prioritize submissions like the rear-naked choke, armbar from mount or guard, kimura, and guillotine choke. These are highly effective and transferable across many positions."
+  },
+  {
+   "q": "What is the most important body positioning detail to avoid my opponent escaping a rear-naked choke in No-Gi BJJ?",
+   "a": "To prevent escapes from a rear-naked choke in No-Gi, ensure your hips are glued to your opponent's hips, preventing them from creating space to turn into you. Maintain a tight \"seatbelt\" grip, driving your chest into their back to cut off their breathing and limit their head movement."
+  },
+  {
+   "q": "How can I effectively apply an armbar from guard in No-Gi BJJ when my opponent is trying to stack me?",
+   "a": "When being stacked during a No-Gi armbar attempt from guard, immediately bring your hips up and away from your opponent's weight, creating a slight gap. Then, use your legs to swing your hips to the side, isolating one of their arms and securing a strong angle for the armbar finish."
+  },
+  {
+   "q": "What specific grip fighting technique helps me secure a kimura from side control in No-Gi BJJ without my opponent slipping their arm out?",
+   "a": "To secure a No-Gi kimura from side control, focus on establishing a strong cross-face with your forearm to control their head, preventing them from turning. Simultaneously, use your other arm to secure their wrist with a Gable grip, then drive your elbow down and back, creating a fulcrum at their shoulder joint."
+  }
+ ],
+ "videos": [
+  "s9qohw7T8VM"
+ ],
+ "related": [
+  "bjj-butterfly-submissions",
+  "bjj-dlr-submissions-guide",
+  "bjj-injury-from-submissions",
+  "bjj-no-gi-submissions-guide",
+  "bjj-position-before-submission",
+  "bjj-side-control-submissions"
+ ],
+ "notes": {},
+ "source_sha1": "d8896146564629b40c6118736683a4f798c70c7a"
+}

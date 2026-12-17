@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-retention-advanced",
+ "lang": "en",
+ "title": "Advanced Guard Retention in BJJ",
+ "description": "Master advanced guard retention techniques including frames, hip escapes, and re-guard sequences to maintain your bottom game.",
+ "noindex": false,
+ "h1": "Advanced Guard Retention in BJJ",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>🌐 <a href=\"/ja/bjj-guard-retention-advanced.html\">日本語</a> | <a href=\"/pt/bjj-guard-retention-advanced.html\">Português</a></p>",
+    "<p>Master advanced guard retention techniques including frames, hip escapes, and re-guard sequences to maintain your bottom game.</p>"
+   ]
+  },
+  {
+   "heading": "The Foundation of Guard Retention",
+   "id": null,
+   "blocks": [
+    "<p>Guard retention is one of the most critical yet underappreciated skills in Brazilian Jiu-Jitsu. While guard attacks get the spotlight, your ability to keep your guard intact determines whether those attacks are even possible. Advanced guard retention goes far beyond simple hip movement—it's a sophisticated system of frames, reactions, and anticipation.</p>"
+   ]
+  },
+  {
+   "heading": "Frame-Based Defense",
+   "id": null,
+   "blocks": [
+    "<p>Advanced practitioners use frames strategically rather than reactively. The key is understanding <strong>frame geometry</strong>: creating skeletal structures that transfer force away from your body. A forearm-to-hip frame is stronger than a hand-to-shoulder push because it uses bone alignment rather than muscle force. Learn to establish frames before your opponent commits to passing, not after.</p>"
+   ]
+  },
+  {
+   "heading": "Hip Escape Mastery",
+   "id": null,
+   "blocks": [
+    "<p>The shrimp or hip escape is the fundamental guard retention movement, but advanced execution involves combining it with frames in a coordinated sequence. When your opponent pressures from the right, you don't just shrimp left—you simultaneously establish a frame with your near arm, create distance with the shrimp, and recompose to a fighting guard position. Drill this combination until it's reflexive.</p>"
+   ]
+  },
+  {
+   "heading": "Anticipation and Proactive Retention",
+   "id": null,
+   "blocks": [
+    "<p>High-level guard retention starts with reading your opponent's intentions. Watch for grips changes, weight shifts, and stance adjustments that signal an impending pass. By the time they commit to a pass, you should already be mid-reaction. Study your training partners' patterns and develop a catalog of predictive responses.</p>"
+   ]
+  },
+  {
+   "heading": "Re-Guard Sequences",
+   "id": null,
+   "blocks": [
+    "<p>When your guard is partially passed, the re-guard sequence becomes critical. Common sequences include: turtle to single leg, flattened bottom to half guard, and side control bottom to deep half. Each requires specific timing and grip fighting to execute successfully. Practice re-guarding under increasing pressure to develop the sensitivity needed in live rolling.</p>"
+   ]
+  },
+  {
+   "heading": "The KESA System for Retention",
+   "id": null,
+   "blocks": [
+    "<p>Advanced players use the <strong>KESA system</strong>: Keep connection, Establish frames, Shrimp away, Anchor guard. This acronym provides a decision tree when your guard is under pressure. Connection ensures you maintain control of your opponent's posture; frames create structural defense; shrimping creates space; anchoring reestablishes guard hooks or grips.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I keep getting my guard passed when I try to keep my knees to my chest in BJJ, and what advanced retention techniques can I use?",
+   "a": "Your guard is likely being passed because your hips are too far from your opponent's hips, creating space for them to drive forward. To retain, actively drive your femurs into their hips with your heels pointed towards your glutes, creating a strong frame with your shins and forearms, and use your feet to hook their hips to prevent forward pressure."
+  },
+  {
+   "q": "How can I stop bigger and stronger opponents from smashing my guard and passing it easily in BJJ, especially when I'm trying to use advanced retention?",
+   "a": "Against larger opponents, focus on hip connection and off-balancing. Use your feet to control their hips by hooking their inner thighs or ankles, and simultaneously drive your forearms into their biceps or shoulders to create frames, preventing them from closing the distance and generating forward pressure."
+  },
+  {
+   "q": "What is the most common mistake beginners make when trying to keep their guard closed in BJJ, and what advanced retention principle should I focus on instead?",
+   "a": "A common mistake is relying solely on squeezing your knees together, which leaves your hips vulnerable to being pushed away. Instead, focus on maintaining active hip pressure by driving your femurs into your opponent's hips and using your feet to create persistent hooks on their legs, ensuring you can always pull them back in."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my guard when they have a strong cross-face?",
+   "a": "Focus on maintaining hip connection and actively framing with your forearms. Use your legs to create frames and shrimp your hips away to re-establish distance and angles. Don't let their shoulder pressure crush your chest."
+  },
+  {
+   "q": "What are the key principles for maintaining guard against a heavy top player?",
+   "a": "The core principles are maintaining frames, controlling distance, and constantly moving your hips. Utilize active legs to create space and prevent them from settling their weight, while always looking for opportunities to re-guard or attack."
+  },
+  {
+   "q": "How can I effectively use my feet and ankles to retain guard when my opponent is trying to break my grip or posture?",
+   "a": "Your feet and ankles are crucial for creating frames and controlling your opponent's hips and knees. Think of them as flexible, strong levers that can push, pull, and hook to maintain separation and prevent them from achieving dominant positions."
+  }
+ ],
+ "videos": [
+  "URGwWYwdoAs"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "a2dc7dff69e05d86fad93a5bf9589a01a59da5ad"
+}

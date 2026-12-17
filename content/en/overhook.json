@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "overhook",
+ "lang": "en",
+ "title": "Overhook BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Overhook in BJJ. Precise biomechanics, injury prevention, drill progressions, and common white belt FAQs for beginners.",
+ "noindex": false,
+ "h1": "The Overhook: A White Belt's Biomechanical Guide",
+ "category": [
+  "Position"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Overhook is a positional grip that secures one of your opponent's arms, typically from <a href=\"../en/closed-guard.html\">Closed Guard</a> or half guard, to control their posture and limb.</p>",
+    "<p>White belts often struggle by trying to force the position with raw strength, neglecting the crucial weight distribution and leverage points.</p>",
+    "<p>The key to a successful Overhook is using your body's structure to create a stable base and prevent your opponent from posturing up, allowing you to control their upper body.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From closed guard, secure your opponent's arm with your forearm across their bicep and your bicep near their elbow.</li><li>Simultaneously, drive your hips forward and slightly to the side of the trapped arm, creating a 45-degree angle.</li><li>Your non-trapping arm should secure a grip on their far collar or shoulder, preventing them from posturing.</li><li>Apply pressure by leaning your chest into their trapped arm side, compressing their upper body.</li><li>Maintain a tight frame with your legs around their hips, preventing them from bridging or creating space.</li><li>Shift your weight onto your hips and the mat, creating a heavy base that is difficult to move.</li><li>Ensure your hips are lower than your opponent's hips to maintain superior leverage and control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to pull the opponent's arm across your body with only arm strength: This can strain the shoulder joint (rotator cuff impingement) and elbow (tendonitis) due to uncontrolled rotation. Instead, use your hips to drive forward and create the angle.</li><li>Letting your hips fall back while securing the Overhook: This creates a gap, allowing the opponent to escape and potentially leading to knee hyperextension if they drive forward. Keep your hips driving forward and your knees tight.</li><li>Overextending your elbow on the trapped arm: This can lead to ligamentous sprains in the elbow joint. Keep a slight bend in your elbow and use your forearm and bicep to control their arm.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice securing the Overhook from closed guard on a dummy or on the mat, focusing on hip angle and weight distribution. (50 reps)</li><li>Partner drilling (no resistance): With a willing partner, practice transitioning into the Overhook from closed guard, focusing on grip placement and hip drive. (20 reps per side)</li><li>Light resistance drilling: Your partner offers minimal resistance, allowing you to practice executing the Overhook and maintaining the position. (30 reps per side, 25% resistance)</li><li>Positional sparring (Overhook focus): Start from closed guard with the intention of achieving the Overhook. Your partner defends passively. (5 rounds, 1 minute each, 50% resistance)</li><li>Introduction to sweeps from Overhook: Once comfortable with the position, begin drilling basic sweeps from the Overhook, with your partner offering light defense. (4 rounds, 1 minute each, 60% resistance)</li><li>Live rolling (Overhook intention): In a rolling session, focus on achieving and maintaining the Overhook position, allowing for natural defense and counters. (3 rounds, 3 minutes each, 75-90% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is posturing up in your closed guard, creating an opportunity to trap an arm.</li><li>When you are in half guard and have successfully established an underhook and want to transition to a controlling overhook.</li><li>When your opponent attempts a guard pass and leaves an arm accessible for you to secure.</li><li>PRIMARY COUNTERS:</li><li>Elbow escape: If your opponent has an Overhook on your arm, drive your hips into them and bring your elbow back towards your hip, creating space to escape.</li><li>Posture Up: If you are being controlled by an Overhook, focus on breaking their grip and regaining your posture by driving your hips forward and using your free arm to create leverage.</li><li>Shoulder Posture: If your opponent has a strong Overhook, try to post your shoulder into their chest and use your free arm to push their head away, creating an angle to escape.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my shoulder hurt when I try to get the Overhook in BJJ?",
+   "a": "This is often due to trying to force the Overhook with just your arm strength. When you pull their arm across your body without proper hip engagement, you create shearing forces on your shoulder joint. Focus on driving your hips forward and to the side of their trapped arm, using your body weight to create the position instead of isolated arm pulling."
+  },
+  {
+   "q": "How can I get an Overhook against a much bigger opponent in BJJ?",
+   "a": "Against a larger opponent, leverage and precise body mechanics are crucial. Instead of trying to overpower them, focus on creating a tight frame with your legs and hips. Drive your hips forward at a 45-degree angle to their body and use your chest to compress their upper body into your trapped arm. This will make their size less of a factor."
+  },
+  {
+   "q": "When should I attempt an Overhook, and when is it just a bad grip?",
+   "a": "An Overhook is a powerful controlling grip when it allows you to limit your opponent's posture and mobility. It's a bad grip if it's loose, if your hips are square and you're not creating pressure, or if it leaves you vulnerable to sweeps or passes. Always assess if the Overhook is actively contributing to your control and setting up a subsequent attack or transition."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "mount",
+  "back-mount",
+  "side-control",
+  "north-south",
+  "knee-on-belly",
+  "closed-guard",
+  "half-guard",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "d3375ea7a3838c5eaa8836ebc6f60c4abc05c3e9"
+}

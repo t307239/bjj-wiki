@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "slug": "bjj-post-training-nutrition",
+ "lang": "en",
+ "title": "Post-Training Nutrition",
+ "description": "Post-training nutrition window and recovery meal composition",
+ "noindex": false,
+ "h1": "Post-Training Nutrition",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers post-training nutrition. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master post-training nutrition through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Post Training Nutrition?",
+   "a": "Most practitioners develop functional competency with Post Training Nutrition within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Post Training Nutrition effective for beginners?",
+   "a": "Yes. Post Training Nutrition is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Post Training Nutrition?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Post Training Nutrition?",
+   "a": "BJJ is a linked system. Post Training Nutrition flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What's the best thing to eat right after BJJ training?",
+   "a": "Focus on a combination of protein and carbohydrates within 30-60 minutes post-training. This helps repair muscle tissue and replenish glycogen stores, crucial for recovery and performance in your next session."
+  },
+  {
+   "q": "Do I really need a special post-workout meal for BJJ?",
+   "a": "While not strictly 'special,' prioritizing nutrient-dense foods is important. A balanced meal with lean protein (chicken, fish, tofu) and complex carbs (sweet potatoes, rice, oats) will significantly aid your recovery compared to just grabbing junk food."
+  },
+  {
+   "q": "How much protein should I have after BJJ?",
+   "a": "A general guideline is to aim for 20-30 grams of protein post-training. This amount is sufficient for most individuals to stimulate muscle protein synthesis and support recovery effectively."
+  },
+  {
+   "q": "Why do I feel so drained and hungry immediately after my BJJ training session, and what's the best way to refuel my muscles for recovery?",
+   "a": "During intense BJJ, your body depletes glycogen stores for immediate energy. Consuming a mix of fast-digesting carbohydrates and protein within 30-60 minutes post-training, like a smoothie with whey protein and fruit, replenishes these stores and initiates muscle protein synthesis for repair."
+  },
+  {
+   "q": "I'm a beginner and often feel sore for days after BJJ. What kind of post-training nutrition can help reduce this muscle soreness and improve my next day's performance?",
+   "a": "Muscle soreness, or DOMS, is caused by micro-tears in muscle fibers. Anti-inflammatory foods like berries, fatty fish (rich in omega-3s), and turmeric can help mitigate this inflammation. Adequate protein intake also provides the amino acids necessary for repairing these micro-tears, reducing soreness."
+  },
+  {
+   "q": "As a white belt, I'm worried about gaining weight from eating too much after BJJ. What are some smart post-training nutrition choices that support muscle growth without adding excess fat?",
+   "a": "Focus on lean protein sources like chicken breast, fish, or Greek yogurt, paired with complex carbohydrates such as sweet potatoes or quinoa. This combination provides sustained energy and supports muscle repair and growth without excessive caloric surplus, promoting a lean physique."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-adaptation-bjj",
+  "bjj-drilling-methodology",
+  "bjj-drilling-vs-rolling",
+  "bjj-flow-state-training",
+  "bjj-injury-prevention-training",
+  "bjj-pre-training-nutrition",
+  "bjj-nutrition-guide",
+  "bjj-travel-training",
+  "bjj-transfer-of-training",
+  "bjj-training-with-beginners",
+  "bjj-training-with-advanced"
+ ],
+ "notes": {},
+ "source_sha1": "61a653028fa49fb1bf9d43d82e8d48aa4c0a2a46"
+}

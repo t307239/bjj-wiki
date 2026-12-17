@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "slug": "bjj-injury-prevention",
+ "lang": "en",
+ "title": "BJJ Injury Prevention — Protect Your Body for Long-Term Training",
+ "description": "Complete BJJ injury prevention guide. Protect your knees, neck, fingers and shoulders with proven strategies for long-term grappling.",
+ "noindex": false,
+ "h1": "BJJ Injury Prevention: Train Smarter, Last Longer",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>BJJ is a contact sport with real injury risks — but most training injuries are preventable. The grapplers who last decades on the mat don't just have good technique. They have a systematic approach to injury prevention.</p>"
+   ]
+  },
+  {
+   "heading": "Most Common BJJ Injuries",
+   "id": null,
+   "blocks": [
+    "<p>1. Knee injuries (MCL, ACL, meniscus) — most common, often from leg lock exchanges or explosive guard passes. 2. Finger sprains/dislocations — from gripping, especially in gi. 3. Rib injuries — from heavy pressure in side control. 4. Neck strain — from guard play, guillotines. 5. Shoulder (rotator cuff) — from armbar or kimura trapped positions.</p>"
+   ]
+  },
+  {
+   "heading": "Knee Protection Strategies",
+   "id": null,
+   "blocks": [
+    "<p>Tap early on heel hooks and knee bars — the gap between 'this hurts' and 'I just tore something' is less than a second. Strengthen: single-leg Romanian deadlift, terminal knee extension, step-ups. Stretch: hip flexors and hip external rotators reduce knee torque. Use knee sleeves during training.</p>"
+   ]
+  },
+  {
+   "heading": "Protecting Fingers",
+   "id": null,
+   "blocks": [
+    "<p>Tape in an X pattern around the knuckles for grip protection. Use buddy-taping for injured fingers. Strengthen: rice bucket training (insert hand, rotate) and towel pull-ups. Accept that minor finger injuries are common in gi BJJ — don't train through sharp pain.</p>"
+   ]
+  },
+  {
+   "heading": "Neck & Spine Care",
+   "id": null,
+   "blocks": [
+    "<p>Build neck strength: wrestlers' bridge, neck harness work, isometric holds. Master the defensive tuck — chin to chest during takedowns and scrambles. Never 'dead weight' your neck in bad positions. Build thoracic extension mobility to reduce cervical strain during guard play.</p>"
+   ]
+  },
+  {
+   "heading": "General Prevention Principles",
+   "id": null,
+   "blocks": [
+    "<p>Tap early and tap often — no technique is worth a torn ligament. Signal verbally when tapping is physically impossible. Avoid training with ego-driven partners during high-injury-risk situations. Warm up every session with 10 minutes of joint-specific movement. Sleep 7–9 hours: 80% of soft tissue repair happens during sleep.</p>",
+    "<p>🏆 Master These Techniques — Code BJJWIKI = 20% off</p>"
+   ]
+  },
+  {
+   "heading": "❓ FAQ",
+   "id": null,
+   "blocks": [
+    "<p>What is the most common BJJ injury?</p>",
+    "<p>Knee injuries are the most common serious BJJ injuries, followed by finger sprains and rib injuries. Tapping early on leg locks and training with controlled partners significantly reduces risk.</p>",
+    "<p>How do I train BJJ with an injury?</p>",
+    "<p>Identify what motions aggravate the injury. Most BJJ injuries allow some training — e.g. a shoulder injury may still allow guard work; a knee injury may allow upper body techniques. Communicate injuries to your training partners.</p>",
+    "<p>How long does it take to recover from a BJJ knee injury?</p>",
+    "<p>Minor sprains: 2–4 weeks. MCL tear: 4–8 weeks. ACL tear (without surgery): 6–12 months return to grappling; with surgery: 9–12 months. Always follow a physiotherapist's guidance.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do my knees feel sore after BJJ classes and how can I prevent knee pain when training BJJ Injury Prevention: Train Smarter, Last Longer?",
+   "a": "Knee pain often stems from improper weight distribution and twisting forces. Ensure your knees track over your toes during movements like shrimping and bridging, and avoid forcing joint locks by applying pressure with your limbs rather than your hips and core."
+  },
+  {
+   "q": "How can I avoid shoulder injuries when I'm getting armbarred or kimura'd in BJJ Injury Prevention: Train Smarter, Last Longer?",
+   "a": "To protect your shoulders, focus on keeping your elbow tucked close to your body when defending submissions. This prevents hyperextension by keeping the humerus aligned with the torso and reducing the leverage an opponent can apply to the joint."
+  },
+  {
+   "q": "I keep getting a stiff neck after BJJ training, what are the best ways to prevent neck strain during BJJ Injury Prevention: Train Smarter, Last Longer?",
+   "a": "Neck stiffness is frequently caused by uncontrolled head movements and excessive pressure. Maintain a strong posture by tucking your chin to your chest, especially when in guard or defending submissions, and avoid letting your head be used as a lever."
+  }
+ ],
+ "videos": [
+  "KPWIRvqo8Qk"
+ ],
+ "related": [
+  "bjj-warm-up-routine",
+  "bjj-cool-down-recovery",
+  "bjj-strength-training",
+  "bjj-conditioning-workout",
+  "bjj-injury-prevention-guide",
+  "bjj-injury-prevention-training",
+  "bjj-knee-injury-prevention",
+  "bjj-stalling-prevention",
+  "bjj-injury-from-submissions",
+  "bjj-submission-prevention",
+  "bjj-injury-recovery"
+ ],
+ "notes": {},
+ "source_sha1": "5ba1528e8b827706f58924df92f9c3b791297e28"
+}

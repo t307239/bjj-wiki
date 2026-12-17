@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "elbow-knee-escape",
+ "lang": "en",
+ "title": "Elbow-Knee Escape: White Belt Biomechanical Guide",
+ "description": "Master the Elbow-Knee Escape with this biomechanically precise guide for BJJ white belts. Learn safe execution and common pitfalls.",
+ "noindex": false,
+ "h1": "Elbow-Knee Escape: A White Belt's Biomechanical Guide",
+ "category": [
+  "Escape"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Elbow-Knee Escape is a foundational movement initiated from a controlled position, typically <a href=\"../en/closed-guard.html\">Closed Guard</a>, to create space and improve your guard.</p>",
+    "<p>White belts often struggle due to a lack of understanding of leverage and hip mechanics, leading to ineffective or injurious attempts.</p>",
+    "<p>The core principle is generating forward momentum by driving your hips while simultaneously extending your knees to create a wedge.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Assume a closed guard position, with your opponent inside your legs.</li><li>Establish a strong grip on both of your opponent's wrists, palms facing you, thumbs on top.</li><li>Slightly arch your lower back and drive your hips upwards, creating a small gap.</li><li>Simultaneously, drive your knees forward and slightly outward, aiming to trap your opponent's arms between your shins and thighs.</li><li>As your knees drive forward, extend your legs to create a wedge, pushing your opponent away.</li><li>Maintain the wrist grips and continue to drive your hips forward to create maximum separation.</li><li>Once sufficient space is created, begin to shift your weight and posture up to transition to a more advantageous position.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Trying to 'push' your opponent away with your hands while your legs are too tight: This can hyperextend your elbows or cause shoulder impingement due to the shearing force.</li><li>Correct movement: Focus on hip drive and knee extension to create the space, keeping your arms relatively straight but not locked.</li><li>Arching your back excessively without hip drive: This puts undue stress on your lumbar spine and can lead to strains.</li><li>Correct movement: Initiate the movement from your hips, driving them up and forward, then arching your back as a secondary effect.</li><li>Allowing your knees to collapse inward during the extension: This can lead to knee valgus stress, potentially damaging the MCL or ACL.</li><li>Correct movement: Actively drive your knees outward and forward, maintaining a strong, stable knee joint.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling (0% resistance): Practice the hip drive and knee extension motion without an opponent for 20 repetitions.</li><li>Partner drill - static hold (25% resistance): Your partner holds a neutral posture. Practice establishing grips, hip drive, and knee extension for 10 repetitions per side.</li><li>Partner drill - light pressure (50% resistance): Your partner offers minimal resistance, allowing you to execute the escape. Focus on creating space. 5 repetitions per side.</li><li>Partner drill - controlled guard retention (75% resistance): Your partner attempts to maintain their position within your guard, allowing you to practice the escape when they are static. 5 repetitions per side.</li><li>Situational drilling (90% resistance): Your partner is in a common guard retention scenario (e.g., trying to pass). Initiate the elbow-knee escape when the opportunity arises. 3 repetitions per side.</li><li>Live rolling (100% resistance): Apply the elbow-knee escape during sparring when you find yourself in a compromised guard position. Focus on timing and execution. 5 attempts.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent has established a strong cross-collar and sleeve grip in your closed guard, preventing posture up.</li><li>Opponent is attempting to 'stack' you in your closed guard, driving their weight forward.</li><li>You feel your guard is becoming too compressed and you need to create immediate space to re-establish your guard.</li><li>PRIMARY COUNTERS:</li><li>Framing with forearms and hips: If your opponent anticipates the escape and drives forward, use your forearms to frame against their chest and drive your hips back, preventing them from completing the escape.</li><li>Shrimping to create distance: If the elbow-knee escape is initiated but not fully effective, immediately shrimp your hips away to create space and defend your posture.</li><li>Guard retention grip fighting: If your opponent is actively grip fighting to prevent the escape, focus on breaking their grips first before attempting the elbow-knee escape.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my lower back hurt when I try the Elbow-Knee Escape?",
+   "a": "Your lower back pain is likely due to excessive arching without sufficient hip drive. Instead of just arching your back, focus on actively lifting and driving your hips upwards and forwards first. This generates the primary leverage, and the back arch becomes a secondary, less stressful movement. Ensure you're not overextending your lumbar spine."
+  },
+  {
+   "q": "How can I Elbow-Knee Escape against a much bigger opponent?",
+   "a": "Against a larger opponent, leverage is paramount. Focus on the timing of your hip drive; initiate it just as they are about to commit their weight forward. Use the elasticity of your legs to create the wedge. Instead of trying to push their entire body away, aim to create just enough space to hip escape or transition to a better guard, like <a href=\"../en/half-guard.html\">Half Guard</a> or open guard."
+  },
+  {
+   "q": "When is the best time to use the Elbow-Knee Escape, not just any escape?",
+   "a": "The Elbow-Knee Escape is most effective when your opponent has settled into a position where they are controlling your legs tightly, and you need to create immediate separation to prevent them from advancing their position. It's particularly useful when they are attempting to stack or when their weight is directly over your hips, making other escapes difficult."
+  }
+ ],
+ "videos": [
+  "uai1XFxjfow"
+ ],
+ "related": [
+  "shrimp-escape",
+  "bridge-and-roll",
+  "closed-guard",
+  "guard-pass",
+  "hip-bump-sweep"
+ ],
+ "notes": {},
+ "source_sha1": "2db67b86723bd57934212e6194cba7856cf4c9ae"
+}

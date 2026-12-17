@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-break-guide",
+ "lang": "en",
+ "title": "Guard Break Guide | BJJ App Wiki",
+ "description": "How to break closed guard in BJJ: standing break, knee break, posture techniques, and connecting guard breaks to passing systems.",
+ "noindex": false,
+ "h1": "💥 Guard Break Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Breaking closed guard is the first challenge of the top game — a reliable guard break is the foundation of your passing game and determines how quickly you can advance to dominant positions.</p>"
+   ]
+  },
+  {
+   "heading": "Why Guard Breaking Matters",
+   "id": null,
+   "blocks": [
+    "<p>Closed guard prevents you from passing. Until you break the guard, you are limited in the attacks you can attempt and vulnerable to submissions and sweeps from below. A reliable, safe guard break is the first technical skill you need to develop for top game.</p>"
+   ]
+  },
+  {
+   "heading": "Standing Guard Break",
+   "id": null,
+   "blocks": [
+    "<p>The most reliable guard break: place both hands on the hips, posture up to prevent guillotine access, stand up (one foot at a time), place one knee on the mat inside the guard, apply controlled downward pressure on one thigh with your forearm to force the guard to open. Then transition into your passing game.</p>"
+   ]
+  },
+  {
+   "heading": "Knee-in Guard Break",
+   "id": null,
+   "blocks": [
+    "<p>Without standing: from guard bottom, push both knees to the mat (one at a time), sit up tall, insert one knee between your opponent's legs near the hip, apply outward rotation pressure on their leg to force the guard open. This is a lower-risk option against dangerous guard players who might capitalize on the standing position.</p>"
+   ]
+  },
+  {
+   "heading": "Posture Fundamentals",
+   "id": null,
+   "blocks": [
+    "<p>Effective posturing is the prerequisite for guard breaking: head up, back straight, elbows in (not wide), hips forward. Against a strong closed guard, keep one hand on the collar to prevent chokes, one on the bicep to prevent submissions. Maintain pressure down to compress their hips.</p>"
+   ]
+  },
+  {
+   "heading": "Connecting Break to Pass",
+   "id": null,
+   "blocks": [
+    "<p>Guard breaking and passing should be one fluid motion — the moment the guard opens, immediately transition to your preferred pass: stack pass (when guard opens sitting down), torreando (when standing), knee slice (when kneeling). Hesitation after breaking gives them time to recompose guard or attack.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the safest guard break for a white belt?",
+   "a": "The standing guard break is the safest for beginners because you can see the submissions coming and have more reaction time. Keep your posture and avoid reaching across the body. The main danger is the triangle when you lift your arm — keep the far arm posted on the hip."
+  },
+  {
+   "q": "How do I break a flexible person's guard?",
+   "a": "Flexible guards are tight because of flexibility, not strength. Use the standing break rather than the knee break (flexibility helps them maintain closed guard on the ground). From standing, the physics of their leg position is harder to maintain."
+  },
+  {
+   "q": "Can I attack while in closed guard?",
+   "a": "Yes — if you have good posture, you can attack with: standing up to create passes, wrist locks when they over-grip, posture-down attacks (head and arm choke), and leg locks if they reach for sweeps. However, the primary goal is to break the guard, not to submit from inside it."
+  },
+  {
+   "q": "I'm struggling to get past my opponent's legs when they have a closed guard, what are the most important body mechanics to focus on for a successful 💥 Guard Break Guide?",
+   "a": "To effectively break closed guard, you need to control their hips and knees. Drive your hips down while simultaneously using your forearms to pry open their knees, creating space to pass. Focus on keeping your chest connected to their chest to prevent them from re-establishing the guard."
+  },
+  {
+   "q": "When I try to 💥 Guard Break Guide against a much larger opponent, they just seem to muscle through my attempts, what specific leverage points should I be using to overcome their size advantage?",
+   "a": "Against a larger opponent, leverage is key. Instead of trying to overpower them, focus on breaking their posture by pulling their head towards your chest while driving your hips down to their feet, creating an angle. This disrupts their base and makes it harder for them to use their weight."
+  },
+  {
+   "q": "I keep getting my arms stuck or swept when I attempt to 💥 Guard Break Guide from side control, what are the common biomechanical mistakes I should avoid?",
+   "a": "A common mistake is overextending your arms, leaving them vulnerable to sweeps. Instead, keep your elbows tucked close to your body and maintain pressure through your chest and hips. Focus on driving your shoulder into their hip to control their base and prevent them from creating space to shrimp."
+  },
+  {
+   "q": "What's the most common mistake people make when trying to break guard?",
+   "a": "A common mistake is relying too much on brute strength instead of proper leverage and timing. Many also forget to control the opponent's hips and posture effectively, allowing them to maintain their guard."
+  },
+  {
+   "q": "How can I prevent my opponent from recovering their guard after I've broken it?",
+   "a": "Once you break the guard, focus on maintaining control of their hips and legs while simultaneously advancing your position. Pinning their legs or using knee-on-belly can be effective ways to prevent them from re-establishing their guard."
+  },
+  {
+   "q": "Are there specific guard breaks that work better against certain guard types like closed guard or spider guard?",
+   "a": "Yes, absolutely. For closed guard, techniques like the 'S-mount' or 'knee slide' are often effective. Against open guards like spider guard, controlling the grips and breaking the leg posts is paramount before attempting to pass."
+  }
+ ],
+ "videos": [
+  "otskR_OjuBU"
+ ],
+ "related": [
+  "bjj-top-game-guide",
+  "bjj-passing-styles-guide",
+  "bjj-submission-chain-guide",
+  "bjj-high-percentage-attacks",
+  "bjj-back-attacks-guide",
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "663367416c3c0541a055a4c7fc99b5f0c617b18a"
+}

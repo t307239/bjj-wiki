@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "slug": "knee-bar",
+ "lang": "en",
+ "title": "Knee Bar BJJ: White Belt Biomechanical Guide",
+ "description": "Learn the biomechanically sound Knee Bar for BJJ white belts. Understand setup, execution, injury risks, and drills for safe progression.",
+ "noindex": false,
+ "h1": "Knee Bar: A White Belt's Biomechanical Guide",
+ "category": [
+  "Leg Lock"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Knee Bar is a leg lock targeting the opponent's knee joint, typically initiated from dominant positions like <a href=\"../en/side-control.html\">Side Control</a> or mount. It aims to hyperextend the knee, forcing a submission.</p>",
+    "<p>White belts often struggle by applying force incorrectly, leading to ineffective attempts or injury. They might prioritize hip movement over precise limb control, missing the leverage points.</p>",
+    "<p>The key mechanical insight is isolating the opponent's leg and using your hips as a fulcrum to create a straight-line extension force on the tibia against the femur.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From Side Control, secure your opponent's leg by placing your forearm on the outside of their thigh and your other hand gripping their ankle. Ensure your hips are tight to their body.</li><li>Shift your weight to your left hip, creating a base and preventing them from turning in. Your right leg should remain extended, pinning their hip.</li><li>Begin to swing your right leg over their hip, aiming to place it on the outside of their torso, perpendicular to their body.</li><li>As your right leg swings over, bring your opponent's leg towards your chest. Your left hand maintains the ankle grip, and your right hand grips your own left shin.</li><li>Sit back, lifting your hips. Your chest should be in contact with their thigh, and your left shin should be against the back of their thigh.</li><li>Drive your hips upwards and slightly forward, creating a straight line of force. Your grip on your shin prevents their leg from escaping.</li><li>Maintain a tight frame with your arms. Your head should be down, looking towards their feet, to prevent them from stacking you.</li><li>Apply pressure by squeezing your knees together and extending your hips. The force is directed into the knee joint by hyperextending the tibia.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Incorrectly trying to 'pull' their leg towards you with your hands without establishing proper hip control. This can cause hyperextension or a twisting injury to the opponent's knee ligament (ACL, MCL) or ankle.</li><li>Failing to keep your own hips elevated and instead leaning back too far, allowing the opponent to stack you. This can lead to a direct knee injury to yourself from the pressure.</li><li>Not isolating the leg, allowing the opponent to roll or spin out, potentially causing a knee injury to yourself from uncontrolled limb movement.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the hip shift and leg swing over the opponent's hip without a partner. Focus on smooth transitions. (50 reps)</li><li>Partner drill (no resistance): Partner lies on their back. You practice the full setup and finish from side control, partner offering no resistance. (20 reps per side)</li><li>Partner drill (light resistance): Partner attempts to defend by posturing up slightly or trying to turn. You focus on maintaining control and hip pressure. (20 reps per side, 25% resistance)</li><li>Partner drill (moderate resistance): Partner actively tries to escape by bridging or turning. Focus on maintaining the hip frame and leg isolation. (15 reps per side, 50% resistance)</li><li>Live rolling (controlled): Attempt the Knee Bar from side control in a controlled rolling scenario. Focus on correct setup and timing, not necessarily finishing. (5 attempts per rolling session)</li><li>Live rolling (full): Attempt the Knee Bar during regular rolling, focusing on safe execution and recognizing tap-out signals. (As opportunities arise, 100% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When you have established a strong side control position and the opponent's leg is accessible.</li><li>When the opponent attempts to bridge or shrimp out, creating an opening for leg isolation.</li><li>During transitions where the opponent exposes their leg while trying to recover guard.</li><li>PRIMARY COUNTERS:</li><li>Hip Escape and Turn-In: If the opponent attempts the Knee Bar from side control, immediately hip escape away and turn your body into their leg, creating a strong base and breaking the angle.</li><li>Straighten and Posture Up: If the Knee Bar is being applied, actively try to straighten your leg and posture up, driving your hips forward to relieve pressure. Use your free leg to push against their hips.</li><li>Roll Through: In some situations, a controlled roll in the direction of the submission can relieve pressure and allow you to escape the hold.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I try to do a Knee Bar from guard?",
+   "a": "Your knee likely hurts because you are not isolating the opponent's leg correctly. Instead of focusing on the hip-to-ankle connection and creating a straight line of force, you might be bending their knee or twisting it. Ensure your hips are driving forward and your shins are creating a perpendicular angle to their thigh, locking their tibia against your chest."
+  },
+  {
+   "q": "How do I do a Knee Bar against a much bigger opponent?",
+   "a": "Against a bigger opponent, precision is para<a href=\"../en/mount.html\">Mount</a>. Focus on securing their leg tightly, specifically their ankle and thigh, to prevent them from using their size advantage to muscle out. Your hip pressure needs to be exact, creating a solid fulcrum. Prioritize control over raw power; a smaller, precise Knee Bar is more effective than a large, sloppy one."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "heel-hook",
+  "inside-heel-hook",
+  "outside-heel-hook",
+  "toe-hold",
+  "calf-slicer",
+  "closed-guard",
+  "side-control",
+  "leg-drag-pass"
+ ],
+ "notes": {},
+ "source_sha1": "edbd80f263f2a867af6e6710682bbc1055cfb06f"
+}

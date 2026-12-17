@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "slug": "bjj-50-50-guard-guide",
+ "lang": "en",
+ "title": "BJJ 50/50 Guard Guide — Leg Lock Entries and Heel Hook Attacks",
+ "description": "Complete guide to BJJ 50/50 guard — the leg entanglement mechanics, heel hook attacks, inside and outside position, and competition strategy.",
+ "noindex": false,
+ "h1": "",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": "What Is 50/50 Guard?",
+   "id": null,
+   "blocks": [
+    "<p>The 50/50 is a mutual leg entanglement where both players have their legs entangled in equal (50/50) control. It originated as a guard position but became the foundation of modern leg lock systems, particularly the heel hook. The 50/50 is dominant in submission-only and ADCC competition.</p>"
+   ]
+  },
+  {
+   "heading": "The 50/50 Geometry",
+   "id": null,
+   "blocks": [
+    "<p>In 50/50: your inside leg hooks between their legs, your outside leg hooks over their hip. Your inside position (controlling their inside space) is advantageous. Their inside position mirrors yours. The battle is for inside position — the player with inside advantage has the heel hook and back take options.</p>",
+    "<h3>Inside vs. Outside 50/50</h3>",
+    "<ul><li>Inside 50/50: your knee points toward their hip — heel hook accessible</li><li>Outside 50/50: your knee points away — defensive only</li><li>Inside heel hook from 50/50: heel hook the inside (most dangerous heel hook)</li><li>Transition to saddle (ashi garami): step over to single-leg X for better control</li></ul>"
+   ]
+  },
+  {
+   "heading": "Heel Hook from 50/50",
+   "id": null,
+   "blocks": [
+    "<p>From inside 50/50: secure the heel with a figure-four grip (not wrist-to-wrist), maintain knee alignment (knee should not twist), and internally rotate the heel toward the mat. The inside heel hook creates high rotational force — apply slowly and with control.</p>"
+   ]
+  },
+  {
+   "heading": "Back Take from 50/50",
+   "id": null,
+   "blocks": [
+    "<p>When the opponent defends the heel hook by straightening the leg, the back take opens: hip over their leg, sit up, establish back control. The 50/50 back take is one of the most reliable back takes in no-gi BJJ.</p>",
+    "<p><strong>🥋 Pro Tip:</strong> The 50/50 requires understanding injury mechanics before drilling. The inside heel hook creates force that can damage the knee before pain signals. Tap immediately when the hook is set — this is a position where ego literally gets people hurt.</p>"
+   ]
+  },
+  {
+   "heading": "50/50 in Competition",
+   "id": null,
+   "blocks": [
+    "<p>In IBJJF gi competition, heel hooks are illegal. The 50/50 is primarily a no-gi and submission-only weapon. In points competitions, the 50/50 is sometimes used to stall — be aware of stalling penalties when holding without advancing.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is 50/50 guard dangerous to train?",
+   "a": "It requires proper instruction and a reliable tap reflex. The inside heel hook can damage the knee before significant pain — always tap when the hook is established, not when it hurts. Train with trusted partners."
+  },
+  {
+   "q": "What is the difference between inside and outside 50/50?",
+   "a": "Inside 50/50 has your knee pointing toward their hip — this gives access to the heel hook and back take. Outside 50/50 is the defensive version. Always fight for inside position."
+  },
+  {
+   "q": "Is 50/50 used in gi BJJ competition?",
+   "a": "In IBJJF gi competition, heel hooks are illegal, which significantly limits 50/50 effectiveness. It is primarily a no-gi and submission-only weapon. In gi, it is sometimes used for stalling or as a takedown setup."
+  },
+  {
+   "q": "When I'm in the 50/50 guard and trying to attack a heel hook, why does my opponent seem to be able to just shrimp away and escape my leg entanglement?",
+   "a": "Your opponent is likely escaping by creating space with their hips, effectively 'shrimping' to break the connection. To counter this, you need to maintain a tight hip-to-hip connection, ensuring your shin is actively pressing into their hip crease and your foot is controlling their ankle to prevent them from generating that space."
+  },
+  {
+   "q": "How can I effectively attack a heel hook from the 50/50 guard when my opponent is much bigger and stronger than me?",
+   "a": "Against a larger opponent, focus on using your hips to drive into their hip, creating a strong base and preventing them from posturing up. Once you have the leg, use your shoulder to drive into their hamstring, creating a fulcrum that allows you to apply pressure with your hips and finish the heel hook."
+  },
+  {
+   "q": "I'm having trouble isolating my opponent's heel in the 50/50 guard; my legs feel tangled and I can't get a good grip for the heel hook. What am I doing wrong biomechanically?",
+   "a": "You're likely not creating enough internal rotation in your opponent's hip. To fix this, actively drive your knee into their hamstring while simultaneously pulling their heel towards your chest with your arm, ensuring your forearm is cupping their heel and your bicep is pressing against their calf to create the necessary leverage."
+  },
+  {
+   "q": "What are the main risks of attacking from the 50/50 guard?",
+   "a": "The primary risks involve exposing your own leg to a counter-attack if your opponent can invert or escape the entanglement. There's also the danger of being swept or losing position if the submission isn't secured quickly."
+  },
+  {
+   "q": "How do I transition to other submissions if the heel hook isn't available from the 50/50?",
+   "a": "From the 50/50, you can often transition to an inside heel hook if your opponent turns away, or attempt to pass their guard if they posture up and try to defend. Some practitioners also work towards a toe hold or even a kneebar if the opportunity arises."
+  },
+  {
+   "q": "What are the key principles for maintaining control in the 50/50 guard?",
+   "a": "Maintaining tight control of your opponent's heel and ankle is paramount, preventing them from turning or escaping. You also need to manage your own body weight and hip position to avoid giving them leverage to sweep or counter your submission attempt."
+  }
+ ],
+ "videos": [
+  "PakIjCVPq6A"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-strategy"
+ ],
+ "notes": {},
+ "source_sha1": "0f09adc4db1a72960b190d2aeb14aaff9ced5c3b"
+}

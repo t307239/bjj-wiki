@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "slug": "bjj-weight-cutting",
+ "lang": "en",
+ "title": "BJJ Weight Cutting Guide — Safe Rehydration & Competition Prep",
+ "description": "Science-based BJJ weight cutting guide. Safe water cut, rehydration protocol, and day-of-weigh-in nutrition strategies.",
+ "noindex": false,
+ "h1": "BJJ Weight Cutting: The Complete Competition Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Weight cutting is one of the most misunderstood aspects of BJJ competition. Done right, it gives you a size advantage. Done wrong, it tanks your performance and risks your health. Here's the science-backed approach.</p>"
+   ]
+  },
+  {
+   "heading": "How Much Should You Cut?",
+   "id": null,
+   "blocks": [
+    "<p>Most competitive grapplers cut 3–5% of body weight. Cutting beyond 8% significantly impairs strength, endurance, and cognitive function. Calculate your natural walk-around weight vs. your target division weight.</p>"
+   ]
+  },
+  {
+   "heading": "The Water Cut Protocol",
+   "id": null,
+   "blocks": [
+    "<p>7 days out: reduce sodium and carbs to decrease water retention. 3 days out: limit water to 1.5–2L/day. 24–36 hours out: moderate restriction, hot baths/sauna for 30–45 min sessions. Never cut more than 4–5 kg of water weight.</p>"
+   ]
+  },
+  {
+   "heading": "Rehydration After Weigh-In",
+   "id": null,
+   "blocks": [
+    "<p>Rehydration window = time between weigh-in and match. 2+ hours: drink 500ml–1L per kg cut, consume electrolytes (sodium, potassium, magnesium), eat easily digestible carbs (rice, banana, sports drink). Less than 1 hour: sip electrolyte drinks only.</p>"
+   ]
+  },
+  {
+   "heading": "Day-Of Nutrition",
+   "id": null,
+   "blocks": [
+    "<p>Pre-match meal 2–3 hours before: 200–300g carbs + 30g protein + minimal fat. 30 min before: banana or small handful of dates + 250ml water. Avoid: high-fiber foods, dairy, fried food.</p>"
+   ]
+  },
+  {
+   "heading": "Red Flags — When to Stop",
+   "id": null,
+   "blocks": [
+    "<p>Dizziness during the cut, heart palpitations, confusion, inability to urinate — these are signs of dangerous dehydration. Abort the cut immediately.</p>",
+    "<p>🏆 Level Up Your Competition Game — Use code BJJWIKI for 20% off</p>"
+   ]
+  },
+  {
+   "heading": "❓ FAQ",
+   "id": null,
+   "blocks": [
+    "<p>Is weight cutting safe for BJJ?</p>",
+    "<p>When done conservatively (under 5% of body weight, with adequate rehydration time), water-based cuts are manageable. Avoid extreme cuts and never compete severely dehydrated.</p>",
+    "<p>How long does rehydration take?</p>",
+    "<p>For a 3–4 kg water cut with 12+ hours to rehydrate, you can restore most performance. The minimum recommended rehydration window is 2 hours.</p>",
+    "<p>What weight class should I compete at?</p>",
+    "<p>Compete as close to your natural weight as possible. A well-hydrated athlete at their natural weight outperforms a poorly-rehydrated athlete cutting 10%+.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my neck feel sore after attempting the 'BJJ Weight Cutting: The Complete Competition Guide' technique, especially when my training partner is resisting?",
+   "a": "Neck soreness often arises from hyperextension or excessive flexion when your training partner's head creates a fulcrum against your spine. To mitigate this, maintain a neutral cervical spine by engaging your deep neck flexors and ensuring your chin is tucked, preventing the head from being pushed too far back or forward."
+  },
+  {
+   "q": "How can I effectively execute the 'BJJ Weight Cutting: The Complete Competition Guide' when my opponent is significantly larger and stronger than me?",
+   "a": "Against a larger opponent, leverage is paramount. Focus on using your hips to generate power and create angles, rather than relying on brute strength; drive your hips into your opponent's center of mass to unbalance them and create openings for the technique's execution."
+  },
+  {
+   "q": "What is the most common mistake beginners make when trying to apply the 'BJJ Weight Cutting: The Complete Competition Guide' and how can I avoid it?",
+   "a": "A common mistake is using too much upper body strength and not engaging the core and hips sufficiently. To correct this, actively drive through your heels, keeping your spine aligned and your core braced, allowing your hips to do the primary work of generating the explosive movement required for the technique."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-competition-guide",
+  "bjj-diet-nutrition",
+  "bjj-training-tips",
+  "bjj-adcc-rules-complete",
+  "adcc-rules",
+  "bjj-competition-anxiety-guide",
+  "bjj-belt-system",
+  "bjj-bottom-game-mastery",
+  "bjj-cutting-weight-bjj",
+  "bjj-competition-weight-cutting",
+  "bjj-weight-distribution-guide",
+  "bjj-weight-classes-guide",
+  "bjj-weight-class-bjj",
+  "bjj-weight-advantage-bjj"
+ ],
+ "notes": {},
+ "source_sha1": "894c958bc0d6ac126dc95d32ebe56dcaa90944ec"
+}

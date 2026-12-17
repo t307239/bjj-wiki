@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-tournament-preparation",
+ "lang": "en",
+ "title": "BJJ Tournament Preparation: The Complete Pre-Competition Guide | BJJ App Wiki",
+ "description": "Complete BJJ tournament prep: training taper, weight management, mental readiness, gear checklist, and day-of strategy.",
+ "noindex": false,
+ "h1": "🏆 BJJ Tournament Preparation Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Complete pre-competition guide: taper, weight, mental prep, and day-of strategy.</p>"
+   ]
+  },
+  {
+   "heading": "The 4-Week Tournament Prep Timeline",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Week</th><th>Focus</th><th>Training Intensity</th></tr><tr><td>Week 4 (out)</td><td>Base fitness, technique sharpening</td><td>High — full volume</td></tr><tr><td>Week 3</td><td>Competition-specific drilling</td><td>High — live rounds</td></tr><tr><td>Week 2</td><td>Taper begins, rest increases</td><td>Moderate — reduce volume</td></tr><tr><td>Week 1</td><td>Light technical work, mental prep</td><td>Low — stay sharp, stay fresh</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Training Taper Strategy",
+   "id": null,
+   "blocks": [
+    "<p>The biggest mistake competitors make is training too hard the week before a tournament. Fitness built over months doesn't disappear in a week — but accumulated fatigue does. Reduce volume by 40-50% in the final week while maintaining intensity of the rounds you do have.</p>"
+   ]
+  },
+  {
+   "heading": "Game Plan Development",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Identify your A-game:</strong> 2-3 high-percentage techniques you can hit from any position</li><li><strong>Entry sequences:</strong> How you get to your favorite positions from standing and guard</li><li><strong>Counters:</strong> What you do when your A-game is shut down</li><li><strong>Stalling prevention:</strong> Know the point system — never let yourself go down on points</li></ul>",
+    "<p><strong>💡 Competition mindset:</strong> Focus on executing your game plan, not on winning. Outcomes follow process.</p>"
+   ]
+  },
+  {
+   "heading": "Day-of Tournament Checklist",
+   "id": null,
+   "blocks": [
+    "<ul><li>Gi (washed, passes weight requirements)</li><li>Belt (your current rank)</li><li>Rash guard and shorts (under gi)</li><li>Extra gi in case of disqualification</li><li>Food and water for between matches</li><li>Foam roller / resistance bands for warm-up</li><li>ID and registration confirmation</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Tournament Preparation",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How early should I arrive at a BJJ tournament?",
+   "a": "Arrive at least 90 minutes before your division is scheduled. You need time to check in, weigh in, warm up, and mentally prepare. Many tournaments run early — being rushed is the worst way to compete."
+  },
+  {
+   "q": "Should I drill or spar the day before a competition?",
+   "a": "Light drilling only — no hard sparring the day before. You want to stay sharp and loose without accumulating any fatigue or injury risk. A 20-30 minute technical session is ideal."
+  },
+  {
+   "q": "How do I handle nerves before competing?",
+   "a": "Pre-competition nerves are normal and actually helpful — they sharpen focus. Deep breathing, visualization of your game plan, and reminding yourself you have trained for this moment are proven techniques."
+  },
+  {
+   "q": "How do I mentally prepare for a BJJ tournament as an advanced competitor?",
+   "a": "Focus on your game plan and trust your training. Visualize success, but also mentally rehearse how you'll handle adversity and setbacks. Maintain a positive mindset and remember why you started training."
+  },
+  {
+   "q": "What are the most crucial physical conditioning aspects for advanced tournament preparation?",
+   "a": "Beyond general fitness, focus on sport-specific endurance, explosive power for takedowns and sweeps, and grip strength. Incorporate interval training and strength exercises that mimic BJJ movements to build resilience and prevent fatigue during matches."
+  },
+  {
+   "q": "How should I adjust my training intensity and focus in the weeks leading up to a major tournament?",
+   "a": "In the final weeks, reduce overall training volume but maintain intensity on specific techniques and sparring. Prioritize rest and recovery to ensure you are physically and mentally sharp. Avoid learning entirely new techniques; instead, refine your existing, high-percentage strategies."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-adcc-rules-complete",
+  "adcc-rules",
+  "bjj-competition-anxiety-guide",
+  "bjj-belt-system",
+  "bjj-bottom-game-mastery",
+  "bjj-mental-preparation",
+  "bjj-tournament-bracket-guide",
+  "bjj-tournament-bracket-strategy",
+  "bjj-tournament-strategy"
+ ],
+ "notes": {},
+ "source_sha1": "f039435ff5a39192f2a3f2512a1b679f896a205a"
+}

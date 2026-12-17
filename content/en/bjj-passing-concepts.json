@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-passing-concepts",
+ "lang": "en",
+ "title": "BJJ Guard Passing Concepts: Pressure, Speed, and Systematic Approach",
+ "description": "The core concepts of BJJ guard passing — pressure vs. speed, weight distribution, leg control, and building a systematic passing game.",
+ "noindex": false,
+ "h1": "BJJ Guard Passing Concepts",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Guard passing is where matches are frequently decided. A practitioner who can consistently pass guard has enormous positional advantage. The concepts underlying passing apply whether you prefer pressure passing, mobility passing, or a combination approach.</p>"
+   ]
+  },
+  {
+   "heading": "The Two Primary Passing Philosophies",
+   "id": null,
+   "blocks": [
+    "<p><strong>Pressure passing</strong> uses weight, body position, and friction to immobilize the guard player and create pass opportunities. The knee slice, double underhooks, and torreando fall into this category. Pressure passing suits stockier, stronger practitioners and works exceptionally well against flexible guard players. <strong>Mobility passing</strong> uses speed, angle changes, and hip mobility to navigate the guard. Leg drag, over-under, and bullfighter passes fall here. Mobility passing suits athletic, fast practitioners and works better against heavy pressure defenders.</p>"
+   ]
+  },
+  {
+   "heading": "Breaking Grips and Frames",
+   "id": null,
+   "blocks": [
+    "<p>Before any pass can begin, the guard player's connection must be broken. Their frames (knee in hips, bicep frame) and grips (sleeve, collar, pants) maintain the relationship that allows guard retention. Grip fighting before the pass — breaking sleeve grips, knee frames, and collar connections — is the prerequisite for most passing attempts.</p>",
+    "<p><strong>💡 Passing Principle:</strong> You cannot pass while remaining in the guard player's frame. The sequence is always: break connection → create angle → pass. Attempting to pass through an intact frame wastes energy.</p>"
+   ]
+  },
+  {
+   "heading": "Weight Distribution and Base",
+   "id": null,
+   "blocks": [
+    "<p>During pressure passing, your weight must be distributed so that moving you would require the guard player to lift your full body weight. Hips low, chest pressure, controlled weight transfer. During mobility passing, you maintain a more athletic stance — lower body free to move, weight back slightly to enable fast direction changes.</p>"
+   ]
+  },
+  {
+   "heading": "What to Do When They Recover Guard",
+   "id": null,
+   "blocks": [
+    "<p>The guard player will recover — that's expected. The question is whether you maintain your angle or reset. The highest-level passing involves chaining passes: when they block the knee slice with a frame, immediately transition to a leg drag or torreando; when they re-guard one side, immediately attack the other. Linked passes prevent recovery and exhaust the guard player's defensive resources.</p>"
+   ]
+  },
+  {
+   "heading": "Passing in the Gi vs. No-Gi",
+   "id": null,
+   "blocks": [
+    "<p>Gi passing relies heavily on collar and sleeve grips to establish control before passing. No-gi passing relies more on underhooks, wrist control, and body lock. The conceptual principles (break frames, create angle, weight distribution) are identical; the grip mechanics change. Practitioners who understand the concepts adapt quickly between formats.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are the most important concepts to focus on when passing guard?",
+   "a": "Key concepts include maintaining a strong base, controlling your opponent's hips and legs, and creating angles to advance your position. Pressure and consistent movement are crucial to prevent them from re-guarding."
+  },
+  {
+   "q": "How do I deal with someone who has a very tight closed guard?",
+   "a": "For closed guard, focus on breaking the posture and separating the knees. Techniques like the knee slide pass or the toreando pass, when executed with proper hip control and leg pummeling, can be effective."
+  },
+  {
+   "q": "What's the difference between pressure passing and speed passing?",
+   "a": "Pressure passing involves using your weight and body control to systematically dismantle the guard, often by slowly advancing and maintaining control. Speed passing relies on quick movements, explosive changes in direction, and often uses misdirection to bypass the guard before they can react."
+  },
+  {
+   "q": "Why do I keep getting stuck in my opponent's guard when I try to pass, and what specific body mechanics can I use to break their grips and create space?",
+   "a": "Your hips are likely too high, allowing them to maintain hip connection. To break grips, use your forearms to create shear force against their wrists, driving your elbows down and away from their body while simultaneously driving your hips forward to close the distance and break their leg control."
+  },
+  {
+   "q": "How can I effectively pass a closed guard as a smaller white belt against a larger opponent who is strong and heavy?",
+   "a": "Focus on controlling their posture by driving your chest into their sternum, preventing them from bridging or generating power. Then, use your shoulder to apply downward pressure on one of their knees while using your opposite arm to hook their ankle and pull it across your body, breaking the guard with a hip-to-hip connection."
+  },
+  {
+   "q": "When I attempt leg drags or toreandos, my opponent seems to easily recover their guard. What specific limb control and hip movement am I missing to prevent this?",
+   "a": "You're likely not isolating their leg effectively. When performing a leg drag, ensure your knee is pressed firmly against the back of their thigh to prevent them from shrimping, and use your opposite hand to grip their ankle and pull it towards your hip, creating a strong base. For a toreando, drive your hips low and forward, using your chest to pin their hips while your arms circle around their legs, maintaining constant pressure to prevent recovery."
+  }
+ ],
+ "videos": [
+  "6e_jk7o3Gig"
+ ],
+ "related": [
+  "bjj-ashi-from-passing",
+  "bjj-back-step-pass",
+  "bjj-bullfighter-pass-guide",
+  "bjj-cartwheel-pass-technique",
+  "bjj-counter-leg-drag-pass",
+  "bjj-counter-pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "27f9f3b63cbe1b28670c9608d818d5e5d404b377"
+}

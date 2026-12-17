@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-bad-position-survival",
+ "lang": "en",
+ "title": "Bad Position Survival Guide | BJJ App Wiki",
+ "description": "Escape any bad position: side control, north-south, back control escapes.",
+ "noindex": false,
+ "h1": "Bad Position Survival Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>When in a bad position, your job is surviving, regaining neutral position, or creating opportunities to reverse. Every position has escape routes. The goal is developing reliable escapes for all positions.</p>"
+   ]
+  },
+  {
+   "heading": "Side Control Escapes",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Underhook Escape</strong>: Get arm under opponent's arm, hip escape, bridge to guard.</li><li><strong>Knee Shield</strong>: Block opponent's hip with your knee, create space for half-guard.</li><li><strong>Frame and Rotate</strong>: Frame on opponent's shoulder, rotate toward them, recover guard.</li></ul>"
+   ]
+  },
+  {
+   "heading": "North-South Escapes",
+   "id": null,
+   "blocks": [
+    "<p>North-south is extremely controlling. Escape by bridging, rotating shoulders, and creating hip movement. This position is often temporary; opponent will transition soon.</p>"
+   ]
+  },
+  {
+   "heading": "Back Control Escapes",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Buck and Roll</strong>: Bridge explosively, dislodge hooks, roll toward opponent.</li><li><strong>Sit-Up Escape</strong>: Control opponent's arm, sit up explosively, stand up.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Prevention vs. Escape",
+   "id": null,
+   "blocks": [
+    "<p>Better than escaping bad position is preventing it. Improve guard passing defense, prevent being mounted, avoid transitions into bad positions. Prevention is always better than reaction.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Bad Position Survival?",
+   "a": "Most practitioners develop functional competency with Bad Position Survival within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Bad Position Survival effective for beginners?",
+   "a": "Yes. Bad Position Survival is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Bad Position Survival?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Bad Position Survival?",
+   "a": "BJJ is a linked system. Bad Position Survival flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "Why do I feel like I can't breathe when my training partner gets side control and puts their chest on my face during Bad Position Survival Guide?",
+   "a": "This is likely due to your opponent's shoulder and chest creating a seal against your airway, restricting airflow. To alleviate this, actively try to create space by driving your hips into their torso and framing with your arms to push their weight off your chest, allowing you to breathe."
+  },
+  {
+   "q": "How can I stop my opponent from flattening me out and making it impossible to move my arms when they're in a dominant Bad Position Survival Guide?",
+   "a": "To prevent being flattened, focus on creating a strong base by keeping your hips low and driving them into the mat, making it harder for your opponent to apply downward pressure. Simultaneously, use your forearms to create frames against their hips or shoulders, preventing them from collapsing your posture and trapping your limbs."
+  },
+  {
+   "q": "What's the best way to escape when my training partner is in a tight mount and I can't seem to create any space to move my legs in Bad Position Survival Guide?",
+   "a": "When caught in mount, prioritize hip bridging to create a sudden upward explosion, lifting your opponent's weight off you. As you bridge, simultaneously shrimp your hips out to the side, creating a pocket of space to bring your knee inside and begin to recover guard or escape to a better position."
+  },
+  {
+   "q": "What's the most important thing to remember when you're stuck in a bad position?",
+   "a": "Your primary goal is to survive and prevent the submission. Focus on creating space, maintaining good posture (if possible), and looking for opportunities to improve your position or escape."
+  },
+  {
+   "q": "How can I avoid getting submitted when my opponent has side control and is heavy?",
+   "a": "Try to shrimp away to create space and get your hips back to the mat. Use your arms to frame and create distance, preventing them from sinking their hips or flattening you out."
+  },
+  {
+   "q": "What should I do if I'm stuck in mount and my opponent is about to submit me?",
+   "a": "Your best bet is often to bridge and roll, or to try and buck them off. Focus on explosive movements to disrupt their balance and create an opening to escape or regain guard."
+  }
+ ],
+ "videos": [
+  "tcS7oBdpRW0"
+ ],
+ "related": [
+  "bjj-411-position-guide",
+  "bjj-crossbody-position",
+  "bjj-crucifix-position-system",
+  "bjj-crucifix-position",
+  "bjj-dog-bar-position",
+  "bjj-dogfight-position-guide"
+ ],
+ "notes": {},
+ "source_sha1": "bb49583aaa226d285242ed081eae56c6593b5ab8"
+}
