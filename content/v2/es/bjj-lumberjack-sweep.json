@@ -1,0 +1,60 @@
+{
+  "kind": "sweep",
+  "title": "Barrido lumberjack: cómo barrer a un rival de pie",
+  "description": "El barrido lumberjack es un barrido contra un rival de pie: te sientas, agarras por detrás sus dos talones y empujas hacia delante para que caiga.",
+  "h1": "Barrido lumberjack",
+  "lede": "El barrido lumberjack es un barrido contra un rival de pie: te sientas, agarras por detrás sus dos talones y empujas hacia delante para que caiga hacia atrás. Con los dos pies sujetos, no puede dar un paso atrás para recuperar el equilibrio.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo desde la [guardia sentada](sitting-guard) o la [guardia abierta](open-guard) cuando está de pie frente a ti, por ejemplo después de levantarse para abrir tu guardia cerrada. Sus pies tienen que estar juntos y a tu alcance, y tú tienes que estar sentado, no plano de espaldas."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Siéntate de frente a él con el peso hacia delante y acerca la cadera a sus pies.",
+        "Lleva las dos manos por detrás de sus tobillos y sujeta sus talones. Mantén los codos pegados al cuerpo.",
+        "Apoya el hombro en su cadera o sus muslos, con la cabeza a un lado de su cuerpo.",
+        "Tira de los dos talones hacia ti y empuja hacia delante y hacia arriba con las piernas. No puede dar un paso atrás, así que se sienta en el tatami.",
+        "Síguelo mientras cae. Suelta un talón, sube a las rodillas o a los pies entre sus piernas y asiéntate arriba para pasar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Buscar desde demasiado lejos. Si tienes que estirarte para llegar a los talones, da un paso atrás o te empuja la cabeza hacia abajo.",
+        "Tirar de los talones sin empujar hacia delante. Sin tu hombro empujándolo, simplemente se inclina sobre ti.",
+        "Quedarte sentado después de que caiga. Levántate enseguida, o rehace su guardia."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si te empuja la cabeza hacia abajo y se inclina sobre ti, sube a un [derribo a una pierna](single-leg-takedown) o levántate con una [levantada técnica](technical-standup). Si no puedes acercarte lo suficiente para llegar a los dos talones, échate atrás, pon los pies en su cadera y sus piernas y busca el [barrido trípode](tripod-sweep).",
+        "Si se arrodilla para evitar la caída, sigue sentado y busca el [barrido de cadera](hip-bump-sweep)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Es seguro entrenar el barrido lumberjack?",
+      "a": "Sí, si tu compañero sabe caer. Cae sobre el trasero y la espalda, así que entrénalo despacio al principio y déjale meter la barbilla y hacer la caída."
+    },
+    {
+      "q": "¿Funciona el barrido lumberjack en no-gi?",
+      "a": "Sí. Agarras los talones, no el gi, así que funciona igual con o sin él."
+    },
+    {
+      "q": "¿Cuántos puntos vale un barrido?",
+      "a": "Con las reglas de la IBJJF, un barrido vale 2 puntos si empiezas desde la guardia, terminas arriba y mantienes la posición tres segundos."
+    }
+  ],
+  "related": [
+    "sitting-guard",
+    "tripod-sweep",
+    "open-guard",
+    "hip-bump-sweep"
+  ]
+}

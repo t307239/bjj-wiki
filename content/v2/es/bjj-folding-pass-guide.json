@@ -1,0 +1,52 @@
+{
+  "kind": "pass",
+  "title": "Pase plegando: guía de BJJ paso a paso",
+  "description": "El pase plegando dobla las rodillas del oponente hacia su pecho y las mantiene ahí con tu peso. Paso a paso.",
+  "h1": "Pase plegando",
+  "lede": "El pase plegando dobla las rodillas del oponente hacia su pecho y las mantiene ahí con tu peso, para que su cadera no gire y sus piernas no puedan hacer marco. Luego rodeas sus piernas hasta el control lateral.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo contra la guardia abierta cuando sus rodillas están flexionadas y cerca del cuerpo, o cuando se queda plano para bloquear otro pase. Agarra las dos rodillas o el pantalón a la altura de las rodillas. En no-gi, sujeta la parte de atrás de las rodillas o las espinillas.",
+        "La idea se parece al [pase apilando](stack-pass), pero doblas las dos piernas juntas en vez de subir una pierna a tu hombro."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra sus dos rodillas o las perneras del pantalón y junta sus rodillas.",
+        "Da un paso adelante y lleva sus rodillas hacia su pecho, para que su cadera se levante del tatami.",
+        "Baja el pecho sobre la parte de atrás de sus piernas y mantén la cadera baja, para que el pliegue siga firme.",
+        "Elige un lado y camina con los pies alrededor de sus piernas, manteniendo tu peso sobre él.",
+        "Desliza el pecho de sus piernas a su torso, consigue un cross-face y asiéntate en el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Plegar solo con los brazos. Usa tu peso y tus piernas, o te aleja y vuelve a poner los pies en tu cadera.",
+        "Dejar que el pliegue se afloje mientras rodeas. Su cadera vuelve a bajar y se gira hacia ti para recuperar la guardia.",
+        "Empujar demasiado hacia delante por encima de su cabeza. Puede rodar hacia atrás por encima del hombro y salir."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si separa las rodillas y consigue poner un pie en tu cadera, pasa un brazo por debajo de una pierna y cambia al [pase apilando](stack-pass). Si gira las rodillas hacia un lado, fíjalas ahí y termina con el [pase smash](smash-pass). Si recupera la media guardia, aplástalo con un cross-face y trabaja para liberar la rodilla."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El pase plegando es duro para el cuello de mi compañero?",
+      "a": "Plegar pone peso sobre la parte alta de su espalda y su cuello. Aplícalo de forma progresiva en vez de dejar caer tu peso, y afloja cuando tu compañero dé el tap o diga que pares."
+    }
+  ],
+  "related": [
+    "stack-pass",
+    "smash-pass",
+    "guard-pass",
+    "pressure-pass"
+  ]
+}

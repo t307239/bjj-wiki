@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Toma de espalda en BJJ: de la tortuga al control de espalda",
+  "description": "Una toma de espalda es cualquier movimiento que te deja detrás del oponente con control de su tren superior. Cómo tomar la espalda desde la tortuga.",
+  "h1": "Toma de espalda",
+  "lede": "Una toma de espalda es cualquier movimiento que te deja detrás del oponente con control de su tren superior y tus ganchos puestos. Esta página trata la versión más común: tomar la espalda desde la tortuga con un agarre de cinturón de seguridad.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Estás al lado o detrás del oponente mientras está en [tortuga](turtle-position), apoyado en manos y rodillas. Intenta levantarse, rodar de vuelta a la guardia o quedarse cerrado y esperar.",
+        "Pon el pecho sobre su espalda antes de pensar en los ganchos. El control del tren superior va primero."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Cierra un [cinturón de seguridad](seat-belt-control): un brazo por encima de su hombro, el otro por debajo de su axila lejana y las manos unidas sobre su pecho.",
+        "Mantén el pecho pegado a su espalda y síguelo cuando se mueva, en vez de estirarte.",
+        "Mete un pie por dentro de su muslo como primer gancho, con la rodilla apuntando hacia abajo.",
+        "Déjate caer de lado llevándolo contigo y mete el segundo pie como el otro gancho.",
+        "Con los dos ganchos puestos, asiéntate en el [control de espalda](back-mount) antes de atacar el [mata león](rear-naked-choke)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Buscar los ganchos antes de que el cinturón de seguridad esté firme. Sin control del tren superior, te hace rodar fuera o se gira hacia ti.",
+        "Cruzar los pies delante de él. Puede atrapar tus tobillos y apretar, o usar la abertura para escapar.",
+        "Dejar espacio entre tu pecho y su espalda, lo que le permite salir hacia un lado."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se sienta o se gira hacia ti y acaba de frente, suelta la espalda y empieza a pasar su guardia en vez de perseguirlo. Si se pone de pie, mantén el pecho en su espalda, cierra las manos alrededor de su cintura y vuelve a llevarlo al suelo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos puntos vale una toma de espalda?",
+      "a": "Con las reglas de la IBJJF, el control de espalda con los dos ganchos puestos vale 4 puntos si lo mantienes tres segundos."
+    },
+    {
+      "q": "¿Qué diferencia hay entre toma de espalda y control de espalda?",
+      "a": "La toma de espalda es el movimiento que te deja detrás de él. El control de espalda, o montada por la espalda, es la posición que mantienes cuando tu pecho está en su espalda y los dos ganchos están puestos."
+    }
+  ],
+  "related": [
+    "back-mount",
+    "seat-belt-control",
+    "turtle-position",
+    "rear-naked-choke"
+  ]
+}

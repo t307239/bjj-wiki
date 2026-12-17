@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Montada en S en BJJ: la llave de brazo desde la montada",
+  "description": "La montada en S es una variante de la montada en la que una rodilla sube junto a la cabeza de tu oponente y la otra pierna se pliega contra su costado.",
+  "h1": "Montada en S",
+  "lede": "La montada en S es una variante de la montada en la que una rodilla sube junto a la cabeza de tu oponente y la otra pierna se pliega contra su costado, de modo que tus piernas forman una S. Atrapa un brazo y lleva directamente a la llave de brazo.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Atrapas uno de sus brazos contra tu pecho y giras un poco la cadera hacia él. Una rodilla sube alta junto a su cabeza, y la otra pierna se pliega atrás con el pie bien metido contra sus costillas.",
+        "Tu peso está sobre su pecho, no sobre su abdomen. Así le cuesta hacer puente y el brazo atrapado no se escapa."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Abraza el brazo atrapado contra tu pecho y quédate pesado. Luego pasa la pierna por encima de su cara y siéntate atrás cerca del hombro para la [llave de brazo](armbar). En el entrenamiento ve despacio y deja que dé el tap.",
+        "En gi, aquí suele quedar libre el cuello para una [estrangulación cruzada](cross-collar-choke). Si se gira de espaldas a ti para esconder el brazo, deja la espalda expuesta."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "El brazo atrapado está en peligro, así que actúa pronto. Junta las manos para mantener el brazo doblado y el codo apuntando hacia abajo, hacia tus costillas.",
+        "Gírate hacia el brazo atrapado y lleva el codo de vuelta al tatami antes de que pueda sentarse atrás. Si su peso deja de estar sobre tu pecho, haz puente y gírate para meter una rodilla y recuperar la media guardia."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si libera el brazo, vuelve a la [montada](mount) y prepáralo otra vez. Si se gira de espaldas, toma la [espalda](back-mount) con los ganchos puestos. Si te empuja la cadera, siéntate atrás para la llave de brazo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo llego a la montada en S?",
+      "a": "Empieza en la montada alta. Cuando te empuje el pecho o la cadera, atrapa un brazo, gira un poco la cadera y sube la rodilla junto a su cabeza mientras metes el otro pie contra su costado."
+    },
+    {
+      "q": "¿Por qué falla mi llave de brazo desde la montada en S?",
+      "a": "Lo más habitual es que el brazo no esté pegado a tu pecho o que tu cadera esté demasiado lejos de su hombro. Mantén el brazo abrazado, siéntate cerca del hombro y solo entonces pasa la pierna por encima."
+    }
+  ],
+  "related": [
+    "mount",
+    "armbar",
+    "cross-collar-choke",
+    "modified-mount"
+  ],
+  "video": "jxQ2gxrSMx8"
+}

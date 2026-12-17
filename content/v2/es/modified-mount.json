@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Montada modificada en BJJ: seguir arriba cuando se gira",
+  "description": "La montada modificada es una variante de la montada que se usa cuando tu oponente se pone de lado. Cómo mantenerla, qué atacar y cómo escapar de ella.",
+  "h1": "Montada modificada",
+  "lede": "La montada modificada es una variante de la montada que se usa cuando tu oponente se pone de lado: una rodilla se queda pegada a su espalda y el otro pie se apoya junto a su cabeza. Te mantiene arriba durante su escape y abre la llave de brazo y la espalda.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu peso se desplaza hacia su espalda. La rodilla de ese lado se queda en el tatami, apretada contra su espalda para que no pueda voltearte. La otra pierna sube, con el pie apoyado en el tatami cerca de su cabeza y la rodilla alta.",
+        "Un brazo suele pasar por debajo de su cabeza o alrededor de su brazo de arriba. Muchos instructores llaman a esta forma montada técnica; el nombre cambia según la academia."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "El objetivo es mantenerlo de lado sin que te voltee. Carga el peso sobre su hombro de arriba y mantén abierto el pie apoyado para tener base.",
+        "Aquí su brazo de arriba suele quedar expuesto, lo que prepara la [llave de brazo](armbar) y, en gi, una estrangulación con el cuello. Sigue su movimiento en lugar de forzarlo a quedar plano."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Ponerte de lado es parte del [escape codo-rodilla](elbow-knee-escape), así que no es un error por sí mismo. El peligro es exponer el brazo de arriba o la espalda. Mantén el codo de arriba pegado al cuerpo y la mano cerca del cuello.",
+        "De lado, haz un marco en su rodilla, haz un escape de cadera y mete la rodilla por dentro para recuperar la media guardia. Hazlo antes de que asiente su peso."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si se gira más de espaldas a ti, mete los ganchos y toma la [espalda](back-mount). Si vuelve a quedar plano, regresa a la [montada](mount) completa o a la montada en S. Si pierdes la base, baja a control lateral en lugar de dejar que te volteen."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La montada modificada es lo mismo que la montada técnica?",
+      "a": "Los nombres se solapan. Muchos instructores llaman montada técnica a esta forma con un pie apoyado cerca de la cabeza, y algunas academias la llaman montada modificada."
+    },
+    {
+      "q": "¿Cuándo debo pasar a la montada modificada?",
+      "a": "Cuando tu oponente se pone de lado para escapar. Si te quedas en una montada cuadrada mientras se gira, le resulta más fácil meter una rodilla o voltearte."
+    }
+  ],
+  "related": [
+    "mount",
+    "s-mount",
+    "back-mount",
+    "armbar"
+  ]
+}

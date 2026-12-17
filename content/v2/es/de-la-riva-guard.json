@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Guardia De La Riva en BJJ: gancho, agarres y barridos",
+  "description": "La guardia De La Riva es una guardia abierta en la que enganchas con una pierna el exterior de la pierna adelantada de tu oponente y le agarras el tobillo.",
+  "h1": "Guardia De La Riva",
+  "lede": "La guardia De La Riva es una guardia abierta en la que enganchas con una pierna el exterior de la pierna adelantada de tu oponente y le agarras el tobillo del mismo lado. Se usa sobre todo contra un oponente de pie y lleva a barridos, tomas de espalda y al berimbolo.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu pierna del lado de su pierna adelantada la rodea por fuera, con el pie detrás de su rodilla y los dedos enganchando la cara interna de su muslo. La mano del mismo lado sujeta la parte de atrás de su tobillo.",
+        "La otra mano agarra una manga o el cuello, y el otro pie se apoya en su cadera lejana, su rodilla lejana o un bíceps. Tu cadera se mantiene cerca de su pie adelantado."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quien pasa, el gancho y el agarre del tobillo son lo que te sujeta. Libera primero el tobillo y luego gira hacia dentro la rodilla de tu pierna adelantada o da un paso atrás para que el gancho se suelte.",
+        "Mantén la cadera baja y no te eches hacia atrás, o te barrerán. Cuando el gancho ya no esté, pasa hacia un lado, por ejemplo con un corte de rodilla o un leg drag."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quien juega guardia, mantén el gancho apretado y la cadera cerca de su pie. Si la cadera se aleja, el gancho pierde fuerza.",
+        "Usa el gancho para tirar de su pierna adelantada mientras el otro pie empuja, y su equilibrio se rompe hacia atrás o hacia un lado. Desde aquí puedes barrer, tomar la espalda, rodar por debajo con el [berimbolo](berimbolo) o meterte debajo de él en [guardia X](x-guard)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si gira la rodilla hacia dentro para anular el gancho, cambia a [De La Riva invertida](reverse-de-la-riva) en la misma pierna. Si baja de rodillas, cambia a una guardia que funcione contra un oponente de rodillas, como la mariposa o la media guardia."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué se llama guardia De La Riva?",
+      "a": "Lleva el nombre de Ricardo de la Riva, un cinturón negro brasileño que dio a conocer esta guardia en competición."
+    },
+    {
+      "q": "¿Qué diferencia hay entre la De La Riva y la De La Riva invertida?",
+      "a": "En la guardia De La Riva tu gancho rodea la pierna adelantada por fuera. En la De La Riva invertida tu pierna entra por dentro de su pierna adelantada y el pie la engancha desde dentro, algo útil cuando gira la rodilla hacia dentro."
+    }
+  ],
+  "related": [
+    "open-guard",
+    "reverse-de-la-riva",
+    "berimbolo",
+    "spider-guard"
+  ],
+  "video": "xa0c5HHTuhM"
+}

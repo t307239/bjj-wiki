@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Pase torero (torreando): guía de BJJ paso a paso",
+  "description": "El pase torero, o torreando, controla las dos piernas del oponente y las lleva hacia un lado mientras tú rodeas por el otro. Paso a paso.",
+  "h1": "Pase torero",
+  "lede": "El pase torero, o torreando, controla las dos piernas del oponente y las lleva hacia un lado mientras tú rodeas por el otro. Es un pase rápido contra la guardia abierta.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Ponte de pie frente a su [guardia abierta](open-guard). Agarra las dos perneras del pantalón cerca de las rodillas y usa los agarres para quitar sus pies de tu cadera. En no-gi, agarra las rodillas o los tobillos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Sujeta las dos perneras cerca de las rodillas y mantén los brazos estirados para que sus pies no te alcancen.",
+        "Junta sus rodillas y llévalas hacia el tatami por un lado.",
+        "Rodea rápido por el otro lado, más allá de sus pies, mientras mantienes sus piernas fijadas.",
+        "Baja el pecho o la rodilla sobre su cadera antes de que pueda girarse de nuevo hacia ti.",
+        "Suelta el pantalón solo cuando tu peso esté sobre él, y luego asiéntate en [control lateral](side-control) o rodilla en el abdomen."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Inclinarte con la cabeza baja. Puede agarrarte el cuello del gi o la nuca y volver a meterte en su guardia.",
+        "Mover los pies despacio. El pase funciona porque rodeas antes de que se gire de frente a ti.",
+        "Soltar las piernas antes de que tu peso esté sobre él. Se cuadra y recupera la guardia."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se gira de frente a ti, vuelve hacia el otro lado; cambiar de dirección es una parte importante de este pase. Si bloquea con una rodilla delante, cambia al [pase de rodilla cruzada](knee-slice-pass). Si gira la cadera hacia el otro lado, usa el [leg drag](leg-drag-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Torreando o toreando: qué forma es correcta?",
+      "a": "Las dos se usan para el mismo pase. El nombre viene del torero, que lleva al toro hacia un lado con el capote mientras él se mueve hacia el otro."
+    },
+    {
+      "q": "¿Funciona el pase torero en no-gi?",
+      "a": "Sí. Sin pantalón que sujetar, agarras las rodillas o los tobillos. Esos agarres se rompen con más facilidad, así que la velocidad importa más."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "knee-slice-pass",
+    "leg-drag-pass",
+    "open-guard"
+  ],
+  "video": "Bcdc55dVCw0"
+}

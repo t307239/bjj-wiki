@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Media guardia en BJJ: cómo jugarla y cómo pasarla",
+  "description": "La media guardia es la posición en la que estás abajo y atrapas una de las piernas de tu oponente entre las tuyas.",
+  "h1": "Media guardia",
+  "lede": "La media guardia es la posición en la que estás abajo y atrapas una de las piernas de tu oponente entre las tuyas. Suele ser la última línea de defensa antes de un pase y, con buenos marcos y el underhook, también es un buen sitio para barrer.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Las piernas de quien juega guardia rodean una pierna del de arriba, normalmente con los pies cruzados o enganchados. La otra pierna del de arriba queda libre.",
+        "La pelea está en el tren superior. Si el de abajo está plano de espaldas, va ganando el de arriba. Si el de abajo está de lado con un underhook, va ganando el de abajo."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quien pasa, primero aplánalo. Usa un cross-face para girarle la cabeza hacia el otro lado, bloquea o gana el underhook y mantén tu pecho pesado sobre el suyo.",
+        "Luego libera la pierna atrapada. Puedes deslizar la rodilla sobre su muslo con el [pase de rodilla cruzada](knee-slice-pass), o mantenerlo plano y sacar el pie con un [pase smash](smash-pass) antes de pasar a control lateral o a la montada."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quien juega guardia, no te quedes plano. Haz un marco en su cuello o su hombro con el brazo de arriba, ponte de lado mirándolo y pelea por el [underhook](underhook).",
+        "Con el underhook, súbete sobre el codo y empuja hacia él. Desde ahí puedes tomar la espalda, ir a una pierna o barrerlo por encima de la pierna atrapada. Si te aplasta el tren superior, usa un escudo de rodilla entre los dos para hacer espacio, o métete debajo de él en [media guardia profunda](deep-half-guard)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si apoya la pierna libre muy abierta, recupera la guardia completa metiendo de nuevo la rodilla por dentro. Si gana el cross-face y el underhook, mantén el escudo de rodilla y trabaja para recuperar. Si lo barres, sube a la media guardia por arriba y pasa desde ahí."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La media guardia es una buena o una mala posición?",
+      "a": "Depende del tren superior. Estar plano con el de arriba haciéndote cross-face es una mala media guardia. De lado y con un underhook, es una de las mejores posiciones para barrer del BJJ."
+    },
+    {
+      "q": "¿Qué diferencia hay entre la media guardia y la media guardia profunda?",
+      "a": "En la media guardia estás de frente a tu oponente y peleas por el tren superior. En la media guardia profunda te metes debajo de él y rodeas su pierna atrapada con brazos y piernas, así que su peso queda encima de ti."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "deep-half-guard",
+    "lockdown",
+    "knee-slice-pass"
+  ]
+}

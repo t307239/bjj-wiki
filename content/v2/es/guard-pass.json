@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Pase de guardia en BJJ: cómo pasar la guardia",
+  "description": "Un pase de guardia consiste en superar las piernas del oponente hasta un control como el control lateral o la montada. Ideas clave, pasos y errores.",
+  "h1": "Pase de guardia",
+  "lede": "Un pase de guardia consiste en superar las piernas del oponente hasta un control como el control lateral, la montada o la rodilla en el abdomen. Con las reglas de la IBJJF, un pase completo vale 3 puntos.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza con buena postura y buenos agarres. En la guardia cerrada, primero abre la guardia; contra la guardia abierta, controla sus piernas, su cadera o ambas antes de intentar rodearlas.",
+        "La mayoría de los pases se dividen en dos grupos. Los pases de presión fijan la cadera y pasan a través de las piernas. Los pases de velocidad apartan las piernas y las rodean."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantén la postura: cabeza arriba, espalda recta y manos en su cadera o sus piernas en vez de buscar su cuello.",
+        "Controla sus piernas con agarres en el pantalón, las rodillas o los tobillos para que sus pies no puedan seguir apoyados en ti.",
+        "Lleva sus piernas hacia un lado, o pasa hacia el lado que te abran tus agarres.",
+        "Supera sus rodillas y lleva tu pecho sobre el suyo con la cadera baja.",
+        "Mantén el control hasta que deje de moverse y luego asiéntate en el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pasar con las manos mientras la cadera se queda atrás. Sus piernas vuelven a ponerse delante de ti.",
+        "Meter los brazos dentro de la guardia. Le das agarres para barridos y finalizaciones como el triángulo.",
+        "Soltar en cuanto superas las piernas. Recupera la guardia antes de que te asientes."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si recupera la guardia, empieza de nuevo pero cambia algo: ve al otro lado, o pasa de un pase de velocidad a uno de presión. Pases que combinan bien son el [pase torero](torreando-pass), el [pase de rodilla cruzada](knee-slice-pass) y el [leg drag](leg-drag-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos puntos vale un pase de guardia?",
+      "a": "Con las reglas de la IBJJF, pasar la guardia vale 3 puntos si mantienes la posición tres segundos."
+    },
+    {
+      "q": "¿Qué pases debería aprender primero un principiante?",
+      "a": "Aprende a abrir la guardia cerrada con buena postura y luego un pase de presión y uno de velocidad, como el pase de rodilla cruzada y el pase torero."
+    }
+  ],
+  "related": [
+    "torreando-pass",
+    "knee-slice-pass",
+    "leg-drag-pass",
+    "side-control"
+  ]
+}

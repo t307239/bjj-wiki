@@ -1,0 +1,57 @@
+{
+  "kind": "sweep",
+  "title": "Berimbolo: cómo tomar la espalda desde la De La Riva",
+  "description": "El berimbolo es un movimiento invertido desde la guardia De La Riva que gira bajo el oponente para llegar a su espalda. Preparación, pasos y errores.",
+  "h1": "Berimbolo",
+  "lede": "El berimbolo es un movimiento invertido desde la guardia De La Riva que gira bajo el oponente y sale detrás de él. Es una de las formas más comunes de ir de la guardia abierta directamente a la espalda.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza en la [guardia De La Riva](de-la-riva-guard) con tu gancho alrededor de su pierna adelantada y un agarre en su cinturón o en la pernera lejana. El berimbolo funciona cuando su peso está bajo, así que primero desequilíbralo hasta que se siente o baje una rodilla.",
+        "Muchos llegan a este punto con los dos sentados, cada uno sujetando la pierna del otro. Desde ahí el giro es corto y rápido."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantén firme el gancho De La Riva y sujeta el agarre del cinturón o del pantalón; estas dos conexiones dirigen todo el movimiento.",
+        "Rueda hacia atrás por encima del hombro, no sobre el cuello, y gira la cadera bajo él hasta quedar boca abajo.",
+        "Mientras giras, usa la pierna del gancho para girar su cadera de modo que su espalda empiece a quedar de frente a ti.",
+        "Sigue tirando del cinturón y sal del giro detrás de él, con tu pecho acercándose a su espalda.",
+        "Mete el segundo gancho y toma un agarre de cinturón de seguridad para terminar la toma de espalda."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Soltar el cinturón o el pantalón. Sin ese agarre puede girarse de frente a ti o alejarse.",
+        "Invertirte mientras sigue de pie con buena base. Puede pasar sin más mientras estás boca abajo.",
+        "Rodar recto hacia atrás sobre el cuello. Pasa por encima del hombro y, en el entrenamiento, aprende el giro despacio con un compañero que colabore."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se gira hacia ti para bloquear el giro, a menudo acabas junto a sus piernas. Sube arriba desde ahí y toma la posición como un barrido.",
+        "Si se queda de pie y no puedes meterte debajo, vuelve a la De La Riva o cambia a la [De La Riva invertida](reverse-de-la-riva) y vuelve a construir el desequilibrio. Cuando llegues a la espalda, mira la [montada por la espalda](back-mount) para saber cómo mantenerla."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Funciona el berimbolo en no-gi?",
+      "a": "Sí, pero es más común con gi. Los agarres del cinturón y del pantalón hacen mucho más fácil dirigir el giro."
+    },
+    {
+      "q": "¿El berimbolo es duro para el cuello?",
+      "a": "Puede serlo si ruedas recto hacia atrás. Rueda por encima de un hombro, mete la barbilla y entrena la inversión despacio antes de usarla en sparring."
+    }
+  ],
+  "related": [
+    "de-la-riva-guard",
+    "reverse-de-la-riva",
+    "backtake",
+    "back-mount"
+  ]
+}

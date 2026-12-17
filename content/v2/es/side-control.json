@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Control lateral en BJJ: cómo mantenerlo y cómo escapar",
+  "description": "El control lateral es la posición de arriba en la que estás cruzado sobre el pecho de tu oponente desde un lado, con su espalda en el tatami.",
+  "h1": "Control lateral",
+  "lede": "El control lateral es la posición de arriba en la que estás cruzado sobre el pecho de tu oponente desde un lado, con su espalda en el tatami y sus piernas fuera del camino. La mayoría de los pases de guardia terminan aquí, y es una base sólida para atacar y para pasar a la montada.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu pecho está sobre su pecho y tu cuerpo forma más o menos un ángulo recto con el suyo. Un brazo suele pasar por debajo de su cabeza o alrededor del hombro cercano, y el otro bloquea la cadera cercana. Tus rodillas se quedan pegadas a su costado para que no pueda meter una rodilla.",
+        "Puedes mantener las rodillas en el tatami o estirar las piernas atrás en sprawl para cargar más peso. En ambos casos, tu peso debe descansar sobre él, no sobre tus rodillas."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quítale primero la cabeza y el brazo cercano. Un cross-face le gira la cabeza hacia el otro lado para que no pueda ponerse de frente y hacer el camarón. Mantén su codo cercano separado de su cuerpo.",
+        "Desde aquí ataca la [kimura](kimura) o la americana en el brazo lejano, o pasa la pierna a la [montada](mount). Cuando empuje, cambia el ángulo en lugar de empujar de vuelta."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "No empujes con los brazos estirados; te cansarás rápido. En su lugar, haz marcos: un antebrazo sobre su cuello o su clavícula y el otro en su cadera. Los marcos mantienen el espacio, no levantan peso.",
+        "Cuando se mueva, haz un [escape de cadera](hip-escape) para alejarte y mete la rodilla en el hueco para recuperar la guardia. Si el cross-face pesa mucho, haz primero un puente hacia él y luego el camarón. Ponerte de rodillas es otra opción cuando hay espacio cerca de tu cabeza."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Pasa a la montada cuando su rodilla cercana esté abajo, a la rodilla en el abdomen cuando te aparte, o al [norte-sur](north-south) cuando se gire hacia ti."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos puntos vale el control lateral?",
+      "a": "El control lateral en sí no puntúa según las reglas de la IBJJF. Pasar la guardia hasta el control lateral y mantenerlo tres segundos da 3 puntos por el pase."
+    },
+    {
+      "q": "¿Debo ponerme de rodillas desde el control lateral?",
+      "a": "Puede funcionar cuando hay espacio cerca de tu cabeza, pero al girarte le das la oportunidad de tomarte la espalda. La mayoría de los instructores enseñan a recuperar primero la guardia y a ponerse de rodillas como segunda opción."
+    }
+  ],
+  "related": [
+    "mount",
+    "knee-on-belly",
+    "north-south",
+    "kimura"
+  ]
+}

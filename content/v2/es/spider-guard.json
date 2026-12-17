@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guardia araña en BJJ: agarres, barridos y cómo pasarla",
+  "description": "La guardia araña es una guardia abierta de gi en la que agarras las dos mangas de tu oponente y pones los pies en sus bíceps.",
+  "h1": "Guardia araña",
+  "lede": "La guardia araña es una guardia abierta de gi en la que agarras las dos mangas de tu oponente y pones los pies en sus bíceps. Tirando con las manos y empujando con los pies, controlas a la vez sus brazos y la distancia.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quien juega guardia sujeta las dos mangas cerca de las muñecas. Uno o los dos pies presionan los bíceps del oponente, con las rodillas dobladas para que las piernas actúen como muelles.",
+        "Una versión común tiene un pie en un bíceps y el otro en la cadera, o una pierna rodeando un brazo en una [guardia lazo](lasso-guard). Como depende de los agarres de manga, la guardia araña es solo de gi."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quien pasa, el problema son los agarres de manga. Rómpelos antes que nada, por ejemplo girando la mano hacia dentro o empujando su rodilla hacia abajo para liberar el brazo.",
+        "Mantén los codos bajos y pegados al cuerpo para que los pies resbalen de los bíceps. Cuando rompas un agarre, rodea rápido las piernas o carga tu peso hacia delante y apílalo antes de que pueda recomponerse."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quien juega guardia, mantén tensión en brazos y piernas. Tira de las mangas hacia ti mientras empujas sus bíceps para que sus brazos se estiren y su postura se rompa.",
+        "Cuando se eche hacia atrás, barre: tira de una manga, patea hacia fuera la otra pierna y vuelca su peso hacia un lado. Cuando se incline hacia ti, sus brazos quedan cerca de tu cadera, lo que abre el [triángulo](triangle-choke) y la [omoplata](omoplata)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si rompe un agarre, cambia a un lazo en el otro brazo o pasa a la [guardia De La Riva](de-la-riva-guard) enganchando su pierna adelantada. Si se acerca y baja su peso, ve a guardia cerrada o media guardia antes de que pase."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Se puede usar la guardia araña en no-gi?",
+      "a": "No en su forma real, porque depende de los agarres de manga. En no-gi se usan posiciones parecidas con control de muñecas y pies en los bíceps, pero son mucho más difíciles de mantener."
+    },
+    {
+      "q": "¿La guardia araña castiga los dedos?",
+      "a": "Puede. Sujetar las mangas con fuerza durante mucho tiempo fuerza los dedos. Muchos usan un agarre de pistola, recogiendo el extremo de la manga en el puño, y sueltan cuando el oponente tira fuerte en lugar de aguantar a toda costa."
+    }
+  ],
+  "related": [
+    "open-guard",
+    "lasso-guard",
+    "de-la-riva-guard",
+    "triangle-choke"
+  ]
+}

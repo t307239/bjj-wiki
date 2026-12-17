@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Pase long step en BJJ: paso a paso",
+  "description": "El pase long step libera una pierna atrapada: cargas tu peso en su tren superior y das un paso largo hacia atrás, saliendo de sus piernas.",
+  "h1": "Pase long step",
+  "lede": "El pase long step libera una pierna atrapada: cargas tu peso en su tren superior y das un paso largo hacia atrás, saliendo de sus piernas. Se usa a menudo cuando bloquea un pase de rodilla cruzada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Suele empezar desde la posición [headquarters](headquarters-pass) o desde un [pase de rodilla cruzada](knee-slice-pass) que frena con un escudo de rodilla o una [media guardia](half-guard). Tu rodilla está entre sus piernas. Consigue un cross-face, un underhook o un agarre en su cadera lejana para que tu peso pueda apoyarse en él."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Lleva tu peso hacia delante sobre su pecho o su cadera lejana con un cross-face, un underhook o un agarre en la cadera.",
+        "Levanta la cadera y saca tu rodilla de dentro de entre sus piernas.",
+        "Lleva esa pierna muy atrás y hacia fuera, superando sus piernas, para caer junto a su cadera con el pecho todavía de frente a él.",
+        "Baja la cadera al caer, con los pies abiertos para tener equilibrio.",
+        "Lleva tu pecho sobre el suyo y asiéntate en el [control lateral](side-control), o pasa a [rodilla en el abdomen](knee-on-belly) si se gira hacia el otro lado."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dar el paso sin peso sobre él. Se sienta o se gira hacia ti y recupera la guardia.",
+        "Caer con la cadera alta. Vuelve a meter una rodilla delante de ti.",
+        "Dejar la pierna colgando durante un paso lento. En reglamentos que permiten llaves de pierna, esa pierna puede quedar atrapada, así que muévete con decisión y revisa tu reglamento."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se gira hacia ti y bloquea la caída, vuelve a meter la rodilla e intenta otra vez el [pase de rodilla cruzada](knee-slice-pass), o cambia de lado con el [back step](bjj-back-step-pass). Si mantiene las piernas altas y lejos de ti, cambia al [pase torero](torreando-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El long step es lo mismo que el back step?",
+      "a": "No. En el long step mantienes el pecho de frente a él mientras das el paso. En el [back step](bjj-back-step-pass) primero giras la cadera hacia sus piernas."
+    },
+    {
+      "q": "¿Funciona el pase long step en no-gi?",
+      "a": "Sí. Un cross-face, un underhook o un agarre alrededor de la cadera sustituyen los agarres del gi."
+    }
+  ],
+  "related": [
+    "knee-slice-pass",
+    "headquarters-pass",
+    "bjj-back-step-pass",
+    "side-control"
+  ]
+}

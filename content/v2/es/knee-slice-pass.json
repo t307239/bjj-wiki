@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Pase de rodilla cruzada (knee cut): guía de BJJ paso a paso",
+  "description": "El pase de rodilla cruzada, también llamado knee cut, lleva tu rodilla sobre el muslo del oponente hasta el tatami mientras fijas su tren superior.",
+  "h1": "Pase de rodilla cruzada",
+  "lede": "El pase de rodilla cruzada, también llamado knee cut, lleva tu rodilla sobre el muslo del oponente hasta el tatami mientras fijas su tren superior. Es un pase habitual contra la guardia abierta y la media guardia.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Controla una de sus piernas y lleva tu rodilla por encima de la parte interna de ese muslo. Un agarre en el cuello o un underhook en su lado lejano mantiene su tren superior plano mientras pasas."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra el pantalón o la rodilla de la pierna que vas a pasar para que no pueda volver a ponerse delante de ti.",
+        "Coloca tu rodilla sobre su muslo justo por encima de su rodilla, con tu espinilla cruzada sobre el muslo.",
+        "Consigue un agarre en el cuello o un underhook en su lado lejano y mantén el pecho pesado sobre él.",
+        "Desliza tu rodilla sobre su muslo hasta el tatami del otro lado, con la pierna de atrás apoyada para tener equilibrio.",
+        "Saca el pie atrapado y asiéntate en el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dejar que consiga un underhook en el lado por el que pasas. Puede ponerse de lado o tomarte la espalda.",
+        "Deslizarte sin agarre en el tren superior. Se gira hacia ti y recupera la guardia.",
+        "Mantener la cadera alta. Sus piernas encuentran espacio para volver delante."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si gana el underhook y se levanta, retira la rodilla y pasa hacia el otro lado. Si atrapa tu pierna en [media guardia](half-guard), aplástalo con un cross-face y vuelve a trabajar para liberar la rodilla. Si bloquea la rodilla con su espinilla, cambia al [pase torero](torreando-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El pase de rodilla cruzada y el knee cut son el mismo pase?",
+      "a": "Sí. Los dos nombres describen el mismo pase, en el que tu rodilla corta sobre su muslo hasta el tatami."
+    },
+    {
+      "q": "¿Funciona el pase de rodilla cruzada en no-gi?",
+      "a": "Sí. En vez de un agarre en el cuello, usa un underhook o un cross-face para controlar su tren superior."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "half-guard",
+    "torreando-pass",
+    "side-control"
+  ]
+}

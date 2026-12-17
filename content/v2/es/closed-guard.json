@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guardia cerrada en BJJ: cómo atacar y cómo abrirla",
+  "description": "La guardia cerrada es la posición en la que estás de espaldas con las piernas alrededor de la cintura de tu oponente y los tobillos cruzados a su espalda.",
+  "h1": "Guardia cerrada",
+  "lede": "La guardia cerrada es la posición en la que estás de espaldas con las piernas alrededor de la cintura de tu oponente y los tobillos cruzados a su espalda. Es la primera guardia que aprende la mayoría, y le da al de abajo barridos y finalizaciones mientras mantiene en su sitio al de arriba.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quien juega guardia está de espaldas, con las dos piernas alrededor de la cintura del de arriba y los tobillos cruzados. El de arriba está de rodillas entre sus piernas.",
+        "Quien controla la postura controla la posición. Si el de arriba se sienta erguido, el de abajo tiene poco que atacar. Si su postura se rompe hacia delante, se abren los ataques del de abajo."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quien pasa, lo primero es la postura. Lleva la cadera hacia atrás, mantén la espalda recta y pon las manos en su cadera o su cinturón, no en su pecho.",
+        "Con la postura segura, abre la guardia. Mete una rodilla bajo su coxis o ponte de pie, y luego empuja su rodilla hacia abajo para separar los tobillos. Empieza a pasar solo cuando las piernas estén abiertas."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quien juega guardia, mantén las rodillas recogidas hacia ti y rompe su postura tirando con las piernas y con un agarre en el cuello o la manga. Pon la cadera en ángulo hacia un lado en lugar de quedarte plano.",
+        "Con la postura rota, ataca la [llave de brazo](armbar) y el [triángulo](triangle-choke). Si se sienta erguido para escapar, usa el [barrido de cadera](hip-bump-sweep). Si se echa hacia atrás con una mano en el tatami, tienes el [barrido de tijera](scissor-sweep)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Cuando te abra los tobillos o se ponga de pie, pasa a guardia abierta enseguida: pies en la cadera, agarres en las mangas. Un barrido exitoso te deja arriba en la montada. Si te pasa, haz marcos y recupera la media guardia en lugar de dejar que se asiente."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se abre la guardia cerrada de alguien?",
+      "a": "Primero consigue buena postura y luego crea un ángulo. Lo habitual es meter una rodilla bajo su coxis y empujar la otra rodilla hacia abajo, o ponerte de pie con las manos en su cadera y dejar que la gravedad le separe las piernas."
+    },
+    {
+      "q": "¿Sigue siendo útil la guardia cerrada en no-gi?",
+      "a": "Sí. Sin agarres del gi, la postura se controla con overhooks, control de muñecas o un agarre detrás de la cabeza. Muchos de los mismos ataques funcionan, como la llave de brazo, el triángulo y la kimura."
+    }
+  ],
+  "related": [
+    "open-guard",
+    "half-guard",
+    "hip-bump-sweep",
+    "triangle-choke"
+  ]
+}

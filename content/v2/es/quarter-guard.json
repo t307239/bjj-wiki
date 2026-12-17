@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Cuarto de guardia en BJJ: recuperarla o terminar el pase",
+  "description": "El cuarto de guardia es el momento en que una media guardia está casi pasada. Cómo termina el pase el de arriba y cómo recupera la guardia el de abajo.",
+  "h1": "Cuarto de guardia",
+  "lede": "El cuarto de guardia es el momento en que una media guardia está casi pasada y el de abajo solo se sostiene con un gancho del pie. El de abajo debe recuperar la guardia rápido, mientras que el de arriba quiere soltar el pie y terminar el pase.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "El de arriba ha liberado casi toda la pierna y su cadera ya está más allá de tus rodillas. Todavía sujetas su pie o su tobillo con un gancho, así que el pase aún no está terminado.",
+        "Su pecho y su cadera suelen estar encima de ti, lo que hace del cuarto de guardia un punto débil para el de abajo. Muchos pases de media guardia pasan por aquí justo antes de que el de arriba llegue al control lateral o a la montada."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quien pasa, el trabajo es terminar lo que empezaste. Mantén el pecho pesado, controla la cabeza con un cross-face y bloquea su brazo cercano para que no pueda girarse hacia ti.",
+        "Luego suelta el último gancho. Sacude el pie para liberarlo, pasa por encima con la pierna libre o sigue llevando la rodilla al otro lado con un [pase de rodilla cruzada](knee-slice-pass) hasta que el pie se suelte. Asiéntate en [control lateral](side-control) enseguida."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para el de abajo, actúa antes de que se asiente. Haz un marco en su cadera o su cuello, ponte de lado y haz un [escape de cadera](hip-escape) para alejarte y crear espacio.",
+        "Usa ese espacio para volver a meter la rodilla y recuperar la [media guardia](half-guard), o métete debajo de él en [media guardia profunda](deep-half-guard). Si no puedes crear espacio, pelea por el [underhook](underhook) y ponte de lado."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Cuando recuperes la media guardia, reconstruye tus marcos y vuelve a trabajar el underhook. En reglamentos que permiten llaves de pierna, el gancho puede llevar a un enredo de piernas, pero los heel hooks están restringidos en muchas divisiones, así que revisa tu reglamento.",
+        "Desde arriba, si recupera la media guardia, vuelve a pasar con control de cross-face y underhook en lugar de forzar el paso por encima."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El cuarto de guardia es lo mismo que la media guardia?",
+      "a": "No. En la media guardia tus piernas atrapan su pierna a la altura de la rodilla o el muslo. En el cuarto de guardia solo sujetas el pie o el tobillo, así que el pase está casi hecho y tienes mucho menos control."
+    },
+    {
+      "q": "¿Qué debo hacer primero en el cuarto de guardia?",
+      "a": "Crear espacio y recuperar la media guardia. Los barridos y los ataques vienen cuando vuelves a tener una guardia de verdad."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "deep-half-guard",
+    "knee-slice-pass",
+    "guard-retention"
+  ]
+}

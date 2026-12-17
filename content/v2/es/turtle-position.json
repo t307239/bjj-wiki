@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Posición de tortuga en BJJ: ataques y cómo salir",
+  "description": "La tortuga es la posición en la que una persona está apoyada en rodillas y codos, encogida y de espaldas a su oponente. Cómo atacarla y cómo escapar.",
+  "h1": "Posición de tortuga",
+  "lede": "La tortuga es la posición en la que una persona está apoyada en rodillas y codos, encogida y de espaldas a su oponente. Suele aparecer en scrambles y escapes, y el de arriba tiene buenas opciones de tomar la espalda.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quien está en tortuga mantiene rodillas y codos juntos, la barbilla metida y los codos pegados a las rodillas para que no entre nada. El de arriba suele estar detrás o al lado, con el pecho sobre la espalda del que está en tortuga.",
+        "La tortuga es una parada breve, no un sitio donde quedarse. Es más segura que estar plano bajo el control lateral, pero deja la espalda expuesta."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quédate pesado sobre su espalda y con la cadera detrás de la suya. Consigue un agarre de [cinturón de seguridad](seat-belt-control) y mete un gancho por el lado cercano para tomar la espalda.",
+        "En gi, la [estrangulación del reloj](clock-choke) funciona bien cuando se queda quieto. Desde delante, un [control frontal de cabeza](front-headlock) controla la cabeza y prepara estrangulaciones."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Mantén los codos pegados a las rodillas y las manos protegiendo el cuello. No dejes un hueco por donde pueda entrar un gancho.",
+        "Luego muévete. Puedes pasar las piernas por debajo (sit-through) para recuperar la guardia, rodar con un [granby roll](granby-roll) para quedar con la espalda en el tatami y de frente a él, o ponerte de pie. Si está a tu lado, busca una pierna y gírate hacia él."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si te aplana con los ganchos puestos, la posición pasa a ser montada por la espalda. Si estás arriba y rueda, síguelo al control lateral o toma la espalda."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Estar en tortuga da puntos al rival?",
+      "a": "Estar en tortuga no puntúa por sí solo según las reglas de la IBJJF. Si el de arriba toma la espalda con los dos ganchos puestos y la mantiene tres segundos, suma 4 puntos."
+    },
+    {
+      "q": "¿La tortuga es una buena posición para principiantes?",
+      "a": "Es una forma útil de evitar un pase de guardia, pero solo si sales de ella rápido. Quedarte quieto en tortuga regala tu espalda."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "clock-choke",
+    "granby-roll",
+    "back-mount"
+  ]
+}

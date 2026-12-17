@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Control frontal de cabeza en BJJ: control, ataques y escapes",
+  "description": "El control frontal de cabeza (front headlock) es una posición de frente en la que controlas la cabeza y un brazo de tu oponente. Ataques y escapes.",
+  "h1": "Control frontal de cabeza",
+  "lede": "El control frontal de cabeza (front headlock) es una posición de frente en la que controlas la cabeza y un brazo de tu oponente mientras está inclinado hacia delante o de rodillas. Es el punto de partida de la guillotina, la d'arce, la anaconda y muchas tomas de espalda.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Estás delante de tu oponente, que está inclinado hacia delante, de rodillas o en tortuga. Un brazo rodea su cabeza con el antebrazo bajo la barbilla, y la otra mano sujeta uno de sus brazos por el codo o el tríceps.",
+        "Tu pecho descansa sobre la parte de atrás de su cabeza y tu cadera se queda atrás y baja. Así tus piernas quedan fuera de su alcance."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Haz sprawl y carga tu peso sobre su cabeza para que siga mirando al tatami. Desplázate un poco hacia el lado del brazo que controlas, para que no pueda ponerse de frente y empujar hacia ti.",
+        "Con su brazo atrapado dentro de tu agarre, ataca la [d'arce](darce-choke) o la [anaconda](anaconda-choke). Solo con la cabeza, ataca la [guillotina](guillotine-choke). Si intenta levantarse, vuelve a bajarlo con un snap down."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Mantén la cabeza arriba y la cadera debajo de ti. Con la cabeza baja y la cadera plana, todas las estrangulaciones desde aquí son más fáciles.",
+        "Pelea primero con la mano que rodea tu cuello y tírala hacia abajo, para que el antebrazo no llegue a tu garganta. Mantén los codos cerca de las rodillas para que no pueda meter un brazo, luego levanta la cabeza y ponte de pie. Si su peso está demasiado adelantado, también puedes entrar a una pierna."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si se queda de rodillas y se gira para alejarse de la estrangulación, gira por detrás de él y completa la [toma de espalda](backtake). Si se levanta, mantén la cabeza y vuelve a la guillotina o a un snap down."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El control frontal de cabeza es una finalización?",
+      "a": "No, es una posición de control. Las finalizaciones salen de ella: la guillotina, la d'arce y la anaconda."
+    },
+    {
+      "q": "¿Cómo se llega al control frontal de cabeza?",
+      "a": "Lo más habitual es desde un snap down de pie, desde un sprawl tras un derribo fallido o cuando tu oponente se pone en tortuga delante de ti."
+    }
+  ],
+  "related": [
+    "guillotine-choke",
+    "darce-choke",
+    "snap-down",
+    "turtle-position"
+  ],
+  "video": "H5vDaz-BTLs"
+}

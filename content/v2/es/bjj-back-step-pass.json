@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Pase back step en BJJ: cómo cambiar de lado y pasar",
+  "description": "El pase back step gira tu cadera hacia sus piernas y luego lleva atrás tu pierna libre para pasar por el otro lado. Pasos, errores y continuaciones.",
+  "h1": "Pase back step",
+  "lede": "El pase back step gira tu cadera hacia sus piernas y luego lleva atrás tu pierna libre para pasar por el otro lado. Sirve cuando bloquea un lado con un escudo de rodilla o una media guardia.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Suele empezar desde arriba en la [media guardia](half-guard) o desde un [pase de rodilla cruzada](knee-slice-pass) que te ha bloqueado. Primero fija su tren superior con un cross-face o un underhook, y agarra su cadera lejana o el pantalón para que no pueda seguirte cuando giras."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantén el pecho pesado sobre él con un cross-face o un underhook para que sus hombros sigan en el tatami.",
+        "Cambia la cadera para quedar mirando hacia sus piernas, con tu peso sobre su cadera cercana.",
+        "Lleva tu pierna libre hacia atrás y alrededor de sus piernas, girando hacia el lado por el que quieres pasar.",
+        "Cuando el giro afloje sus piernas, saca tu pierna atrapada.",
+        "Vuelve a girar de frente a él, baja la cadera y asiéntate en el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Girar sin controlar su tren superior. Se pone de lado y recupera la guardia o te toma la espalda.",
+        "Dejar espacio entre tu cadera y la suya durante el giro. Hace el camarón y vuelve a poner una rodilla delante de ti.",
+        "Girar despacio con las piernas sueltas. En reglamentos que permiten llaves de pierna puede entrar en un enredo de piernas, así que revisa tu reglamento y muévete con control."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si sigue tu giro y cierra la media guardia en el nuevo lado, vuelve al [pase de rodilla cruzada](knee-slice-pass) por ese lado o cambia al [leg drag](leg-drag-pass). Si se gira de espaldas y se pone de rodillas, síguelo a la [tortuga](turtle-position) y busca la espalda."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre el back step y el pase long step?",
+      "a": "En el back step giras la cadera hacia sus piernas antes de dar el paso. En el [long step](bjj-long-step-pass-guide) mantienes el pecho de frente a él y llevas una pierna muy atrás."
+    },
+    {
+      "q": "¿Funciona el pase back step en no-gi?",
+      "a": "Sí. Usa un cross-face o un underhook, y agarra alrededor de su cadera en vez del pantalón."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "knee-slice-pass",
+    "bjj-long-step-pass-guide",
+    "side-control"
+  ]
+}

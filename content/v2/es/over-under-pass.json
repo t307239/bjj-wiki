@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Pase over-under: guía de BJJ paso a paso",
+  "description": "El pase over-under controla las piernas del oponente con un brazo bajo una pierna y el otro brazo sobre la otra pierna. Paso a paso.",
+  "h1": "Pase over-under",
+  "lede": "El pase over-under controla las piernas del oponente con un brazo bajo una pierna y el otro brazo sobre la otra pierna. Fijas su cadera con la cabeza y el hombro, y luego rodeas hasta el control lateral.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Funciona contra la guardia abierta y la media guardia cuando estás cerca de su cadera, por ejemplo después de que bloquee un [pase de rodilla cruzada](knee-slice-pass). Con gi, el brazo de arriba agarra el pantalón o el cinturón a la altura de la cadera. En no-gi, sujeta el muslo o la cadera."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Baja la cadera y desliza el brazo izquierdo bajo su pierna derecha, para que esa pierna descanse sobre tu hombro izquierdo.",
+        "Pasa el brazo derecho por encima de su muslo izquierdo y agarra el pantalón o el cinturón a la altura de la cadera, fijando esa pierna al tatami.",
+        "Pon la cabeza sobre su abdomen y empuja con el hombro hacia delante, plegando la pierna enganchada hacia su pecho para que su cadera se levante del tatami.",
+        "Sube a las puntas de los pies con la cadera baja y camina hacia tu derecha, hacia el lado del brazo de arriba.",
+        "Mantén su cadera fijada mientras rodeas, luego desliza tu pecho sobre el suyo y asiéntate en el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empujar con los brazos mientras la cadera se queda alta. Empuja desde las piernas, o te aparta la cabeza y recupera la guardia.",
+        "Agarres flojos con la cabeza en el medio. Su pierna libre puede pasar por encima de tu cuello para un [triángulo](triangle-choke).",
+        "Soltar su cadera mientras rodeas. Se gira hacia ti y vuelve a meter una rodilla delante."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se gira hacia ti y bloquea con una rodilla, mantén el brazo bajo su pierna y cambia al [pase apilando](stack-pass), o suelta la pierna fijada y crúzala para el [leg drag](leg-drag-pass). Si se sueltan las dos piernas, mete el segundo brazo debajo y pasa al [pase double under](double-under-pass). Si rueda hacia atrás por encima del hombro, quédate pesado sobre su cadera en vez de seguirlo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hacia qué lado paso en el over-under?",
+      "a": "Normalmente hacia el lado del brazo de arriba. La pierna enganchada sigue plegada sobre tu hombro mientras rodeas."
+    },
+    {
+      "q": "¿Funciona el pase over-under en no-gi?",
+      "a": "Sí. Sin pantalón ni cinturón que agarrar, sujeta el muslo o la cadera, y mantén la misma presión con la cabeza y el hombro."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "pressure-pass",
+    "stack-pass",
+    "double-under-pass"
+  ]
+}

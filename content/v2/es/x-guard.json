@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guardia X en BJJ: cómo funciona, barridos y cómo pasarla",
+  "description": "La guardia X es una guardia abierta en la que te tumbas bajo el oponente y cruzas las piernas en X sobre una de las suyas. Cómo mantenerla y barrer.",
+  "h1": "Guardia X",
+  "lede": "La guardia X es una guardia abierta en la que te tumbas bajo el oponente y cruzas las piernas en X sobre una de las suyas. Le quita la base, por eso es una de las posiciones más fuertes para barrer a un rival de pie.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Estás de espaldas debajo de él. Un brazo abraza la pierna cercana a tu cabeza, mientras tus dos piernas trabajan sobre su otra pierna: un pie engancha por detrás de la rodilla y el otro empuja la parte delantera de la cadera.",
+        "Tus espinillas se cruzan en X sobre esa pierna. Al estirar las piernas puedes levantarla y abrirle la base."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quien está arriba quiere bajar la cadera y dejar de estar estirado. Flexiona las rodillas, empuja el gancho fuera de la parte de atrás de tu rodilla y retira la pierna abrazada.",
+        "Si consigues llevar tu peso a la cadera o al pecho de quien juega la guardia, puedes pasar hacia un lado. Quedarse alto sobre una pierna es justo lo que la guardia X castiga."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Estira las dos piernas para abrirle la base. Si cae hacia atrás, sigue abrazando la pierna y sube arriba con una [levantada técnica](technical-standup). Si cae hacia delante o hacia un lado, síguelo y sube arriba; mira el [barrido desde la guardia X](x-guard-sweep) para los detalles.",
+        "Para mantener la guardia, quédate cerca de sus pies con los hombros debajo de él y abraza fuerte la pierna cercana. Si libera esa pierna, vuelve a la guardia mariposa."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Desde la guardia X puedes cambiar a single-leg X, tomar la espalda si se gira o levantarte a un derribo a una pierna. Si se arrodilla, vuelve a la [guardia mariposa](butterfly-guard) y empieza de nuevo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre la guardia X y la single-leg X?",
+      "a": "En la guardia X tus piernas controlan una de sus piernas mientras tu brazo sujeta la otra. En la single-leg X tus brazos y piernas trabajan todos sobre la misma pierna."
+    },
+    {
+      "q": "¿Cómo se llega a la guardia X?",
+      "a": "Lo más habitual es desde la guardia mariposa. Cuando se levanta o se inclina hacia delante, mete la cadera debajo de él, abraza una pierna y convierte tus ganchos en la X sobre la otra."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "x-guard-sweep",
+    "de-la-riva-guard",
+    "open-guard"
+  ]
+}

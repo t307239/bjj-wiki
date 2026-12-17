@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Cinturón de seguridad en BJJ: cómo controlar la espalda",
+  "description": "El cinturón de seguridad (seat belt) es un agarre desde atrás en el que un brazo pasa por encima del hombro de tu oponente y el otro bajo su axila.",
+  "h1": "Agarre de cinturón de seguridad",
+  "lede": "El cinturón de seguridad (seat belt) es un agarre desde atrás en el que un brazo pasa por encima del hombro de tu oponente y el otro bajo su axila, con las manos unidas sobre su pecho. Es el control principal del tren superior para tomar y mantener la espalda.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "El brazo de arriba pasa por encima de su hombro y cruza su pecho. El brazo de abajo pasa por debajo de su axila y se junta con la mano de arriba. La mayoría agarra palma con palma o sujeta la muñeca del brazo de arriba, en lugar de entrelazar los dedos.",
+        "Tu pecho se mantiene en su espalda y tu cabeza pegada junto a la suya. El agarre funciona desde la tortuga, en un scramble o desde la espalda con los ganchos puestos."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "El cinturón de seguridad funciona mejor si además controlas la cadera. Mantén el pecho pegado a su espalda y sigue su movimiento. Desde la tortuga o un scramble, usa el agarre para tumbarlo de lado y luego mete los ganchos para la [montada por la espalda](back-mount).",
+        "Con la espalda asegurada, el brazo de arriba pasa a ser el brazo que estrangula en el [mata león](rear-naked-choke)."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Pelea con las manos. Agarra con las dos manos la muñeca de su brazo de arriba y tírala hacia abajo, fuera de tu pecho, mientras mantienes la barbilla metida.",
+        "Luego lleva los hombros al tatami por el lado de su brazo de arriba y gírate hacia él, como en otros escapes de espalda. No te gires hacia el lado contrario, porque le das todavía más tu espalda."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Desde el cinturón de seguridad puedes meter los ganchos, cerrar un [triángulo de cuerpo](body-triangle) o mantener el agarre mientras está en [tortuga](turtle-position) y esperar a meter un gancho."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Debo entrelazar los dedos en el cinturón de seguridad?",
+      "a": "La mayoría de los instructores enseñan un agarre palma con palma o de muñeca en lugar de entrelazar los dedos. Los dedos entrelazados se pueden doblar hacia atrás si te agarra y te tuerce las manos."
+    },
+    {
+      "q": "¿El cinturón de seguridad es lo mismo que el control de espalda?",
+      "a": "No. El cinturón de seguridad es el agarre con los brazos. El control de espalda normalmente también necesita las piernas, ya sea con ganchos o con un triángulo de cuerpo."
+    }
+  ],
+  "related": [
+    "back-mount",
+    "body-triangle",
+    "rear-naked-choke",
+    "turtle-position"
+  ],
+  "video": "iLtzc8Rd3CU"
+}
