@@ -241,6 +241,9 @@ jobs:
         id: redirects
         run: python3 scripts/apply_redirects.py --check
 
+      - name: Check vercel.json (build_vercel_json --check)
+        run: python3 scripts/build_vercel_json.py --check
+
       - name: Notify Telegram on Critical
         if: failure()
         env:

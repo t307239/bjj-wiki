@@ -1,0 +1,3155 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "cleanUrls": false,
+  "redirects": [
+    {
+      "source": "/:lang(en|ja|pt)/armbar-vs-kimura.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/back-take.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-50-50-guard.html",
+      "destination": "/:lang/50-50-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-50-50-guard-guide.html",
+      "destination": "/:lang/50-50-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-50-50-guard-strategy.html",
+      "destination": "/:lang/50-50-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-advanced-guard-passing.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-americana-guide.html",
+      "destination": "/:lang/americana.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-anaconda-choke.html",
+      "destination": "/:lang/anaconda-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-anaconda-choke-guide.html",
+      "destination": "/:lang/anaconda-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ankle-lock-guide.html",
+      "destination": "/:lang/ankle-lock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ankle-pick-guide.html",
+      "destination": "/:lang/ankle-pick.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ankle-pick-setup.html",
+      "destination": "/:lang/ankle-pick.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-arm-collection-bjj.html",
+      "destination": "/:lang/bjj-arm-trap-from-back.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-arm-drag.html",
+      "destination": "/:lang/arm-drag.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-arm-drag-guard.html",
+      "destination": "/:lang/arm-drag.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-arm-drag-system.html",
+      "destination": "/:lang/arm-drag.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-arm-drag-takedown.html",
+      "destination": "/:lang/arm-drag.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-arm-drag-to-back.html",
+      "destination": "/:lang/arm-drag.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-arm-in-guillotine.html",
+      "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-arm-triangle-details.html",
+      "destination": "/:lang/arm-triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-arm-triangle-from-mount.html",
+      "destination": "/:lang/arm-triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-defense-guide.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-details-bjj.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-finishing-details.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-from-back.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-from-guard-details.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-from-mount-details.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-from-mount-guide.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-from-side-guide.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-guide.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-omoplata-chain.html",
+      "destination": "/:lang/omoplata.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-setup-guide.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-to-triangle-flow.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armbar-variations.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-armpit-control-bjj.html",
+      "destination": "/:lang/bjj-arm-trap-from-back.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ashi-from-passing.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ashi-garami-defense.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ashi-garami-guide.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ashi-garami-setup.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ashi-garami-variations.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-attacking-from-turtle.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-attacking-from-turtle-advanced.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-control-body-triangle.html",
+      "destination": "/:lang/body-triangle.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-control-complete.html",
+      "destination": "/:lang/back-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-control-concepts.html",
+      "destination": "/:lang/back-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-control-finishing.html",
+      "destination": "/:lang/back-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-control-finishing-details.html",
+      "destination": "/:lang/back-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-control-fundamentals.html",
+      "destination": "/:lang/back-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-control-hooks.html",
+      "destination": "/:lang/back-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-control-mastery.html",
+      "destination": "/:lang/back-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-control-pressure.html",
+      "destination": "/:lang/back-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-control-system.html",
+      "destination": "/:lang/back-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-escape-counter-guide.html",
+      "destination": "/:lang/back-defense.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-escape-guide.html",
+      "destination": "/:lang/back-defense.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-escape-roll-guide.html",
+      "destination": "/:lang/back-defense.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-escape-seat-belt-guide.html",
+      "destination": "/:lang/back-defense.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-escape-system.html",
+      "destination": "/:lang/back-defense.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-escape-to-guard.html",
+      "destination": "/:lang/back-defense.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-escape-to-turtle.html",
+      "destination": "/:lang/back-defense.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-escapes-guide.html",
+      "destination": "/:lang/back-defense.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-hooks-system.html",
+      "destination": "/:lang/bjj-back-walk-technique.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-retention.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-take-advanced-system.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-take-concepts.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-take-defense.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-take-entries.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-take-from-guard-system.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-take-guide.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-take-mechanics.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-take-systems.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-back-to-mount-transition.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-balloon-sweep-bjj.html",
+      "destination": "/:lang/balloon-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-base-balance-guide.html",
+      "destination": "/:lang/bjj-crossbody-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-baseball-bat-choke-guide.html",
+      "destination": "/:lang/baseball-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-baseball-choke-details.html",
+      "destination": "/:lang/baseball-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-baseball-choke-system.html",
+      "destination": "/:lang/baseball-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-berimbolo.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-berimbolo-guide.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-berimbolo-system.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-blast-double-guide.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-blast-double-leg.html",
+      "destination": "/:lang/double-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-body-triangle-control.html",
+      "destination": "/:lang/body-triangle.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-body-triangle-escapes.html",
+      "destination": "/:lang/body-triangle.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-body-triangle-guide.html",
+      "destination": "/:lang/body-triangle.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-body-triangle-system.html",
+      "destination": "/:lang/body-triangle.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bow-and-arrow-choke.html",
+      "destination": "/:lang/bow-and-arrow-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bow-arrow-details.html",
+      "destination": "/:lang/bow-and-arrow-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bow-arrow-from-back.html",
+      "destination": "/:lang/bow-and-arrow-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-breaking-down-guard.html",
+      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-breaking-leg-defense.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-breaking-posture-guard.html",
+      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-guard.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-guard-attacks.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-guard-entries.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-guard-fundamentals.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-guard-guide.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-guard-sweeps.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-guard-system.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-hook-game.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-hooks-guide.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-submissions.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-sweep-guide.html",
+      "destination": "/:lang/elevator-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-sweep-mechanics.html",
+      "destination": "/:lang/elevator-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-to-back-guide.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-butterfly-vs-pressure.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-calf-slicer-finish.html",
+      "destination": "/:lang/calf-slicer.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-calf-slicer-guide.html",
+      "destination": "/:lang/calf-slicer.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-calf-slicer-system.html",
+      "destination": "/:lang/calf-slicer.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-clinch-work.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-clinch-work-bjj.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-clinch-work-guide.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-clock-choke-guide.html",
+      "destination": "/:lang/clock-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-clock-choke-system.html",
+      "destination": "/:lang/clock-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-closed-guard-armlocks.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-closed-guard-attacks.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-closed-guard-chokes.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-closed-guard-concepts.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-closed-guard-fundamentals.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-closed-guard-mastery.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-closed-guard-sweeps.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-closed-guard-system.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-closed-guard-systems.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-choke-details.html",
+      "destination": "/:lang/cross-collar-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-choke-from-back.html",
+      "destination": "/:lang/cross-collar-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-choke-guard.html",
+      "destination": "/:lang/cross-collar-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-choke-system.html",
+      "destination": "/:lang/cross-collar-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-choke-variations.html",
+      "destination": "/:lang/cross-collar-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-drag-guard.html",
+      "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-drag-guide.html",
+      "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-sleeve-guard.html",
+      "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-sleeve-system.html",
+      "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-tie-system.html",
+      "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-collar-tie-takedowns.html",
+      "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-counter-attack-system.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-counter-knee-slide.html",
+      "destination": "/:lang/knee-slice-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-counter-leg-drag-pass.html",
+      "destination": "/:lang/leg-drag-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-counter-pressure-pass.html",
+      "destination": "/:lang/pressure-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-counter-torreando-pass.html",
+      "destination": "/:lang/torreando-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cross-collar-choke.html",
+      "destination": "/:lang/cross-collar-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cross-collar-choke-guide.html",
+      "destination": "/:lang/cross-collar-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cross-collar-from-mount.html",
+      "destination": "/:lang/cross-collar-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-cross-lapel-choke.html",
+      "destination": "/:lang/lapel-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-crucifix-position-system.html",
+      "destination": "/:lang/bjj-crucifix-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-d-arce-choke-details.html",
+      "destination": "/:lang/darce-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-d-arce-choke-guide.html",
+      "destination": "/:lang/darce-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-darce-anaconda-system.html",
+      "destination": "/:lang/anaconda-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-darce-choke-guide.html",
+      "destination": "/:lang/darce-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-de-la-riva-attacks.html",
+      "destination": "/:lang/de-la-riva-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-de-la-riva-guard.html",
+      "destination": "/:lang/de-la-riva-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-de-la-riva-guard-fundamentals.html",
+      "destination": "/:lang/de-la-riva-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-de-la-riva-system.html",
+      "destination": "/:lang/de-la-riva-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-deep-guard-recovery.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-deep-half-guard.html",
+      "destination": "/:lang/deep-half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-deep-half-guard-attacks.html",
+      "destination": "/:lang/deep-half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-deep-half-guard-entries.html",
+      "destination": "/:lang/deep-half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-deep-half-guard-mastery.html",
+      "destination": "/:lang/deep-half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-deep-half-guard-system.html",
+      "destination": "/:lang/deep-half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-deep-half-sweep-system.html",
+      "destination": "/:lang/deep-half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-defensive-frames-guide.html",
+      "destination": "/:lang/frame.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-defensive-posture-guide.html",
+      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-dlr-back-take-guide.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-dlr-berimbolo-guide.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-dlr-entries-guide.html",
+      "destination": "/:lang/de-la-riva-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-dlr-passing-counter.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-dlr-submissions-guide.html",
+      "destination": "/:lang/de-la-riva-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-dlr-sweeps-guide.html",
+      "destination": "/:lang/de-la-riva-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-dlr-to-back-guide.html",
+      "destination": "/:lang/de-la-riva-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-dlr-vs-combat-base.html",
+      "destination": "/:lang/de-la-riva-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-dog-bar-position.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-double-guard-pull.html",
+      "destination": "/:lang/bjj-guard-pull-system.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-double-leg-defense.html",
+      "destination": "/:lang/double-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-double-leg-takedown.html",
+      "destination": "/:lang/double-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-double-leg-takedown-system.html",
+      "destination": "/:lang/double-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-double-under-pass.html",
+      "destination": "/:lang/double-under-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-double-under-pass-guide.html",
+      "destination": "/:lang/double-under-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-double-underhook-pass.html",
+      "destination": "/:lang/double-under-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-elbow-control-bjj.html",
+      "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-elbow-escape-guide.html",
+      "destination": "/:lang/elbow-knee-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-elbow-knee-shield.html",
+      "destination": "/:lang/z-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-escape-side-control.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ezekiel-choke-guide.html",
+      "destination": "/:lang/ezekiel-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-ezekiel-from-mount.html",
+      "destination": "/:lang/ezekiel-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flower-sweep-details.html",
+      "destination": "/:lang/flower-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-flower-sweep-guide.html",
+      "destination": "/:lang/flower-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-wrestlers.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-frame-mechanics-guide.html",
+      "destination": "/:lang/frame.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-framing-guide.html",
+      "destination": "/:lang/frame.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-framing-in-bjj.html",
+      "destination": "/:lang/frame.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-front-headlock-attacks.html",
+      "destination": "/:lang/front-headlock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-front-headlock-bjj.html",
+      "destination": "/:lang/front-headlock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-front-headlock-chokes.html",
+      "destination": "/:lang/front-headlock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-front-headlock-guide.html",
+      "destination": "/:lang/front-headlock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-front-headlock-system.html",
+      "destination": "/:lang/front-headlock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gi-lapel-grips.html",
+      "destination": "/:lang/lapel-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gift-wrap-attack.html",
+      "destination": "/:lang/bjj-arm-trap-from-back.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gift-wrap-attacks.html",
+      "destination": "/:lang/bjj-arm-trap-from-back.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-gift-wrapping-bjj.html",
+      "destination": "/:lang/bjj-arm-trap-from-back.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-granby-roll-advanced.html",
+      "destination": "/:lang/granby-roll.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-granby-roll-guide.html",
+      "destination": "/:lang/granby-roll.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-break-prevention.html",
+      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-pass-entries.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-passing-advanced.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-passing-chess.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-passing-concepts.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-passing-fundamentals.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-passing-pressure.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-passing-systems-advanced.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-pull-strategy.html",
+      "destination": "/:lang/bjj-guard-pull-system.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-pull-strategy-advanced.html",
+      "destination": "/:lang/bjj-guard-pull-system.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-pull-timing.html",
+      "destination": "/:lang/bjj-guard-pull-system.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-pulling-strategy.html",
+      "destination": "/:lang/bjj-guard-pull-system.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-recomposition.html",
+      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-recovery.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-recovery-concepts.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-recovery-deep.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-recovery-drills.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-recovery-guide.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-recovery-no-gi.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-recovery-timing.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-retention.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-retention-active.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-retention-advanced.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-retention-concepts.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-retention-drills.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-retention-guide.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-retention-system.html",
+      "destination": "/:lang/guard-retention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guard-selection-guide.html",
+      "destination": "/:lang/bjj-guard-pull-system.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guillotine-details.html",
+      "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guillotine-from-sprawl.html",
+      "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guillotine-guide.html",
+      "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guillotine-system.html",
+      "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guillotine-system-guide.html",
+      "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-guillotine-variations.html",
+      "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-half-guard-advanced.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-half-guard-attacks.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-half-guard-bottom-defense.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-half-guard-fundamentals.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-half-guard-guide.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-half-guard-mastery.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-half-guard-passing-system.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-half-guard-submissions.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-half-guard-sweeps.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-half-guard-system.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-harai-goshi-bjj.html",
+      "destination": "/:lang/harai-goshi.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-headquarters-position.html",
+      "destination": "/:lang/headquarters-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-heel-hook-defense.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-heel-hook-defense-guide.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-heel-hook-entries.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-heel-hook-entry-guide.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-heel-hook-finish-details.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-heel-hook-finish-guide.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-heel-hook-from-top.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-heel-hook-mechanics.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-heel-hook-safety-guide.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-heel-hook-to-kneebar-flow.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-heel-hook-training-guide.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-high-crotch-takedown.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-high-elbow-guillotine.html",
+      "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-high-mount-attacks.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-bump-details.html",
+      "destination": "/:lang/hip-bump-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-bump-sweep-details.html",
+      "destination": "/:lang/hip-bump-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-bump-sweep-guide.html",
+      "destination": "/:lang/hip-bump-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-control-passing.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-escape-concepts.html",
+      "destination": "/:lang/hip-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-escape-details.html",
+      "destination": "/:lang/hip-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-escape-mechanics.html",
+      "destination": "/:lang/hip-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-escape-system.html",
+      "destination": "/:lang/hip-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hip-switch-passing.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hook-sweep-details.html",
+      "destination": "/:lang/elevator-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-hooks-in-back-control.html",
+      "destination": "/:lang/back-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-imanari-roll-guide.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-inside-ashi-guide.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-inside-heel-hook-guide.html",
+      "destination": "/:lang/inside-heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-inside-heel-hook-system.html",
+      "destination": "/:lang/inside-heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-inside-trip-guide.html",
+      "destination": "/:lang/hip-throw.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-inversion-guide-bjj.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-inversion-mechanics-guide.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-inversion-system.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-inverted-guard-bjj.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-inverted-guard-guide.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-judo-for-bjj.html",
+      "destination": "/:lang/hip-throw.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-judo-throws-for-bjj.html",
+      "destination": "/:lang/hip-throw.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-jumping-guard-bjj.html",
+      "destination": "/:lang/bjj-guard-pull-system.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-k-guard-system.html",
+      "destination": "/:lang/bjj-k-guard-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kimura-defense-guide.html",
+      "destination": "/:lang/kimura.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kimura-details-bjj.html",
+      "destination": "/:lang/kimura.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kimura-from-guard.html",
+      "destination": "/:lang/kimura.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kimura-from-top.html",
+      "destination": "/:lang/kimura.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kimura-guide.html",
+      "destination": "/:lang/kimura.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kimura-system.html",
+      "destination": "/:lang/kimura.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kimura-to-back-guide.html",
+      "destination": "/:lang/kimura.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kimura-to-guillotine.html",
+      "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kimura-trap-guide.html",
+      "destination": "/:lang/kimura.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kimura-trap-system.html",
+      "destination": "/:lang/kimura.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-bar.html",
+      "destination": "/:lang/knee-bar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-bar-guide.html",
+      "destination": "/:lang/knee-bar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-cut-details.html",
+      "destination": "/:lang/knee-slice-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-cut-pass-guide.html",
+      "destination": "/:lang/knee-slice-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-cut-pass-mechanics.html",
+      "destination": "/:lang/knee-slice-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-on-belly.html",
+      "destination": "/:lang/knee-on-belly.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-on-belly-advanced.html",
+      "destination": "/:lang/knee-on-belly.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-on-belly-attacks.html",
+      "destination": "/:lang/knee-on-belly.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-on-belly-control.html",
+      "destination": "/:lang/knee-on-belly.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-on-belly-escape.html",
+      "destination": "/:lang/knee-on-belly.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-on-belly-escape-system.html",
+      "destination": "/:lang/knee-on-belly.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-on-belly-guide.html",
+      "destination": "/:lang/knee-on-belly.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-on-belly-system.html",
+      "destination": "/:lang/knee-on-belly.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-on-belly-transitions.html",
+      "destination": "/:lang/knee-on-belly.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-on-neck-passing.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-pick-guide.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-reap-from-top.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-shield-details.html",
+      "destination": "/:lang/z-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-slice-pass-system.html",
+      "destination": "/:lang/knee-slice-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-slide-pass-guide.html",
+      "destination": "/:lang/knee-slice-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kneebar.html",
+      "destination": "/:lang/knee-bar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kneebar-finish-guide.html",
+      "destination": "/:lang/knee-bar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kneebar-guide.html",
+      "destination": "/:lang/knee-bar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kneebar-system.html",
+      "destination": "/:lang/knee-bar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-kouchi-gari-bjj.html",
+      "destination": "/:lang/hip-throw.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lapel-choke-details.html",
+      "destination": "/:lang/lapel-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lapel-guard-guide.html",
+      "destination": "/:lang/lapel-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lapel-guard-system.html",
+      "destination": "/:lang/lapel-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lasso-guard.html",
+      "destination": "/:lang/lasso-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lasso-guard-system.html",
+      "destination": "/:lang/lasso-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-drag-pass-complete.html",
+      "destination": "/:lang/leg-drag-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-drag-passing.html",
+      "destination": "/:lang/leg-drag-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-drag-to-heel-hook.html",
+      "destination": "/:lang/heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-entanglement.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-entanglement-entries.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-exchanges.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-lock-safety-bjj.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-pummeling-bjj.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-separation-passing.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-leg-weave-passing-guide.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lockdown-guard-guide.html",
+      "destination": "/:lang/lockdown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lockdown-guard-system.html",
+      "destination": "/:lang/lockdown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lockdown-guide.html",
+      "destination": "/:lang/lockdown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lockdown-half-guard.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-lockdown-system-guide.html",
+      "destination": "/:lang/lockdown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-long-step-pass.html",
+      "destination": "/:lang/bjj-long-step-pass-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-loop-choke-guide.html",
+      "destination": "/:lang/loop-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-low-mount-system.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-modified-x-guard-variations.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-arm-attacks.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-attack-system.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-attacks.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-control.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-control-concepts.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-control-details.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-control-guide.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-escape-bridge-guide.html",
+      "destination": "/:lang/bridge-and-roll.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-escape-drills.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-escape-elbow-guide.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-escape-elbow-knee.html",
+      "destination": "/:lang/elbow-knee-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-escape-system.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-escape-timing-guide.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-escape-to-guard.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-escapes.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-escapes-guide.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-mastery-guide.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-pressure-guide.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-pressure-system.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-submissions.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-submissions-guide.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-system.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-to-back-guide.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mount-to-side-control.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mounted-armbar-detail.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mounted-armbar-guide.html",
+      "destination": "/:lang/armbar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-mounted-triangle-setup.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-guard-passing.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-passing-guide.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-leg-entanglements-deep.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-passing-guide.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-nogi-wrestling-guide.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-north-south-attacks.html",
+      "destination": "/:lang/north-south.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-north-south-choke-guide.html",
+      "destination": "/:lang/north-south-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-north-south-escape.html",
+      "destination": "/:lang/north-south.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-north-south-escape-system.html",
+      "destination": "/:lang/north-south.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-north-south-position.html",
+      "destination": "/:lang/north-south.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-north-south-position-attacks.html",
+      "destination": "/:lang/north-south.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-north-south-system.html",
+      "destination": "/:lang/north-south.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-old-school-half-guard.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-omoplata.html",
+      "destination": "/:lang/omoplata.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-omoplata-details.html",
+      "destination": "/:lang/omoplata.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-omoplata-system.html",
+      "destination": "/:lang/omoplata.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-omoplata-to-triangle.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-open-guard-concepts.html",
+      "destination": "/:lang/open-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-open-guard-fundamentals.html",
+      "destination": "/:lang/open-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-open-guard-mastery.html",
+      "destination": "/:lang/open-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-open-guard-passing.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-open-guard-transitions.html",
+      "destination": "/:lang/open-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-osoto-gari-bjj.html",
+      "destination": "/:lang/osoto-gari.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-outside-ashi-defense.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-outside-ashi-garami.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-outside-ashi-guide.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-outside-heel-hook-guide.html",
+      "destination": "/:lang/outside-heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-outside-heel-hook-system.html",
+      "destination": "/:lang/outside-heel-hook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-outside-trip-guide.html",
+      "destination": "/:lang/hip-throw.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-over-collar-tie.html",
+      "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-over-under-pass.html",
+      "destination": "/:lang/over-under-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-over-under-pass-details.html",
+      "destination": "/:lang/over-under-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-over-under-pass-guide.html",
+      "destination": "/:lang/over-under-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-overhead-sweep-bjj.html",
+      "destination": "/:lang/overhead-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-overhook-guard.html",
+      "destination": "/:lang/overhook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-overhook-system-bjj.html",
+      "destination": "/:lang/overhook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-paper-cutter-choke.html",
+      "destination": "/:lang/paper-cutter-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-parterre-escapes.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-butterfly-details.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-butterfly-guard.html",
+      "destination": "/:lang/butterfly-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-closed-guard.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-concepts.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-concepts-bjj.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-dlr-guard.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-from-standing.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-guard-fundamentals.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-half-guard.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-mastery-guide.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-spider-details.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-spider-guard.html",
+      "destination": "/:lang/spider-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-styles-guide.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-passing-systems-complete.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pendulum-sweep-bjj.html",
+      "destination": "/:lang/pendulum-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pendulum-sweep-details.html",
+      "destination": "/:lang/pendulum-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-posture-break-defense.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-posture-in-closed-guard.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-posture-in-guard.html",
+      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-passing.html",
+      "destination": "/:lang/pressure-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-passing-advanced.html",
+      "destination": "/:lang/pressure-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-passing-concepts.html",
+      "destination": "/:lang/pressure-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-passing-fundamentals.html",
+      "destination": "/:lang/pressure-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-passing-guide.html",
+      "destination": "/:lang/pressure-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pressure-passing-mechanics.html",
+      "destination": "/:lang/pressure-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pulling-guard-guide.html",
+      "destination": "/:lang/bjj-guard-pull-system.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-pummel-to-takedown.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rdlr-back-take-guide.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rdlr-entries-guide.html",
+      "destination": "/:lang/reverse-de-la-riva.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rdlr-leg-attacks.html",
+      "destination": "/:lang/reverse-de-la-riva.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rdlr-sweeps-guide.html",
+      "destination": "/:lang/reverse-de-la-riva.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rdlr-x-guard-combo.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rear-naked-choke.html",
+      "destination": "/:lang/rear-naked-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rear-naked-choke-defense.html",
+      "destination": "/:lang/rear-naked-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rear-naked-choke-detail.html",
+      "destination": "/:lang/rear-naked-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rear-naked-choke-guide.html",
+      "destination": "/:lang/rear-naked-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rear-naked-choke-system.html",
+      "destination": "/:lang/rear-naked-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-recovering-guard.html",
+      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-reverse-de-la-riva.html",
+      "destination": "/:lang/reverse-de-la-riva.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-reverse-dlr-sweeps.html",
+      "destination": "/:lang/de-la-riva-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-reverse-kesa-gatame.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-reverse-mount-guide.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rolling-kneebar-guide.html",
+      "destination": "/:lang/knee-bar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rubber-guard.html",
+      "destination": "/:lang/rubber-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rubber-guard-advanced.html",
+      "destination": "/:lang/rubber-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rubber-guard-guide.html",
+      "destination": "/:lang/rubber-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rubber-guard-submissions.html",
+      "destination": "/:lang/rubber-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-rubber-guard-system.html",
+      "destination": "/:lang/rubber-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-russian-tie-guide.html",
+      "destination": "/:lang/russian-tie.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-s-mount-attacks.html",
+      "destination": "/:lang/s-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-s-mount-guide.html",
+      "destination": "/:lang/s-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-s-mount-system.html",
+      "destination": "/:lang/s-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-saddle-position-guide.html",
+      "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sambo-for-bjj.html",
+      "destination": "/:lang/hip-throw.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-scissor-sweep-details.html",
+      "destination": "/:lang/scissor-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-scissor-sweep-guide.html",
+      "destination": "/:lang/scissor-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-seat-belt-control-guide.html",
+      "destination": "/:lang/seat-belt-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-seat-belt-grip-mechanics.html",
+      "destination": "/:lang/seat-belt-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-seated-guard-entries.html",
+      "destination": "/:lang/sitting-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-seated-guard-guide.html",
+      "destination": "/:lang/sitting-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-seoi-nage-bjj.html",
+      "destination": "/:lang/ippon-seoi-nage.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-shin-to-shin-guard.html",
+      "destination": "/:lang/sitting-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-shin-to-shin-guide.html",
+      "destination": "/:lang/sitting-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-shrimping-details.html",
+      "destination": "/:lang/shrimp-escape.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-attacks.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-escape-drills.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-escape-far-side.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-escape-frame.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-escape-guard.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-escape-guide.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-escape-system.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-escape-turtle.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-escapes.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-fundamentals.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-mastery.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-positions.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-submissions.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-system.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-top-attacks.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-control-transitions.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-mount-escapes.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-side-to-north-south.html",
+      "destination": "/:lang/north-south.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-single-leg-counter-bjj.html",
+      "destination": "/:lang/single-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-single-leg-defense-bjj.html",
+      "destination": "/:lang/single-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-single-leg-guard.html",
+      "destination": "/:lang/single-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-single-leg-takedown.html",
+      "destination": "/:lang/single-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-single-leg-takedown-system.html",
+      "destination": "/:lang/single-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-single-leg-x.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-single-leg-x-attacks.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-single-leg-x-entries.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-single-leg-x-guard.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-single-leg-x-system.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sit-up-guard-guide.html",
+      "destination": "/:lang/bjj-guard-pull-system.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sit-up-sweep-details.html",
+      "destination": "/:lang/bjj-sit-up-sweep-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-smash-pass-guide.html",
+      "destination": "/:lang/smash-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-smash-passing-details.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-smash-passing-guide.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-snap-down-details.html",
+      "destination": "/:lang/snap-down.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-snap-down-guide.html",
+      "destination": "/:lang/snap-down.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-speed-passing-guide.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spider-guard.html",
+      "destination": "/:lang/spider-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spider-guard-attacks.html",
+      "destination": "/:lang/spider-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spider-guard-fundamentals.html",
+      "destination": "/:lang/spider-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spider-guard-guide.html",
+      "destination": "/:lang/spider-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spider-guard-lasso-combo.html",
+      "destination": "/:lang/spider-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spider-guard-no-gi.html",
+      "destination": "/:lang/spider-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spider-guard-passing.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spider-guard-submissions.html",
+      "destination": "/:lang/spider-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spider-guard-sweeps.html",
+      "destination": "/:lang/spider-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spider-guard-system.html",
+      "destination": "/:lang/spider-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spider-guard-variants.html",
+      "destination": "/:lang/spider-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-spin-under-technique.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sprawl-and-brawl.html",
+      "destination": "/:lang/sprawl.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sprawl-defense-guide.html",
+      "destination": "/:lang/sprawl.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sprawl-guide-bjj.html",
+      "destination": "/:lang/sprawl.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sprawl-system-guide.html",
+      "destination": "/:lang/sprawl.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-sprawl-to-front-headlock.html",
+      "destination": "/:lang/front-headlock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-stack-pass-guide.html",
+      "destination": "/:lang/stack-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-stacking-opponent-bjj.html",
+      "destination": "/:lang/stack-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-stiff-arm-frames.html",
+      "destination": "/:lang/frame.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-straight-ankle-lock-finish.html",
+      "destination": "/:lang/ankle-lock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-straight-ankle-lock-guide.html",
+      "destination": "/:lang/ankle-lock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-strangle-from-back.html",
+      "destination": "/:lang/bjj-back-walk-technique.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-taking-back-from-guard.html",
+      "destination": "/:lang/bjj-back-walk-technique.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-technical-mount.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-technical-mount-guide.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-technical-standup-guide.html",
+      "destination": "/:lang/technical-standup.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tie-up-control-bjj.html",
+      "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-toe-hold-guide.html",
+      "destination": "/:lang/toe-hold.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-top-half-guard-guide.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-toreando-pass-system.html",
+      "destination": "/:lang/torreando-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-toreando-variations.html",
+      "destination": "/:lang/torreando-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tornado-guard.html",
+      "destination": "/:lang/bjj-crab-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tornado-guard-guide.html",
+      "destination": "/:lang/bjj-crab-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-torreando-pass-variations.html",
+      "destination": "/:lang/torreando-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-choke-details.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-choke-guide.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-choke-system.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-choke-variations.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-defense-guide.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-finish-guide.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-from-back.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-from-back-details.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-from-mount.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-kimura-chain.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-setup-guide.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-to-omoplata-flow.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-variations.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-triangle-variations-guide.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tripod-pass-guide.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-tripod-sweep-guide.html",
+      "destination": "/:lang/tripod-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-trips-and-throws-bjj.html",
+      "destination": "/:lang/hip-throw.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-truck-position-guide.html",
+      "destination": "/:lang/bjj-crab-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-truck-position-system.html",
+      "destination": "/:lang/bjj-crab-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-attack-system.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-attacks.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-attacks-guide.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-defense-guide.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-escape-guide.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-guard-guide.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-position.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-position-guide.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-survival-guide.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-system-overview.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-to-guard-transition.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-top-attacks.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-turtle-top-attacks-guide.html",
+      "destination": "/:lang/turtle-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-twister-side-control.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-two-on-one-arm-control.html",
+      "destination": "/:lang/russian-tie.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-two-on-one-bjj.html",
+      "destination": "/:lang/russian-tie.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-two-on-one-guard.html",
+      "destination": "/:lang/russian-tie.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-two-on-one-guide.html",
+      "destination": "/:lang/russian-tie.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-underhook-guard.html",
+      "destination": "/:lang/underhook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-underhook-half-details.html",
+      "destination": "/:lang/underhook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-underhook-pass-guide.html",
+      "destination": "/:lang/guard-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-underhook-system-bjj.html",
+      "destination": "/:lang/underhook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-underhook-to-back.html",
+      "destination": "/:lang/underhook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-upa-escape-guide.html",
+      "destination": "/:lang/bridge-and-roll.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-upa-variations-guide.html",
+      "destination": "/:lang/bridge-and-roll.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-von-flue-choke-guide.html",
+      "destination": "/:lang/von-flue-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-waiter-sweep-system.html",
+      "destination": "/:lang/bjj-waiter-sweep-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-whizzer-counter.html",
+      "destination": "/:lang/overhook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-whizzer-guide.html",
+      "destination": "/:lang/overhook.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-whizzer-half-guard.html",
+      "destination": "/:lang/half-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-worm-guard.html",
+      "destination": "/:lang/worm-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-worm-guard-guide.html",
+      "destination": "/:lang/worm-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-worm-guard-system.html",
+      "destination": "/:lang/worm-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-wrestling-for-bjj.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-wrestling-for-bjj-guide.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-wrestling-for-guards.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-wrestling-integration.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-wrestling-takedown-for-bjj.html",
+      "destination": "/:lang/bjj-clinch-to-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-wrestling-ties-guide.html",
+      "destination": "/:lang/bjj-collar-and-elbow-control.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-wrist-lock-complete.html",
+      "destination": "/:lang/wrist-lock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-wrist-lock-guide.html",
+      "destination": "/:lang/wrist-lock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-x-guard.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-x-guard-back-take.html",
+      "destination": "/:lang/backtake.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-x-guard-entries.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-x-guard-entries-guide.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-x-guard-fundamentals.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-x-guard-leg-attacks.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-x-guard-position-guide.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-x-guard-single-leg.html",
+      "destination": "/:lang/single-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-x-guard-sweep-system.html",
+      "destination": "/:lang/x-guard-sweep.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-x-guard-sweeps.html",
+      "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-x-pass-guide.html",
+      "destination": "/:lang/x-pass.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-z-guard-guide.html",
+      "destination": "/:lang/z-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/closed-guard-vs-half-guard.html",
+      "destination": "/:lang/closed-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/crucifix.html",
+      "destination": "/:lang/bjj-crucifix-position.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/d-arce-choke.html",
+      "destination": "/:lang/darce-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/double-leg-vs-single-leg.html",
+      "destination": "/:lang/double-leg-takedown.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/heel-hook-vs-ankle-lock.html",
+      "destination": "/:lang/ankle-lock.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/imanari-roll.html",
+      "destination": "/:lang/berimbolo.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/knee-shield.html",
+      "destination": "/:lang/z-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/kneebar.html",
+      "destination": "/:lang/knee-bar.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/mount-escape.html",
+      "destination": "/:lang/mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/mount-vs-back-control.html",
+      "destination": "/:lang/back-mount.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/mounted-triangle.html",
+      "destination": "/:lang/triangle-choke.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/posture.html",
+      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/russian-2-on-1.html",
+      "destination": "/:lang/russian-tie.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/triangle-vs-guillotine.html",
+      "destination": "/:lang/guillotine-choke.html",
+      "permanent": true
+    }
+  ]
+}
