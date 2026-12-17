@@ -13,6 +13,21 @@
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="preconnect" href="https://bjj-app.net">
 <link rel="stylesheet" href="/wiki-v2.css">
+<style>
+/* Why: シミュレーターの部品の見た目が古い型の CSS ごと消えていたので、白地1列に合う最小限だけ足す */
+.sim-bar{height:4px;background:var(--border);border-radius:2px;overflow:hidden;margin-top:8px}
+.sim-fill{height:100%;width:0;background:var(--accent);transition:width .3s}
+.scenario-card,.result-card,.final-screen{margin:16px 0}
+.situation-text{font-size:1.15rem;font-weight:600;margin-top:8px}
+.situation-detail{color:var(--muted);margin-top:8px}
+.options{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.option-btn{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:14px 16px;border:1px solid var(--border);border-radius:12px;background:var(--card);color:inherit;font:inherit;cursor:pointer}
+.option-btn:hover{border-color:var(--accent)}
+.opt-label{flex:1}
+.result-title{margin:8px 0;font-size:1.25rem;font-weight:700}
+.result-explanation{color:var(--muted)}
+.result-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+</style>
 <title>Simulador de Sparring de BJJ – Decida Como uma Faixa-Preta | BJJ Wiki</title>
 <meta name="description" content="Simulador interativo de BJJ. Enfrente cenários reais de luta e escolha suas técnicas. Cada decisão tem consequências — como no tatame de verdade.">
 <link rel="canonical" href="https://wiki.bjj-app.net/pt/sparring-simulator.html">
@@ -112,21 +127,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span id="progress-label-text">Round 1 / 5</span>
       <span id="progress-pct">0%</span>
     </div>
-    
+    <div class="sim-bar"><div class="sim-fill" id="progress-fill"></div></div>
   </div>
 
   <div class="scenario-card" id="scenario-card">
     <div class="round-badge" id="round-badge">Round 1</div>
     <span class="situation-emoji" id="sit-emoji">🥋</span>
     <div class="situation-text" id="sit-text">Carregando…</div>
-    
-    
+    <p class="situation-detail" id="sit-detail"></p>
+    <div class="options" id="options"></div>
   </div>
 
-  <div class="result-card" id="result-card">
+  <div class="result-card" id="result-card" style="display:none">
     <span class="result-emoji" id="res-emoji"></span>
-    
-    
+    <p class="result-title" id="res-title"></p>
+    <p class="result-explanation" id="res-explanation"></p>
     <div class="tech-link-box" id="tech-link-box" style="display:none">
       <h2>📖 Estudar esta técnica</h2>
       <a id="tech-link" href="#">→ <span id="tech-name"></span></a>
@@ -137,14 +152,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 
-  <div class="final-screen" id="final-screen">
+  <div class="final-screen" id="final-screen" style="display:none">
     <div style="font-size:4rem">🏆</div>
       <div id="toc" class="toc">
     <div class="toc-title">Conteúdo</div>
     <ul class="toc-list" id="toc-list"></ul>
   </div>
 <h2>Treino Concluído!</h2>
-    
+    <div id="belt-earned"></div>
     <div class="score-grid">
       <div class="score-box wins"><div class="val" id="final-wins">0</div><div class="lbl">Vitórias</div></div>
       <div class="score-box losses"><div class="val" id="final-losses">0</div><div class="lbl">Derrotas</div></div>

@@ -521,8 +521,8 @@ function handleSubscribe() {
     return;
   }
   
-  const app-ctaUrl = `https://bjj-wiki.app-cta.com/subscribe?email=${encodeURIComponent(email)}`;
-  window.open(app-ctaUrl, "_blank");
+  // Why: 以前の登録先（存在しないドメイン）にメールアドレスを送っていて、しかも変数名の誤りでスクリプト全体が動いていなかった。
+  // 送り先はないので外し、入力後に上級の技を開く動きだけ残す
 
   // Show success & unlock
   document.getElementById("modal-form").style.display = "none";
