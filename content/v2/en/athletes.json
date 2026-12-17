@@ -1,0 +1,144 @@
+{
+ "kind": "people",
+ "title": "BJJ Athletes: 25 Champions and Coaches",
+ "description": "Short profiles of 25 well-known BJJ athletes and coaches: where they are from, their main titles and the techniques they are known for.",
+ "h1": "BJJ Athletes",
+ "lede": "Short profiles of 25 well-known BJJ athletes and coaches: where they are from, their main titles and the techniques they are known for. Titles were checked against public results in December 2026.",
+ "sections": [
+  {
+   "role": "people",
+   "items": [
+    {
+     "id": "andre-galvao",
+     "name": "Andre Galvao",
+     "line": "Brazil. ADCC absolute and 88 kg champion in 2011, and co-founder of Atos Jiu-Jitsu. Known for guard passing."
+    },
+    {
+     "id": "bernardo-faria",
+     "name": "Bernardo Faria",
+     "line": "Brazil. Multiple-time IBJJF black belt world champion and co-founder of BJJ Fanatics. Known for [half guard](half-guard) and [deep half guard](deep-half-guard)."
+    },
+    {
+     "id": "bia-mesquita",
+     "name": "Bia Mesquita",
+     "line": "Brazil. ADCC women's 60 kg champion in 2017 and multiple-time IBJJF black belt world champion. Known for [closed guard](closed-guard) and guard passing."
+    },
+    {
+     "id": "buchecha",
+     "name": "Marcus \"Buchecha\" Almeida",
+     "line": "Brazil. ADCC +99 kg champion in 2013 and multiple-time IBJJF world open-class champion. Known for [double leg](double-leg-takedown) and [toe hold](toe-hold)."
+    },
+    {
+     "id": "caio-terra",
+     "name": "Caio Terra",
+     "line": "Brazil. IBJJF black belt world champion in the gi and in no-gi, and founder of the Caio Terra Association. Known for [open guard](open-guard)."
+    },
+    {
+     "id": "claudio-calasans",
+     "name": "Claudio Calasans",
+     "line": "Brazil. ADCC absolute champion in 2015. Known for [50/50 guard](50-50-guard), [armbar](armbar) and [guillotine](guillotine-choke)."
+    },
+    {
+     "id": "craig-jones",
+     "name": "Craig Jones",
+     "line": "Australia. ADCC silver medalist in 2019 and 2022, and co-founder of B-Team. Known for [heel hooks](heel-hook) and leg locks."
+    },
+    {
+     "id": "ffion-davies",
+     "name": "Ffion Davies",
+     "line": "United Kingdom. ADCC women's 60 kg champion in 2022 and IBJJF black belt world champion. Known for [armbar](armbar) and [back takes](backtake)."
+    },
+    {
+     "id": "garry-tonon",
+     "name": "Garry Tonon",
+     "line": "United States. Multiple-time EBI champion and ADCC bronze medalist in 2019. Known for [heel hooks](heel-hook) and leg locks."
+    },
+    {
+     "id": "gianni-grippo",
+     "name": "Gianni Grippo",
+     "line": "United States. IBJJF no-gi black belt world champion, with his black belt from Marcelo Garcia. Known for [berimbolo](berimbolo) and leg drag."
+    },
+    {
+     "id": "gordon-ryan",
+     "name": "Gordon Ryan",
+     "line": "United States. ADCC absolute champion in 2019, and ADCC weight class champion in 2017, 2019 and 2022. Known for leg locks and [back takes](backtake)."
+    },
+    {
+     "id": "john-danaher",
+     "name": "John Danaher",
+     "line": "New Zealand. Coach known for a systematic approach. He coached Gordon Ryan, Garry Tonon and Craig Jones. Known for leg locks and back attacks."
+    },
+    {
+     "id": "keenan-cornelius",
+     "name": "Keenan Cornelius",
+     "line": "United States. ADCC 88 kg silver medalist in 2017 and founder of Legion Jiu-Jitsu. Known for [worm guard](worm-guard) and [spider guard](spider-guard)."
+    },
+    {
+     "id": "lachlan-giles",
+     "name": "Lachlan Giles",
+     "line": "Australia. ADCC absolute bronze medalist in 2019. Known for [heel hooks](heel-hook) and leg locks."
+    },
+    {
+     "id": "leandro-lo",
+     "name": "Leandro Lo",
+     "line": "Brazil, died 2022. Multiple-time IBJJF black belt world champion across five weight classes. Known for [spider guard](spider-guard) and [toreando pass](torreando-pass)."
+    },
+    {
+     "id": "mackenzie-dern",
+     "name": "Mackenzie Dern",
+     "line": "United States. ADCC champion and IBJJF black belt world champion in 2015. Known for [toe hold](toe-hold) and [armbar](armbar)."
+    },
+    {
+     "id": "marcelo-garcia",
+     "name": "Marcelo Garcia",
+     "line": "Brazil. 4-time ADCC champion. Known for [X-guard](x-guard), [arm drag](arm-drag) and [guillotine](guillotine-choke)."
+    },
+    {
+     "id": "mikey-musumeci",
+     "name": "Mikey Musumeci",
+     "line": "United States. Multiple-time IBJJF black belt world champion in the gi. Known for [berimbolo](berimbolo) and crab ride."
+    },
+    {
+     "id": "nicky-ryan",
+     "name": "Nicky Ryan",
+     "line": "United States. Competed at the 2017 ADCC World Championship at age 16, and co-founder of B-Team. Known for leg locks and [heel hooks](heel-hook)."
+    },
+    {
+     "id": "rafael-lovato-jr",
+     "name": "Rafael Lovato Jr.",
+     "line": "United States. IBJJF black belt world champion in 2007 and former Bellator MMA middleweight champion. Known for [armbar](armbar) and [kimura](kimura)."
+    },
+    {
+     "id": "rafael-mendes",
+     "name": "Rafael Mendes",
+     "line": "Brazil. 6-time IBJJF black belt world champion and co-founder of Art of Jiu Jitsu. Known for [berimbolo](berimbolo) and leg drag."
+    },
+    {
+     "id": "romulo-barral",
+     "name": "Romulo Barral",
+     "line": "Brazil. ADCC 88 kg champion in 2013 and multiple-time IBJJF black belt world champion. Known for [spider guard](spider-guard) and [triangle](triangle-choke)."
+    },
+    {
+     "id": "cobrinha",
+     "name": "Rubens \"Cobrinha\" Charles",
+     "line": "Brazil. ADCC 66 kg champion in 2013, 2015 and 2017. Known for [De La Riva guard](de-la-riva-guard) and [back takes](backtake)."
+    },
+    {
+     "id": "saulo-ribeiro",
+     "name": "Saulo Ribeiro",
+     "line": "Brazil. ADCC 88 kg champion in 2000 and 2003. Known for [mount](mount)."
+    },
+    {
+     "id": "xande-ribeiro",
+     "name": "Xande Ribeiro",
+     "line": "Brazil. ADCC 99 kg champion in 2007 and 2009, and multiple-time IBJJF black belt world champion. Known for guard passing and [guard retention](guard-retention)."
+    }
+   ]
+  }
+ ],
+ "related": [
+  "adcc-rules",
+  "ibjjf-rules",
+  "bjj-competition-guide"
+ ]
+}

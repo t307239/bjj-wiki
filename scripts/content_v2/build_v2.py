@@ -40,23 +40,25 @@ SKELETONS: dict[str, list[str]] = {
     "escape": ["first", "steps", "mistakes", "next"],
     "position": ["shape", "top", "bottom", "from_here"],
     "idea": ["points", "how", "mistakes"],
+    # 選手一覧。1人1行（名前と、確かめた実績・得意技）。個別の選手ページはここへ転送する
+    "people": ["people"],
 }
 HEADINGS: dict[str, dict[str, str]] = {
     "en": {"entry": "How to get there", "first": "Protect yourself first", "steps": "Step by step",
            "mistakes": "Common mistakes", "next": "If they defend",
            "shape": "The position", "top": "On top", "bottom": "On the bottom: how to escape",
            "from_here": "Where to go next", "points": "Key points", "how": "How to do it",
-           "video": "Video", "faq": "FAQ", "related": "Related pages"},
+           "people": "Athletes", "video": "Video", "faq": "FAQ", "related": "Related pages"},
     "ja": {"entry": "入り方", "first": "まず守ること", "steps": "手順",
            "mistakes": "よくある間違い", "next": "返されたときの次の一手",
            "shape": "形", "top": "上の人の狙い", "bottom": "下の人の狙いと逃げ方",
            "from_here": "ここからの技", "points": "要点", "how": "やり方",
-           "video": "動画", "faq": "よくある質問", "related": "関連ページ"},
+           "people": "選手", "video": "動画", "faq": "よくある質問", "related": "関連ページ"},
     "pt": {"entry": "Como chegar", "first": "Proteja-se primeiro", "steps": "Passo a passo",
            "mistakes": "Erros comuns", "next": "Se ele defender",
            "shape": "A posição", "top": "Por cima", "bottom": "Por baixo: como escapar",
            "from_here": "Para onde ir depois", "points": "Pontos-chave", "how": "Como fazer",
-           "video": "Vídeo", "faq": "Perguntas frequentes", "related": "Páginas relacionadas"},
+           "people": "Atletas", "video": "Vídeo", "faq": "Perguntas frequentes", "related": "Páginas relacionadas"},
 }
 # 技の種類ごとに「返されたときの次の一手」の言葉を変える
 NEXT_HEADINGS = {
@@ -133,6 +135,10 @@ def validate(d: dict, lang: str, slug: str, gone: set[str]) -> list[str]:
             errs.append(f"steps {len(s['items'])} not 3-6")
         if s["role"] == "mistakes" and not 2 <= len(s["items"]) <= 3:
             errs.append(f"mistakes {len(s['items'])} not 2-3")
+        if s["role"] == "people":
+            for x in s["items"]:
+                if not (isinstance(x, dict) and x.get("name") and x.get("line")):
+                    errs.append(f"people item needs name and line: {x!r}")
         if "paras" in s and not 1 <= len(s["paras"]) <= 3:
             errs.append(f"{s['role']} paragraphs {len(s['paras'])} not 1-3")
     if len(d.get("faq", [])) > FAQ_MAX:
@@ -199,7 +205,12 @@ def build_main(old_main: str, d: dict, lang: str, slug: str, gone: set[str], glo
         if role == "next" and kind in NEXT_HEADINGS:
             head = NEXT_HEADINGS[kind][lang]
         parts.append(f'\n<h2>{esc(head)}</h2>')
-        if "items" in s:
+        if role == "people":
+            # Why: 選手ごとに id を付け、旧個別ページから来た人が名前で探せるようにする
+            lis = "".join(f'\n<li id="{attr(x["id"])}"><strong>{esc(x["name"])}</strong><br>{inline(x["line"], lang, gone, errs)}</li>'
+                          for x in s["items"])
+            parts.append(f'\n<ul class="v2-list v2-people">{lis}\n</ul>')
+        elif "items" in s:
             tag = LIST_ROLES.get(role, "ul")
             lis = "".join(f"\n<li>{inline(x, lang, gone, errs)}</li>" for x in s["items"])
             parts.append(f'\n<{tag} class="v2-list">{lis}\n</{tag}>')

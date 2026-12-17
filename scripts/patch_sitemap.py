@@ -93,6 +93,9 @@ def build_sitemap():
     # ===== 選手個別ページ =====
     for lang in ["en", "ja", "pt"]:
         for html_path in sorted(glob.glob(os.path.join(SITE_DIR, lang, "athlete-*.html"))):
+            # Why: 12/17 に選手の個別ページは選手一覧（athletes.html）へ転送にした。転送ページは載せない
+            if is_noindex(html_path):
+                continue
             slug = os.path.basename(html_path)
             urls.append(f"  <url><loc>{SITE_URL}/{lang}/{slug}</loc>"
                         f"<lastmod>{TODAY}</lastmod>"

@@ -12,6 +12,131 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/athlete-andre-galvao.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-bernardo-faria.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-bia-mesquita.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-buchecha.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-caio-terra.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-claudio-calasans.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-cobrinha.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-craig-jones.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-ffion-davies.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-garry-tonon.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-gianni-grippo.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-gordon-ryan.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-john-danaher.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-keenan-cornelius.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-lachlan-giles.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-leandro-lo.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-mackenzie-dern.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-marcelo-garcia.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-mikey-musumeci.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-nicky-ryan.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-rafael-lovato-jr.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-rafael-mendes.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-romulo-barral.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-xande-ribeiro.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/athlete-xande-ribeiro-2.html",
+      "destination": "/:lang/athletes.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/back-take.html",
       "destination": "/:lang/backtake.html",
       "permanent": true
@@ -138,7 +263,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-andre-galvao-system.html",
-      "destination": "/:lang/athlete-andre-galvao.html",
+      "destination": "/:lang/athletes.html",
       "permanent": true
     },
     {
@@ -608,7 +733,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-bernardo-faria-system.html",
-      "destination": "/:lang/athlete-bernardo-faria.html",
+      "destination": "/:lang/athletes.html",
       "permanent": true
     },
     {
@@ -1383,7 +1508,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-craig-jones-game-plan.html",
-      "destination": "/:lang/athlete-craig-jones.html",
+      "destination": "/:lang/athletes.html",
       "permanent": true
     },
     {
@@ -2093,7 +2218,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-garry-tonon-game-plan.html",
-      "destination": "/:lang/athlete-garry-tonon.html",
+      "destination": "/:lang/athletes.html",
       "permanent": true
     },
     {
@@ -2178,17 +2303,17 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-gordon-ryan-game-plan.html",
-      "destination": "/:lang/athlete-gordon-ryan.html",
+      "destination": "/:lang/athletes.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-gordon-ryan-leg-locks.html",
-      "destination": "/:lang/athlete-gordon-ryan.html",
+      "destination": "/:lang/athletes.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-gordon-ryan-system-guide.html",
-      "destination": "/:lang/athlete-gordon-ryan.html",
+      "destination": "/:lang/athletes.html",
       "permanent": true
     },
     {
@@ -2948,7 +3073,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-john-danaher-system.html",
-      "destination": "/:lang/athlete-john-danaher.html",
+      "destination": "/:lang/athletes.html",
       "permanent": true
     },
     {
@@ -3413,12 +3538,12 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-marcelo-garcia-system.html",
-      "destination": "/:lang/athlete-marcelo-garcia.html",
+      "destination": "/:lang/athletes.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-marcelo-garcia-system-guide.html",
-      "destination": "/:lang/athlete-marcelo-garcia.html",
+      "destination": "/:lang/athletes.html",
       "permanent": true
     },
     {
@@ -3508,7 +3633,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-mikey-musumeci-game-plan.html",
-      "destination": "/:lang/athlete-mikey-musumeci.html",
+      "destination": "/:lang/athletes.html",
       "permanent": true
     },
     {
