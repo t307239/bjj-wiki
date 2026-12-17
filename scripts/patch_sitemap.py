@@ -9,6 +9,10 @@ sitemap.xml を完全再生成（既存 + 新規ページ全対応）
 import os
 import glob
 import datetime
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from locales import LANGS  # noqa: E402  言語の一覧は data/locales.json
 
 SITE_URL = "https://wiki.bjj-app.net"
 SITE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -47,7 +51,7 @@ def build_sitemap():
                         f"<priority>{prio}</priority></url>")
 
     # ===== 言語別インデックス =====
-    for lang in ["en", "ja", "pt"]:
+    for lang in LANGS:
         urls.append(f"  <url><loc>{SITE_URL}/{lang}/index.html</loc>"
                     f"<lastmod>{TODAY}</lastmod>"
                     f"<changefreq>daily</changefreq>"
@@ -66,7 +70,7 @@ def build_sitemap():
         ("athletes.html",  "weekly", "0.8"),
     ]
     for pattern, freq, prio in special_patterns:
-        for lang in ["en", "ja", "pt"]:
+        for lang in LANGS:
             path = os.path.join(SITE_DIR, lang, pattern)
             if os.path.exists(path):
                 urls.append(f"  <url><loc>{SITE_URL}/{lang}/{pattern}</loc>"
@@ -80,7 +84,7 @@ def build_sitemap():
         "beginner-guide", "advanced-techniques", "no-gi-guide",
         "leg-lock-guide", "guard-passing-guide", "takedown-guide",
     ]
-    for lang in ["en", "ja", "pt"]:
+    for lang in LANGS:
         for slug in cluster_pages:
             path = os.path.join(SITE_DIR, lang, f"{slug}.html")
             # Why: まとめて転送ページにしたクラスターページ（noindex）を載せると、検索エンジンに矛盾として扱われる
@@ -91,7 +95,7 @@ def build_sitemap():
                             f"<priority>0.85</priority></url>")
 
     # ===== 選手個別ページ =====
-    for lang in ["en", "ja", "pt"]:
+    for lang in LANGS:
         for html_path in sorted(glob.glob(os.path.join(SITE_DIR, lang, "athlete-*.html"))):
             # Why: 12/17 に選手の個別ページは選手一覧（athletes.html）へ転送にした。転送ページは載せない
             if is_noindex(html_path):
@@ -112,7 +116,7 @@ def build_sitemap():
 
     # ===== 技記事（en/ja/pt） =====
     skip_patterns = {"index", "categories", "athletes", "news", "privacy", "about", "404"}
-    for lang in ["en", "ja", "pt"]:
+    for lang in LANGS:
         for html_path in sorted(glob.glob(os.path.join(SITE_DIR, lang, "*.html"))):
             base = os.path.splitext(os.path.basename(html_path))[0]
             # 特別ページ・クラスターは既に追加済み

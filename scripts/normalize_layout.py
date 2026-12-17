@@ -50,8 +50,10 @@ import sys
 from html.parser import HTMLParser
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from locales import LANG_ALT, LANGS  # noqa: E402  言語の一覧は data/locales.json
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
-LANGS = ("en", "ja", "pt")
 
 # 一覧・固定・対話ページは独自レイアウトなので対象外
 SKIP_STEMS = {
@@ -374,7 +376,7 @@ def count_tag(n: Node, tag: str) -> int:
 
 def is_lang_switch(raw: str, n: Node, slug: str) -> bool:
     hrefs = [h for h in links(raw, n) if h]
-    return bool(hrefs) and all(re.fullmatch(r"(\.\./)?(en|ja|pt)/" + re.escape(slug) + r"\.html", h) for h in hrefs)
+    return bool(hrefs) and all(re.fullmatch(r"(\.\./)?(" + LANG_ALT + ")/" + re.escape(slug) + r"\.html", h) for h in hrefs)
 
 
 def classify(raw: str, n: Node, slug: str) -> str:

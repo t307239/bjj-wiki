@@ -22,9 +22,11 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from locales import LANGS  # noqa: E402  言語の一覧は data/locales.json
+
 REPO = Path(__file__).resolve().parents[2]
 SRC = REPO / "content" / "v2"
-LANGS = ("en", "ja", "pt")
 SITE = "https://wiki.bjj-app.net"
 MARKER = "<!-- z-content-v2 -->"
 

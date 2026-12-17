@@ -21,9 +21,11 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from locales import LANG_ALT, LANGS  # noqa: E402  言語の一覧は data/locales.json
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://wiki.bjj-app.net"
-LANGS = ("en", "ja", "pt")
 MARKER = "<!-- z262-redirect -->"
 REDIRECTS_CSV = ROOT / "data" / "redirects.csv"
 # 履歴の記録で、書き換えると過去の配信内容が変わるもの
@@ -31,11 +33,11 @@ SKIP_TEXT_FILES = {"feed.xml", "feed-ja.xml", "feed-pt.xml", "sitemap.xml"}
 
 # href="…" の中の内部リンク。前置き（サイトURL / ../ / / と言語）と slug を分けて取る。
 HREF_RE = re.compile(
-    r'(?P<q>(?:href=|link:\s*|wikiLink:\s*)(?P<qc>["\']))(?P<pre>(?:' + re.escape(SITE) + r')?/?(?:\.\./)?(?:(?P<lang>en|ja|pt)/)?)'
+    r'(?P<q>(?:href=|link:\s*|wikiLink:\s*)(?P<qc>["\']))(?P<pre>(?:' + re.escape(SITE) + r')?/?(?:\.\./)?(?:(?P<lang>' + LANG_ALT + r')/)?)'
     r'(?P<slug>[a-z0-9][a-z0-9-]*)\.html(?P<rest>[#?][^"\']*)?(?P=qc)'
 )
 # href 以外（JSON-LD など）に出る絶対 URL
-ABS_RE = re.compile(re.escape(SITE) + r'/(?P<lang>en|ja|pt)/(?P<slug>[a-z0-9][a-z0-9-]*)\.html')
+ABS_RE = re.compile(re.escape(SITE) + r'/(?P<lang>' + LANG_ALT + r')/(?P<slug>[a-z0-9][a-z0-9-]*)\.html')
 SELF_MARK = "#z-redirect-self"
 SELF_RE = re.compile(r'<a\b[^>]*href=["\']' + re.escape(SELF_MARK) + r'["\'][^>]*>(?P<text>.*?)</a>', re.S)
 

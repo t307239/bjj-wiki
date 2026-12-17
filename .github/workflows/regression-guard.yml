@@ -244,6 +244,12 @@ jobs:
       - name: Check vercel.json (build_vercel_json --check)
         run: python3 scripts/build_vercel_json.py --check
 
+      # 英語の元データを直したのに、日本語・ポルトガル語の訳が古いまま残っていないか
+      - name: Check translations are up to date (translations --check)
+        run: |
+          pip install --quiet pyyaml
+          python3 scripts/content_v2/translations.py --check
+
       - name: Notify Telegram on Critical
         if: failure()
         env:

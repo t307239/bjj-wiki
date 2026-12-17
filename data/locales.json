@@ -1,0 +1,9 @@
+{
+  "_note": "サイトの言語の一覧（正本）。英語が元で、ほかの言語は英語から訳す。言語を足すときはここに1行足し、docs/design/TRANSLATIONS.md の「言語を足すとき」に沿って進める。",
+  "source": "en",
+  "locales": [
+    {"code": "en", "name": "English", "hreflang": "en", "og_locale": "en_US"},
+    {"code": "ja", "name": "日本語", "hreflang": "ja", "og_locale": "ja_JP"},
+    {"code": "pt", "name": "Português", "hreflang": "pt", "og_locale": "pt_BR"}
+  ]
+}
