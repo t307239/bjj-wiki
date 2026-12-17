@@ -1,0 +1,56 @@
+{
+  "kind": "escape",
+  "title": "Marcos en BJJ: cómo crear espacio desde abajo",
+  "description": "Un marco es un brazo o una pierna doblados que fijas entre tú y tu oponente para mantener la distancia. Cómo armar marcos y usarlos para escapar.",
+  "h1": "Marco",
+  "lede": "Un marco es un brazo o una pierna doblados que fijas entre tú y tu oponente para mantener la distancia. Así frenas la presión desde abajo y creas el espacio que necesitas para escapar o recuperar la guardia.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Antes de hacer el marco, mantén los codos cerca de las costillas y las manos cerca del cuello. Los marcos que salen de esa forma cerrada son fuertes. Los brazos estirados hacia fuera son fáciles de atrapar o atacar.",
+        "Piensa en el marco como un soporte, no como un empuje. Mantienes una forma para que su peso caiga sobre tus huesos y no sobre tus músculos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Debajo del control lateral, pon un antebrazo cruzado sobre su cuello o su clavícula y tu otra mano en su cadera.",
+        "Mantén los dos codos doblados y fija el ángulo, para que su peso pase por tu antebrazo hasta el tatami.",
+        "Cuando presione, no intentes empujarlo lejos. Mantén el marco y aleja tu cadera de él con un [camarón](shrimp-escape).",
+        "Mete tu rodilla en el espacio que acabas de crear, entre tu cuerpo y el suyo.",
+        "Mantén un marco en su cadera o su hombro hasta que tus piernas vuelvan a estar delante y tengas guardia o media guardia."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empujar con los brazos estirados. Los brazos estirados se cansan rápido y le dan un brazo para inmovilizar o atacar.",
+        "Hacer el marco sin mover la cadera. El marco solo lo frena un momento; el espacio sale de alejar la cadera.",
+        "Dejar que el codo se separe de las costillas. Entonces puede pasar por encima o meter un brazo por debajo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si aplasta el marco con mucho peso, gira de lado hacia él y vuelve a armarlo desde ahí. Los marcos con las piernas funcionan igual en la guardia abierta: una espinilla cruzada sobre su cadera o un pie en la cadera lo mantienen a distancia mientras trabajas la [retención de guardia](guard-retention). Si terminas debajo de la montada, haz el marco en la cadera y usa el [escape codo-rodilla](elbow-knee-escape)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre un marco y un empuje?",
+      "a": "Un empuje usa los músculos para moverlo, y te cansas rápido. Un marco es una forma fija que lo mantiene en su sitio mientras mueves tu propio cuerpo."
+    },
+    {
+      "q": "¿Dónde hago el marco desde abajo del control lateral?",
+      "a": "Los marcos habituales son un antebrazo cruzado sobre su cuello o su clavícula y la otra mano en su cadera. Juntos le impiden acercarse mientras haces camarón."
+    }
+  ],
+  "related": [
+    "shrimp-escape",
+    "elbow-knee-escape",
+    "side-control",
+    "guard-retention"
+  ]
+}

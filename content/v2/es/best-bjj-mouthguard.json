@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Cómo elegir un protector bucal de BJJ: tipos y ajuste",
+  "description": "Un protector bucal protege tus dientes, labios y lengua de rodillas, codos y golpes de cabeza accidentales. Cómo elegirlo, ajustarlo y limpiarlo.",
+  "h1": "Cómo elegir un protector bucal para BJJ",
+  "lede": "Un protector bucal protege tus dientes, labios y lengua de rodillas, codos y golpes de cabeza accidentales. Estos golpes pasan incluso a un ritmo tranquilo, y los dientes son difíciles de arreglar. El mejor protector es el que ajusta tan bien que lo llevas puesto en cada ronda.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Hay tres tipos principales: los protectores estándar, que se usan tal cual vienen; los termoformables, que moldeas en casa; y los personalizados, que hace un dentista a partir de un molde de tus dientes.",
+        "Un buen ajuste se queda en su sitio sin que tengas que morder. Si tienes que apretar los dientes para sujetarlo, está demasiado flojo.",
+        "Debes poder respirar por la boca y decir unas palabras con él puesto. Un protector voluminoso suele acabar fuera de tu boca en pleno sparring.",
+        "La mayoría de la gente lleva el protector en los dientes de arriba. Los que cubren las dos filas hacen más difícil respirar y hablar.",
+        "Si llevas brackets o tienes trabajos dentales, pregunta a tu dentista qué tipo usar."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Con un protector termoformable, sigue al pie de la letra las instrucciones del fabricante, porque los tiempos y las temperaturas varían. En general, lo ablandas en agua caliente, lo dejas enfriar unos segundos para no quemarte, lo colocas sobre los dientes de arriba, muerdes suavemente y lo presionas contra los dientes y las encías con la lengua y los dedos. Muchos protectores se pueden ablandar y moldear de nuevo si el primer intento no ajusta bien.",
+        "Póntelo antes de cada ronda de sparring, y lleva uno de repuesto en la bolsa para no entrenar nunca sin él.",
+        "Enjuágalo con agua fría antes y después de entrenar, y cepíllalo suavemente de vez en cuando. Déjalo secar en un estuche con agujeros de ventilación. Mantenlo lejos del agua caliente, de los coches calientes y del sol directo, que pueden deformarlo. Cámbialo cuando se rompa, se desgaste o ya no ajuste bien."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Masticar el protector. Se desgasta rápido y protege menos.",
+        "Dejarlo mojado en una caja cerrada, donde empieza a oler y a acumular bacterias.",
+        "Seguir usando un protector agrietado o flojo porque más o menos todavía ajusta."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito protector bucal para BJJ?",
+      "a": "Es muy recomendable para el sparring. Algunos gimnasios piden que todo el mundo lo lleve. Un protector cuesta poco comparado con arreglar un diente roto."
+    },
+    {
+      "q": "¿Los niños deberían llevar protector bucal?",
+      "a": "Sí, para el sparring. La boca de los niños cambia al crecer, así que revisa el ajuste a menudo y cambia el protector cuando quede flojo."
+    }
+  ],
+  "related": [
+    "best-bjj-ear-guards",
+    "best-bjj-knee-pads",
+    "bjj-injury-prevention",
+    "bjj-beginners-guide"
+  ]
+}

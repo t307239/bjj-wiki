@@ -1,0 +1,57 @@
+{
+  "kind": "takedown",
+  "title": "Arm drag en BJJ: el arm drag de pie paso a paso",
+  "description": "El arm drag tira del brazo de tu oponente a través de su cuerpo para que puedas salir a su lado. Cómo hacerlo de pie, paso a paso.",
+  "h1": "Arm drag",
+  "lede": "El arm drag tira del brazo de tu oponente a través de su cuerpo para que puedas salir a su lado o a su espalda. De pie lleva a la espalda o a un derribo, y la misma idea funciona desde la guardia sentada y la guardia mariposa.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza desde un amarre de pie, o atrapa el brazo cuando intente agarrarte. Necesitas una mano libre en su muñeca y un camino despejado hacia la parte de atrás de ese mismo brazo.",
+        "En gi, primero suelta su agarre de tu cuello o tu manga. Un agarre que sigue sobre ti frena el tirón."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Controla una de sus muñecas con tu mano justo delante de ella.",
+        "Cruza con tu otra mano y agarra la parte de atrás de ese brazo, justo por encima del codo.",
+        "Tira del brazo a través de su cuerpo girando la cadera y los hombros, y suelta la muñeca cuando pase.",
+        "Mientras tiras, adelanta tu pie más cercano hacia el exterior de su cadera, para quedar a su lado con el pecho sobre su hombro.",
+        "Rodea su cintura y luego toma la espalda, levántalo para un derribo o baja a una pierna."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Tirar solo con el brazo. Gira la cadera y los hombros para que el tirón mueva todo su cuerpo.",
+        "No dar el paso. Si tus pies se quedan quietos, el brazo vuelve y terminas otra vez delante de él.",
+        "Poner la cabeza delante de él, donde puede atrapar un control frontal de cabeza o una guillotina."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si retira el brazo con fuerza, sigue ese tirón y entra con un [derribo a una pierna](single-leg-takedown) o un [derribo a dos piernas](double-leg-takedown). Si se gira para quedar de frente, vuelve a agarrar y repite el arm drag.",
+        "Cuando llegues a su espalda, cierra el [agarre de cinturón de seguridad](seat-belt-control) y trabaja la [toma de espalda](backtake)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Se puede hacer arm drag desde la guardia?",
+      "a": "Sí. Desde la guardia sentada o la guardia mariposa, tira del brazo a través de su cuerpo, saca la cadera hacia un lado y sube a su espalda."
+    },
+    {
+      "q": "¿El arm drag funciona en gi?",
+      "a": "Sí, pero sus agarres en tu cuello y tus mangas pueden bloquearlo. Rompe o suelta primero su agarre y luego haz el arm drag."
+    }
+  ],
+  "related": [
+    "backtake",
+    "single-leg-takedown",
+    "seat-belt-control",
+    "butterfly-guard"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Posición 4-11 (saddle) en BJJ: control, ataques y reglas",
+  "description": "La 4-11, también llamada saddle o honey hole, es un enredo de piernas que atrapa una de sus piernas entre las tuyas. Cómo funciona y cómo entrenarla.",
+  "h1": "La posición 4-11 (saddle)",
+  "lede": "La 4-11, también llamada saddle o honey hole, es un enredo de piernas que atrapa una de sus piernas entre las tuyas. Es una posición fuerte para el heel hook interior, así que pertenece sobre todo al entrenamiento avanzado de no-gi. Apréndela despacio y revisa las reglas de tu evento antes de usarla.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "La forma: tu pierna de dentro va entre sus piernas y tu pierna de fuera cruza por encima de su muslo atrapado. Cierra el pie de fuera detrás de tu rodilla de dentro, como un triángulo.",
+        "Su pie atrapado queda cruzado delante de tu cuerpo. Eso deja expuesto el talón para el [heel hook interior](inside-heel-hook).",
+        "El control viene de tu cadera y tus rodillas. Mantén tu cadera cerca de la suya y aprieta las rodillas para que su rodilla no pueda deslizarse hacia fuera.",
+        "Las reglas varían. Los heel hooks y el reaping, cuando tu pierna cruza la línea de su rodilla desde fuera, están prohibidos en muchas divisiones y permitidos en otras según el cinturón y el reglamento. Revisa el reglamento de cada evento.",
+        "La rodilla se puede lesionar con poco dolor de aviso. Da el tap pronto y suelta despacio."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Las entradas habituales vienen de otros enredos de piernas, como la single leg X o la [guardia 50/50](50-50-guard). Desde ahí pasas tu pierna de fuera por encima de su cadera y cierras el triángulo. Asegúrate de que el cierre esté apretado y de que su rodilla haya pasado tu cadera antes de pensar en finalizar.",
+        "Para atacar, primero controla y después finaliza. Mantén su talón pegado a tu cuerpo y gira despacio con todo el tronco. Si esconde el talón, la misma posición también lleva a una [llave de tobillo recta](ankle-lock), a un [toe hold](toe-hold) o a una [llave de rodilla](knee-bar).",
+        "Si te atrapan abajo, primero esconde el talón. Luego empuja su pierna de arriba hacia abajo para romper el triángulo y trabaja para sacar tu rodilla más allá de su cadera. No gires con fuerza mientras tu talón esté atrapado. Girar contra un heel hook es una forma habitual de lesionarse."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Atacar el talón antes de controlar la rodilla. Saca la rodilla y el ataque se viene abajo.",
+        "Dejar el triángulo flojo. Un hueco entre tus piernas le permite apartar tu pierna de arriba y escapar.",
+        "Finalizar rápido, o salir girando rápido al defender. Las dos cosas ponen en riesgo la rodilla antes de que sea posible dar el tap."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La 4-11, la saddle y el honey hole son la misma posición?",
+      "a": "Sí. Son nombres distintos para el mismo enredo de piernas. Algunos instructores usan los nombres para detalles un poco diferentes, pero la forma básica es la misma."
+    },
+    {
+      "q": "¿Puedo usar la 4-11 en competición?",
+      "a": "Depende del evento, de tu cinturón y de tu división. Muchos reglamentos limitan los heel hooks y el reaping a las divisiones avanzadas de no-gi. Lee el reglamento de tu evento antes de usarla."
+    }
+  ],
+  "related": [
+    "inside-heel-hook",
+    "heel-hook",
+    "50-50-guard",
+    "bjj-leg-entanglement-fundamentals"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Barrido de hoz desde guardia abierta: guía paso a paso",
+  "description": "El barrido de hoz es un barrido desde la guardia abierta contra un oponente de pie: sujetas un tobillo y le quitas la otra pierna desde atrás.",
+  "h1": "Barrido de hoz",
+  "lede": "El barrido de hoz es un barrido desde la guardia abierta contra un oponente de pie: sujetas un tobillo y le quitas la otra pierna desde atrás con tu pierna, como una hoz. Es el compañero del barrido trípode.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo cuando está de pie cerca de ti en tu [guardia abierta](open-guard). Usas los mismos agarres de talón que en el [barrido trípode](tripod-sweep), y mucha gente cambia a este barrido cuando el empuje del trípode se atasca."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra por detrás el talón de una de sus piernas y pégalo a tu cadera. Esta es la pierna que mantienes.",
+        "Pon un pie en su cadera del lado de la pierna que sujetas y gira un poco de lado.",
+        "Lleva tu otra pierna por fuera de su pierna libre y coloca la parte de atrás de tu pantorrilla detrás de su talón.",
+        "Tira del talón que sujetas y empuja la cadera mientras barres la pierna libre hacia delante a ras del tatami, como quien pasa una hoz.",
+        "Con un pie sujeto y el otro fuera, cae hacia atrás. Mantén el tobillo, siéntate y sube arriba."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Soltar el talón que sujetas. Da un paso atrás con esa pierna y mantiene el equilibrio.",
+        "Barrer demasiado alto en la pierna. Apunta al talón o a la parte baja de la pantorrilla, donde un barrido pequeño le quita la base.",
+        "Quedarte tumbado después de que caiga. Sube enseguida y toma la posición de arriba."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si aleja su pierna libre para que no la alcances, empuja su cadera y engancha detrás del otro talón para el barrido trípode. Si cae de rodillas, vuelves a una guardia sentada: siéntate en [guardia mariposa](butterfly-guard) o vuelve a cerrar la guardia."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué pierna barres en el barrido de hoz?",
+      "a": "La pierna que no sujetas. Sujetas un talón para que no pueda dar un paso, y tu pierna le quita el otro pie desde atrás."
+    },
+    {
+      "q": "¿El barrido de hoz es bueno para principiantes?",
+      "a": "Sí. Es uno de los barridos básicos contra un oponente de pie y suele enseñarse junto con el barrido trípode."
+    }
+  ],
+  "related": [
+    "tripod-sweep",
+    "open-guard",
+    "butterfly-guard",
+    "balloon-sweep"
+  ],
+  "video": "82jWzxxw-1Y"
+}

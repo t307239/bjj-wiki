@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Llaves de pierna en BJJ: los ataques principales",
+  "description": "Las llaves de pierna atacan el tobillo o la rodilla en lugar del brazo o el cuello. Las principales, sus diferencias y cómo entrenarlas con seguridad.",
+  "h1": "Llaves de pierna en BJJ",
+  "lede": "Las llaves de pierna atacan el tobillo o la rodilla en lugar del brazo o el cuello. Las principales son la llave de tobillo recta, el toe hold, la llave de rodilla y el heel hook, y cuáles puedes usar depende de tu cinturón y de las reglas del evento.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "[Llave de tobillo recta](ankle-lock): tu antebrazo hace palanca contra el tendón de Aquiles y dobla el pie. Es la que casi todo el mundo aprende primero.",
+        "[Toe hold](toe-hold): un agarre en forma de cuatro sobre el pie que tuerce el tobillo y también puede forzar la rodilla.",
+        "[Llave de rodilla](knee-bar): la pierna se estira sobre tu cadera, como una llave de brazo pero en la rodilla.",
+        "[Heel hook](heel-hook): al girar el talón se tuerce la rodilla. Es la más fuerte y la más peligrosa del grupo.",
+        "Ataques menos comunes, como el [calf slicer](calf-slicer) y el [Estima lock](estima-lock), salen de otras posiciones."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "El control va antes que la finalización. La mayoría de las llaves de pierna empiezan desde un [enredo de piernas](bjj-leg-entanglement-fundamentals), donde tus piernas envuelven una de las suyas e impiden que su cadera gire para escapar. Si su rodilla y su cadera están libres, puede rodar o sacar la pierna, y una finalización con prisa en ese momento es cuando ocurren las lesiones.",
+        "Qué llaves de pierna se permiten depende del cinturón, de si es gi o no-gi y del evento, y los reglamentos se actualizan con el tiempo. Lee las reglas vigentes de cada evento antes de competir, y acuerda con tu instructor y tus compañeros qué se permite en clase.",
+        "Da el tap pronto y suelta despacio. Un heel hook puede lesionar la rodilla antes de que sientas un dolor real, así que no esperes al dolor como señal. Da el tap en cuanto el talón quede atrapado y empiece a girar. Cuando ataques, gira despacio y suelta en el momento en que te den el tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Girar o rodar para escapar cuando el talón ya está atrapado. La torsión puede romper la rodilla. Mejor da el tap.",
+        "Aplicar una llave de pierna rápido y con fuerza en el entrenamiento. Tu compañero necesita tiempo para sentirla y dar el tap.",
+        "Empezar por los heel hooks antes de conocer la llave de tobillo, los enredos básicos y cómo escapar de ellos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué cinturones pueden usar heel hooks?",
+      "a": "Depende del reglamento, la división y el evento, y las reglas cambian de vez en cuando. Revisa el reglamento vigente del evento en el que te inscribas en vez de fiarte de lo que te digan otros."
+    },
+    {
+      "q": "¿Por qué los heel hooks son más peligrosos que las llaves de tobillo?",
+      "a": "La llave de tobillo fuerza el tobillo, que suele doler antes de lesionarse. El heel hook tuerce la rodilla, y sus ligamentos se pueden lesionar antes de que sientas mucho dolor."
+    }
+  ],
+  "related": [
+    "ankle-lock",
+    "toe-hold",
+    "knee-bar",
+    "heel-hook"
+  ]
+}

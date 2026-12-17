@@ -1,0 +1,56 @@
+{
+  "kind": "takedown",
+  "title": "Osoto-gari (gran siega exterior) para BJJ: paso a paso",
+  "description": "El osoto-gari, la gran siega exterior, es una proyección de judo: rompes el equilibrio de tu oponente hacia atrás y siegas su pierna por detrás.",
+  "h1": "Osoto-gari",
+  "lede": "El osoto-gari, la gran siega exterior, es una proyección de judo: rompes el equilibrio de tu oponente hacia atrás y siegas su pierna por detrás. En BJJ es un derribo sencillo en gi que te deja arriba.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Usa los agarres básicos de judo: una mano en su cuello y la otra en la manga de su brazo contrario. Vas a segar la pierna del lado de la manga. Funciona mejor cuando está erguido o da un paso atrás con el peso en los talones."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Tira de la manga hacia abajo y hacia ti mientras la mano del cuello empuja hacia arriba y hacia atrás, para que su peso caiga sobre el talón del lado de la manga.",
+        "Pon tu pie de apoyo al lado y por fuera de su pie del lado de la manga, y pega tu pecho al suyo.",
+        "Pasa tu otra pierna junto a la suya y luego siega con fuerza hacia atrás contra la parte de atrás de su muslo.",
+        "Mantén la cabeza y el pecho hacia delante, sobre él, mientras siegas. Cae recto hacia atrás.",
+        "No sueltes la manga cuando caiga, para que tu compañero pueda caer bien, y luego asienta el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Segar antes de romper su equilibrio. Su peso tiene que estar sobre la pierna que siegas, o no se moverá.",
+        "Echarte hacia atrás mientras siegas. Puede contraatacar con la misma proyección y dejarte de espaldas.",
+        "Soltar la manga. Tu compañero no puede caer bien y puede golpearse la cabeza."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si da un paso atrás y quita el peso de la pierna, persíguelo con un [derribo a dos piernas](double-leg-takedown). Si se inclina hacia delante para resistir, la dirección ha cambiado y encaja mejor una proyección hacia delante como el [harai-goshi](harai-goshi)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre osoto-gari y ouchi-gari?",
+      "a": "El osoto-gari siega la parte exterior y trasera de su pierna desde su lado. El ouchi-gari siega la parte interior de su pierna, con tu pierna entre las suyas."
+    },
+    {
+      "q": "¿El osoto-gari funciona en no-gi?",
+      "a": "Sí. Usa un collar tie (agarre de nuca) o un overhook en un lado y controla su muñeca en el otro, y luego siega de la misma forma."
+    }
+  ],
+  "related": [
+    "harai-goshi",
+    "hip-throw",
+    "double-leg-takedown",
+    "side-control"
+  ],
+  "video": "KpOU5oMa81k"
+}

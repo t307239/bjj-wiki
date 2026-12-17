@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Barrido por encima de la cabeza en BJJ: paso a paso",
+  "description": "El barrido por encima de la cabeza lanza a tu oponente sobre ti desde la guardia abierta: lo atraes, te metes bajo su cadera y levantas.",
+  "h1": "Barrido por encima de la cabeza",
+  "lede": "El barrido por encima de la cabeza lanza a tu oponente sobre ti desde la guardia abierta: lo atraes hacia delante, te metes bajo su cadera y lo levantas por encima de ti, luego ruedas hacia atrás para terminar arriba. Funciona cuando se inclina hacia delante sobre tu guardia.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Un inicio común es la [guardia abierta](open-guard) con agarre de cuello y manga contra un oponente que está de pie o de rodillas cerca de ti e inclinado hacia delante. Que su peso venga hacia ti es lo que hace que el barrido funcione."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra el cuello de su gi con una mano y la manga de su otro brazo con la otra mano.",
+        "Pon un pie en su cadera y mete tu otro pie por dentro de su muslo como gancho.",
+        "Tira con los dos agarres para traer su peso hacia delante sobre ti, y mete tu cadera bajo la suya.",
+        "Levanta con el gancho y empuja con el pie de la cadera, para que su cuerpo suba y pase por encima de tu cabeza.",
+        "Mantén los agarres, rueda hacia atrás sobre un hombro y termina arriba, normalmente en [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Intentarlo cuando su peso está atrás. No puedes levantar a alguien que está sentado lejos de ti.",
+        "Soltar los agarres demasiado pronto. Cae de pie o apoya una mano y se aleja girando.",
+        "Quedarte debajo después de que pase. Rueda hacia atrás enseguida, o se levanta antes de que llegues."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si lleva el peso atrás y se pone erguido, sus pies quedan cerca de ti: agarra los talones para el [barrido trípode](tripod-sweep). Si sigue inclinado hacia ti, pon los dos pies en su cadera y prueba el [barrido globo](balloon-sweep)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El barrido por encima de la cabeza es lo mismo que el barrido globo?",
+      "a": "Son parientes cercanos, y algunas academias usan los dos nombres para el mismo movimiento. Los dos lanzan al oponente por encima de tu cabeza. El barrido globo suele referirse a la versión con los dos pies en su cadera."
+    },
+    {
+      "q": "¿Dónde terminas después de un barrido por encima de la cabeza?",
+      "a": "Normalmente en montada, después de rodar hacia atrás sobre el hombro. Si gira al caer, puedes terminar en control lateral."
+    }
+  ],
+  "related": [
+    "balloon-sweep",
+    "open-guard",
+    "tripod-sweep",
+    "mount"
+  ],
+  "video": "3s-Tkifj5Dg"
+}

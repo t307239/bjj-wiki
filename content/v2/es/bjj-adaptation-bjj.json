@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Adaptar tu BJJ a distintos compañeros",
+  "description": "Cada compañero se mueve distinto: un juego que funciona con uno puede atascarse con el siguiente. Cómo ajustarte al tamaño, la velocidad y el estilo.",
+  "h1": "Adaptar tu juego a distintos compañeros",
+  "lede": "Cada compañero se mueve distinto: un juego que funciona con uno puede atascarse con el siguiente. Adaptarte significa fijarte en lo que hace y cambiar tu plan, no forzar el mismo movimiento con más fuerza. Es una habilidad que puedes practicar como cualquier técnica.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Observa antes de comprometerte. El primer minuto de sparring te dice cómo agarra, dónde pone el peso y a qué velocidad se mueve.",
+        "Contra compañeros más grandes y fuertes, confía en los marcos, los ángulos y el timing. No intentes ganar un concurso de empujones.",
+        "Contra compañeros más pequeños y rápidos, baja el ritmo, mantente cerca y quítales espacio antes de que puedan hacer un scramble.",
+        "Ten preparada una segunda opción para cada movimiento favorito. Cuando bloquean el primer ataque, la defensa suele abrir el siguiente.",
+        "En un gimnasio nuevo, empieza a un ritmo tranquilo hasta que conozcas el ambiente. Las costumbres de entrenamiento y la intensidad cambian de un sitio a otro."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Cuando una técnica falla, hazte una pregunta sencilla: ¿la defendió o mi preparación fue mala? Si la defendió, mira hacia dónde se movió y ataca ese lado, por ejemplo pasando de un intento de [kimura](kimura) a un [barrido de cadera](hip-bump-sweep) cuando retira el brazo. Si la preparación fue mala, vuelve atrás y practícala despacio en drill.",
+        "Usa rondas posicionales para practicar contra distintos tipos de cuerpo. Empieza en una posición, como la [media guardia](half-guard), y cambia de compañero a menudo. Notarás rápido qué detalles funcionan con todo el mundo y cuáles solo con algunas personas.",
+        "Después de clase, apunta un compañero que te dio problemas y lo que hizo. La próxima vez, prueba un pequeño cambio contra ese problema en vez de un juego completamente nuevo."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Usar más fuerza cuando un movimiento deja de funcionar. Te cansa y no te enseña nada.",
+        "Cambiarlo todo a la vez. Ajusta un detalle, pruébalo y luego ajusta el siguiente.",
+        "Rodar solo con compañeros que le van bien a tu juego. Busca a las personas que te dan problemas."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo me las arreglo con un compañero mucho más fuerte?",
+      "a": "Mantén los codos pegados, construye marcos y mueve la cadera para cambiar el ángulo en vez de empujar. Espera a que comprometa su peso y aprovecha ese momento para barrer o escapar."
+    },
+    {
+      "q": "¿Y si mi técnica favorita nunca funciona con una persona?",
+      "a": "Fíjate en cómo la frena. Su defensa suele dejar otra apertura, así que prepara un ataque de continuación para esa reacción."
+    }
+  ],
+  "related": [
+    "bjj-drilling-vs-rolling",
+    "bjj-flow-state-training",
+    "bjj-training-tips",
+    "bjj-open-mat"
+  ]
+}

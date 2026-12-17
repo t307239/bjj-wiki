@@ -1,0 +1,55 @@
+{
+  "kind": "escape",
+  "title": "Puente y giro (upa): escape de la montada",
+  "description": "El puente y giro, también llamado upa o atrapar y girar, es un escape básico de la montada. Atrapa un brazo y un pie, haz puente y hazlo girar.",
+  "h1": "Puente y giro",
+  "lede": "El puente y giro, también llamado upa o atrapar y girar, es un escape básico de la montada. Atrapas uno de los brazos de tu oponente y el pie del mismo lado, luego haces puente y lo haces girar para terminar arriba.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Mantén los codos pegados y las manos cerca del cuello. Mientras está sentado en la [montada](mount), proteger tus brazos y tu cuello va antes que el escape."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Atrapa uno de sus brazos: agarra la muñeca o la manga y pega el codo a tu cuerpo.",
+        "Atrapa su pie del mismo lado colocando tu pie por fuera del suyo.",
+        "Acerca tu otro talón a la cadera para poder hacer un puente alto.",
+        "Levanta la cadera en puente y luego gira sobre el hombro del lado atrapado.",
+        "Gira con él y cae dentro de su guardia; endereza la postura enseguida."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Hacer puente sin atrapar el brazo. Apoya una mano en el tatami y se queda arriba.",
+        "Atrapar el brazo pero no el pie. Saca ese pie y mantiene la base.",
+        "Hacer el puente solo recto hacia arriba. El giro va en diagonal sobre el hombro del lado atrapado."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si apoya una mano o abre la base, normalmente levanta su peso o abre espacio en la cadera. Usa ese espacio para el [escape codo-rodilla](elbow-knee-escape). Haz puente para que se apoye, haz [camarón](shrimp-escape) cuando se levante, y vuelve a atrapar y girar cuando su brazo se acerque otra vez."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Dónde termino después de un puente y giro?",
+      "a": "Arriba, dentro de su guardia. Endereza la postura y mantén los codos dentro enseguida, porque puede atacar desde la guardia cerrada."
+    },
+    {
+      "q": "¿Por qué mi puente no lo mueve?",
+      "a": "Normalmente el brazo o el pie de ese lado está libre, así que se apoya y mantiene la base. Atrapa los dos del mismo lado y haz el puente sobre ese hombro, no recto hacia arriba."
+    }
+  ],
+  "related": [
+    "mount",
+    "elbow-knee-escape",
+    "shrimp-escape",
+    "closed-guard"
+  ]
+}

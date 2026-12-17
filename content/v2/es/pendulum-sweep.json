@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Barrido de péndulo desde guardia cerrada: paso a paso",
+  "description": "El barrido de péndulo es un barrido desde la guardia cerrada en el que balanceas una pierna bien alto, como un péndulo, para hacer girar a tu oponente.",
+  "h1": "Barrido de péndulo",
+  "lede": "El barrido de péndulo es un barrido desde la guardia cerrada en el que balanceas una pierna bien alto, como un péndulo, para hacer girar a tu oponente sobre un brazo que tienes atrapado. Muchas academias llaman a este mismo barrido barrido de flor.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo desde la [guardia cerrada](closed-guard) cuando su postura está rota, o cuando atacas la [llave de brazo](armbar) y defiende inclinando su peso hacia ti."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra una de sus mangas o muñecas y mantén ese brazo pegado a ti para que no pueda apoyarlo.",
+        "Pasa tu otro brazo bien profundo bajo su pierna contraria, sujetando detrás de la rodilla o el pantalón.",
+        "Abre la guardia y saca un poco la cadera para hacer un ángulo, hacia la pierna que sujetas.",
+        "Balancea la pierna de ese mismo lado bien alto por encima de su espalda mientras tu otra pierna corta contra su rodilla del lado del brazo atrapado.",
+        "Aprovecha el balanceo y levanta la pierna que sujetas, para que gire sobre el brazo atrapado. Sube arriba en [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Balancear la pierna baja. Cuanto más alto y largo el balanceo, más fácil el giro.",
+        "Sujetar la pierna demasiado superficial. Un agarre profundo detrás de la rodilla te permite levantar.",
+        "Soltar la manga. Apoya esa mano y frena el barrido."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se apoya con su pierna libre, mantén el brazo y cambia a la llave de brazo: ya estás en ángulo con su brazo atrapado. Si pierdes el ángulo, cierra la guardia, vuelve a romper su postura y repite."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El barrido de péndulo es lo mismo que el barrido de flor?",
+      "a": "Sí. La mayoría de las academias usan los dos nombres para el mismo barrido desde la guardia cerrada. La página del [barrido de flor](flower-sweep) lo explica con palabras un poco distintas."
+    },
+    {
+      "q": "¿Por qué no puedo levantar a mi compañero con el barrido de péndulo?",
+      "a": "Normalmente falta el ángulo o el balanceo de la pierna es bajo. Saca más la cadera y balancea la pierna más alto; el impulso hace la mayor parte del levantamiento."
+    }
+  ],
+  "related": [
+    "flower-sweep",
+    "closed-guard",
+    "armbar",
+    "hip-bump-sweep"
+  ],
+  "video": "E3zq1vTOwt4"
+}

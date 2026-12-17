@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Cómo elegir un gi de BJJ: talla, tejido y cuidado",
+  "description": "Un buen gi de BJJ te queda bien, aguanta agarres fuertes y dura muchos lavados. Qué mirar en talla, tejido y color, y cómo cuidarlo.",
+  "h1": "Cómo elegir un gi de BJJ",
+  "lede": "Un buen gi de BJJ te queda bien, aguanta agarres fuertes y dura muchos lavados. No necesitas uno caro. Necesitas la talla correcta, un tejido sensato y un poco de cuidado.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Lo primero es la talla. Las mangas deben llegar cerca de las muñecas y el pantalón cerca de los tobillos, sin tela suelta de más.",
+        "Las tallas no son iguales entre marcas. Consulta la tabla de tallas de cada marca según tu altura y tu peso.",
+        "Un gi de algodón encoge un poco al lavarlo, sobre todo con agua caliente o en secadora. Un gi preencogido mantiene mejor su talla.",
+        "Para los eventos IBJJF, el gi debe ser blanco, azul real o negro, con chaqueta y pantalón del mismo color.",
+        "Con dos gis puedes entrenar mientras el otro se seca."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Empieza por el tejido. El single weave es ligero y fresco, bueno para gimnasios calurosos. El double weave es más pesado y resistente, pero tarda en secarse. El pearl weave está en medio y es una elección habitual para entrenar a diario. Busca un cuello grueso y firme y costuras fuertes en las axilas, los puños y la entrepierna, que es donde los gis se rompen primero.",
+        "Si piensas competir, lee las reglas sobre el gi del evento antes de comprarlo. Los eventos IBJJF revisan el color, el largo de las mangas y del pantalón, y dónde van cosidos los parches. Si tu gi no pasa la revisión, no puedes competir con él.",
+        "Lava tu gi después de cada sesión con agua fría o templada, y dale la vuelta. Cuélgalo para que se seque lejos del calor fuerte y asegúrate de que esté seco del todo antes de guardarlo en la bolsa. No dejes un gi mojado en la bolsa y no uses lejía, que debilita la tela."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Comprar una talla más \"por si acaso\". Las mangas largas y sueltas le dan agarres fáciles a tu compañero.",
+        "Secar un gi de algodón a alta temperatura. Puede encoger una talla entera.",
+        "Ponerte el mismo gi dos veces sin lavarlo. Huele mal, y los gis sucios contagian infecciones de la piel."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tejido de gi es mejor para principiantes?",
+      "a": "Un pearl weave o un single weave es un buen comienzo. Los dos son ligeros, cómodos y se secan rápido. Para tu primer gi no hace falta un double weave pesado."
+    },
+    {
+      "q": "¿Qué necesito para las clases de no-gi?",
+      "a": "Una rash guard ajustada y un pantalón corto de grappling o unas mallas (spats). Evita bolsillos, cremalleras y camisetas sueltas, que pueden enganchar dedos de las manos y de los pies."
+    }
+  ],
+  "related": [
+    "bjj-gi-culture-etiquette",
+    "ibjjf-rules",
+    "bjj-belt-system",
+    "bjj-beginners-guide"
+  ]
+}

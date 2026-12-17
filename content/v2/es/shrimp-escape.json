@@ -1,0 +1,55 @@
+{
+  "kind": "escape",
+  "title": "Escape de camarón (escape de cadera) en BJJ: paso a paso",
+  "description": "El camarón, también llamado escape de cadera, aleja tu cadera de tu oponente mientras estás de lado. Cómo hacerlo y usarlo para escapar.",
+  "h1": "Escape de camarón",
+  "lede": "El camarón, también llamado escape de cadera, aleja tu cadera de tu oponente mientras estás de lado. Es el movimiento detrás de la mayoría de los escapes de la montada y del control lateral y de muchas formas de recuperar la guardia.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Ponte de lado, de frente a tu oponente, antes de intentar moverte. No puedes hacer un camarón largo estando de espaldas. Mantén los codos dentro y las manos listas para hacer un [marco](frame)."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "De espaldas, apoya un pie plano en el tatami cerca de la cadera.",
+        "Empuja con ese pie y gira de lado, de frente a él.",
+        "Lleva la cadera hacia atrás y hacia fuera mientras los hombros se quedan en su sitio, para que tu cuerpo forme una C.",
+        "Mantén los marcos en su cadera o su cuello para que no te siga hacia el espacio.",
+        "Mete tu rodilla en el espacio que creaste y luego lleva las piernas delante para recuperar la guardia."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Quedarte de espaldas. Tu cadera solo se desplaza lejos cuando estás de lado.",
+        "Mover la cabeza en lugar de la cadera. El espacio se tiene que abrir a la altura de la cadera.",
+        "Hacer camarón sin marcos. Simplemente te sigue y vuelve a cerrar el espacio."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Un camarón muchas veces no es suficiente. Vuelve a colocar el pie, haz otro camarón y mantén los marcos. Si bloquea tu rodilla, ve al otro lado, o haz primero un puente para que se apoye y luego haz el camarón. Esta es la idea detrás del [escape codo-rodilla](elbow-knee-escape) de la montada y de la mayoría de los escapes del [control lateral](side-control)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hacer camarón es lo mismo que un escape de cadera?",
+      "a": "Sí. Camarón y escape de cadera son dos nombres para el mismo movimiento."
+    },
+    {
+      "q": "¿Por qué practicar el camarón en solitario?",
+      "a": "Practicarlo en solitario crea el hábito de girar de lado y mover la cadera. Bajo presión en el sparring, ese hábito es lo que hace que el escape salga."
+    }
+  ],
+  "related": [
+    "frame",
+    "elbow-knee-escape",
+    "side-control",
+    "guard-retention"
+  ]
+}

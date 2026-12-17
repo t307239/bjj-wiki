@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Cómo elegir una rash guard de BJJ: talla, tejido y cuidado",
+  "description": "Una rash guard es una camiseta de entrenamiento ajustada y elástica que cubre la parte superior del cuerpo. Cómo elegir talla, manga y tejido, y cuidarla.",
+  "h1": "Cómo elegir una rash guard para BJJ",
+  "lede": "Una rash guard es una camiseta de entrenamiento ajustada y elástica que cubre la parte superior del cuerpo. Protege tu piel de las quemaduras del tatami, retiene menos sudor que el algodón y no deja tela suelta donde se enganchen los dedos. Se usa en las clases de no-gi, y mucha gente también la lleva debajo del gi.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Debe quedar ajustada. No debe subirse cuando haces un puente o estiras los brazos por encima de la cabeza, y no debe tener tela suelta.",
+        "La manga larga cubre más piel y protege los brazos de las quemaduras del tatami. La manga corta es más fresca y fácil de llevar bajo el gi.",
+        "Busca una mezcla sintética elástica, normalmente poliéster con elastano, y costuras planas que no rocen.",
+        "Los eventos no-gi de la IBJJF exigen una camiseta ajustada y tienen reglas sobre su color y su diseño. Revisa el reglamento vigente antes de comprar una para competir.",
+        "Combínala con un pantalón corto de grappling o unas mallas (spats) sin bolsillos, cremalleras ni piezas duras."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Elige tu talla con la tabla de tallas del fabricante, porque las tallas varían entre marcas. Si estás entre dos tallas, piensa en cómo la vas a usar: más ajustada para no-gi, un poco más holgada si va bajo el gi. Haz unos puentes y estira los brazos para comprobar que se queda en su sitio.",
+        "Bajo un [gi](best-bjj-gi-guide), la rash guard absorbe el sudor y evita que la chaqueta áspera te roce la piel. Algunas competiciones de gi tienen reglas sobre lo que puedes llevar bajo la chaqueta, así que revisa antes las [reglas IBJJF](ibjjf-rules) o las de tu evento.",
+        "Lávala después de cada sesión, del revés, con agua fría o templada. Cuélgala para que se seque en vez de usar una secadora caliente, que desgasta la elasticidad. No uses suavizante, que puede dejar una capa sobre el tejido, y nunca dejes la camiseta húmeda en la bolsa."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Usar en su lugar una camiseta de algodón suelta. Retiene el sudor, pesa y engancha los dedos.",
+        "Creer que la camiseta basta como higiene. Por sí sola no evita las infecciones de la piel, así que dúchate pronto después de entrenar y lava la camiseta cada vez.",
+        "Secarla a alta temperatura. El tejido pierde elasticidad y ajuste."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito una rash guard para las clases de gi?",
+      "a": "No, en la mayoría de los gimnasios es opcional. Mucha gente la lleva por comodidad y para absorber el sudor. Sigue la costumbre de tu gimnasio y las reglas de tu evento."
+    },
+    {
+      "q": "¿Qué me pongo en las piernas para no-gi?",
+      "a": "Un pantalón corto de grappling sin bolsillos ni cremalleras. Mucha gente añade debajo unas mallas (spats) o un pantalón corto de compresión para cubrir más."
+    }
+  ],
+  "related": [
+    "best-bjj-gi-guide",
+    "ibjjf-rules",
+    "best-bjj-bag",
+    "bjj-beginners-guide"
+  ]
+}

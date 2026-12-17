@@ -1,0 +1,55 @@
+{
+  "kind": "takedown",
+  "title": "Ankle pick para BJJ: guía paso a paso del derribo",
+  "description": "El ankle pick es un derribo en el que atraes a tu oponente hacia delante con un agarre de cabeza o del cuello del gi y luego agarras un tobillo.",
+  "h1": "Ankle pick",
+  "lede": "El ankle pick es un derribo en el que atraes a tu oponente hacia delante con un agarre de cabeza o del cuello del gi y luego agarras un tobillo para que se siente. Necesita poca fuerza y funciona en gi y en no-gi.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza con un collar tie (agarre de nuca) detrás de su nuca en no-gi, o un agarre en el cuello de su gi si hay gi. El momento para el pick es cuando da un paso adelante y pone peso en el pie delantero, o cuando se inclina hacia delante para defenderse de un ataque a las piernas."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Tira de su cabeza hacia abajo y hacia delante con el collar tie para que dé un paso adelante y cargue ese pie.",
+        "Baja tu nivel doblando las rodillas y lleva tu mano libre al talón de ese pie delantero.",
+        "Envuelve el talón con la mano y tira de él hacia ti.",
+        "Al mismo tiempo, empuja su cabeza hacia atrás con la mano del collar tie, por encima de la pierna que sujetas.",
+        "Sin un pie debajo de ese lado, se sienta. Mantén el tobillo y pasa por fuera de sus piernas para quedar arriba."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Ir al tobillo con el cuerpo erguido. Dobla las rodillas, no la espalda, para llegar sin perder el equilibrio.",
+        "Tirar de la cabeza sin empujarla hacia atrás al final. Se apoya en ti y mantiene el equilibrio.",
+        "Agarrar un pie sin peso. Si su peso no está en esa pierna, simplemente la retira."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si da un paso atrás y retira el pie, mantén el collar tie y aprovecha la reacción: un [snap down](snap-down) al [control frontal de cabeza](front-headlock), o una entrada al [derribo a una pierna](single-leg-takedown) sobre la pierna que ahora está delante."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El ankle pick funciona con gi?",
+      "a": "Sí. Un agarre en el cuello del gi da un control fuerte de su cabeza, y a menudo se inclina hacia delante para proteger sus piernas, lo que prepara el pick."
+    },
+    {
+      "q": "¿Qué tobillo agarras?",
+      "a": "El tobillo del pie que acaba de adelantar, mientras su peso está sobre él."
+    }
+  ],
+  "related": [
+    "single-leg-takedown",
+    "double-leg-takedown",
+    "snap-down",
+    "front-headlock"
+  ]
+}

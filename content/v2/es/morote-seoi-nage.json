@@ -1,0 +1,59 @@
+{
+  "kind": "takedown",
+  "title": "Morote-seoi-nage: proyección por el hombro a dos manos",
+  "description": "El morote-seoi-nage es una proyección de judo por encima del hombro con las dos manos en el gi, una en la manga y otra en la solapa. Cómo hacerlo en BJJ.",
+  "h1": "Morote-seoi-nage",
+  "lede": "El morote-seoi-nage es una proyección de judo por encima del hombro con las dos manos en el gi, una en la manga y otra en la solapa. Como nunca sueltas tus agarres, es una proyección natural desde el agarre estándar de gi en BJJ.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Toma un agarre a la solapa con una mano y un agarre a la manga de su otro brazo. Mantén la mano de la solapa más o menos a la altura del pecho.",
+        "Espera a que dé un paso hacia ti o se incline hacia delante. Si tiras de la manga mientras da el paso, su peso viene hacia delante."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Tira de la manga hacia delante y hacia arriba para desequilibrarlo sobre las puntas de los pies.",
+        "Entra y pivota para quedar con la espalda contra su pecho y los pies por dentro de los suyos.",
+        "Mantén el agarre a la solapa y gira esa muñeca para que tu codo baje bajo su axila del lado de la manga.",
+        "Dobla bien las rodillas para que tu cadera quede más baja que la suya.",
+        "Estira las piernas, inclínate hacia delante y tira de ambos agarres hacia abajo para que ruede por encima de tu hombro.",
+        "Sujeta la manga cuando caiga y quédate arriba en control lateral."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dejar el codo por fuera de su brazo. Si no está bajo la axila, no tienes con qué levantarlo.",
+        "Girar sin romper antes su equilibrio. Se echa hacia atrás y acabas de espaldas a él.",
+        "Caer de rodillas sin control. Una proyección de rodillas fallida es una forma fácil de regalar tu espalda."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si bloquea con la cadera, usa los mismos agarres para salir detrás de él con un [osoto-gari](osoto-gari). Si no consigues meter el codo bajo su brazo, cambia al [ippon-seoi-nage](ippon-seoi-nage) y engancha el brazo.",
+        "Si la proyección falla, levántate y ponte de frente antes de que pueda atacar. Cuando caiga, asienta el [control lateral](side-control) antes de buscar una finalización."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué brazo va bajo la axila en el morote-seoi-nage?",
+      "a": "El brazo que sujeta la solapa. Mantienes el agarre y metes ese codo bajo su axila del lado de la manga de la que tiras."
+    },
+    {
+      "q": "¿Se puede hacer morote-seoi-nage en no-gi?",
+      "a": "No en su forma habitual, porque depende de los agarres a la solapa y a la manga. En no-gi se usan proyecciones de brazo parecidas con un agarre a la muñeca y al brazo."
+    }
+  ],
+  "related": [
+    "ippon-seoi-nage",
+    "harai-goshi",
+    "osoto-gari",
+    "hip-throw"
+  ],
+  "video": "NfkQ3qb4pZ4"
+}

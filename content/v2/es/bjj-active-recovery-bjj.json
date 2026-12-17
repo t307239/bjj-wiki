@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Recuperación activa para BJJ: moverte suave entre sesiones",
+  "description": "La recuperación activa es movimiento ligero y suave después de entrenar duro o en los días de descanso. Te ayuda a estar suelto sin añadir carga.",
+  "h1": "Recuperación activa",
+  "lede": "La recuperación activa es movimiento ligero y suave después de entrenar duro o en los días de descanso. Te ayuda a mantenerte suelto y listo para la siguiente clase sin añadir carga. Dormir bien y comer con regularidad hacen la mayor parte del trabajo; el movimiento suave los complementa.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Que sea suave. Debes poder respirar por la nariz y mantener una conversación.",
+        "Caminar, montar en bici a ritmo suave, nadar, hacer flow rolling ligero y ejercicios suaves de movilidad cuentan.",
+        "Dormir y comer con regularidad importan más que cualquier herramienta de recuperación.",
+        "El dolor, la hinchazón o una lesión reciente no son algo con lo que seguir moviéndote. Descansa y ve al médico."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Después de clase, tómate unos minutos para enfriar. Camina por el tatami, haz algunos [escapes de cadera](hip-escape) lentos y luego mantén estiramientos suaves de cadera, isquiotibiales y hombros. Respira despacio y deja que baje tu ritmo cardíaco.",
+        "En un día de descanso, elige una actividad suave, como un paseo, una vuelta tranquila en bici o nadar, durante una media hora. Si quieres rodar, que sea un [flow roll](bjj-drilling-vs-rolling) lento con un compañero de confianza y sin finalizaciones fuertes.",
+        "Atento a las señales de que necesitas descanso total: un cansancio que no se va, dormir mal, agujetas que duran días o no tener ganas de entrenar. Cuando aparezcan, tómate unos días libres y vuelve con menos intensidad."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Convertir un día de recuperación en un entrenamiento duro. Si terminas cansado, no fue recuperación.",
+        "Rodar con una articulación dolorida o una lesión pequeña. Los problemas pequeños crecen si sigues cargándolos.",
+        "Gastar en baños de hielo, masajes o aparatos mientras duermes poco. Lo primero es dormir."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La recuperación activa es mejor que el descanso total?",
+      "a": "No siempre. El movimiento ligero va bien los días en que te sientes rígido pero sano. Cuando estás lesionado, enfermo o muy agotado, el descanso total es la mejor opción."
+    },
+    {
+      "q": "¿Debo estirar después de BJJ?",
+      "a": "Sí, después de clase es un buen momento porque los músculos están calientes. Mantén cada estiramiento con suavidad y nunca fuerces una articulación."
+    }
+  ],
+  "related": [
+    "bjj-warm-up-routine",
+    "bjj-drilling-vs-rolling",
+    "bjj-injury-prevention",
+    "bjj-diet-nutrition"
+  ]
+}
