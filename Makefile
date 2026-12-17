@@ -3,7 +3,7 @@
 # 「完璧」と宣言する前に必ず `make verify` を実行する。
 # 5 つの lint が全パスすれば commit 可能、1 つでも fail なら作業未完了。
 
-.PHONY: verify layout content content-check preview verify-slow locale-parity gha-regression scan-ja-english scan-pt-english broken-links sitemap-drift hreflang jsonld dup-titles tab-security dup-meta brand-suffix funnel-cta anchors meta-quotes form-endpoints dup-words ja-body-translation title-html-tags cta-text-locale seo-meta-completeness og-image-encoding description-quality h2-id-clobber zindex-hardcode heading-hierarchy all clean
+.PHONY: verify translations-todo translations-stamp layout content content-check preview verify-slow locale-parity gha-regression scan-ja-english scan-pt-english broken-links sitemap-drift hreflang jsonld dup-titles tab-security dup-meta brand-suffix funnel-cta anchors meta-quotes form-endpoints dup-words ja-body-translation title-html-tags cta-text-locale seo-meta-completeness og-image-encoding description-quality h2-id-clobber zindex-hardcode heading-hierarchy all clean
 
 # z262: single-pass file walk (verify_single_pass.py) — 各 HTML を1回だけ読み込み全 per-page check をインライン実行
 # Why: ~4,500 × 55 subprocess reads → ~4,500 reads で I/O ~99% 削減。cross-page check 9本は ThreadPoolExecutor で並列 subprocess。
@@ -16,6 +16,15 @@ verify:
 	@python3 scripts/content_v2/build_hubs.py --check
 	@python3 scripts/content_v2/build_tools.py --check
 	@python3 scripts/build_vercel_json.py --check
+	@python3 scripts/content_v2/translations.py --check
+
+# 英語を直したあと、訳し直す所を今の英語つきで出す（docs/design/TRANSLATIONS.md）
+translations-todo:
+	@python3 scripts/content_v2/translations.py --todo
+
+# 訳し直したページを記録する。例: make translations-stamp PAGES="ja/armbar pt/armbar"
+translations-stamp:
+	@python3 scripts/content_v2/translations.py --stamp $(PAGES)
 
 # 共通レイアウトにそろえる（生成・パッチの後に実行。何度流しても同じ結果）
 layout:

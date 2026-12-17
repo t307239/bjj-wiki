@@ -22,11 +22,14 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from locales import LANG_ALT  # noqa: E402  言語の一覧は data/locales.json
+
 ROOT = Path(__file__).resolve().parent.parent
 REDIRECTS_CSV = ROOT / "data" / "redirects.csv"
 OUT = ROOT / "vercel.json"
 MAX_REDIRECTS = 2048  # Vercel の vercel.json の上限
-LANG_PATTERN = ":lang(en|ja|pt)"
+LANG_PATTERN = f":lang({LANG_ALT})"
 # 直下の .html のうち、.html なしで開く必要がないもの（トップ・404・Search Console の確認用）
 ROOT_PAGES_EXCLUDED = {"index", "404", "google9ef7b9e441cc36f8"}
 
