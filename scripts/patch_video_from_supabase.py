@@ -127,6 +127,9 @@ def make_iframe(video_url: str, lang_code: str) -> str:
 
 def patch_html(html: str, video_url: str, lang_code: str, force: bool = False) -> str | None:
     """HTML に iframe を注入して返す。変更なしの場合は None。"""
+    # 転送ページ（z262）には足さない（docs/design/PAGE_DESIGN.md 3章）
+    if "z262-redirect" in html[:1000]:
+        return None
     if "yt-wrap" in html and not force:
         return None  # 既存 iframe あり、スキップ
 

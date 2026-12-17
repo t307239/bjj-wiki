@@ -236,6 +236,11 @@ jobs:
         id: white_template
         run: python3 scripts/simplify_pages.py --check
 
+      # まとめたページが転送ページのままで、サイト内リンクが転送先を向いているか
+      - name: Check redirects (apply_redirects --check)
+        id: redirects
+        run: python3 scripts/apply_redirects.py --check
+
       - name: Notify Telegram on Critical
         if: failure()
         env:

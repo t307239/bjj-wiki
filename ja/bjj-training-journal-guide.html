@@ -75,11 +75,30 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section id="faq"><h3>よくある質問</h3><details><summary>最初の練習ノートには何を書けばよいですか？</summary><p>今日試した技を1つ、気づいたことを1つ、次回に確認することを1つ、短く残す方法から試せます。技名が分からない場合は、そのまま質問として残して構いません。</p></details><details><summary>毎回、長い文章を書く必要がありますか？</summary><p>この記入例では3行だけ使います。書ける範囲から始め、必要になった項目を後で加えてください。</p></details><details><summary>BJJ Appの記録とProは同じものですか？</summary><p>基本の練習記録は無料です。追加のPro機能とは区別されます。有料機能を申し込む場合は、その申込画面の料金や更新条件を確認してください。</p></details></section>
 <div class="cta-banner"><a href="https://bjj-app.net/login?ref=wiki&amp;page=bjj-training-journal-guide" onclick="window.gtag&amp;&amp;gtag('event','wiki_cta_click',{position:'journal_bottom',lang:'ja'})">今日の練習をBJJ Appに記録する →</a></div>
 </article>
-
+<!-- z243-bottom-cta -->
+<div class="z243-bottom-cta wb-cta"><div>練習をヒートマップで可視化</div><div>弱点ポジションを見える化。技術習熟度をトラック。永久無料。</div><a href="https://bjj-app.net/login?ref=wiki&page=bottom" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'bottom',lang:'ja'})">BJJ App を開く — 無料 →</a></div>
 </main>
 <footer class="wc-footer"><p class="wc-footer-text">BJJ Wikiの内容は教育目的のみを意図しており、専門的な指導を構成するものではありません。ブラジリアン柔術には固有の怪我のリスクがあります。必ず有資格の指導者の監督の下でトレーニングしてください。BJJ App Inc.は、ここに記載された技術の適用により生じた怪我について一切の責任を負いません。 自身の経験レベルに適したテクニックを練習してください。初心者はファンダメンタルに集中し、指導者なしでの上級サブミッション（ヒールフック、膝十字等）の練習は避けてください。</p><p style="margin-top:12px;font-size:.85rem"><a href="../privacy.html" style="color:var(--muted);margin:0 8px">プライバシーポリシー</a> · <a href="../about.html" style="color:var(--muted);margin:0 8px">サイトについて</a></p>
     <p style="margin-top:8px"><a href="https://www.instagram.com/bjj_app/" target="_blank" rel="noopener noreferrer" style="color:var(--muted)">Instagram @bjj_app</a></p>
 </footer>
 </div>
+<!-- z243-float-cta --><div id="z243-float" style="position:fixed;bottom:20px;right:20px;max-width:280px;background:#0d2010;border:1px solid #2e7d32;border-radius:14px;padding:16px 18px;box-shadow:0 4px 20px rgba(0,200,83,.15);z-index:999;display:none;animation:slideUp .3s ease">
+<button onclick="document.getElementById('z243-float').style.display='none';try{localStorage.setItem('z243_float_dismissed',Date.now())}catch(e){}" style="position:absolute;top:8px;right:12px;background:none;border:none;color:#546e7a;font-size:1rem;cursor:pointer;line-height:1" aria-label="Close">✕</button>
+<div style="font-weight:700;color:#a5d6a7;margin-bottom:6px;font-size:.9rem">📱 ロールを記録</div>
+<p style="font-size:.8rem;color:#c8e6c9;margin:0 0 12px">ヒートマップ・スキルマップ・連続記録。無料。</p>
+<a href="https://bjj-app.net/login?ref=wiki&page=float" style="display:block;background:#10B981;color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.85rem;text-align:center" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'float',lang:'ja'})">無料で開く →</a>
+</div>
+<style>@keyframes slideUp{from{transform:translateY(20px);opacity:0}to{transform:translateY(0);opacity:1}}</style>
+<script>(function(){
+try{
+  var d=localStorage.getItem('z243_float_dismissed');
+  if(d && (Date.now()-parseInt(d,10))<7*86400000) return;
+}catch(e){}
+var el=document.getElementById('z243-float');
+if(!el) return;
+var shown=false;
+function check(){if(shown) return; var sp=(window.scrollY/(document.documentElement.scrollHeight-window.innerHeight))*100; if(sp>=30){el.style.display='block';shown=true;window.removeEventListener('scroll',check);}}
+window.addEventListener('scroll',check,{passive:true});
+})();</script>
 </body>
 </html>

@@ -77,12 +77,10 @@
   "DSJJyA-2HKU"
  ],
  "related": [
-  "bjj-guard-retention-active",
-  "bjj-arm-drag-guard",
-  "bjj-closed-guard-armlocks",
-  "bjj-closed-guard-attacks",
-  "bjj-closed-guard-systems"
+  "guard-retention",
+  "arm-drag",
+  "closed-guard"
  ],
  "notes": {},
- "source_sha1": "c7450d08d06e3900b12f35482210ac72d5042e89"
+ "source_sha1": "29fc46a355129dc0880c67c75a50274386a98670"
 }

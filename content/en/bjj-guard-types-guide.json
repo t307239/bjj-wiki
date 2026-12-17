@@ -38,14 +38,14 @@
    "heading": "Open Guards (Intermediate)",
    "id": null,
    "blocks": [
-    "<table><tr><th>Guard</th><th>Style</th><th>Key Techniques</th></tr><tr><td><a href=\"butterfly-guard.html\">Butterfly Guard</a></td><td>Active, scramble-based</td><td>Butterfly sweep, back take, X-guard entry</td></tr><tr><td><a href=\"de-la-riva-guard.html\">De La Riva Guard</a></td><td>Leg entanglement</td><td>DLR sweep, berimbolo, back take</td></tr><tr><td><a href=\"spider-guard.html\">Spider Guard</a></td><td>Gi only, flexible players</td><td>Lasso sweep, triangle setup, omoplata</td></tr><tr><td><a href=\"lasso-guard.html\">Lasso Guard</a></td><td>Gi only, long limbs</td><td>Pendulum sweep, triangle, omoplata</td></tr><tr><td><a href=\"bjj-sit-up-guard-guide.html\">Sit-Up Guard</a></td><td>Takedown entries</td><td>Single leg entry, back take, high crotch</td></tr></table>"
+    "<table><tr><th>Guard</th><th>Style</th><th>Key Techniques</th></tr><tr><td><a href=\"butterfly-guard.html\">Butterfly Guard</a></td><td>Active, scramble-based</td><td>Butterfly sweep, back take, X-guard entry</td></tr><tr><td><a href=\"de-la-riva-guard.html\">De La Riva Guard</a></td><td>Leg entanglement</td><td>DLR sweep, berimbolo, back take</td></tr><tr><td><a href=\"spider-guard.html\">Spider Guard</a></td><td>Gi only, flexible players</td><td>Lasso sweep, triangle setup, omoplata</td></tr><tr><td><a href=\"lasso-guard.html\">Lasso Guard</a></td><td>Gi only, long limbs</td><td>Pendulum sweep, triangle, omoplata</td></tr><tr><td><a href=\"bjj-guard-pull-system.html\">Sit-Up Guard</a></td><td>Takedown entries</td><td>Single leg entry, back take, high crotch</td></tr></table>"
    ]
   },
   {
    "heading": "Advanced Guards",
    "id": null,
    "blocks": [
-    "<table><tr><th>Guard</th><th>Notes</th></tr><tr><td><a href=\"x-guard.html\">X-Guard</a></td><td>Powerful sweeping platform. High commitment.</td></tr><tr><td><a href=\"50-50-guard.html\">50/50 Guard</a></td><td>Leg lock entry. Dominant in no-gi and heel hook rulesets.</td></tr><tr><td><a href=\"worm-guard.html\">Worm Guard</a></td><td>Gi lapel guard. Complex but highly effective.</td></tr><tr><td><a href=\"bjj-inverted-guard-bjj.html\">Inverted Guard</a></td><td>Berimbolo and back take system.</td></tr></table>"
+    "<table><tr><th>Guard</th><th>Notes</th></tr><tr><td><a href=\"x-guard.html\">X-Guard</a></td><td>Powerful sweeping platform. High commitment.</td></tr><tr><td><a href=\"50-50-guard.html\">50/50 Guard</a></td><td>Leg lock entry. Dominant in no-gi and heel hook rulesets.</td></tr><tr><td><a href=\"worm-guard.html\">Worm Guard</a></td><td>Gi lapel guard. Complex but highly effective.</td></tr><tr><td><a href=\"berimbolo.html\">Inverted Guard</a></td><td>Berimbolo and back take system.</td></tr></table>"
    ]
   },
   {
@@ -99,9 +99,8 @@
   "best-bjj-ear-guards",
   "best-bjj-guards",
   "best-bjj-mouthguard",
-  "best-bjj-rash-guard",
-  "bjj-50-50-guard-guide"
+  "best-bjj-rash-guard"
  ],
  "notes": {},
- "source_sha1": "4d2fbd887782535f595dd6b2a7df7f777e88c55a"
+ "source_sha1": "361fa43c3e70bb7aa95d5b9614399277276521a7"
 }

@@ -277,6 +277,9 @@ def main():
         for f in files:
             with open(f, encoding="utf-8") as fp:
                 html = fp.read()
+            # 転送ページ（z262）には足さない（docs/design/PAGE_DESIGN.md 3章）
+            if "z262-redirect" in html[:1000]:
+                continue
             if not re.search(r'class=["\']faq-q["\']', html):
                 targets.append((f, html))
 

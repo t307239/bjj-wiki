@@ -61,6 +61,10 @@ jobs:
             echo "all_done=false" >> $GITHUB_OUTPUT
           fi
 
+      # まとめたページの転送ページを保ち、上のパッチ類が足したリンクを転送先へ直す（data/redirects.csv）
+      - name: Apply redirects (data/redirects.csv)
+        run: python3 scripts/apply_redirects.py --apply
+
       # enrich_sections.py は </footer> の手前に節を足すため、共通レイアウトの枠へ戻してから検査する
       - name: Simplify pages (white one-column template)
         run: python scripts/simplify_pages.py --apply --lang "${{ steps.lang.outputs.lang }}"
