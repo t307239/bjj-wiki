@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ para principiantes: tus primeros meses en el tatami",
+  "description": "Tus primeros meses de BJJ consisten en aprender a entrenar seguro, sobrevivir en malas posiciones y crear el hábito de ir. Qué priorizar y qué no.",
+  "h1": "BJJ para principiantes",
+  "lede": "Tus primeros meses de BJJ consisten en aprender a entrenar seguro, sobrevivir en malas posiciones y crear el hábito de ir a clase. No necesitas estar en forma ni ser fuerte para empezar. Eso lo consigues entrenando.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Da el tap pronto y a menudo. Rendirte es como aprendes, no como pierdes.",
+        "Aprende posiciones antes que finalizaciones: [guardia cerrada](closed-guard), [montada](mount), [control lateral](side-control) y la espalda.",
+        "Practica escapes como el [camarón](shrimp-escape) en cada clase.",
+        "Dos o tres clases por semana es un buen comienzo para la mayoría.",
+        "Lleva un gi limpio, un protector bucal y las uñas cortas."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "En cada clase, intenta recordar un detalle y úsalo una vez en el sparring. Los detalles pequeños suman más rápido que largas listas de movimientos.",
+        "Cuando estés atrapado abajo, baja el ritmo y respira. Protege el cuello y los brazos, mantén los codos pegados y trabaja un escape a la vez.",
+        "Rueda a un ritmo que tu compañero pueda seguir. Después de una ronda, pregunta a los cinturones más altos qué salió mal. A la mayoría le gusta ayudar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Usar toda tu fuerza. Te cansas rápido y aprendes poco.",
+        "Aguantar la respiración o tardar demasiado en dar el tap. Así es como ocurren las lesiones.",
+        "Entrenar con dolor. Descansa y ve al médico si una lesión no mejora."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Tengo que ponerme en forma antes de empezar?",
+      "a": "No. La mayoría gana forma entrenando. Empieza despacio, descansa entre rondas cuando lo necesites y cuéntale a tu profesor cualquier lesión antigua."
+    },
+    {
+      "q": "¿Empiezo con gi o con no-gi?",
+      "a": "Cualquiera está bien. Elige las clases de tu gimnasio que tengan horarios que puedas mantener. Lo básico sirve para los dos."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "shrimp-escape",
+    "bjj-belt-system",
+    "bjj-gi-culture-etiquette"
+  ]
+}

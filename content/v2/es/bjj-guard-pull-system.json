@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Sentarse en guardia (pull guard): cuándo y cómo hacerlo",
+  "description": "Sentarse en guardia (pull guard) es llevar la lucha al suelo desde tu guardia en vez de buscar un derribo. Cuándo hacerlo, cómo y con qué cuidados.",
+  "h1": "Sentarse en guardia",
+  "lede": "Sentarse en guardia (pull guard) es llevar la lucha al suelo desde tu guardia en vez de buscar un derribo. Hecho con agarres y control, es una estrategia normal para quienes son más fuertes de espaldas que de pie.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Primero consigue tus agarres. Si te sientas sin agarre, el rival puede dar un paso atrás o empezar a pasar mientras caes.",
+        "Siéntate cerca de él. Si caes lejos, le das tiempo y espacio para pasar.",
+        "Siéntate en una guardia que conozcas bien, como la guardia cerrada, la guardia araña o la guardia sentada.",
+        "Con las reglas de la IBJJF, sentarse en guardia no da puntos a ninguno de los dos. Otros reglamentos pueden penalizarlo, así que revisa el tuyo.",
+        "Saltar a la guardia pone en riesgo a los dos. Muchas academias y algunas divisiones no lo permiten."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "La forma más común de sentarse en guardia con gi usa cuello y manga. Tu mano derecha agarra el cuello de su gi y tu mano izquierda su manga, apoyas un pie en su cadera y te sientas cerca de tu otro talón mientras lo atraes hacia ti. Cae con los pies ya trabajando, por ejemplo en [guardia araña](spider-guard) o en [guardia cerrada](closed-guard).",
+        "Sentarse directamente es más simple. Mantén un agarre, siéntate directamente cerca de sus pies y juega [guardia sentada](sitting-guard) o guardia mariposa. En no-gi, usa un agarre de muñeca, un collar tie (agarre de nuca) o un underhook en lugar del gi, y quédate cerca al sentarte.",
+        "Siéntate cuando tus agarres estén puestos y él esté quieto, no mientras da un paso atrás. Si saltas a la guardia cerrada, hazlo solo con un compañero que esté de acuerdo y listo para sostener tu peso, porque una caída hacia atrás contigo encima puede lastimarle las rodillas."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sentarte sin agarres y caer plano de espaldas mientras el rival rodea tus piernas.",
+        "Sentarte desde demasiado lejos, así que te quedas sentado solo en el tatami y él empieza a pasar.",
+        "Saltar a la guardia de un compañero que no está listo. Sus rodillas y tu espalda corren el riesgo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Sentarse en guardia es un mal hábito?",
+      "a": "No. Es una estrategia común para quienes tienen sus mejores posiciones abajo. Eso sí, renuncias a la oportunidad de marcar un derribo, así que encaja mejor cuando tu guardia es más fuerte que tu lucha de pie."
+    },
+    {
+      "q": "¿Sentarse en guardia da puntos?",
+      "a": "Con las reglas de la IBJJF, sentarse en guardia no da puntos a ninguno de los dos. El de arriba puede puntuar pasando la guardia, y tú puedes puntuar con un barrido."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "sitting-guard",
+    "spider-guard",
+    "bjj-takedowns-guide"
+  ]
+}

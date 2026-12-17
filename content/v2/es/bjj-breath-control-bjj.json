@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "La respiración en BJJ: mantén la calma y aguanta más",
+  "description": "Cómo respiras en el tatami cambia cuánto aguantas y con qué claridad piensas. Hábitos simples para el sparring, malas posiciones y antes de competir.",
+  "h1": "Control de la respiración en BJJ",
+  "lede": "Cómo respiras en el tatami cambia cuánto aguantas y con qué claridad piensas. La mayoría aguanta la respiración cuando empuja fuerte o se queda atrapada bajo presión. Respirar de forma estable es una habilidad, y puedes practicarla como cualquier técnica.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Respira abajo, hacia el abdomen, no arriba en el pecho. El abdomen debería moverse más que los hombros.",
+        "No aguantes la respiración al empujar. Suelta el aire al hacer el puente, el marco o una explosión.",
+        "Cuando estés bajo presión, primero suelta el aire despacio. Una exhalación larga te ayuda a calmarte y pensar.",
+        "En los momentos tranquilos del sparring, respira por la nariz cuando puedas. Te mantiene un ritmo estable.",
+        "Antes de un combate, unas cuantas respiraciones lentas con la exhalación más larga que la inhalación pueden calmar los nervios."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Empieza fuera del tatami. Túmbate boca arriba con una mano en el abdomen y respira de modo que la mano suba y baje. Luego prueba la respiración cuadrada: inhala, retén, exhala y retén, cada fase con la misma cuenta lenta. Unos minutos al día bastan.",
+        "En el sparring, elige un momento para practicar, como estar abajo en [montada](mount) o en [control lateral](side-control). Antes de intentar escapar, suelta el aire despacio y usa tus [marcos](frame) para dar espacio a tu pecho. Vuelve a soltar el aire al moverte.",
+        "Dosifica también el esfuerzo. Ráfagas cortas con respiración estable entre ellas duran más que ir al máximo toda la ronda."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Aguantar la respiración en cada esfuerzo fuerte y quedarte sin energía pronto.",
+        "Respirar rápido y superficial en una mala posición, lo que empeora el pánico.",
+        "Pensar en la respiración solo el día de la competición en lugar de practicarla en los entrenamientos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué me canso tan rápido en el sparring?",
+      "a": "A menudo no es solo cuestión de forma física. Aguantar la respiración, agarrar demasiado fuerte y moverte siempre a máxima velocidad gastan energía rápidamente. Una respiración estable y un ritmo más tranquilo ayudan, y la forma física mejora entrenando con regularidad."
+    }
+  ],
+  "related": [
+    "bjj-competition-mindset",
+    "bjj-conditioning-workout",
+    "frame",
+    "bjj-warm-up-routine"
+  ]
+}

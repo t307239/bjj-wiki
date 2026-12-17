@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Fundamentos de la presión en BJJ: cómo pesar más arriba",
+  "description": "La presión es la forma de pesar más arriba poniendo tu peso en el lugar correcto. Lo básico para inmovilizar y para pasar con presión.",
+  "h1": "Fundamentos de la presión",
+  "lede": "La presión es la forma de pesar más arriba poniendo tu peso en el lugar correcto. Se trata menos de apretar y más de quitarle el espacio a quien está abajo. La usas para pasar la guardia y para mantener inmovilizaciones como el control lateral y la montada.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Baja la cadera, no solo el pecho. El peso que descansa en tus rodillas o tus manos nunca le llega.",
+        "Quítale sus [marcos](frame). Una inmovilización se sostiene cuando sus antebrazos y sus rodillas no pueden meterse entre los dos.",
+        "Controla la cabeza y la cadera. Hacia donde gira la cabeza, el cuerpo la sigue, y tu cadera bloquea la suya para que no gire hacia ti.",
+        "Mantén el equilibrio. La presión que depende de apoyarte sobre él se desarma en cuanto se mueve."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "En el [control lateral](side-control), quédate pecho con pecho y deja que tu peso se asiente sobre su lado más cercano. Usa un cross-face: tu hombro o tu antebrazo cruzado sobre el lado de su cara, girándole la cabeza hacia el lado contrario. Con la cabeza girada hacia el otro lado, le cuesta hacer puente y girar hacia ti.",
+        "En la [montada](mount), mantén las rodillas pegadas a su cuerpo y el peso en la cadera, no en las manos. La montada baja, sobre su cadera, es la más estable. Subir más hacia las axilas le atrapa los brazos, pero es más fácil perderla si se te va el equilibrio.",
+        "Al pasar, la presión inmoviliza sus piernas y su cadera para que no pueda recuperar la guardia, como en el [pase de presión](pressure-pass) o el [pase smash](smash-pass). Mantén la cabeza baja y la cadera pesada, y pasa cuando se quede sin espacio. Si hace un puente fuerte, no lo pelees con fuerza; déjalo moverse y toma la siguiente posición, como la montada o la espalda."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sostenerte sobre las manos y las rodillas. Te sientes liviano y él tiene espacio para hacer marcos.",
+        "Apretar con los brazos todo el tiempo. Te cansas rápido, y hacer fuerza no es lo mismo que presionar.",
+        "Clavar el cross-face en la cara o el cuello para hacer daño. Controla la cabeza con el hombro y mantenlo seguro para tu compañero."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La presión es solo peso corporal?",
+      "a": "El peso corporal ayuda, pero importa más dónde lo pones. Una persona más liviana, con la cadera baja y sin huecos, puede sentirse más pesada que una más grande que se sostiene en el aire."
+    },
+    {
+      "q": "¿Debo usar presión o movimiento?",
+      "a": "Los dos. Pesa para frenar a quien está abajo y muévete a una posición mejor cuando reaccione. Solo con presión te puedes estancar, y solo con movimiento puedes dejar espacio."
+    }
+  ],
+  "related": [
+    "side-control",
+    "mount",
+    "pressure-pass",
+    "smash-pass"
+  ]
+}

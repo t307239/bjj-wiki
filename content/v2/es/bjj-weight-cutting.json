@@ -1,0 +1,55 @@
+{
+  "kind": "idea",
+  "title": "Corte de peso en BJJ: elige una categoría que puedas dar",
+  "description": "Cortar peso es bajar de peso para competir en una categoría más ligera. Lo más seguro es elegir una categoría cercana a tu peso normal y llegar despacio.",
+  "h1": "Corte de peso",
+  "lede": "Cortar peso es bajar de peso para competir en una categoría más ligera. Lo más seguro es elegir una categoría cercana a tu peso normal y llegar despacio. Los cortes rápidos pueden dañar tu salud y normalmente te dejan más débil en el tatami.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Elige una categoría de peso que puedas dar con seguridad mientras comes y bebes con normalidad.",
+        "Si necesitas bajar algo de peso, empieza con semanas o meses de antelación y bájalo poco a poco.",
+        "En muchos eventos de BJJ te pesan poco antes de tu primer combate, así que hay poco tiempo para recuperarte de un corte fuerte.",
+        "En muchos eventos de gi te pesas con el gi puesto, así que comprueba tu peso con él.",
+        "Habla con un médico o un nutricionista titulado antes de bajar de peso para una competición."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Empieza por conocer tu peso normal. Pésate por la mañana varios días y luego lee las divisiones y las reglas de pesaje del evento al que quieres entrar. Elige la categoría a la que puedas llegar sin pasar hambre ni deshidratarte.",
+        "Si eliges una categoría un poco más ligera, date mucho tiempo. Come menos dulces, snacks y bebidas azucaradas, sigue haciendo comidas regulares y sigue entrenando como siempre. Bajar de peso despacio te permite mantener la fuerza y recuperarte de las clases.",
+        "Mantente lejos de los atajos como saltarte comidas o reducir el agua. Pueden causar mareos, calambres y problemas de salud graves, y te dejan cansado cuando empieza el combate. Si te sientes mareado o confundido, o se te acelera el corazón, para y busca ayuda médica."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Elegir una categoría muy por debajo de tu peso normal para enfrentarte a rivales más pequeños.",
+        "Dejar la bajada de peso para la última semana antes del evento.",
+        "Dar el peso pero llegar débil y agotado. Pasar la báscula no gana el combate."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Debo cortar peso para mi primera competición?",
+      "a": "Normalmente no. Compite cerca de tu peso normal, céntrate en tu juego y aprende cómo funciona el evento."
+    },
+    {
+      "q": "¿Qué pasa si no doy el peso?",
+      "a": "Depende del evento. En muchos eventos, incluidos los de la IBJJF, no dar el peso significa que no puedes competir en esa división, así que revisa las reglas con bastante antelación."
+    },
+    {
+      "q": "¿Los adolescentes deberían cortar peso?",
+      "a": "No. Los deportistas jóvenes todavía están creciendo y no deberían hacer dietas estrictas para dar una categoría. Deberían competir con su peso natural y hablar con un médico sobre cualquier preocupación con su peso."
+    }
+  ],
+  "related": [
+    "bjj-diet-nutrition",
+    "bjj-competition-guide",
+    "bjj-competition-mindset",
+    "bjj-rules-for-beginners"
+  ]
+}

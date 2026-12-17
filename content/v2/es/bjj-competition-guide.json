@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Tu primera competición de BJJ: reglas, puntos y preparación",
+  "description": "Competir es una de las formas más rápidas de ver en qué punto está tu BJJ. Qué saber antes de un torneo: reglas, puntuación y preparación.",
+  "h1": "Competición de BJJ",
+  "lede": "Competir es una de las formas más rápidas de ver en qué punto está tu BJJ. No necesitas un juego muy amplio. Necesitas conocer las reglas, tener un plan sencillo y llegar descansado.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Lee las reglas del evento. La IBJJF y la mayoría de los eventos con gi puntúan; los eventos al estilo [ADCC](adcc-rules) se centran en las finalizaciones y penalizan la pasividad y el juego negativo.",
+        "Según las [reglas de la IBJJF](ibjjf-rules): derribo 2, barrido 2, rodilla en el abdomen 2, pase de guardia 3, montada 4, control de espalda 4. Debes mantener la posición 3 segundos para puntuar.",
+        "Si hay empate a puntos, deciden las ventajas y luego las penalizaciones. Una finalización gana el combate en cualquier momento.",
+        "Inscríbete con el cinturón que tienes y en una categoría de peso cercana a tu peso normal."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Arma un plan de juego pequeño: cómo empiezas, con un derribo o sentándote en guardia (pull guard); una guardia o un pase en el que confíes, y una o dos finalizaciones. Dos o tres técnicas que puedas hacer bajo presión valen más que diez que conoces a medias.",
+        "En las últimas semanas, haz más rondas que empiecen de pie y más sparring posicional desde tu plan. Revisa pronto las reglas del pesaje, incluido cuándo es y si te pesas con el gi puesto.",
+        "El día del torneo, come cosas que conozcas, bebe agua de forma constante y calienta hasta sudar un poco. Después, mira el video de tus combates si puedes y apunta una cosa para entrenar a continuación."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Bajar mucho de peso para entrar en una categoría inferior. Llegas cansado y puede ser peligroso.",
+        "No conocer las reglas, como qué técnicas son ilegales en tu cinturón, y perder puntos o ser descalificado.",
+        "Probar movimientos nuevos por primera vez en el combate. Quédate con lo que has practicado."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo funciona la puntuación de la IBJJF?",
+      "a": "El derribo, el barrido y la rodilla en el abdomen valen 2 puntos, el pase de guardia 3, y la montada y el control de espalda 4. La posición debe mantenerse 3 segundos. Los empates se deciden por ventajas y luego por penalizaciones, y una finalización termina el combate."
+    },
+    {
+      "q": "¿Con qué cinturón debo competir?",
+      "a": "Con el que te ha dado tu instructor. Inscribirse por debajo de tu nivel real se llama sandbagging y se considera injusto."
+    },
+    {
+      "q": "¿En qué me centro para mi primer torneo?",
+      "a": "Dos o tres técnicas en las que confíes, muchos comienzos de pie, y dormir y comer bien los días previos. El objetivo de un primer evento es la experiencia, no un resultado perfecto."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "adcc-rules",
+    "bjj-competition-mindset",
+    "bjj-warm-up-routine"
+  ]
+}

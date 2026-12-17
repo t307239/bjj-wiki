@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Cinturón negro de BJJ: qué significa y qué exige",
+  "description": "Un cinturón negro de BJJ suele llevar muchos años de entrenamiento constante. Qué suelen buscar los instructores y qué cambia al conseguirlo.",
+  "h1": "Guía del cinturón negro de BJJ",
+  "lede": "Un cinturón negro de BJJ suele llevar muchos años de entrenamiento constante. Lo da tu instructor, y lo que busca cambia de una academia a otra. La mayoría busca una comprensión profunda, un juego completo, buen carácter y capacidad para enseñar.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Un juego completo: ataques, defensa y transiciones desde todas las posiciones principales, también de pie.",
+        "Eficiencia: llegar a buenas posiciones sin malgastar energía.",
+        "Principios por encima de movimientos: saber por qué funciona una técnica para poder adaptarla a situaciones nuevas.",
+        "Enseñar: explicar las técnicas con claridad y ayudar a otros a mejorar.",
+        "Carácter y constancia a lo largo de muchos años."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "El camino al cinturón negro es, sobre todo, el mismo trabajo hecho durante mucho tiempo: entrenar con regularidad, hacer drills, rodar y estudiar tus errores. El cinturón marrón suele dedicarse más a pulir que a añadir, uniendo las técnicas que ya tienes en un sistema conectado.",
+        "La sensibilidad importa más en los cinturones altos. Con el tiempo aprendes a sentir los cambios de peso y de presión y a reaccionar antes de que tu compañero termine un movimiento. Enseñar también ayuda, porque explicar una técnica muestra dónde tiene huecos tu comprensión.",
+        "Muchos cinturones negros dicen que el cinturón se sintió como un nuevo comienzo. El aprendizaje sigue, y el papel a menudo crece hasta incluir enseñar y cuidar a los compañeros de entrenamiento."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Medir el progreso solo en años. El tiempo en el tatami importa, pero tu instructor mira la habilidad y la comprensión.",
+        "Evitar tus puntos débiles, como los derribos o ciertas guardias, durante todo el camino.",
+        "Entrenar lesionado. Descansa y ve al médico, para poder seguir entrenando a largo plazo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto se tarda en conseguir el cinturón negro de BJJ?",
+      "a": "Normalmente muchos años de entrenamiento regular. No hay un tiempo fijo: depende de cuánto entrenes, tu experiencia previa y los criterios de tu academia."
+    },
+    {
+      "q": "¿El cinturón negro es el final del aprendizaje?",
+      "a": "No. Marca una base profunda, no un punto final. Dentro del cinturón negro hay grados, y la mayoría de los cinturones negros siguen entrenando y aprendiendo mientras practiquen."
+    }
+  ],
+  "related": [
+    "bjj-purple-belt-requirements",
+    "bjj-black-belt-mindset",
+    "bjj-belt-promotion-tips",
+    "bjj-belt-system"
+  ]
+}

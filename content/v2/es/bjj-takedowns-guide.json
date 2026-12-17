@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Derribos para BJJ: qué técnicas aprender primero",
+  "description": "Todo combate empieza de pie, así que unos pocos derribos fiables te ayudan a decidir adónde va la lucha. Cuáles aprender primero y cómo entrenarlos.",
+  "h1": "Derribos para BJJ",
+  "lede": "Todo combate empieza de pie, así que unos pocos derribos fiables te ayudan a decidir adónde va la lucha. Con las reglas de la IBJJF, un derribo limpio vale 2 puntos. No necesitas muchas proyecciones: dos o tres en las que confíes, más una buena defensa, te llevan lejos.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Empieza con el [derribo a dos piernas](double-leg-takedown), el [derribo a una pierna](single-leg-takedown) y el [ankle pick](ankle-pick). Funcionan tanto en gi como en no-gi.",
+        "El [arm drag](arm-drag) y el [snap down](snap-down) son opciones útiles de tren superior. Llevan a la espalda o a un control frontal de cabeza.",
+        "En gi, las proyecciones de judo como el [osoto-gari](osoto-gari) y el [ippon-seoi-nage](ippon-seoi-nage) funcionan bien con agarres de cuello y manga.",
+        "La defensa importa tanto como el ataque. El [sprawl](sprawl) es la respuesta básica a un ataque a las piernas."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Primero construye una buena postura de pie: rodillas flexionadas, espalda recta, cabeza arriba, manos listas. Muévete con pasos cortos y no cruces los pies. La mayoría de los derribos empiezan con un cambio de nivel, bajando la cadera, no solo la cabeza.",
+        "Prepara la entrada antes de lanzarte. La lucha de agarres, un empujón o un tirón, o un arm drag lo hacen reaccionar, y esa reacción abre la pierna o la proyección. Termina en una buena posición, como el control lateral, en vez de solo llevarlo al suelo.",
+        "Aprende a caer (ukemi) antes de practicar proyecciones, y entrena con un compañero que sepa caer con seguridad. Empieza despacio y añade velocidad solo cuando los dos estén cómodos."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Lanzarte a las piernas desde demasiado lejos y sin preparación. Tu compañero lo ve venir y hace sprawl.",
+        "Entrar con la cabeza abajo. Cuesta empujar hacia adelante, y le ofreces el cuello para una guillotina.",
+        "Detenerte en cuanto cae al tatami. Si no sigues hasta una posición, puede recuperar la guardia o levantarse."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito derribos para BJJ?",
+      "a": "Si compites, sí. Aunque te sientes en guardia (pull guard), saber derribar y defenderte de los derribos te permite elegir cómo empieza el combate."
+    },
+    {
+      "q": "¿Cuál es el derribo más fácil de aprender?",
+      "a": "El ankle pick y el arm drag suelen ser los más fáciles para empezar. Necesitan menos fuerza y funcionan bien contra personas que se inclinan hacia adelante."
+    },
+    {
+      "q": "¿Es mejor el judo o la lucha olímpica para el BJJ?",
+      "a": "Los dos ayudan. Los ataques a las piernas de la lucha olímpica funcionan en gi y en no-gi. Las proyecciones de judo son fuertes en gi, donde tienes agarres de cuello y manga."
+    }
+  ],
+  "related": [
+    "double-leg-takedown",
+    "single-leg-takedown",
+    "ankle-pick",
+    "sprawl"
+  ]
+}

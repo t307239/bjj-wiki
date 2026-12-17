@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Control de cuello y codo en BJJ: de pie y en guardia",
+  "description": "El control de cuello y codo consiste en sujetar la nuca o el cuello con una mano y el codo con la otra. Cómo usarlo de pie y en la guardia.",
+  "h1": "Control de cuello y codo",
+  "lede": "El control de cuello y codo consiste en sujetar la nuca o el cuello con una mano y el codo con la otra. Es uno de los amarres más básicos del grappling. De pie, frena a tu compañero y prepara derribos. Desde la guardia, rompe su postura y abre barridos y finalizaciones.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "La mano del cuello controla la cabeza. Adonde va la cabeza va el cuerpo, así que tirar de ella hacia abajo rompe su postura.",
+        "La otra mano sujeta el codo del brazo con el que te agarra. Así le cuesta empujar, tirar o cambiar de agarre.",
+        "Con gi, la mano del cuello agarra la solapa o la parte de atrás del cuello del gi, y la otra mano agarra la manga cerca del codo. En no-gi, sujeta la nuca y el codo con la mano abierta.",
+        "Mantén los codos flexionados y apuntando hacia abajo, con el antebrazo contra su clavícula. Este marco mantiene la distancia y le impide echarse encima.",
+        "Sigue moviendo los pies. Un amarre sostenido sin moverte se convierte en un concurso de empujones."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "De pie, toma el amarre al dar el paso: la mano derecha en su nuca o en el lado izquierdo del cuello de su gi, la izquierda sujetando su codo derecho. Mantén la cabeza arriba, la cadera un poco atrás y los pies en movimiento. Tira de su cabeza hacia abajo y hacia un lado para que empuje hacia arriba, y aprovecha esa reacción.",
+        "Desde el amarre puedes hacer un [snap down](snap-down), cruzar el codo para un [arm drag](arm-drag), o bajar a un [ankle pick](ankle-pick) o a un [derribo a una pierna](single-leg-takedown) cuando su peso pase a una pierna. Si prefieres pelear desde la guardia, los mismos agarres te permiten [sentarte en guardia (pull guard)](bjj-guard-pull-system) con seguridad.",
+        "En la [guardia cerrada](closed-guard), agarra el cuello en profundidad con una mano y controla su manga o su codo con la otra. Atráelo hacia abajo con las rodillas y los agarres para que no pueda incorporarse. El [barrido de tijera](scissor-sweep), el [barrido de cadera](hip-bump-sweep) y el [triángulo](triangle-choke) empiezan desde aquí."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sujetar el amarre con los brazos estirados. Pierdes el marco y te cansas rápido. Mantén los codos flexionados y abajo.",
+        "Quedarte quieto con tus agarres. Un amarre estático es fácil de romper, así que sigue moviéndote y cambiando la presión.",
+        "Tirar de la cabeza con los brazos mientras tu propia espalda está encorvada. Mantén la espalda recta y la cabeza arriba, o será él quien te haga el snap down."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El control de cuello y codo es un derribo?",
+      "a": "No. Es un agarre, una forma de sujetar a tu compañero. Derribar, sentarte en guardia o barrer: todo sale de lo que haces con él."
+    },
+    {
+      "q": "¿Cómo rompo su amarre en mi cuello?",
+      "a": "Empuja su codo hacia arriba y saca la cabeza por fuera de su agarre. Luego vuelve a pelear por la posición interior."
+    }
+  ],
+  "related": [
+    "snap-down",
+    "arm-drag",
+    "closed-guard",
+    "bjj-grip-fighting"
+  ]
+}

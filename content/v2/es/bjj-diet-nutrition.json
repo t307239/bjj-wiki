@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Nutrición para BJJ: comer de forma simple para entrenar",
+  "description": "Comer bien para BJJ es sobre todo simple: comidas regulares con alimentos naturales, suficiente agua y comida que te siente bien antes de clase.",
+  "h1": "Alimentación y nutrición",
+  "lede": "Comer bien para BJJ es sobre todo simple: comidas regulares con alimentos naturales, suficiente agua y comida que te siente bien antes de clase. No hace falta ninguna dieta especial. Los hábitos pequeños y constantes hacen más que cualquier suplemento.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Haz comidas regulares con proteína, carbohidratos y verduras o fruta.",
+        "Come algo completo unas horas antes de entrenar, o un tentempié ligero si la clase es antes.",
+        "Después de entrenar, haz una comida normal que incluya proteína y carbohidratos.",
+        "Bebe agua a lo largo del día, no solo durante la clase.",
+        "Primero la comida. Los suplementos no compensan unas malas comidas ni un mal descanso."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Arma la mayoría de tus comidas con alimentos que te sienten bien: arroz, papas, avena o pan; pescado, carne, huevos, legumbres o tofu; y abundantes verduras y frutas. Comer a horas regulares mantiene tu energía estable y ayuda a tu cuerpo a recuperarse después de rondas duras.",
+        "Antes de clase, funciona bien una comida conocida unas horas antes. Si tienes poco tiempo, que sea ligera y fácil de digerir, como un plátano o un yogur. La comida pesada y grasosa justo antes de rodar puede revolverte el estómago cuando estás de cabeza o bajo presión.",
+        "Bebe agua con regularidad, y un poco más en días calurosos o después de sesiones en las que sudas mucho. Una orina clara es una señal sencilla de que bebes lo suficiente. El día de la competición, come lo que ya comes al entrenar y ten a mano pequeños tentempiés y agua entre combates."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Entrenar con el estómago vacío y quedarte sin fuerzas a mitad de clase.",
+        "Probar comidas o suplementos nuevos el día de la competición.",
+        "Recortar mucho la comida para bajar de peso mientras entrenas duro. Se resienten la energía, la recuperación y el ánimo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito suplementos para el BJJ?",
+      "a": "La mayoría no. Las comidas regulares, el agua y el sueño cubren lo básico. Si quieres probar alguno, consulta antes a un médico o a un dietista-nutricionista titulado, sobre todo si tomas medicamentos o tienes algún problema de salud."
+    },
+    {
+      "q": "¿Puedo entrenar en ayunas?",
+      "a": "Algunas personas se sienten bien en una clase técnica suave, pero el sparring duro con el estómago vacío suele salir mal. Si ayunas, organiza tus comidas para comer unas horas antes de entrenar."
+    }
+  ],
+  "related": [
+    "bjj-weight-cutting",
+    "bjj-active-recovery-bjj",
+    "bjj-competition-guide",
+    "bjj-injury-prevention"
+  ]
+}

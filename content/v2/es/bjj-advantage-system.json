@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Ventajas en BJJ: qué son y cómo deciden los empates",
+  "description": "En competición IBJJF, se da una ventaja por casi puntuar: un barrido, pase o intento de finalización que casi funciona. Cómo deciden los empates.",
+  "h1": "El sistema de ventajas en BJJ",
+  "lede": "En competición IBJJF, se da una ventaja por casi puntuar: un barrido, pase o intento de finalización que casi funciona. Las ventajas no son puntos. Solo deciden el combate cuando hay empate a puntos, y cuentan antes que las penalizaciones.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Se da una ventaja cuando casi puntúas, o cuando un intento de finalización pone a tu oponente en peligro real.",
+        "Las ventajas se cuentan aparte de los puntos. Solo importan cuando hay empate a puntos.",
+        "El orden para desempatar es: puntos, luego ventajas, luego penalizaciones y luego la decisión del árbitro.",
+        "El árbitro juzga si el intento fue una amenaza real. Un intento rápido y fácil de defender normalmente no suma nada.",
+        "No todos los reglamentos usan ventajas, así que revisa las reglas de tu evento."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Las ventajas premian los ataques reales. Un barrido que casi te deja arriba, un pase que supera las piernas antes de que tu oponente se recupere, o una estrangulación o llave de la que escapa por poco pueden darte una cada uno. Decide el árbitro, así que la amenaza tiene que ser clara.",
+        "En un combate igualado, sigue atacando. Comprométete con tus barridos e intentos de finalización en lugar de hacerlos a medias, porque una casi finalización puede ser la única diferencia en el marcador. Mantén un buen control mientras atacas, para que un intento fallido no te cueste un barrido ni tu posición.",
+        "Si al final del combate solo vas ganando por ventajas, no dejes de trabajar. Los puntos siempre cuentan antes que las ventajas, y hacer tiempo puede costarte penalizaciones. Para todas las reglas de puntuación, consulta las [reglas de la IBJJF](ibjjf-rules) y el reglamento oficial vigente."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Jugar solo a sumar ventajas. Un barrido completo vale más que cualquier cantidad de ventajas.",
+        "Ataques a medias que el árbitro no ve como una amenaza.",
+        "Dar por hecho que todos los eventos usan ventajas. Algunos reglamentos y los eventos de solo finalización deciden los empates de otras formas."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Se puede ganar un combate por ventajas?",
+      "a": "Sí. Si hay empate a puntos, gana el competidor con más ventajas."
+    },
+    {
+      "q": "¿Las ventajas se convierten en puntos?",
+      "a": "No. Son un recuento aparte que solo se usa para desempatar a puntos."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "bjj-ibjjf-scoring-guide",
+    "bjj-rules-for-beginners",
+    "bjj-competition-guide"
+  ]
+}

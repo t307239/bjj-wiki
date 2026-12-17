@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Puntuación IBJJF: puntos, ventajas y penalizaciones",
+  "description": "En los combates de la IBJJF sumas puntos al llegar a posiciones dominantes y mantenerlas. Valor de cada posición, la regla de 3 segundos y desempates.",
+  "h1": "Puntuación de la IBJJF",
+  "lede": "En los combates de la IBJJF sumas puntos al llegar a posiciones dominantes y mantenerlas. Una finalización termina el combate en cualquier momento, sin importar el marcador. Si nadie se rinde, gana quien tenga más puntos.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "El derribo, el barrido y la rodilla en el abdomen valen 2 puntos cada uno.",
+        "Un pase de guardia vale 3 puntos.",
+        "La [montada](mount) y el [control de espalda](back-mount) valen 4 puntos cada uno.",
+        "Una posición solo puntúa después de mantenerla 3 segundos.",
+        "Si hay empate a puntos, deciden las ventajas, luego las penalizaciones y luego el árbitro."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Piensa en los puntos como un camino. Lo derribas o lo barres por 2, pasas la guardia por 3 y luego subes a la montada o a la espalda por 4. Cada paso se apoya en el anterior.",
+        "Cuando llegues a una posición que puntúa, asienta tu peso y cuenta hasta tres antes de seguir. Si casi llegas a una posición o casi terminas una finalización, el árbitro puede darte una ventaja en lugar de puntos.",
+        "Mantente activo, incluso cuando vas ganando. Hacer tiempo (stalling) puede traerte penalizaciones, y las penalizaciones cuentan en tu contra en un empate."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Seguir avanzando antes de los 3 segundos. Como mucho te dan una ventaja, no los puntos.",
+        "Hacer tiempo con una ventaja pequeña en el marcador. Una penalización puede costarte el combate si el marcador se iguala.",
+        "Jugar solo a los puntos y olvidarte de las finalizaciones. Un tap termina el combate sea cual sea el marcador."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Sentarse en guardia (pull guard) le da puntos a mi oponente?",
+      "a": "No. Con las reglas de la IBJJF, sentarse en guardia no le da a tu oponente los puntos de un derribo. Para puntuar, todavía tiene que pasar tu guardia."
+    },
+    {
+      "q": "¿Qué es una ventaja?",
+      "a": "Una marca que da el árbitro por un casi punto, como un pase o un barrido que no se mantuvo 3 segundos, o una finalización que estuvo cerca. Las ventajas solo cuentan cuando hay empate a puntos."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "guard-pass",
+    "adcc-rules",
+    "bjj-competition-guide"
+  ]
+}

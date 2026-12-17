@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Fuerza de agarre para BJJ: ejercicios y recuperación",
+  "description": "En BJJ tu agarre tiene que aguantar una ronda entera, no solo apretar una vez. Ejercicios simples para ganar resistencia y cuidar tus manos.",
+  "h1": "Fuerza de agarre para BJJ",
+  "lede": "En BJJ tu agarre tiene que aguantar una ronda entera, no solo apretar una vez. La resistencia y saber usar bien tus agarres importan más que la fuerza bruta. Un poco de entrenamiento extra ayuda, siempre que tus manos tengan tiempo para recuperarse.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Colgarte desarrolla resistencia: cuélgate de una barra, o cuélgate sujetando una toalla o un gi viejo.",
+        "Las dominadas con toalla y la caminata del granjero (farmer carry) entrenan un agarre fuerte y duradero.",
+        "Pellizcar discos (plate pinch) entrena el pulgar, que es clave en los agarres de cuello y de solapa.",
+        "Abrir los dedos contra una banda elástica compensa todo el trabajo de apretar.",
+        "Con dos sesiones cortas de agarre por semana basta, además de tu entrenamiento normal."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Elige dos o tres ejercicios y haz unas pocas series de cada uno, unos diez a quince minutos en total. Entrena el agarre después de clase o en un día de descanso, nunca justo antes de rodar, o tendrás los antebrazos cansados cuando más los necesites.",
+        "En el tatami, ahorra agarre usándolo bien. Mantén solo los agarres que necesitas, suelta el resto y tira con la espalda y las piernas en vez de solo con las manos. Una buena [lucha de agarres](bjj-grip-fighting) suele importar más que una mano fuerte.",
+        "Tus dedos sufren mucho en el entrenamiento con gi. Caliéntalos, protege con cinta las articulaciones adoloridas y descansa si un dedo se hincha o duele. Ve al médico si el dolor no se calma."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Apretar cada agarre con toda tu fuerza durante toda la ronda. Los antebrazos se agotan en pocos minutos.",
+        "Entrenar el agarre hasta el agotamiento justo antes de clase.",
+        "Ignorar el dolor en los dedos y los antebrazos. Los pequeños problemas de tendones empeoran si sigues agarrando fuerte."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Sirven las pinzas de agarre (hand grippers) para BJJ?",
+      "a": "Entrenan el gesto de cerrar la mano, pero no los agarres largos ni la pinza con los dedos. Colgarte y trabajar con toalla se parecen más a lo que el BJJ le pide a tus manos."
+    },
+    {
+      "q": "¿Por qué se me cargan tan rápido los antebrazos al rodar?",
+      "a": "Normalmente porque mantienes demasiados agarres, demasiado fuerte y durante demasiado tiempo. Relájate entre los momentos de control y la carga llegará más tarde."
+    }
+  ],
+  "related": [
+    "bjj-grip-fighting",
+    "bjj-strength-program",
+    "bjj-injury-prevention",
+    "bjj-warm-up-routine"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Mente de principiante en BJJ: abierto, curioso y humilde",
+  "description": "La mente de principiante es entrenar como si aún te quedara todo por aprender. Cómo ser abierto y curioso te ayuda a mejorar en cualquier cinturón.",
+  "h1": "Mente de principiante en BJJ",
+  "lede": "La mente de principiante es entrenar como si aún te quedara todo por aprender. La idea viene del zen, donde se llama shoshin. En BJJ significa observar con atención, hacer preguntas y dejar el ego a un lado, sea tu primera clase o la número cien.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Observa cada técnica como si nunca la hubieras visto, incluso una que crees que ya sabes.",
+        "Céntrate en un pequeño detalle cada vez, como un agarre o dónde va tu cadera.",
+        "Haz preguntas y está dispuesto a aprender de cualquiera, también de cinturones más bajos.",
+        "Toma los taps y los errores como información, no como un juicio sobre ti.",
+        "Acepta verte mal mientras pruebas algo nuevo."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "En clase, elige un detalle de la técnica y conviértelo en tu objetivo del día. Cuando hagas drill, ve despacio y revisa ese punto en cada repetición antes de pensar en lo demás.",
+        "En el sparring, prueba lo que aprendiste aunque al principio falle. Rodar con compañeros más nuevos o más pequeños es un buen momento para probar ideas nuevas, porque el ritmo es más tranquilo. Después de clase, apunta algo que aprendiste y una pregunta para la próxima vez.",
+        "Cuando te sientas estancado o abrumado, vuelve a los [fundamentos](bjj-fundamentals-guide). Los pasos pequeños y constantes suman con los meses."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dar por hecho que ya sabes una técnica porque la has visto antes.",
+        "Rodar solo para ganar, así nunca pruebas nada nuevo.",
+        "Desanimarte por los taps en lugar de preguntarte qué podrías hacer distinto."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Soy cinturón blanco y me siento abrumado. ¿Por dónde empiezo?",
+      "a": "Elige una o dos cosas para aprender a la vez, como mantener tu guardia y escapar de malas posiciones. Acepta que no lo sabrás todo pronto. Lo que cuenta es progresar un poco cada semana."
+    }
+  ],
+  "related": [
+    "bjj-beginners-guide",
+    "bjj-fundamentals-guide",
+    "bjj-training-tips",
+    "bjj-black-belt-mindset"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Prevención de lesiones en BJJ: entrena a largo plazo",
+  "description": "La mayoría de las lesiones en BJJ vienen de rodar demasiado fuerte, rendirse tarde y saltarse el calentamiento. Hábitos simples te mantienen en el tatami.",
+  "h1": "Prevención de lesiones",
+  "lede": "La mayoría de las lesiones en BJJ vienen de rodar demasiado fuerte, rendirse tarde y saltarse el calentamiento. Hábitos simples te mantienen en el tatami durante años. Esta página trata los hábitos que protegen tus rodillas, hombros, cuello y dedos.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Ríndete pronto y ríndete a menudo. En las llaves de pierna como el [heel hook](heel-hook), la rodilla puede lesionarse antes de que sientas mucho dolor.",
+        "Calienta en cada sesión con movimientos suaves para el cuello, los hombros, la cadera y las rodillas.",
+        "Elige a tus compañeros y tu ritmo. Rueda fuerte solo con personas que mantienen el control.",
+        "El sueño, los días de descanso y las comidas regulares le dan a tu cuerpo tiempo para recuperarse.",
+        "Un dolor agudo, una hinchazón o una articulación que se siente floja son motivo para parar e ir al médico."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Empieza cada clase con unos minutos de movilidad articular y drills suaves, como en una [rutina de calentamiento](bjj-warm-up-routine). Cuando ruedes, protege las articulaciones que más se lesionan. Mantén los codos pegados al cuerpo cuando te ataquen un brazo, mete la barbilla en los scrambles y los derribos, y ríndete antes de que te tuerzan una rodilla o un hombro.",
+        "Gana algo de fuerza general fuera de clase con ejercicios simples para las piernas, la cadera, la espalda y los hombros. Unos músculos fuertes ayudan a sostener las articulaciones. Empieza con poco peso y añade un poco cada vez.",
+        "Entrena a un ritmo que puedas mantener durante años. A medida que tengas más edad o menos tiempo, haz más técnica y drills y menos rondas duras. Avisa a tus compañeros de cualquier lesión antes de rodar, y trabaja alrededor de ella en vez de forzarla."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Aguantar una finalización por orgullo. Un segundo más suele ser justo lo que rompe un ligamento.",
+        "Rodar fuerte con una articulación adolorida. Las lesiones pequeñas se agrandan si sigues cargándolas.",
+        "Pelear por mantener un agarre mientras tu compañero lo arranca. Así se tuercen los dedos, sobre todo en gi."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo seguir entrenando con una lesión?",
+      "a": "A veces, si un médico o un fisioterapeuta está de acuerdo. Avisa a tu profesor y a tus compañeros, evita las posiciones que duelen y quédate con drills que no carguen la zona lesionada."
+    },
+    {
+      "q": "¿Es seguro el BJJ para principiantes de más edad?",
+      "a": "Muchas personas empiezan o siguen entrenando a una edad avanzada. Calienta bien, toma días de descanso, rueda fuerte con menos frecuencia y consulta con un médico antes de empezar si tienes algún problema de salud."
+    }
+  ],
+  "related": [
+    "bjj-warm-up-routine",
+    "bjj-injury-from-submissions",
+    "bjj-active-recovery-bjj",
+    "bjj-strength-program"
+  ]
+}

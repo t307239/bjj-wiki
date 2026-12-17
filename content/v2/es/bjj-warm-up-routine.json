@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Rutina de calentamiento para BJJ: un plan simple",
+  "description": "Un buen calentamiento sube tu temperatura corporal, suelta tus articulaciones y te hace moverte como lo harás en el tatami. Un plan simple en tres partes.",
+  "h1": "Rutina de calentamiento para BJJ",
+  "lede": "Un buen calentamiento sube tu temperatura corporal, suelta tus articulaciones y te hace moverte como lo harás en el tatami. Para la mayoría de las clases bastan unos 10 a 15 minutos de movimientos suaves, al estilo del BJJ.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Empieza suave y ve subiendo. Un calentamiento debe dejarte caliente, no cansado.",
+        "Usa los movimientos que necesitas en el tatami: escapes de cadera, puentes, rodadas y levantadas.",
+        "Antes de entrenar, haz estiramientos en movimiento. Deja los estiramientos largos y mantenidos para después de clase.",
+        "Cuida especialmente el cuello, las muñecas y los dedos."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Empieza con dos o tres minutos de movimiento suave. Trota en el sitio o alrededor del tatami, y luego haz círculos con los brazos, la cadera y los tobillos en las dos direcciones.",
+        "Después, dedica unos cinco minutos a movimientos de BJJ: [escapes de cadera](hip-escape) de un lado a otro del tatami, puentes, rodadas hacia adelante y hacia atrás, [granby rolls](granby-roll), [levantadas técnicas](technical-standup) y sit-outs. Muévete con buena técnica más que con velocidad.",
+        "Termina con unos minutos de estiramientos en movimiento: balanceos de pierna, zancadas con giro, giros lentos de cuello y círculos de muñecas y dedos. Con un compañero, añade pummeling suave o lucha de agarres antes de los drills."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Saltarte el calentamiento cuando llegas tarde y ponerte a rodar directamente.",
+        "Ir tan fuerte que estás cansado antes de que empiece la clase.",
+        "Rodar sobre la coronilla. Mete la barbilla y rueda sobre el hombro para proteger el cuello."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto debe durar un calentamiento de BJJ?",
+      "a": "Unos 10 a 15 minutos para la mayoría de las clases. Antes de una competición, mucha gente calienta más tiempo y añade algunos drills suaves."
+    },
+    {
+      "q": "¿Debo estirar antes del BJJ?",
+      "a": "Sí, pero con estiramientos en movimiento, como balanceos de pierna y círculos de brazos. Los estiramientos largos y mantenidos encajan mejor después de entrenar."
+    },
+    {
+      "q": "¿Y si solo tengo unos minutos?",
+      "a": "Un calentamiento corto sigue siendo mucho mejor que nada. Unos minutos de círculos articulares, escapes de cadera y puentes te ayudarán."
+    }
+  ],
+  "related": [
+    "hip-escape",
+    "granby-roll",
+    "bjj-injury-prevention",
+    "bjj-active-recovery-bjj"
+  ]
+}

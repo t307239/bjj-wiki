@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Reglas de la IBJJF: cómo se puntúa y se gana un combate",
+  "description": "Las reglas de la IBJJF son uno de los reglamentos más usados en las competiciones de jiu-jitsu. Puntos, ventajas, penalizaciones y movimientos prohibidos.",
+  "h1": "Reglas de la IBJJF",
+  "lede": "Las reglas de la IBJJF son uno de los reglamentos más usados en las competiciones de jiu-jitsu. Un combate se gana por finalización o, si no, por puntos, luego por ventajas y luego por penalizaciones. Esta página cubre lo básico. Antes de competir, lee el reglamento oficial vigente de la IBJJF.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Una finalización gana el combate en cualquier momento, sea cual sea el marcador.",
+        "Puntos: derribo 2, barrido 2, rodilla en el abdomen 2, pase de guardia 3, montada 4, control de espalda 4.",
+        "Una posición debe mantenerse 3 segundos para puntuar.",
+        "Si hay empate a puntos, gana quien tenga más ventajas. Si también empatan, gana quien tenga menos penalizaciones, y después decide el árbitro.",
+        "Los slams (azotar al rival contra el suelo) son ilegales para todos. Las llaves de pierna y algunas torsiones están restringidas por cinturón y edad."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Los puntos premian el control. Puntúas cuando llegas a una posición mejor y la mantienes estable 3 segundos, como pasar la guardia al control lateral o tomar la espalda con los ganchos puestos. Se da una [ventaja](bjj-advantage-system) por un casi punto: un barrido, un pase o un intento de finalización que casi funciona.",
+        "Se dan penalizaciones por cosas como la falta de combatividad (stalling), salir del área para escapar o ignorar al árbitro. Se van sumando, y las penalizaciones repetidas o una falta grave pueden terminar en descalificación. Azotar a tu oponente contra el suelo o usar un movimiento prohibido en tu división son faltas graves.",
+        "Lo que está permitido depende de tu cinturón, tu edad y si compites en gi o en no-gi. Muchas llaves de pierna, como los heel hooks, y algunas torsiones están restringidas, y las reglas para niños y cinturones más bajos son más estrictas. La duración de los combates, las categorías de peso y las revisiones del gi también las fija el reglamento, y los detalles cambian con el tiempo, así que lee la versión vigente para tu división."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Creer que puntuaste en el momento en que llegaste. Sin 3 segundos de control estable, no hay puntos.",
+        "Aprender las reglas por videos antiguos o por amigos. Revisa el reglamento oficial vigente.",
+        "Hacer tiempo cuando vas ganando. Las penalizaciones por juego pasivo pueden costarte el combate."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Los heel hooks están permitidos en la IBJJF?",
+      "a": "Están prohibidos en la mayoría de las divisiones. Si se permiten o no depende del cinturón, la edad y si es gi o no-gi, así que revisa el reglamento vigente para tu división."
+    },
+    {
+      "q": "¿Las reglas de la IBJJF y las de ADCC son iguales?",
+      "a": "No. ADCC es un reglamento distinto, que se usa en no-gi. Pone mucho énfasis en las finalizaciones y penaliza sentarse en guardia (pull guard) y el juego pasivo. Lee [sus reglas](adcc-rules) por separado."
+    }
+  ],
+  "related": [
+    "bjj-ibjjf-scoring-guide",
+    "bjj-advantage-system",
+    "adcc-rules",
+    "bjj-competition-guide"
+  ]
+}

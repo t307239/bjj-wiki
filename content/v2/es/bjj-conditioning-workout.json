@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Preparación física para BJJ: aguanta más en el sparring",
+  "description": "La preparación física para BJJ es poder seguir moviéndote, agarrando y pensando durante rondas duras.",
+  "h1": "Preparación física para BJJ",
+  "lede": "La preparación física para BJJ es poder seguir moviéndote, agarrando y pensando durante rondas duras. El sparring construye la mayor parte. Un poco de trabajo extra fuera de clase puede ayudar, sobre todo antes de una competición.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "El sparring es tu principal preparación física. El trabajo extra apoya tu entrenamiento; no lo sustituye.",
+        "Combina dos tipos de trabajo: ejercicio suave y constante que construye una base, y esfuerzos cortos e intensos que te preparan para los scrambles.",
+        "Elige movimientos parecidos al grappling, como [sprawls](sprawl), [escapes de cadera](hip-escape), [levantadas técnicas](technical-standup), caminar como oso y cargar algo pesado.",
+        "Mantén las sesiones extra cortas y poco frecuentes, para seguir llegando fresco a clase."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Para la base, haz bicicleta, trote, remo o caminata rápida a un ritmo suave en el que todavía puedas hablar. Una o dos veces por semana en días sin entrenamiento es suficiente para la mayoría.",
+        "Para los esfuerzos intensos, trabaja en una ráfaga corta, descansa hasta que se calme tu respiración y repite unas cuantas veces. Usa drills de grappling o una bicicleta o un remo. Empieza con pocas series y añade más poco a poco con las semanas. Antes de una competición, puedes ajustar las series a la duración de tus combates.",
+        "Calienta antes de cada sesión y enfría al terminar. Si eres nuevo en el ejercicio, tienes algún problema de salud, o sientes dolor en el pecho, mareo o dolor en las articulaciones, para y consulta a un médico antes de continuar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Hacer preparación física dura justo antes de clase y luego entrenar cansado y descuidado.",
+        "Ir al máximo en cada sesión. Los días suaves son cuando tu cuerpo se recupera y se adapta.",
+        "Culpar de todo a la falta de forma física. Gran parte del cansancio en el sparring viene de aguantar la respiración y de moverte tenso y desperdiciando energía. Relájate y respira."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hago la preparación física antes o después de la clase de BJJ?",
+      "a": "Después de clase o en otro día. El cansancio de la preparación física empeora tu técnica en el sparring, y es entonces cuando aparecen los malos hábitos y las lesiones."
+    },
+    {
+      "q": "¿Correr es bueno para el BJJ?",
+      "a": "Correr suave es una buena forma de construir una base. Añade también algunos drills de estilo grappling, porque el sparring usa todo el cuerpo y muchas ráfagas cortas."
+    }
+  ],
+  "related": [
+    "bjj-strength-program",
+    "bjj-warm-up-routine",
+    "bjj-active-recovery-bjj",
+    "bjj-injury-prevention"
+  ]
+}

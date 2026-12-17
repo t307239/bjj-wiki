@@ -1,0 +1,55 @@
+{
+  "kind": "idea",
+  "title": "Tipos de guardia en BJJ: cuál aprender primero",
+  "description": "Tu guardia es la forma de controlar y atacar desde abajo. Estos son los principales tipos de guardia y cómo elegir las primeras que vas a aprender.",
+  "h1": "Tipos de guardia en BJJ",
+  "lede": "Tu guardia es la forma de controlar y atacar desde abajo. Estos son los principales tipos de guardia y cómo elegir las primeras que vas a aprender. A la mayoría le va mejor empezar con una guardia cerrada y una guardia abierta antes de sumar más.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "[Guardia cerrada](closed-guard): tus piernas se cierran alrededor de su cintura. Es el mejor punto de partida y enseña a romper la postura, a buscar ángulos y a mover la cadera.",
+        "[Media guardia](half-guard): atrapas una de sus piernas. Es un lugar habitual al que llegas cuando te están pasando la guardia, y tiene muchos barridos.",
+        "Las guardias abiertas como la [mariposa](butterfly-guard), la [De La Riva](de-la-riva-guard), la [araña](spider-guard) y la [lazo](lasso-guard) usan tus pies y tus agarres para mantener la distancia y desequilibrarlo.",
+        "Las guardias avanzadas como la [guardia X](x-guard) y la [50/50](50-50-guard) son fuertes para barrer y atacar piernas, pero lleva más tiempo aprenderlas.",
+        "La guardia araña y la guardia lazo dependen de agarres en las mangas, así que solo funcionan con gi. La mariposa y la media guardia con underhook funcionan tanto en gi como en no-gi."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Empieza por la guardia cerrada. Aprende a romperle la postura y luego suma dos o tres ataques, como la [llave de brazo](armbar), el [triángulo](triangle-choke) y el [barrido de cadera](hip-bump-sweep).",
+        "Después, elige una guardia abierta que se adapte a ti. Las piernas largas van bien con la araña, la lazo y las entradas al triángulo. Si te gustan los scrambles, prueba la mariposa o la De La Riva. Si entrenas sobre todo no-gi, elige guardias que usen underhooks y control de piernas en vez de agarres de tela.",
+        "Uses la guardia que uses, los mismos hábitos la mantienen viva: pon tus rodillas y tus pies entre tú y él, haz marcos con los brazos y mueve la cadera. Practica la [retención de guardia](guard-retention) como una habilidad aparte."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Coleccionar muchas guardias a la vez. Unas pocas que conoces bien valen más que diez que conoces a medias.",
+        "Quedarte plano sin agarres ni marcos. Sin ellos, tu compañero puede rodear tus piernas caminando.",
+        "Usar agarres de gi en no-gi. Las guardias basadas en agarres de manga y de cuello hay que adaptarlas para no-gi."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la mejor guardia para principiantes?",
+      "a": "La guardia cerrada. Te da control, perdona errores y enseña ideas que usarás en todas las demás guardias."
+    },
+    {
+      "q": "¿Qué diferencia hay entre la guardia abierta y la guardia cerrada?",
+      "a": "En la guardia cerrada tus piernas están cerradas alrededor de su cintura. En la guardia abierta tus piernas no están cerradas, y usas los pies, las rodillas y los agarres para controlar la distancia y crear ángulos."
+    },
+    {
+      "q": "¿Puedo usar la guardia araña en no-gi?",
+      "a": "No tal cual, porque necesita agarres en las mangas. Las ideas sí se trasladan: empuja con las piernas, rómpele la postura y agarra muñecas o bíceps en su lugar."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "half-guard",
+    "open-guard",
+    "guard-retention"
+  ]
+}

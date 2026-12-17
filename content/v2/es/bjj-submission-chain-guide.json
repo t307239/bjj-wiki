@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Cadenas de finalizaciones en BJJ: de un ataque al siguiente",
+  "description": "Una cadena de finalizaciones une ataques para que la defensa de tu compañero contra uno abra el siguiente. Cadenas cortas desde guardia, montada y kimura.",
+  "h1": "Cadenas de finalizaciones",
+  "lede": "Una cadena de finalizaciones une ataques para que la defensa de tu compañero contra uno abra el siguiente. En lugar de soltar y reiniciar cuando un ataque falla, pasas directamente al siguiente.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Cada defensa deja algo abierto. Si recupera la postura contra un triángulo, a menudo el brazo queda ahí para una llave de brazo.",
+        "Posición antes que finalización. Las cadenas funcionan desde un control estable, no desde un scramble.",
+        "Aísla primero: separa un brazo o la cabeza de su cuerpo antes de atacar.",
+        "Empieza con dos ataques que compartan los mismos agarres. Añade un tercero solo cuando los dos primeros fluyan."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Elige la finalización que más terminas y pregúntate qué suelen hacer tus compañeros para frenarla. Esa defensa es la entrada a tu segundo ataque. Practica el ataque, la defensa y el seguimiento como un solo movimiento lento con un compañero que colabore.",
+        "Desde la [guardia cerrada](closed-guard), pasa del [triángulo](triangle-choke) a la [llave de brazo](armbar) cuando se agarre sus propias manos o el cuello de su gi, y de la llave de brazo de vuelta al triángulo cuando saque el brazo. Si recupera la postura y gira para salir del triángulo, la [omoplata](omoplata) suele ser lo siguiente. Con un agarre de [kimura](kimura), si estira el brazo, cambia a la llave de brazo; si rueda para escapar, síguelo hasta la espalda.",
+        "En el entrenamiento, haz las transiciones despacio y ríndete pronto cuando seas tú el atacado. Moverse rápido entre llaves articulares puede lesionar a un compañero antes de que tenga tiempo de rendirse."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Un intento y nada más: se defiende, sueltas y vuelves a una posición neutral.",
+        "Perseguir la siguiente finalización mientras cedes la posición. Si la cadena se rompe, cae en la guardia o mantén el control arriba.",
+        "Aprender cadenas largas antes de que cada finalización funcione por sí sola."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántas finalizaciones debo encadenar?",
+      "a": "Dos o tres. Una cadena corta que haces bien vale más que una larga que haces a medias."
+    },
+    {
+      "q": "¿Cuál es una buena primera cadena para principiantes?",
+      "a": "Triángulo, llave de brazo y omoplata desde la guardia cerrada. Usan agarres y movimientos de cadera parecidos, y cada una responde a una defensa común contra otra."
+    },
+    {
+      "q": "¿Debo aprender primero finalizaciones sueltas o cadenas?",
+      "a": "Primero finalizaciones sueltas. Cuando algunas te funcionen, empieza a conectarlas."
+    }
+  ],
+  "related": [
+    "triangle-choke",
+    "armbar",
+    "omoplata",
+    "kimura"
+  ]
+}

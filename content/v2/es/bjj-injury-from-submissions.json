@@ -1,0 +1,49 @@
+{
+  "kind": "idea",
+  "title": "Lesiones por finalizaciones en BJJ: el tap y la prevención",
+  "description": "La mayoría de las lesiones por finalizaciones ocurren cuando alguien da el tap tarde o aplica una llave demasiado rápido. Cómo rendirte y defenderte.",
+  "h1": "Lesiones por finalizaciones",
+  "lede": "La mayoría de las lesiones por finalizaciones ocurren cuando alguien da el tap tarde o aplica una llave demasiado rápido. Los hombros, los codos y las rodillas son lo que más se lesiona, y gran parte del riesgo depende de cómo entrenan los dos compañeros.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Da el tap pronto. Si no estás seguro de poder escapar, ríndete y vuelve a intentarlo en la siguiente ronda.",
+        "Da el tap con claridad. Golpea a tu compañero o el tatami varias veces, o di \"tap\" si tienes las manos atrapadas.",
+        "Cuando atacas, termina despacio y suelta en el momento en que tu compañero se rinde.",
+        "Algunas llaves duelen tarde. Los ataques que tuercen la rodilla, como el [heel hook](heel-hook), pueden causar daño antes de que sientas mucho dolor."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Defiéndete pronto, mientras la llave todavía se está formando. Una vez que el brazo está estirado o el talón está girando, queda poco margen para escapar. Mantén los codos pegados a las costillas, protege tu cuello y no dejes una pierna colgando entre las suyas.",
+        "Cuando atacas, dale tiempo a tu compañero para sentir la presión y rendirse. No des tirones con una llave ni la fuerces en medio de un scramble. Una finalización lenta sigue funcionando, y mantiene sanos a tus compañeros de entrenamiento.",
+        "Si una articulación truena, se hincha, se siente floja o sigue doliendo, deja de entrenar y ve al médico. No sigas rodando así. Volver demasiado pronto suele convertir una lesión pequeña en una larga."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Negarte a rendirte para ganar una ronda en clase. Un ligamento roto puede dejarte fuera del tatami mucho tiempo.",
+        "Girar o arrancar una extremidad de una llave que ya está puesta. Torcer bajo carga puede empeorar la lesión.",
+        "Finalizar rápido porque tu compañero se resiste. Baja el ritmo y déjale dar el tap."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Está bien rendirme aunque crea que puedo escapar?",
+      "a": "Sí. Un tap te cuesta una ronda. Una lesión puede costarte semanas o más. Vuelve a empezar y trabaja en escapar antes la próxima vez."
+    },
+    {
+      "q": "¿Qué hago si me rendí tarde y algo me duele?",
+      "a": "Deja de entrenar ese día, descansa la articulación y ve al médico, sobre todo si se hincha, hace clic o se siente inestable."
+    }
+  ],
+  "related": [
+    "bjj-injury-prevention",
+    "best-bjj-leg-locks",
+    "armbar"
+  ]
+}

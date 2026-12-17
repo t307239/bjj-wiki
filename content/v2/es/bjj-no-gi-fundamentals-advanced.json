@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "No-gi avanzado: posición interior y control de cabeza",
+  "description": "Sin un gi que agarrar, el control viene de la cabeza, las muñecas, los underhooks y la cadera. El no-gi avanzado consiste en ganar esas batallas.",
+  "h1": "Fundamentos avanzados de no-gi",
+  "lede": "Sin un gi que agarrar, el control viene de la cabeza, las muñecas, los underhooks y la cadera. El no-gi avanzado consiste en ganar esas batallas y encadenar ataques. El control frontal de cabeza, la espalda y los enredos de piernas son las tres áreas que más vale la pena convertir en sistemas.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "La posición interior gana los intercambios: los [underhooks](underhook) le ganan a los overhooks, y las manos por dentro le ganan a las manos por fuera.",
+        "Controla las muñecas para frenar sus marcos y sus agarres, y para preparar arm drags y controles de dos contra uno.",
+        "Controla la cabeza. El [control frontal de cabeza](front-headlock) lleva a estrangulaciones y tomas de espalda.",
+        "Al pasar, controla la cadera con un body lock, un knee cut o un leg drag."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "En cada amarre, pelea por meter tus brazos por dentro de los suyos. Haz pummeling para conseguir underhooks y, cuando ganes uno, úsalo para levantar su brazo, girar su cuerpo o tomar un ángulo. Si pierdes la posición interior, reinicia antes de atacar.",
+        "Desde un snap down o un shot que te frenaron, pasa al control frontal de cabeza. Desde ahí puedes finalizar con la [guillotina](guillotine-choke) o la [D'Arce](darce-choke), o rodear por detrás para tomar la espalda.",
+        "Los enredos de piernas desde la guardia y desde el pase abren los [heel hooks](heel-hook) y otras llaves de pierna. Practica las entradas y los escapes juntos, y apréndelos con un profesor. El movimiento de cadera, las posiciones y la mecánica de las finalizaciones se trasladan desde el gi, pero los agarres de tela no, así que entrena también no-gi por separado."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Buscar agarres que no existen. Sin tela, las manos resbalan del brazo; controla la muñeca, la cabeza o el cuerpo en su lugar.",
+        "Atacar desde una posición floja. El sudor y el espacio facilitan los escapes en no-gi, así que asegura primero la posición.",
+        "Forzar los heel hooks o pelearlos. La rodilla puede lesionarse antes de que sientas mucho dolor, así que suelta despacio y ríndete pronto."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Lo que entreno en gi sirve para no-gi?",
+      "a": "En parte. El movimiento, las posiciones y el funcionamiento de las finalizaciones se trasladan bien. La lucha de agarres con tela no, y el ritmo suele ser más rápido, así que practica los dos."
+    },
+    {
+      "q": "¿Los heel hooks están permitidos en competiciones de no-gi?",
+      "a": "Depende del evento y de la división. Algunos los permiten solo para competidores avanzados o adultos, y otros no los permiten en absoluto. Revisa las reglas antes de competir."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "underhook",
+    "heel-hook",
+    "bjj-body-lock-pass-guide"
+  ]
+}

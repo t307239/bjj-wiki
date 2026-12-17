@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Mentalidad competitiva en BJJ: nervios, foco y malos ratos",
+  "description": "Los nervios antes de un combate de BJJ son normales. El objetivo no es eliminarlos, sino usarlos. Hábitos mentales para antes, durante y después.",
+  "h1": "Mentalidad para competir",
+  "lede": "Los nervios antes de un combate de BJJ son normales. El objetivo no es eliminarlos, sino usarlos. Como cualquier técnica, mantener la calma bajo presión es una habilidad que puedes practicar.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Cuenta con los nervios. El corazón acelerado y las manos temblorosas son tu cuerpo preparándose, no una señal de que algo va mal.",
+        "Haz más lenta tu respiración. Inhala por la nariz y haz la exhalación más larga que la inhalación.",
+        "Sigue la misma rutina corta antes de cada combate, para tener menos decisiones que tomar ese día.",
+        "Piensa en el siguiente movimiento, no en el resultado. Un agarre, una posición a la vez."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "En las semanas previas al evento, visualiza tus técnicas principales con detalle: los agarres, el peso de tu compañero, el movimiento. Visualiza también los malos momentos, como que te derriben o te atrapen en una estrangulación, y lo que harás después.",
+        "El día del torneo, repite el mismo calentamiento y los mismos pocos pasos que practicaste: muévete, respira y haz drill suave de una o dos técnicas. Elige una palabra o frase corta para recuperar el foco.",
+        "Después del combate, ganes o pierdas, hazte tres preguntas. ¿Qué pasó? ¿Qué funcionó? ¿Qué voy a practicar ahora? Toma cada torneo como información para entrenar, no como un juicio sobre ti."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Intentar no sentir nada de nervios. Luchar contra la sensación suele hacerla más fuerte.",
+        "Rendirte mentalmente después de una mala posición. Los combates pueden darse la vuelta rápido, así que pasa directamente al siguiente paso.",
+        "Juzgarte con dureza después de una derrota en lugar de buscar qué entrenar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Y si me bloqueo y se me olvida todo?",
+      "a": "Confía en un juego pequeño que hayas practicado muchas veces. El sparring situacional desde tus posiciones habituales vuelve automáticas tus reacciones, así que piensas menos bajo presión."
+    },
+    {
+      "q": "¿Cómo mantengo la calma cuando un oponente más grande me está aplastando?",
+      "a": "Suelta el aire despacio, protege el cuello y los brazos, y céntrate en un objetivo pequeño, como poner un marco o girarte de lado. Es más fácil pensar en pasos pequeños que en escapar de una sola vez."
+    }
+  ],
+  "related": [
+    "bjj-competition-guide",
+    "bjj-breath-control-bjj",
+    "bjj-warm-up-routine",
+    "bjj-drilling-vs-rolling"
+  ]
+}
