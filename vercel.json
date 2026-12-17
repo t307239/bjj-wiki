@@ -17,6 +17,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/best-bjj-guards.html",
+      "destination": "/:lang/bjj-guard-types-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/best-bjj-instructionals.html",
       "destination": "/:lang/bjj-training-tips.html",
       "permanent": true
@@ -533,7 +538,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-base-balance-guide.html",
-      "destination": "/:lang/bjj-crossbody-position.html",
+      "destination": "/:lang/side-control.html",
       "permanent": true
     },
     {
@@ -778,7 +783,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-breaking-down-guard.html",
-      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "destination": "/:lang/guard-retention.html",
       "permanent": true
     },
     {
@@ -793,7 +798,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-breaking-posture-guard.html",
-      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "destination": "/:lang/guard-retention.html",
       "permanent": true
     },
     {
@@ -809,6 +814,11 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-brown-belt-requirements.html",
       "destination": "/:lang/bjj-belt-promotion-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-bullfighter-pass-guide.html",
+      "destination": "/:lang/torreando-pass.html",
       "permanent": true
     },
     {
@@ -1153,7 +1163,12 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-competition-day-nutrition.html",
-      "destination": "/:lang/bjj-competition-diet-guide.html",
+      "destination": "/:lang/bjj-diet-nutrition.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-competition-diet-guide.html",
+      "destination": "/:lang/bjj-diet-nutrition.html",
       "permanent": true
     },
     {
@@ -1392,6 +1407,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-crossbody-position.html",
+      "destination": "/:lang/side-control.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-crucifix-position-system.html",
       "destination": "/:lang/bjj-crucifix-position.html",
       "permanent": true
@@ -1513,7 +1533,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-defensive-posture-guide.html",
-      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "destination": "/:lang/guard-retention.html",
       "permanent": true
     },
     {
@@ -1574,6 +1594,11 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-dog-bar-position.html",
       "destination": "/:lang/best-bjj-leg-locks.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-dogfight-from-half.html",
+      "destination": "/:lang/bjj-dogfight-position-guide.html",
       "permanent": true
     },
     {
@@ -1887,6 +1912,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-flow-rolling-advanced.html",
+      "destination": "/:lang/bjj-drilling-vs-rolling.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-flow-rolling-benefits.html",
       "destination": "/:lang/bjj-open-mat.html",
       "permanent": true
@@ -1924,6 +1954,11 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-foot-sweeps-bjj.html",
       "destination": "/:lang/bjj-takedowns-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-for-beginners-guide.html",
+      "destination": "/:lang/bjj-beginners-guide.html",
       "permanent": true
     },
     {
@@ -2258,7 +2293,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-guard-break-prevention.html",
-      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "destination": "/:lang/guard-retention.html",
       "permanent": true
     },
     {
@@ -2378,7 +2413,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-guard-recomposition.html",
-      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "destination": "/:lang/guard-retention.html",
       "permanent": true
     },
     {
@@ -2697,6 +2732,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-high-percentage-attacks.html",
+      "destination": "/:lang/bjj-submission-chain-guide.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-hip-bump-details.html",
       "destination": "/:lang/hip-bump-sweep.html",
       "permanent": true
@@ -2823,6 +2863,11 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-injury-prevention-guide.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-injury-prevention-training.html",
       "destination": "/:lang/bjj-injury-prevention.html",
       "permanent": true
     },
@@ -3013,6 +3058,11 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-knee-health-bjj.html",
+      "destination": "/:lang/bjj-injury-prevention.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-knee-injury-prevention.html",
       "destination": "/:lang/bjj-injury-prevention.html",
       "permanent": true
     },
@@ -3722,6 +3772,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-no-gi-submissions-guide.html",
+      "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-no-gi-takedowns-guide.html",
       "destination": "/:lang/bjj-no-gi-fundamentals-advanced.html",
       "permanent": true
@@ -4022,6 +4077,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-partner-drilling-guide.html",
+      "destination": "/:lang/bjj-drilling-vs-rolling.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-partner-drills.html",
       "destination": "/:lang/bjj-drilling-vs-rolling.html",
       "permanent": true
@@ -4293,7 +4353,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-posture-in-guard.html",
-      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "destination": "/:lang/guard-retention.html",
       "permanent": true
     },
     {
@@ -4447,6 +4507,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/bjj-quarter-guard-survival.html",
+      "destination": "/:lang/quarter-guard.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/bjj-rdlr-back-take-guide.html",
       "destination": "/:lang/backtake.html",
       "permanent": true
@@ -4469,6 +4534,11 @@
     {
       "source": "/:lang(en|ja|pt)/bjj-rdlr-x-guard-combo.html",
       "destination": "/:lang/x-guard.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-re-guard-techniques.html",
+      "destination": "/:lang/guard-retention.html",
       "permanent": true
     },
     {
@@ -4533,7 +4603,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-recovering-guard.html",
-      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "destination": "/:lang/guard-retention.html",
       "permanent": true
     },
     {
@@ -5258,6 +5328,11 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-strength-programming-guide.html",
+      "destination": "/:lang/bjj-strength-program.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-strength-training.html",
       "destination": "/:lang/bjj-strength-program.html",
       "permanent": true
     },
@@ -6353,7 +6428,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/posture.html",
-      "destination": "/:lang/bjj-re-guard-techniques.html",
+      "destination": "/:lang/guard-retention.html",
       "permanent": true
     },
     {

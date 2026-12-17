@@ -83,7 +83,8 @@ def build_sitemap():
     for lang in ["en", "ja", "pt"]:
         for slug in cluster_pages:
             path = os.path.join(SITE_DIR, lang, f"{slug}.html")
-            if os.path.exists(path):
+            # Why: まとめて転送ページにしたクラスターページ（noindex）を載せると、検索エンジンに矛盾として扱われる
+            if os.path.exists(path) and not is_noindex(path):
                 urls.append(f"  <url><loc>{SITE_URL}/{lang}/{slug}.html</loc>"
                             f"<lastmod>{TODAY}</lastmod>"
                             f"<changefreq>monthly</changefreq>"

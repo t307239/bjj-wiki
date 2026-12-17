@@ -71,7 +71,7 @@ bjj-back-take-mechanics,backtake,1
 bjj-back-take-systems,backtake,1
 bjj-back-to-mount-transition,mount,1
 bjj-balloon-sweep-bjj,balloon-sweep,1
-bjj-base-balance-guide,bjj-crossbody-position,1
+bjj-base-balance-guide,side-control,1
 bjj-baseball-bat-choke-guide,baseball-choke,1
 bjj-baseball-choke-details,baseball-choke,1
 bjj-baseball-choke-system,baseball-choke,1
@@ -87,9 +87,9 @@ bjj-body-triangle-system,body-triangle,1
 bjj-bow-and-arrow-choke,bow-and-arrow-choke,1
 bjj-bow-arrow-details,bow-and-arrow-choke,1
 bjj-bow-arrow-from-back,bow-and-arrow-choke,1
-bjj-breaking-down-guard,bjj-re-guard-techniques,1
+bjj-breaking-down-guard,guard-retention,1
 bjj-breaking-leg-defense,best-bjj-leg-locks,1
-bjj-breaking-posture-guard,bjj-re-guard-techniques,1
+bjj-breaking-posture-guard,guard-retention,1
 bjj-butterfly-guard,butterfly-guard,1
 bjj-butterfly-guard-attacks,butterfly-guard,1
 bjj-butterfly-guard-entries,butterfly-guard,1
@@ -158,7 +158,7 @@ bjj-deep-half-guard-mastery,deep-half-guard,1
 bjj-deep-half-guard-system,deep-half-guard,1
 bjj-deep-half-sweep-system,deep-half-guard,1
 bjj-defensive-frames-guide,frame,1
-bjj-defensive-posture-guide,bjj-re-guard-techniques,1
+bjj-defensive-posture-guide,guard-retention,1
 bjj-dlr-back-take-guide,backtake,1
 bjj-dlr-berimbolo-guide,berimbolo,1
 bjj-dlr-entries-guide,de-la-riva-guard,1
@@ -198,7 +198,7 @@ bjj-gift-wrap-attacks,bjj-arm-trap-from-back,1
 bjj-gift-wrapping-bjj,bjj-arm-trap-from-back,1
 bjj-granby-roll-advanced,granby-roll,1
 bjj-granby-roll-guide,granby-roll,1
-bjj-guard-break-prevention,bjj-re-guard-techniques,1
+bjj-guard-break-prevention,guard-retention,1
 bjj-guard-pass-entries,guard-pass,1
 bjj-guard-passing-advanced,guard-pass,1
 bjj-guard-passing-chess,guard-pass,1
@@ -210,7 +210,7 @@ bjj-guard-pull-strategy,bjj-guard-pull-system,1
 bjj-guard-pull-strategy-advanced,bjj-guard-pull-system,1
 bjj-guard-pull-timing,bjj-guard-pull-system,1
 bjj-guard-pulling-strategy,bjj-guard-pull-system,1
-bjj-guard-recomposition,bjj-re-guard-techniques,1
+bjj-guard-recomposition,guard-retention,1
 bjj-guard-recovery,guard-retention,1
 bjj-guard-recovery-concepts,guard-retention,1
 bjj-guard-recovery-deep,guard-retention,1
@@ -425,7 +425,7 @@ bjj-pendulum-sweep-bjj,pendulum-sweep,1
 bjj-pendulum-sweep-details,pendulum-sweep,1
 bjj-posture-break-defense,closed-guard,1
 bjj-posture-in-closed-guard,closed-guard,1
-bjj-posture-in-guard,bjj-re-guard-techniques,1
+bjj-posture-in-guard,guard-retention,1
 bjj-pressure-passing,pressure-pass,1
 bjj-pressure-passing-advanced,pressure-pass,1
 bjj-pressure-passing-concepts,pressure-pass,1
@@ -444,7 +444,7 @@ bjj-rear-naked-choke-defense,rear-naked-choke,1
 bjj-rear-naked-choke-detail,rear-naked-choke,1
 bjj-rear-naked-choke-guide,rear-naked-choke,1
 bjj-rear-naked-choke-system,rear-naked-choke,1
-bjj-recovering-guard,bjj-re-guard-techniques,1
+bjj-recovering-guard,guard-retention,1
 bjj-reverse-de-la-riva,reverse-de-la-riva,1
 bjj-reverse-dlr-sweeps,de-la-riva-guard,1
 bjj-reverse-kesa-gatame,side-control,1
@@ -625,7 +625,7 @@ kneebar,knee-bar,1
 mount-escape,mount,1
 mount-vs-back-control,back-mount,1
 mounted-triangle,triangle-choke,1
-posture,bjj-re-guard-techniques,1
+posture,guard-retention,1
 russian-2-on-1,russian-tie,1
 triangle-vs-guillotine,guillotine-choke,1
 bjj-andre-galvao-system,athlete-andre-galvao,2
@@ -737,7 +737,7 @@ bjj-body-lock-takedowns,bjj-body-lock-guide,2
 bjj-bottom-game-guide,bjj-bottom-game-mastery,2
 bjj-bottom-game-system,bjj-bottom-game-mastery,2
 bjj-breathing-techniques,bjj-breath-control-bjj,2
-bjj-competition-day-nutrition,bjj-competition-diet-guide,2
+bjj-competition-day-nutrition,bjj-diet-nutrition,2
 bjj-competition-calendar-2026,bjj-competition-guide,2
 bjj-tournament-preparation,bjj-competition-guide,2
 bjj-guard-pull-vs-takedown,bjj-competition-guide,2
@@ -1275,3 +1275,18 @@ bjj-twister-system,twister,2
 bjj-twister-setup-guide,twister,2
 bjj-adcc-rules-strategy,adcc-rules,3
 bjj-drilling-methodology,bjj-drilling-vs-rolling,3
+bjj-bullfighter-pass-guide,torreando-pass,3
+bjj-crossbody-position,side-control,3
+bjj-for-beginners-guide,bjj-beginners-guide,3
+bjj-strength-training,bjj-strength-program,3
+bjj-injury-prevention-training,bjj-injury-prevention,3
+bjj-knee-injury-prevention,bjj-injury-prevention,3
+bjj-competition-diet-guide,bjj-diet-nutrition,3
+bjj-partner-drilling-guide,bjj-drilling-vs-rolling,3
+bjj-no-gi-submissions-guide,bjj-no-gi-fundamentals-advanced,3
+bjj-re-guard-techniques,guard-retention,3
+bjj-quarter-guard-survival,quarter-guard,3
+bjj-dogfight-from-half,bjj-dogfight-position-guide,3
+best-bjj-guards,bjj-guard-types-guide,3
+bjj-high-percentage-attacks,bjj-submission-chain-guide,3
+bjj-flow-rolling-advanced,bjj-drilling-vs-rolling,3
