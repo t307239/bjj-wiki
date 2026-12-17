@@ -1,0 +1,55 @@
+{
+  "kind": "idea",
+  "title": "BJJ Guard Types: Which Guard to Learn First",
+  "description": "Your guard is how you control and attack from your back. Here are the main guard types and how to choose the first ones to learn.",
+  "h1": "Guard Types in BJJ",
+  "lede": "Your guard is how you control and attack from your back. Here are the main guard types and how to choose the first ones to learn. Most people do best with one closed guard and one open guard before adding more.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "[Closed guard](closed-guard): your legs lock around their waist. It is the best place to start and teaches posture breaking, angles and hip movement.",
+        "[Half guard](half-guard): you trap one of their legs. It is a common place to land when your guard is being passed, and it has many sweeps.",
+        "Open guards such as [butterfly](butterfly-guard), [De La Riva](de-la-riva-guard), [spider](spider-guard) and [lasso](lasso-guard) use your feet and grips to keep distance and off-balance them.",
+        "Advanced guards such as [X-guard](x-guard) and [50/50](50-50-guard) are strong for sweeps and leg attacks but take more time to learn.",
+        "Spider and lasso guard rely on sleeve grips, so they only work in the gi. Butterfly and half guard with an underhook work in both gi and no-gi."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Start with closed guard. Learn to break their posture, then add two or three attacks, such as the [armbar](armbar), the [triangle choke](triangle-choke) and the [hip bump sweep](hip-bump-sweep).",
+        "Next, pick one open guard that suits you. Long legs fit spider, lasso and triangle setups. If you like scrambles, try butterfly or De La Riva. If you train mostly no-gi, choose guards that use underhooks and leg control instead of cloth grips.",
+        "Whatever guard you use, the same habits keep it alive: keep your knees and feet between you and them, frame with your arms, and move your hips. Practice [guard retention](guard-retention) as its own skill."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Collecting many guards at once. A few guards you know well beat ten you half know.",
+        "Lying flat with no grips or frames. Without them, your partner can walk around your legs.",
+        "Using gi grips in no-gi. Guards built on sleeve and collar grips need to be changed for no-gi."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the best guard for beginners?",
+      "a": "Closed guard. It gives you control, forgives mistakes, and teaches ideas you will use in every other guard."
+    },
+    {
+      "q": "What is the difference between open guard and closed guard?",
+      "a": "In closed guard your legs are locked around their waist. In open guard your legs are unlocked, and you use your feet, knees and grips to control distance and create angles."
+    },
+    {
+      "q": "Can I use spider guard in no-gi?",
+      "a": "Not as it is, because it needs sleeve grips. The ideas carry over: push with your legs, break their posture, and grab wrists or biceps instead."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "half-guard",
+    "open-guard",
+    "guard-retention"
+  ]
+}

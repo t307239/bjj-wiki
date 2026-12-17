@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "BJJ Competition Mindset: Nerves, Focus and Bad Moments",
+  "description": "Nerves before a BJJ match are normal. The goal is not to remove them but to use them. Simple mental habits for before, during and after a tournament.",
+  "h1": "Competition Mindset",
+  "lede": "Nerves before a BJJ match are normal. The goal is not to remove them but to use them. Like any technique, staying calm under pressure is a skill you can practice.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Expect the nerves. A fast heart and shaky hands are your body getting ready, not a sign that something is wrong.",
+        "Slow your breathing. Breathe in through your nose and make the breath out longer than the breath in.",
+        "Keep the same short routine before every match, so there are fewer decisions to make on the day.",
+        "Think about the next move, not the result. One grip, one position at a time."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "In the weeks before the event, picture your main techniques in detail: the grips, the weight of your partner, the movement. Also picture the bad moments, like being taken down or caught in a choke, and what you will do next.",
+        "On the day, repeat the same warm-up and the same few steps you practiced: move, breathe, drill one or two techniques lightly. Pick one short word or phrase to bring your focus back.",
+        "After the match, win or lose, ask three questions. What happened? What worked? What will I drill next? Treat each tournament as information for training, not a judgment of you."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Trying to feel no nerves at all. Fighting the feeling usually makes it stronger.",
+        "Giving up mentally after one bad position. Matches can turn around quickly, so go straight to the next step.",
+        "Judging yourself harshly after a loss instead of looking for what to train."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What if I freeze and forget everything?",
+      "a": "Rely on a small game you have drilled many times. Situational sparring from your usual positions makes your reactions automatic, so you think less under pressure."
+    },
+    {
+      "q": "How do I stay calm when a bigger opponent is crushing me?",
+      "a": "Breathe out slowly, protect your neck and arms, and focus on one small goal, like getting a frame or turning onto your side. Small steps are easier to think about than escaping all at once."
+    }
+  ],
+  "related": [
+    "bjj-competition-guide",
+    "bjj-breath-control-bjj",
+    "bjj-warm-up-routine",
+    "bjj-drilling-vs-rolling"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "ADCC Rules: How Submission Grappling Is Scored",
+  "description": "ADCC rules are built to reward submissions over holding positions. Matches are no-gi, leg locks are widely allowed, and passive play is penalized.",
+  "h1": "ADCC Rules",
+  "lede": "ADCC rules are built to reward submissions over holding positions. Matches are no-gi, and a tap ends the match at any time. Points exist, but they matter less than in [IBJJF](ibjjf-rules) matches.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "In the main ADCC rules, points do not count in the first half of the match.",
+        "[Heel hooks](heel-hook) and knee reaping are allowed in the main event.",
+        "Pulling guard and passive play are penalized.",
+        "Point values differ from IBJJF, so read the rulebook of the event you enter."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Plan to attack from the start. With no points early on, holding a position only helps if it leads to a submission.",
+        "Train leg lock defense as well as attacks. Many matches move into leg entanglements, and you need to know when to tap or turn out.",
+        "Stay on your feet and wrestle rather than sitting to guard. Pulling guard can cost you, while a takedown sets up your attacks."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Waiting for the points period to start working. Early passivity can bring penalties.",
+        "Ignoring heel hook defense. It is a fast injury, so tap early and release slowly in training.",
+        "Assuming every event uses the same rules. Trials and local ADCC-style events can differ by division."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How is ADCC different from submission-only events?",
+      "a": "ADCC still uses points and penalties to decide matches with no tap. Submission-only events have no points and often use overtime rounds from set positions."
+    },
+    {
+      "q": "Is the gi used in ADCC?",
+      "a": "No. ADCC is a no-gi format, so grips are on the body, head and limbs."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "bjj-ibjjf-scoring-guide",
+    "heel-hook",
+    "bjj-competition-guide"
+  ]
+}

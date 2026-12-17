@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Primeiro campeonato de Jiu-Jitsu: regras, pontos e preparo",
+  "description": "Competir é um dos jeitos mais rápidos de ver em que nível está o seu Jiu-Jitsu. O que saber antes do campeonato: regras, pontuação e como se preparar.",
+  "h1": "Competição de Jiu-Jitsu",
+  "lede": "Competir é um dos jeitos mais rápidos de ver em que nível está o seu Jiu-Jitsu. Você não precisa de um jogo enorme. Precisa conhecer as regras, ter um plano simples e chegar descansado.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Leia as regras do evento. A IBJJF e a maioria dos campeonatos de kimono contam pontos; eventos no estilo [ADCC](adcc-rules) focam na finalização e punem o amarrar e o jogo negativo.",
+        "Nas [regras da IBJJF](ibjjf-rules): queda 2, raspagem 2, joelho na barriga 2, passagem de guarda 3, montada 4, pegada nas costas 4. É preciso manter a posição por 3 segundos para pontuar.",
+        "Se os pontos empatarem, decidem as vantagens e depois as punições. A finalização vence a luta a qualquer momento.",
+        "Lute na faixa que você tem e numa categoria de peso perto do seu peso normal."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Monte um plano de jogo pequeno: como começar (queda ou puxar para a guarda), uma guarda ou passagem em que você confia e uma ou duas finalizações. Duas ou três técnicas que saem sob pressão valem mais que dez que você conhece pela metade.",
+        "Nas últimas semanas, faça mais rolas começando em pé e mais treino de posição a partir do seu plano. Confira cedo as regras da pesagem, inclusive quando ela acontece e se é feita de kimono.",
+        "No dia, coma o que você já conhece, beba água aos poucos e aqueça até suar de leve. Depois, se puder, assista ao vídeo das lutas e anote uma coisa para treinar em seguida."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Cortar muito peso para lutar numa categoria menor. Você chega cansado, e pode ser perigoso.",
+        "Não conhecer as regras, como as técnicas proibidas na sua faixa, e perder pontos ou ser desclassificado.",
+        "Testar golpes novos pela primeira vez no campeonato. Use o que você treinou."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como funciona a pontuação da IBJJF?",
+      "a": "Queda, raspagem e joelho na barriga valem 2 pontos, passagem de guarda vale 3, e montada e pegada nas costas valem 4. A posição precisa ser mantida por 3 segundos. No empate, decidem as vantagens e depois as punições, e a finalização encerra a luta."
+    },
+    {
+      "q": "Em qual faixa devo competir?",
+      "a": "Na faixa que seu professor te deu. Lutar abaixo do seu nível real é chamado de sandbag e é visto como desleal."
+    },
+    {
+      "q": "No que focar no meu primeiro campeonato?",
+      "a": "Duas ou três técnicas em que você confia, bastante treino começando em pé e bom sono e boa alimentação nos dias antes. O objetivo do primeiro campeonato é ganhar experiência, não um resultado perfeito."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "adcc-rules",
+    "bjj-competition-mindset",
+    "bjj-warm-up-routine"
+  ]
+}

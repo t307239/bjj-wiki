@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Drilling vs Rolling in BJJ: How to Balance Them",
+  "description": "Drilling builds a technique with a cooperative partner. Rolling tests it against someone who resists. You need both, and the steps in between.",
+  "h1": "Drilling vs Rolling",
+  "lede": "Drilling builds a technique with a cooperative partner. Rolling tests it against someone who resists. You need both, and the steps in between, such as positional sparring, are where many people improve fastest.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Drilling means repeating one technique with a partner who lets it work. The goal is clean, correct movement.",
+        "Rolling, or sparring, is live practice where both people try to win. It shows what works under pressure.",
+        "Positional sparring sits in between. You start from one position, such as mount or guard, each person has a clear goal, and you reset when someone reaches it.",
+        "Solo drills like the [shrimp](hip-escape), [technical standup](technical-standup), bridge and [granby roll](granby-roll) need no partner and build movement you use in every roll."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Add resistance step by step. First drill with no resistance and focus on form. Then let your partner give light resistance so you learn timing. Then try it in positional sparring, and finally in a full roll.",
+        "Beginners usually gain more from drilling, because a new move falls apart under full resistance. As you get more experienced, more rolling and positional sparring help you find gaps. Spend extra time on your weakest positions, not only your favorite ones.",
+        "Agree with your partner on how hard to go before you start. In any live round, tap early and release submissions slowly."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Only rolling. You repeat the same mistakes and rarely add new techniques.",
+        "Drilling fast and sloppy. Quick reps with bad form train the wrong movement.",
+        "Resisting when your partner is drilling. It breaks the drill unless you both agreed to add resistance."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between drilling and rolling?",
+      "a": "Drilling is repeating a technique with a cooperative partner to learn the movement. Rolling is sparring with someone who resists, to test what you can do under pressure."
+    },
+    {
+      "q": "How much should I drill versus roll?",
+      "a": "There is no fixed ratio. As a beginner, lean toward drilling and positional sparring. Add more rolling as your techniques start to hold up."
+    },
+    {
+      "q": "What should I drill outside of class?",
+      "a": "Solo movements such as the shrimp, technical standup, bridge and granby roll. With a partner, pick one or two techniques from recent classes."
+    }
+  ],
+  "related": [
+    "hip-escape",
+    "technical-standup",
+    "guard-retention",
+    "bjj-training-tips"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Fundamentos do Jiu-Jitsu: base, postura, enquadramento",
+  "description": "Os fundamentos do Jiu-Jitsu são as poucas ideias que fazem toda técnica funcionar: base, postura, enquadramento, pegadas e posição. Como treinar cada uma.",
+  "h1": "Fundamentos do Jiu-Jitsu",
+  "lede": "Os fundamentos do Jiu-Jitsu são as poucas ideias que fazem toda técnica funcionar: base, postura, enquadramento, pegadas e posição. Não são só para iniciantes. Os mais graduados voltam a eles o tempo todo, porque todo movimento depende deles.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Base: pés afastados, centro de gravidade baixo e peso equilibrado, para ser difícil de empurrar ou raspar.",
+        "Postura: costas retas e cabeça erguida, para ser mais difícil de estrangular ou puxar para baixo.",
+        "[Enquadramento](frame): use os ossos, não os músculos, para manter a distância. Um braço esticado ou um joelho no lugar certo segura alguém mais pesado.",
+        "Pegadas: controle a manga, a gola, o punho ou a cabeça antes de atacar. Uma boa pegada economiza energia.",
+        "Posição antes da finalização: busque as melhores posições, como a [montada](mount) e as costas, e mantenha antes de tentar finalizar."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Escolha uma ideia por semana e preste atenção nela em todo drill e todo rola. Se a semana é de postura, perceba cada vez que puxarem sua cabeça para baixo e corrija na hora.",
+        "O treino de posição ajuda muito. Comece numa posição, como os 100 quilos, com um objetivo para cada um: escapar ou segurar. Rounds curtos dão muitas repetições do mesmo problema.",
+        "Por baixo, mexa o quadril e as pernas, não os braços. A ponte e a [fuga de quadril](hip-escape) criam espaço, e os braços não ficam esgotados."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Usar força em vez de alavanca. Os braços cansam rápido e a técnica fica malfeita.",
+        "Buscar a finalização numa posição ruim. Se não sair, muitas vezes você perde a posição também.",
+        "Fazer as transições devagar e soltas. É no espaço da transição que acontece a maioria das fugas."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Por que meus braços cansam tanto quando tento sair por baixo?",
+      "a": "A maioria empurra com os braços tensos. Use os braços como enquadramento para segurar o espaço e deixe o quadril e as pernas fazerem o movimento, com pontes e fugas de quadril."
+    },
+    {
+      "q": "Quais posições são melhores que outras?",
+      "a": "Em geral, as costas e a montada são vistas como as mais fortes, seguidas do joelho na barriga e dos 100 quilos. Ficar preso embaixo de qualquer uma delas é o pior lugar. Vá subindo aos poucos e mantenha o que conquistou."
+    }
+  ],
+  "related": [
+    "frame",
+    "hip-escape",
+    "mount",
+    "bjj-grip-fighting"
+  ]
+}

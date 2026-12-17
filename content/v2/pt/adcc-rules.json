@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Regras do ADCC: como se pontua no grappling",
+  "description": "As regras do ADCC são feitas para premiar a finalização mais do que segurar posições. As lutas são sem kimono, e a falta de combatividade é punida.",
+  "h1": "Regras do ADCC",
+  "lede": "As regras do ADCC são feitas para premiar a finalização mais do que segurar posições. As lutas são sem kimono, e quem bate perde a qualquer momento. Existem pontos, mas eles pesam menos do que nas lutas da [IBJJF](ibjjf-rules).",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Nas regras do evento principal do ADCC, os pontos não contam na primeira metade da luta.",
+        "[Chave de calcanhar](heel-hook) e o reaping do joelho são permitidos no evento principal.",
+        "Puxar para a guarda e a falta de combatividade são punidos.",
+        "Os valores dos pontos são diferentes da IBJJF, então leia o livro de regras do evento em que você vai lutar."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Planeje atacar desde o início. Sem pontos no começo, segurar uma posição só ajuda se ela levar à finalização.",
+        "Treine a defesa de chaves de perna, não só os ataques. Muitas lutas vão para o jogo de pernas, e você precisa saber quando bater ou girar para sair.",
+        "Fique em pé e lute wrestling em vez de sentar na guarda. Puxar para a guarda pode custar caro, enquanto uma queda abre caminho para os seus ataques."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Esperar o período de pontos para começar a lutar. A passividade no início também pode ser punida.",
+        "Deixar de lado a defesa da chave de calcanhar. A lesão acontece rápido, então bata cedo e, ao aplicar no treino, solte devagar.",
+        "Achar que todo evento usa as mesmas regras. Seletivas e eventos locais no estilo ADCC podem mudar de uma categoria para outra."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre o ADCC e os eventos só de finalização?",
+      "a": "O ADCC ainda usa pontos e punições para decidir lutas sem finalização. Os eventos só de finalização não têm pontos e muitas vezes usam prorrogação a partir de posições definidas."
+    },
+    {
+      "q": "No ADCC se luta de kimono?",
+      "a": "Não. O ADCC é sem kimono, então as pegadas são no corpo, na cabeça, nos braços e nas pernas."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "bjj-ibjjf-scoring-guide",
+    "heel-hook",
+    "bjj-competition-guide"
+  ]
+}

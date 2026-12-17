@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Your First BJJ Competition: Rules, Points and Preparation",
+  "description": "Competing is one of the fastest ways to see where your BJJ stands. What to know before a tournament: the rules, how points work, and how to prepare.",
+  "h1": "BJJ Competition",
+  "lede": "Competing is one of the fastest ways to see where your BJJ stands. You do not need a big game. You need to know the rules, have a simple plan, and arrive rested.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Read the rules of the event. IBJJF and most gi events score points; [ADCC](adcc-rules)-style events focus on submissions and penalize stalling and negative play.",
+        "Under [IBJJF rules](ibjjf-rules): takedown 2, sweep 2, knee on belly 2, guard pass 3, mount 4, back control 4. You must hold the position for 3 seconds to score.",
+        "If points are tied, advantages decide, then penalties. A submission wins the match at any time.",
+        "Enter at the belt you hold and a weight class close to your normal weight."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Build a small game plan: how you start (a takedown or pulling guard), one guard or pass you trust, and one or two submissions. Two or three techniques you can do under pressure beat ten you half know.",
+        "In the last weeks, do more rounds that start standing and more positional sparring from your plan. Check the weigh-in rules early, including when it happens and whether you weigh in wearing your gi.",
+        "On the day, eat food you know, drink water steadily, and warm up until you are sweating lightly. Afterwards, watch a video of your matches if you can and write down one thing to train next."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Cutting a lot of weight for a lower class. You arrive tired, and it can be unsafe.",
+        "Not knowing the rules, such as which techniques are illegal at your belt, and losing points or getting disqualified.",
+        "Trying new moves for the first time on the mat. Stick to what you have drilled."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How does IBJJF scoring work?",
+      "a": "Takedown, sweep and knee on belly are 2 points, guard pass is 3, and mount and back control are 4. A position must be held for 3 seconds. Ties go to advantages, then penalties, and a submission ends the match."
+    },
+    {
+      "q": "Which belt should I compete at?",
+      "a": "The belt your instructor has given you. Entering below your real level is called sandbagging and is seen as unfair."
+    },
+    {
+      "q": "What should I focus on for my first tournament?",
+      "a": "Two or three techniques you trust, plenty of starts from standing, and good sleep and food in the days before. The goal of a first event is experience, not a perfect result."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "adcc-rules",
+    "bjj-competition-mindset",
+    "bjj-warm-up-routine"
+  ]
+}

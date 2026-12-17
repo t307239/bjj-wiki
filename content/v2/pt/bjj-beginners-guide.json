@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Jiu-jitsu para iniciantes: seus primeiros meses no tatame",
+  "description": "Seus primeiros meses de jiu-jitsu são para aprender a treinar com segurança, sobreviver a posições ruins e criar o hábito de ir aos treinos.",
+  "h1": "Jiu-jitsu para iniciantes",
+  "lede": "Seus primeiros meses de jiu-jitsu são para aprender a treinar com segurança, sobreviver a posições ruins e criar o hábito de ir aos treinos. Você não precisa ter preparo físico ou força para começar. Isso vem com o treino.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Bata cedo e quantas vezes precisar. Bater é como você aprende, não como você perde.",
+        "Aprenda as posições antes das finalizações: [guarda fechada](closed-guard), [montada](mount), [cem quilos](side-control) e as costas.",
+        "Treine fugas como a [fuga de quadril](shrimp-escape) em toda aula.",
+        "Duas ou três aulas por semana é um começo tranquilo para a maioria das pessoas.",
+        "Leve um kimono limpo, um protetor bucal e as unhas cortadas."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Em cada aula, tente guardar um detalhe e usá-lo uma vez no rola. Pequenos detalhes somam mais rápido do que listas longas de golpes.",
+        "Quando ficar preso por baixo, vá com calma e respire. Proteja o pescoço e os braços, mantenha os cotovelos junto ao corpo e tente uma fuga de cada vez.",
+        "Role num ritmo que o seu parceiro consiga acompanhar. Depois do treino, pergunte às faixas mais graduadas o que deu errado. A maioria gosta de ajudar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Usar toda a sua força. Você cansa rápido e aprende pouco.",
+        "Prender a respiração ou demorar para bater. É assim que as lesões acontecem.",
+        "Treinar com dor. Descanse e procure um médico se a lesão não melhorar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Preciso entrar em forma antes de começar?",
+      "a": "Não. A maioria das pessoas ganha condicionamento treinando. Comece devagar, descanse entre os rolas quando precisar e conte ao professor sobre lesões antigas."
+    },
+    {
+      "q": "Devo começar no kimono ou no sem kimono?",
+      "a": "Os dois funcionam. Escolha as aulas da sua academia em horários que você consiga manter. A base serve para os dois."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "shrimp-escape",
+    "bjj-belt-system",
+    "bjj-gi-culture-etiquette"
+  ]
+}

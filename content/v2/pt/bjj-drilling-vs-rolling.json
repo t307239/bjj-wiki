@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Drill ou rola no Jiu-Jitsu: como equilibrar",
+  "description": "O drill constrói uma técnica com um parceiro que coopera. O rola testa essa técnica contra alguém que resiste. Você precisa dos dois e do meio-termo.",
+  "h1": "Drill e rola",
+  "lede": "O drill constrói uma técnica com um parceiro que coopera. O rola testa essa técnica contra alguém que resiste. Você precisa dos dois e do meio-termo, como o treino específico, que é onde muita gente evolui mais rápido.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Drill é repetir uma técnica com um parceiro que deixa ela funcionar. O objetivo é um movimento limpo e correto.",
+        "Rola, ou sparring, é o treino ao vivo em que os dois tentam vencer. Mostra o que funciona sob pressão.",
+        "O específico fica no meio. Vocês começam de uma posição, como a montada ou a guarda, cada um tem um objetivo claro e recomeçam quando alguém chega lá.",
+        "Drills sozinho, como a [fuga de quadril](hip-escape), o [levantar técnico](technical-standup), a ponte e o [granby roll](granby-roll), não precisam de parceiro e treinam movimentos que você usa em todo rola."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Aumente a resistência aos poucos. Primeiro, faça o drill sem resistência e foque na forma. Depois, peça uma resistência leve para aprender o tempo. Em seguida, teste no específico e, por fim, no rola.",
+        "Iniciantes costumam ganhar mais com o drill, porque uma técnica nova se desfaz contra resistência total. Com mais experiência, mais rola e mais específico ajudam a achar as falhas. Dedique tempo extra às suas piores posições, não só às favoritas.",
+        "Combine com o parceiro a intensidade antes de começar. Em qualquer treino ao vivo, bata cedo e solte as finalizações devagar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Só rolar. Você repete os mesmos erros e quase não acrescenta técnicas novas.",
+        "Fazer o drill rápido e sem cuidado. Repetições com forma ruim treinam o movimento errado.",
+        "Resistir quando o parceiro está no drill. Isso estraga o treino, a não ser que vocês tenham combinado a resistência."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre drill e rola?",
+      "a": "Drill é repetir uma técnica com um parceiro que coopera, para aprender o movimento. Rola é treinar contra alguém que resiste, para testar o que você consegue fazer sob pressão."
+    },
+    {
+      "q": "Quanto tempo devo passar no drill e no rola?",
+      "a": "Não existe uma proporção fixa. Como iniciante, dê mais peso ao drill e ao específico. Aumente o rola conforme suas técnicas começarem a funcionar."
+    },
+    {
+      "q": "O que treinar fora da aula?",
+      "a": "Movimentos sozinho, como a fuga de quadril, o levantar técnico, a ponte e o granby roll. Com parceiro, escolha uma ou duas técnicas das aulas recentes."
+    }
+  ],
+  "related": [
+    "hip-escape",
+    "technical-standup",
+    "guard-retention",
+    "bjj-training-tips"
+  ]
+}

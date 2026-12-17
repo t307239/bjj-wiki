@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Pontuação IBJJF: pontos, vantagens e punições",
+  "description": "Nas lutas da IBJJF, você pontua ao chegar a posições dominantes e mantê-las. Valores de cada ponto, a regra dos 3 segundos e o desempate.",
+  "h1": "Pontuação IBJJF",
+  "lede": "Nas lutas da IBJJF, você pontua ao chegar a posições dominantes e mantê-las. A finalização encerra a luta a qualquer momento, seja qual for o placar. Se ninguém bater, vence quem tem mais pontos.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Queda, raspagem e joelho na barriga valem 2 pontos cada.",
+        "A passagem de guarda vale 3 pontos.",
+        "[Montada](mount) e [pegada nas costas](back-mount) valem 4 pontos cada.",
+        "A posição só pontua depois de mantida por 3 segundos.",
+        "Em caso de empate nos pontos, decidem as vantagens, depois as punições e, por fim, o árbitro."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Pense nos pontos como um caminho. Você derruba ou raspa por 2, passa a guarda por 3 e depois sobe para a montada ou as costas por 4. Cada passo se apoia no anterior.",
+        "Ao chegar a uma posição que pontua, assente o peso e conte até três antes de seguir. Se você quase chega a uma posição ou quase finaliza, o árbitro pode dar uma vantagem em vez de pontos.",
+        "Continue ativo, mesmo na frente do placar. Amarrar a luta pode gerar punições, e elas pesam contra você no empate."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Seguir em frente antes dos 3 segundos. No máximo você ganha uma vantagem, não os pontos.",
+        "Amarrar a luta com uma vantagem pequena. Uma punição pode custar a luta se o placar empatar.",
+        "Lutar só por pontos e esquecer as finalizações. Bateu, acabou, seja qual for o placar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Puxar para a guarda dá pontos ao adversário?",
+      "a": "Não. Pelas regras da IBJJF, puxar para a guarda não dá pontos de queda ao adversário. Ele ainda precisa passar a sua guarda para pontuar."
+    },
+    {
+      "q": "O que é uma vantagem?",
+      "a": "Uma marcação do árbitro para uma quase pontuação, como uma passagem ou raspagem que não foi mantida por 3 segundos, ou uma finalização que chegou perto. As vantagens só contam quando os pontos estão empatados."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "guard-pass",
+    "adcc-rules",
+    "bjj-competition-guide"
+  ]
+}
