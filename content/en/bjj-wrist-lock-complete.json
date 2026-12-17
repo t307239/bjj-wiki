@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "slug": "bjj-wrist-lock-complete",
+ "lang": "en",
+ "title": "BJJ Wrist Locks — Complete System Guide",
+ "description": "Master BJJ wrist locks from all positions. Learn setup mechanics, legal considerations, and how to integrate wrist attacks into your game.",
+ "noindex": false,
+ "h1": "BJJ Wrist Lock Complete System",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Wrist locks (kotegaeshi in Japanese martial arts) are among the most versatile and often overlooked submissions in Brazilian Jiu-Jitsu. Legal in gi competition for blue belt and above in many rule sets, wrist locks can be applied from virtually any position and often catch opponents completely off guard, especially those who focus exclusively on arm, leg, and neck attacks.</p>"
+   ]
+  },
+  {
+   "heading": "Mechanics of Effective Wrist Locks",
+   "id": null,
+   "blocks": [
+    "<p>All wrist lock variations exploit the limited range of motion in the wrist joint. The fundamental principle: isolate the hand, control the wrist with both of your hands, and apply rotational force beyond the joint's range while maintaining control of the arm. The two primary attacks are: (1) bending the wrist backward (dorsal flexion) and (2) rotating the wrist in external rotation while extended. Both require precise grip positioning.</p>"
+   ]
+  },
+  {
+   "heading": "Guard-Based Wrist Locks",
+   "id": null,
+   "blocks": [
+    "<p>Wrist locks integrate naturally into closed guard attacks. When an opponent posts their hand on your hip to stand up or maintain posture, grab their hand with both of yours, pull the hand toward you while pressing down, and rotate outward. This attack happens fast and gives little time to defend. Also effective from spider guard when controlling the sleeves — transition from sleeve control to hand control and apply.</p>"
+   ]
+  },
+  {
+   "heading": "Top Position Wrist Locks",
+   "id": null,
+   "blocks": [
+    "<p>From mount, side control, and knee on belly, the opponent's hands are often posted for framing or grip fighting. These posts create wrist lock opportunities. From mount, when they post a hand to bump or bridge, grab the hand and apply pressure before they can pull it back. The speed of application makes top-position wrist locks extremely effective.</p>"
+   ]
+  },
+  {
+   "heading": "Wrist Locks from Standing",
+   "id": null,
+   "blocks": [
+    "<p>In self-defense and MMA contexts, wrist locks from standing create immediate compliance. When an opponent grabs your collar or chest, trap their hand against your body and apply rotational wrist pressure. Competition application includes snap-down attempts — when an opponent's hand lands on your head or neck during a snap-down, transition immediately to a wrist lock.</p>"
+   ]
+  },
+  {
+   "heading": "The Invisible Wrist Lock",
+   "id": null,
+   "blocks": [
+    "<p>The term 'invisible wrist lock' describes wrist locks that appear from seemingly innocuous positions — opponent doesn't realize the attack is coming until it's applied. Common set-up: normal guard grip fighting to establish a wrist grip, transition to lock while they focus on posture recovery or a different submission defense. The element of surprise is the wrist lock's greatest asset.</p>"
+   ]
+  },
+  {
+   "heading": "Rules and Competitions Considerations",
+   "id": null,
+   "blocks": [
+    "<p>Wrist lock legality varies significantly between organizations and belt levels. IBJJF allows wrist locks in gi competition from blue belt up. Many no-gi organizations and submission-only events also permit them. Always verify the specific ruleset before competition. When applying wrist locks in training, apply gradually — wrist injuries occur quickly and can be severe.</p>"
+   ]
+  },
+  {
+   "heading": "💡 Key Takeaways",
+   "id": null,
+   "blocks": [
+    "<ul><li>Apply wrist locks when opponents post their hands — these are the highest percentage setups</li><li>Practice wrist lock mechanics slowly before adding speed — wrist injuries happen fast</li><li>Combine wrist lock threats with armbar and kimura attacks to create dilemmas</li><li>Study your competition ruleset — wrist lock legality varies by organization and belt level</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What's the difference between a kimura and a wrist lock?",
+   "a": "While both involve attacking the arm, a kimura primarily targets the shoulder joint with a rotational force. A wrist lock, however, focuses on hyperextending or hyperflexing the opponent's wrist to create pain and a submission."
+  },
+  {
+   "q": "Can wrist locks be used in competition?",
+   "a": "Yes, wrist locks are legal in many BJJ competitions, particularly at higher belt levels. However, some organizations or specific rule sets may have restrictions on certain types of wrist locks, so it's always wise to check the rules before competing."
+  },
+  {
+   "q": "How do I avoid getting my wrist locked?",
+   "a": "The best defense against wrist locks is awareness and proper hand fighting. Keep your wrists neutral and avoid exposing them unnecessarily, especially when your opponent has a strong grip. If you feel a wrist lock being applied, try to relieve the pressure by moving your elbow or shoulder, or by breaking your opponent's grip."
+  },
+  {
+   "q": "Why does my opponent's hand seem to slip out when I try to set up the BJJ Wrist Lock Complete System from mount?",
+   "a": "This often happens because you're not properly isolating their wrist. Ensure your forearm is firmly across their palm, creating a fulcrum, and that your other hand is securing their knuckles, preventing them from 'cupping' their hand to escape. The pressure should be applied through your forearm, not just your grip."
+  },
+  {
+   "q": "How can I generate enough leverage for the BJJ Wrist Lock Complete System when my opponent has very strong wrists and is much bigger than me?",
+   "a": "Against a larger opponent, focus on using your body weight and hip drive to create the torque. Instead of relying solely on grip strength, position your hips to create a fulcrum point against their elbow and use your body's rotation to apply pressure to the wrist joint, rather than trying to overpower them."
+  },
+  {
+   "q": "What's the best way to avoid injuring myself while learning the BJJ Wrist Lock Complete System, especially when someone is resisting?",
+   "a": "Always maintain control of the wrist throughout the entire motion, never forcing it. Apply pressure slowly and incrementally, feeling for your opponent's reaction, and be prepared to immediately release the pressure if they tap or indicate discomfort. Your goal is to create a controlled leverage point, not to snap their wrist."
+  }
+ ],
+ "videos": [
+  "Gp5V5eTug6s"
+ ],
+ "related": [
+  "ankle-lock",
+  "best-bjj-leg-locks",
+  "bjj-advanced-leg-lock-systems",
+  "bjj-ankle-lock-guide",
+  "bjj-body-lock-guide",
+  "bjj-body-lock-pass-guide"
+ ],
+ "notes": {},
+ "source_sha1": "f23284eb63c0859312fde8f5ab7796d61086f6e1"
+}

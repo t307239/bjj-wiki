@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-fundamentals-closed",
+ "lang": "en",
+ "title": "BJJ Closed Guard Fundamentals | BJJ App Wiki",
+ "description": "Master BJJ closed guard: breaking posture, submission setups, sweeps, and why closed guard is still the foundation of modern BJJ despite open guard trends.",
+ "noindex": false,
+ "h1": "🔒 BJJ Closed Guard Fundamentals",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 4,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ closed guard: breaking posture, submission setups, sweeps, and why closed guard is still the foundation of modern BJJ despite open guard trends.</p>"
+   ]
+  },
+  {
+   "heading": "Why Closed Guard Is Still the Foundation",
+   "id": null,
+   "blocks": [
+    "<p>Despite the dominance of open guard in modern competition, closed guard remains the primary guard for beginners and the most reliable guard for self-defense situations. Every BJJ practitioner should have a functional closed guard game.</p>"
+   ]
+  },
+  {
+   "heading": "Breaking Posture: The Essential First Step",
+   "id": null,
+   "blocks": [
+    "<p>Everything from closed guard starts with breaking their posture. Methods: hip bumping forward, pulling their sleeves/neck down, or using a collar grip to drag their head forward. A posture-broken opponent is easy to sweep or submit; an upright opponent is dangerous.</p>"
+   ]
+  },
+  {
+   "heading": "Closed Guard Submissions",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Submission</th><th>Setup</th><th>Threat Level</th></tr><tr><td>Guillotine</td><td>They shoot in or dive forward</td><td>High</td></tr><tr><td>Triangle</td><td>2-on-1, extend one arm out</td><td>High</td></tr><tr><td>Kimura</td><td>Break posture, wrap near arm</td><td>High</td></tr><tr><td>Armbar</td><td>Control both arms, extend one</td><td>Medium-High</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Closed Guard Sweeps",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Hip bump sweep:</strong> Sit up fast, post arm, drive hip into them</li><li><strong>Scissor sweep:</strong> Collar + sleeve, scissor legs to trip</li><li><strong>Flower sweep (pendulum):</strong> Overhook arm, kick leg overhead</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is closed guard effective in no-gi?",
+   "a": "Yes, but less so than in gi due to lack of cloth grips. No-gi closed guard relies on body locks, underhooks, and tight hip control. It's still viable but the submission variety is reduced."
+  },
+  {
+   "q": "How do I break posture in closed guard?",
+   "a": "Sleeve + collar grip (gi) or wrist + back-of-head grip (no-gi). Pull diagonally — one hand pulls one direction, the other hand pulls another to break their base and bring their head down."
+  },
+  {
+   "q": "What is the most effective sweep from closed guard?",
+   "a": "The hip bump sweep is the highest percentage because it's fast and doubles as a guillotine setup — if they don't post the arm, you sit up and take the guillotine."
+  },
+  {
+   "q": "How do I keep my opponent from passing my closed guard?",
+   "a": "Maintain tight hip control by keeping your knees tucked and your feet locked. Actively use your grips to prevent them from breaking your posture or creating space to pass."
+  },
+  {
+   "q": "What are the basic goals when I'm in closed guard?",
+   "a": "Your primary goals are to control your opponent's posture, set up submissions, and prevent them from passing your guard. Look for opportunities to sweep or attack their arms and neck."
+  },
+  {
+   "q": "My opponent is posturing up too much in my closed guard, what can I do?",
+   "a": "Pull them down by using your grips on their collar and sleeves, and by driving your knees towards their hips. This helps you regain control and set up your attacks."
+  }
+ ],
+ "videos": [
+  "otskR_OjuBU"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "49a0827b469793aa13b90e59e173ca5fb7a034b8"
+}

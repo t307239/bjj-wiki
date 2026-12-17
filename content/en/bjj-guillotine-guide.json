@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-guillotine-guide",
+ "lang": "en",
+ "title": "BJJ Guillotine Choke: Setup, Finish, and High Elbow Variations | BJJ App Wiki",
+ "description": "Master the BJJ guillotine: arm-in, high elbow, front headlock entries, and finish mechanics for gi and no-gi.",
+ "noindex": false,
+ "h1": "✂️ BJJ Guillotine Choke: Complete Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Front headlock entries, arm-in vs high elbow mechanics, and finish techniques.</p>"
+   ]
+  },
+  {
+   "heading": "The Guillotine: BJJ and MMA's Most Versatile Front Choke",
+   "id": null,
+   "blocks": [
+    "<p>The guillotine is the most effective choke from the front headlock position and one of the highest-percentage submissions in both BJJ and MMA. It can be finished standing, in guard, and from top position, making it a complete weapon from the moment you clinch.</p>"
+   ]
+  },
+  {
+   "heading": "Guillotine Variations",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Type</th><th>Mechanism</th><th>Best For</th></tr><tr><td>Arm-in guillotine</td><td>Arm and neck — neck crank element</td><td>Gi, opponent's arm trapped</td></tr><tr><td>High elbow guillotine</td><td>Pure blood choke (carotid)</td><td>No-gi, fastest tap</td></tr><tr><td>Marcelotine</td><td>High elbow in closed guard</td><td>Guard guillotine specialist setup</td></tr><tr><td>10-finger guillotine</td><td>No wrist lock, full hand grip</td><td>When wrist placement is difficult</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "High Elbow Guillotine Setup",
+   "id": null,
+   "blocks": [
+    "<ol><li>Front headlock established (arm around neck)</li><li>Underhook hand goes to the WRIST of the choking arm</li><li>Raise elbow HIGH — above ear level</li><li>Pull wrist toward chest while driving elbow up</li><li>Jump guard or squeeze from standing for finish</li></ol>",
+    "<p><strong>💡 High elbow key:</strong> The choking mechanism is your forearm bone on the carotid artery, not the wrist. Drive the forearm ACROSS the throat by keeping elbow high and pulling the wrist. If your wrist is at their chin, you have a neck crank, not a blood choke.</p>"
+   ]
+  },
+  {
+   "heading": "Guillotine from Closed Guard",
+   "id": null,
+   "blocks": [
+    "<p>Control opponent's head in front headlock, jump to guard, adjust body to 45° angle away from the choking side. The angle is critical — square to opponent means no finish; 45° off puts your forearm across the carotid.</p>"
+   ]
+  },
+  {
+   "heading": "Guillotine Defense",
+   "id": null,
+   "blocks": [
+    "<p>Stack opponent toward one shoulder — drive your head to one side and post your shoulder, then walk your feet toward them. This opens the choking angle and allows you to extract your head by driving it under their armpit.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my guillotine not finish even when tight?",
+   "a": "Two possibilities: you are doing an arm-in guillotine thinking it is a blood choke, or your elbow is not high enough. The arm-in guillotine is a neck crank that can cause injury — many people will not tap to it because it is painful but can be endured. Switch to high elbow to ensure you are hitting the carotid artery."
+  },
+  {
+   "q": "Should I finish the guillotine standing or in guard?",
+   "a": "Both work — standing is faster and lower risk. In guard gives you more control but takes longer. From standing, jump to guard ONLY if the standing finish is not getting tight. If you can finish standing, do not go to the mat."
+  },
+  {
+   "q": "How do I set up the guillotine in BJJ?",
+   "a": "The best entries are: from a failed double leg takedown attempt (they give their head), from a snap-down reaction (push their head down, circle around to front headlock), or from inside closed guard when posture breaks (collar and head control → pop to front headlock)."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me when I'm applying a guillotine?",
+   "a": "To counter stacking, focus on maintaining a tight grip and using your hips to drive forward and slightly upward. You can also try to secure a leg or step around to create a better angle and prevent them from driving their weight straight down."
+  },
+  {
+   "q": "What are the most common mistakes beginners make with the guillotine choke?",
+   "a": "Common mistakes include not getting a deep enough grip, leaving too much space for the opponent to breathe or escape, and failing to control their hips and posture. Also, relying solely on squeezing without proper body mechanics will make it ineffective."
+  },
+  {
+   "q": "How can I finish the guillotine choke more effectively if my opponent is defending well?",
+   "a": "If they are defending the neck, focus on transitioning to a different submission like an arm triangle or an armbar by using the same initial grip. Alternatively, work on improving your grip strength and body positioning to tighten the choke further, or use a leg to sweep and improve your angle."
+  }
+ ],
+ "videos": [
+  "bv3rC9NP_zQ"
+ ],
+ "related": [
+  "bjj-arm-in-guillotine",
+  "bjj-guillotine-details",
+  "bjj-guillotine-from-sprawl",
+  "bjj-guillotine-system-guide",
+  "bjj-guillotine-system",
+  "bjj-guillotine-variations"
+ ],
+ "notes": {},
+ "source_sha1": "006447a3eb6ca388924bcbe9cbe0fd9395cdf60e"
+}

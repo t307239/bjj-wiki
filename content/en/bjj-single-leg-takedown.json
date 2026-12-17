@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "slug": "bjj-single-leg-takedown",
+ "lang": "en",
+ "title": "BJJ Single Leg Takedown: Complete Finishing Guide | BJJ App Wiki",
+ "description": "Master the single leg takedown for BJJ: entries, finishes and defense counters.",
+ "noindex": false,
+ "h1": "🦵 BJJ Single Leg Takedown Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Entries, finishes and defense counters for the single leg takedown.</p>"
+   ]
+  },
+  {
+   "heading": "Single Leg Takedown Fundamentals",
+   "id": null,
+   "blocks": [
+    "<p>The single leg takedown is one of the most versatile takedowns available in BJJ. Unlike the double leg, it can be finished from multiple positions and is harder to counter with a guillotine choke.</p>"
+   ]
+  },
+  {
+   "heading": "Single Leg Entries",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Level change shot:</strong> Drop your level, penetrate with your lead foot and grab the outside of the knee</li><li><strong>Arm drag entry:</strong> Drag the arm, create the angle, then shoot to the leg</li><li><strong>Inside trip setup:</strong> Tie up, then sneak the hand to the ankle</li></ul>"
+   ]
+  },
+  {
+   "heading": "Single Leg Finishes",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Finish</th><th>How to Execute</th><th>Best Against</th></tr><tr><td>Run the Pipe</td><td>Lift leg, drive forward</td><td>Opponent with good hip base</td></tr><tr><td>Outside Trip</td><td>Trip the far leg</td><td>Opponent leaning back</td></tr><tr><td>Inside Trip</td><td>Trip the near leg</td><td>Opponent hopping away</td></tr><tr><td>High C to Double</td><td>Convert to double leg</td><td>Opponent defending strongly</td></tr></table>",
+    "<p><strong>💡 Pro Tip:</strong> Keep your head on the OUTSIDE of their hip. Head inside creates a guillotine choke opportunity — head outside eliminates that danger.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Single Leg Takedown",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the most effective way to finish a single leg?",
+   "a": "The run the pipe (lifting the leg and driving through) is the highest-percentage finish. The outside trip and the inside trip are also reliable options depending on your opponent's defensive posture."
+  },
+  {
+   "q": "How do I shoot a single leg entry?",
+   "a": "Level change with a penetration step, reaching for the outside of the knee. Keep your head on the outside of their hip to avoid the guillotine and drive through on a diagonal line."
+  },
+  {
+   "q": "How do I defend the single leg takedown?",
+   "a": "The whizzer (overhook on the near arm) is the most common defense. Drive your hip into them, sprawl your trapped leg back, and work to free the leg."
+  },
+  {
+   "q": "How do I prevent my opponent from sprawling when I shoot for a single leg?",
+   "a": "Maintaining a low center of gravity and driving through your opponent's hips are key. Keep your head up and your chest tight to their leg to limit their ability to sprawl effectively."
+  },
+  {
+   "q": "What's the best way to finish a single leg takedown if I can't get them down immediately?",
+   "a": "If you have a good grip and control, you can transition to a trip or a sweep. Look for opportunities to use your free leg to hook their ankle or sweep their supporting leg while maintaining pressure."
+  },
+  {
+   "q": "My opponent keeps stuffing my single leg attempts. What am I doing wrong?",
+   "a": "You might be shooting too high or not driving with enough force. Ensure you're getting your head to the outside of their thigh and driving your hips forward to break their base and secure the leg."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-arm-drag-takedown",
+  "bjj-clinch-to-takedown",
+  "bjj-collar-tie-takedowns",
+  "bjj-double-leg-takedown-system",
+  "bjj-double-leg-takedown",
+  "bjj-high-crotch-takedown"
+ ],
+ "notes": {},
+ "source_sha1": "5be16bbe50c98b6b932a145104329f36e65beaa3"
+}

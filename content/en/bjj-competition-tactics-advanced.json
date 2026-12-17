@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "slug": "bjj-competition-tactics-advanced",
+ "lang": "en",
+ "title": "Advanced BJJ Competition Tactics",
+ "description": "Develop advanced competition strategies: game planning by opponent, bracket management, mental toughness, point control, and tactical adjustments during...",
+ "noindex": false,
+ "h1": "Advanced BJJ Competition Tactics",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Expert"
+ },
+ "sections": [
+  {
+   "heading": "Pre-Match Research and Scouting",
+   "id": null,
+   "blocks": [
+    "<p>Never walk into a match without understanding your opponent's game. Watch match footage, look for patterns, identify their favorite positions, preferred submissions, and defensive tendencies. Know whether they're aggressive or defensive, prefer top or bottom game, and how they react under pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Game Plan Development",
+   "id": null,
+   "blocks": [
+    "<p><strong>Exploit weaknesses:</strong> If your opponent has weak takedown defense, your game plan prioritizes takedowns. If they rely on leg locks, develop a leg lock defense strategy and shut it down early.</p>",
+    "<p><strong>Play your game:</strong> Don't abandon your strengths to counter their game. Modify your approach at the margins, but stay in your lane. If you're a pressure passer, focus on pressure passing even if they prefer leg lock attacks.</p>",
+    "<p><strong>Control the pace:</strong> If you're stronger, keep the pace high. If they're more experienced, slow the match down and force them into your prepared positions.</p>"
+   ]
+  },
+  {
+   "heading": "Points and Advantages Strategy",
+   "id": null,
+   "blocks": [
+    "<p>In a 1-point lead situation, your strategy shifts. You focus on defense and control rather than constant offensive pressure. Defend takedowns, maintain top position, and avoid giving them opportunities. This is the inverse of chasing points — you're now preventing them, not scoring them.</p>"
+   ]
+  },
+  {
+   "heading": "Bracket Management",
+   "id": null,
+   "blocks": [
+    "<p>In tournament brackets, managing energy across matches matters. Win your first match decisively but efficiently — don't waste energy on an overly dominant performance if a decision suffices. Save energy for harder matches later.</p>"
+   ]
+  },
+  {
+   "heading": "The Mental Game",
+   "id": null,
+   "blocks": [
+    "<p><strong>Confidence without arrogance:</strong> Enter the mat knowing you're prepared, but respect your opponent. Confidence is earned through preparation; arrogance leads to costly mistakes.</p>",
+    "<p><strong>Handling adversity:</strong> Every match includes moments when your plan fails. Don't panic — go to your secondary plan. Most matches are decided by who handles moments of adversity better.</p>"
+   ]
+  },
+  {
+   "heading": "Tactical Adjustments",
+   "id": null,
+   "blocks": [
+    "<p>If your takedown game isn't working early, shift to pulling guard. If their guard is impenetrable, adjust to pressure passing and pin hunting. Monitor what's working and what isn't, then adjust in real time.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How can I use my hips to generate more power when trying to pass the guard in advanced BJJ competition tactics, especially when my opponent is strong and heavy?",
+   "a": "To generate hip power for guard passing, drive your hips forward and slightly down, creating a wedge between your chest and your opponent's hips. This allows you to use the posterior chain (glutes and hamstrings) to push through their base, rather than relying solely on upper body strength."
+  },
+  {
+   "q": "When I'm in side control during an advanced BJJ competition, why does my opponent always seem to escape by bridging and shrimping, and how can I prevent this biomechanically?",
+   "a": "Your opponent escapes by bridging and shrimping because your weight distribution is too high and forward, allowing them to create space with their hips. To prevent this, keep your weight low and centered over their hips, pinning their hips to the mat with your own hips and using your shoulder to pressure their sternum, preventing them from generating upward momentum."
+  },
+  {
+   "q": "During advanced BJJ competition tactics, when I try to set up a submission from mount, my opponent tucks their chin and makes it hard to finish. What specific body mechanics can I use to counter this defensive posture?",
+   "a": "To counter a tucked chin, focus on isolating one of their arms or the neck by using your shoulder to drive their head into their chest, creating a fulcrum. Then, use your opposite arm to secure a grip and apply leverage, driving your elbow down and slightly back to finish the submission, rather than pulling directly."
+  },
+  {
+   "q": "How do I effectively manage the clock in a close match?",
+   "a": "Advanced clock management involves understanding your opponent's strengths and weaknesses in relation to the remaining time. Prioritize positions that drain their energy or prevent them from scoring, rather than solely focusing on submission attempts when time is short."
+  },
+  {
+   "q": "What are some advanced strategies for dealing with a staller?",
+   "a": "Against a staller, focus on creating constant, subtle pressure and movement to force them to react. Look for opportunities to improve your position or create openings for sweeps and submissions by forcing them out of their static defense."
+  },
+  {
+   "q": "How can I adapt my game plan mid-match if my initial strategy isn't working?",
+   "a": "Mid-match adaptation requires a keen awareness of your opponent's responses and your own energy levels. Identify what they are defending well and what they are struggling with, then pivot to a different attack or positional strategy that exploits their vulnerabilities."
+  }
+ ],
+ "videos": [
+  "Jekd1ruohpw"
+ ],
+ "related": [
+  "bjj-competition-prep-advanced",
+  "bjj-adcc-rules-complete",
+  "adcc-rules",
+  "bjj-back-system-advanced",
+  "bjj-flow-rolling-advanced",
+  "bjj-training-with-advanced",
+  "bjj-advanced-transitions-guide",
+  "bjj-advanced-concepts-guide",
+  "bjj-transition-game-advanced",
+  "bjj-submission-hunting-advanced"
+ ],
+ "notes": {},
+ "source_sha1": "4c8b7e16e326e3f0c8d87e39af1c13fb84c19ec8"
+}

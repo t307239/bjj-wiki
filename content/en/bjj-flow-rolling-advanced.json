@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-flow-rolling-advanced",
+ "lang": "en",
+ "title": "Advanced BJJ Flow Rolling Techniques | BJJ App Wiki",
+ "description": "Take your flow rolling to the next level: advanced drills, partner communication, and how to use flow rolling to fix your worst weaknesses.",
+ "noindex": false,
+ "h1": "Advanced BJJ Flow Rolling Techniques",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Take your flow rolling to the next level: advanced drills, partner communication, and how to use flow rolling to fix your worst weaknesses.</p>",
+    "<p>Flow rolling at the beginner level means just rolling lighter. At the advanced level, flow rolling becomes a precise training tool for solving specific problems and building seamless transitions.</p>"
+   ]
+  },
+  {
+   "heading": "Intentional Flow Rolling",
+   "id": null,
+   "blocks": [
+    "<p>Advanced flow rolling is never random. Each session should have a specific focus:</p>",
+    "<ul><li><strong>Positional flow</strong> — move between positions without submissions, find your comfort with transitions</li><li><strong>Submission chain flow</strong> — link submission attempts, allow escapes, relink</li><li><strong>Defensive flow</strong> — allow bad positions, practice survival and recovery</li><li><strong>Attribute flow</strong> — practice specific attributes (hip mobility, framing) at speed</li></ul>"
+   ]
+  },
+  {
+   "heading": "The \"Yes-And\" Rule",
+   "id": null,
+   "blocks": [
+    "<p>Borrow from improv theater: your training partner does something, you say \"yes-and\" — accept it and add to it. This stops the defensive reflex and opens technical exploration.</p>",
+    "<p><strong>Example:</strong> Partner goes for a triangle — instead of defending, feed the triangle, feel the finish, escape from there. You just trained two techniques in one exchange.</p>"
+   ]
+  },
+  {
+   "heading": "Purposeful Giving",
+   "id": null,
+   "blocks": [
+    "<p>Advanced flow rolling includes purposefully giving positions to practice finishing or escaping from there. Give your partner side control so you can work your frames and recovery, then give them mount and work your upa.</p>"
+   ]
+  },
+  {
+   "heading": "Flow Rolling for Competition Prep",
+   "id": null,
+   "blocks": [
+    "<p>The week before competition, all sparring should be flow. This maintains neuromuscular patterns without adding fatigue or injury risk. You're not training hard — you're maintaining sharpness.</p>"
+   ]
+  },
+  {
+   "heading": "Identifying Flow Rolling Partners",
+   "id": null,
+   "blocks": [
+    "<p>Not all partners are good flow rolling partners. Look for partners who:</p>",
+    "<ul><li>Respond to touch and weight shifts instead of overpowering</li><li>Know when you're going slow and match that pace</li><li>Can accept positions without escalating</li></ul>"
+   ]
+  },
+  {
+   "heading": "Advanced Drill Variations",
+   "id": null,
+   "blocks": [
+    "<p>Combine flow rolling with specific constraints:</p>",
+    "<ul><li><strong>One limb restricted</strong> — roll with one arm behind your back to discover new movements</li><li><strong>Submission-only flow</strong> — can't pass guard without a submission attempt first</li><li><strong>No grips</strong> — no grips allowed, only body control (excellent for No-Gi)</li></ul>"
+   ]
+  },
+  {
+   "heading": "FAQ",
+   "id": null,
+   "blocks": []
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long should a flow rolling session last?",
+   "a": "20–40 minutes is ideal. Unlike hard rolling, you don't accumulate fatigue the same way, but focus and intention degrade after 40 minutes."
+  },
+  {
+   "q": "How hard should I resist during flow rolling?",
+   "a": "30–40% resistance. Enough to require technique but not enough to stop clean movement. The moment you feel yourself muscling, ease off."
+  },
+  {
+   "q": "Can I do flow rolling every day?",
+   "a": "Yes — this is one of the advantages. Flow rolling can be done daily with minimal recovery cost if done correctly."
+  },
+  {
+   "q": "How do I transition between submissions smoothly during flow rolling?",
+   "a": "Focus on creating a chain of attacks where the setup for one submission naturally leads into the next. For example, a failed armbar can transition into a triangle choke or an omoplata by maintaining positional control and adapting to your partner's defense."
+  },
+  {
+   "q": "What are the key principles of advanced BJJ flow rolling?",
+   "a": "Advanced flow rolling emphasizes constant pressure, maintaining advantageous positions, and anticipating your partner's reactions to set up the next move. It's about understanding leverage and momentum, not just executing individual techniques."
+  },
+  {
+   "q": "How can I use flow rolling to improve my defensive transitions?",
+   "a": "When your partner attacks, instead of just defending, look for opportunities to counter-transition into a dominant position or a submission yourself. This requires active engagement and understanding how to exploit the openings created by their offensive movements."
+  }
+ ],
+ "videos": [
+  "d1MqX3GwrO0"
+ ],
+ "related": [
+  "bjj-back-system-advanced",
+  "bjj-transition-game-advanced",
+  "bjj-back-attacks-advanced",
+  "bjj-advanced-transitions-guide",
+  "bjj-black-belt-guide",
+  "bjj-flow-rolling",
+  "bjj-flow-rolling-benefits",
+  "bjj-training-with-advanced",
+  "bjj-submission-flow-guide",
+  "bjj-rolling-tips",
+  "bjj-rolling-kneebar-guide"
+ ],
+ "notes": {},
+ "source_sha1": "2b2dd0c80332f5163075f066a3eb35f5f7354c32"
+}

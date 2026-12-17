@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "bjj-drilling-vs-rolling",
+ "lang": "en",
+ "title": "BJJ Drilling vs Rolling Guide | BJJ App Wiki",
+ "description": "Master the balance between technical drilling and live sparring for optimal development.",
+ "noindex": false,
+ "h1": "BJJ Drilling vs Rolling Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers bjj drilling vs rolling guide in Brazilian Jiu-Jitsu with detailed mechanics, variations, and training methods.</p>"
+   ]
+  },
+  {
+   "heading": "Fundamental Principles",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the fundamental principles of this <strong>technique</strong> is essential for proper execution and improvement.</p>",
+    "<ul><li>Core mechanics and positioning</li><li>Proper weight distribution</li><li>Movement sequencing</li><li>Common application errors</li></ul>"
+   ]
+  },
+  {
+   "heading": "Technique Variations",
+   "id": null,
+   "blocks": [
+    "<p>Different variations allow adaptation to various situations and opponent styles. Master multiple approaches for maximum flexibility.</p>",
+    "<ul><li>Basic variation</li><li>Advanced variation</li><li><strong>Position</strong>-specific variation</li><li>High-percentage variation</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Methods",
+   "id": null,
+   "blocks": [
+    "<p>Effective training combines drilling, positional <strong>sparring</strong>, and live rolling. Build technique reliability through progressive training.</p>",
+    "<ul><li>Isolated drill work</li><li>Positional sparring</li><li>Integration training</li><li>Live rolling application</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<p>Avoid these common errors when learning and applying this technique.</p>",
+    "<ul><li>Poor timing</li><li>Incorrect positioning</li><li>Insufficient <strong>pressure</strong></li><li>Lack of follow-up</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Drilling Vs Rolling?",
+   "a": "Most practitioners develop functional competency with Drilling Vs Rolling within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Drilling Vs Rolling effective for beginners?",
+   "a": "Yes. Drilling Vs Rolling is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Drilling Vs Rolling?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Drilling Vs Rolling?",
+   "a": "BJJ is a linked system. Drilling Vs Rolling flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "Why do I feel so much pressure on my neck during BJJ drilling, and how can I avoid it?",
+   "a": "Neck pressure during drilling often stems from an over-reliance on neck muscles rather than using your skeletal structure for support. Ensure your chin is tucked and your scapulae are pulled down and back to create a stable base, allowing your traps and rhomboids to engage more effectively and distribute pressure."
+  },
+  {
+   "q": "When I'm rolling, I feel like I'm just flailing and not applying any real pressure, even though I'm trying to move my hips. What specific hip movement am I missing to generate power?",
+   "a": "Generating effective hip pressure during rolling requires a posterior pelvic tilt and a slight scooping motion. Instead of just pushing, focus on driving your hip bones forward and slightly upward into your opponent's base, using your glutes and hamstrings to create a solid, unmovable connection."
+  },
+  {
+   "q": "How can I use my body mechanics during BJJ drilling to better understand how to control my opponent's posture, especially when they're much bigger than me?",
+   "a": "To control a larger opponent's posture during drilling, focus on breaking their base by creating opposing forces with your body. Drive your hips into their center of gravity while simultaneously using your arms and shoulders to pull their upper body away, creating leverage points that destabilize their frame."
+  },
+  {
+   "q": "What's the difference between drilling and rolling in BJJ?",
+   "a": "Drilling is practicing a specific technique repeatedly with a partner, focusing on perfect execution and muscle memory. Rolling is sparring with a live opponent, applying techniques in a dynamic, unpredictable environment to test their effectiveness."
+  },
+  {
+   "q": "Why is drilling important for beginners?",
+   "a": "Drilling builds the fundamental mechanics and timing of techniques, making them more reliable when you're under pressure. It allows you to understand the movement without the stress of being submitted."
+  },
+  {
+   "q": "How much time should I spend drilling versus rolling?",
+   "a": "As a beginner, prioritize drilling to build a solid foundation. Aim for a balance where you spend a significant portion of your training time drilling new techniques before testing them in rolling sessions."
+  }
+ ],
+ "videos": [
+  "Kw5gB42i0Pg"
+ ],
+ "related": [
+  "bjj-drilling-guide",
+  "bjj-drilling-methodology",
+  "bjj-drilling-partner-guide",
+  "bjj-drilling-routines-bjj",
+  "bjj-partner-drilling-guide",
+  "bjj-partner-drills"
+ ],
+ "notes": {},
+ "source_sha1": "4b8079eda1e4ddd9b062876ed5ba8df3d651c9ca"
+}

@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "bjj-athlete-mindset",
+ "lang": "en",
+ "title": "BJJ Athlete Mindset: Train Like the Champions Do | BJJ App Wiki",
+ "description": "Develop the BJJ athlete mindset: how champions train, goal setting, deliberate practice, video study and competing with the right mental frame.",
+ "noindex": false,
+ "h1": "🧗 BJJ Athlete Mindset: Train Like Champions",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 5,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>How BJJ champions train: goal setting, deliberate practice, video study and the mental framework that separates good from great.</p>"
+   ]
+  },
+  {
+   "heading": "What Separates Good BJJ from Great BJJ",
+   "id": null,
+   "blocks": [
+    "<p>Technical knowledge is universal above purple belt. What separates champions is: deliberate practice (focused on specific weaknesses); competition experience; training with partners who challenge you; and mental consistency (performance under pressure). Most recreational practitioners have the technical knowledge to compete — they lack the structured development process.</p>"
+   ]
+  },
+  {
+   "heading": "Goal Setting for BJJ Athletes",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Goal Type</th><th>Example</th><th>Timeframe</th></tr><tr><td>Outcome goal</td><td>Win gold at regional tournament</td><td>3-6 months</td></tr><tr><td>Performance goal</td><td>Successfully land arm drag to back 3x per round</td><td>4-8 weeks</td></tr><tr><td>Process goal</td><td>Drill arm drag 15 minutes every session</td><td>Daily</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "How Champions Use Video Study",
+   "id": null,
+   "blocks": [
+    "<p>Elite competitors study: their own matches (identify repeated mistakes); opponents' matches (identify tendencies before competing); and instructional content from top practitioners in their chosen systems. 30 minutes of focused video review per week is more valuable than 2 extra sparring rounds. Keep a notebook while watching — write down techniques to drill, not just observe.</p>"
+   ]
+  },
+  {
+   "heading": "Managing Performance Anxiety",
+   "id": null,
+   "blocks": [
+    "<p>Competition anxiety is physiological, not psychological weakness. Use: pre-competition breathing protocols (4-7-8 breath), process focus ('what am I doing' not 'will I win'), physical warm-up to raise arousal appropriately, and consistent pre-competition rituals (same warm-up, same music, same foods). Anxiety and excitement are the same physiological state — call it excitement.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many times should competitive BJJ players train per week?",
+   "a": "Elite competitors train 6-10 sessions per week (some with twice-daily sessions) during competition prep. For recreational competitors, 4-5 focused sessions produce significant competitive results. Quality of training matters more than volume below elite levels."
+  },
+  {
+   "q": "Should I compete before I'm 'ready'?",
+   "a": "Yes — the concept of being 'ready to compete' is a myth. Competition readiness develops through competition. Enter a local tournament as soon as your instructor approves. Losses are the fastest teacher. Most practitioners who wait until they're 'ready' never compete."
+  },
+  {
+   "q": "How do I build a competition game plan?",
+   "a": "Focus on your 3 best techniques. Build: an opening (how you'll initiate), a response to the most common counter, and a backup when your A-game is shut down. Walk through it mentally before competing. Keep it simple — complexity collapses under pressure."
+  },
+  {
+   "q": "How do I stop my mind from wandering during a tough rolling session?",
+   "a": "Focus intensely on your breath and the immediate physical sensations. Treat each roll as a puzzle to solve, actively analyzing your opponent's movements and your own position."
+  },
+  {
+   "q": "What's the best way to mentally prepare for a competition if I'm feeling nervous?",
+   "a": "Visualize successful execution of your game plan, focusing on process rather than outcome. Practice mindfulness techniques to stay present and manage pre-competition jitters."
+  },
+  {
+   "q": "How can I maintain motivation when I hit a plateau in my BJJ progress?",
+   "a": "Reframe plateaus as opportunities for deeper learning and refinement. Focus on mastering fundamental details, exploring new techniques, or even coaching lower belts to solidify your own understanding."
+  }
+ ],
+ "videos": [
+  "WB8qnSm58Eo"
+ ],
+ "related": [
+  "athlete-andre-galvao",
+  "athlete-bernardo-faria",
+  "athlete-bia-mesquita",
+  "athlete-buchecha",
+  "athlete-caio-terra",
+  "athlete-claudio-calasans"
+ ],
+ "notes": {},
+ "source_sha1": "83a675afe318da28125a3ca11a65bcb648c73015"
+}

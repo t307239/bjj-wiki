@@ -1,0 +1,171 @@
+{
+ "schema": 1,
+ "slug": "bjj-position-map",
+ "lang": "en",
+ "title": "BJJ Position Map — Interactive Technique Tree | BJJ App Wiki",
+ "description": "Interactive BJJ position map showing all grappling positions, transitions, and submissions. Click any position to explore available techniques.",
+ "noindex": false,
+ "h1": "BJJ Position Map",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Interactive technique tree — click any position to explore submissions, escapes, and transitions.</p>",
+    "<h4>Standing / <strong>Takedown</strong></h4>",
+    "<h4><strong>Guard</strong> (Bottom)</h4>",
+    "<h4>Top Position</h4>",
+    "<h4><strong>Back Control</strong></h4>",
+    "<h4><strong>Submission</strong></h4>",
+    "<h4>👆 Click any node to see available techniques</h4>",
+    "<h4>🤼</h4>",
+    "<h4>Standing</h4>",
+    "<h4>Takedowns / Throws</h4>",
+    "<h4>🛡️</h4>",
+    "<h4><strong>Closed Guard</strong></h4>",
+    "<h4>Bottom</h4>",
+    "<h4>🌓</h4>",
+    "<h4><strong>Half Guard</strong></h4>",
+    "<h4>Bottom</h4>",
+    "<h4>🌀</h4>",
+    "<h4><strong>Open Guard</strong></h4>",
+    "<h4>DLR / Spider / X</h4>",
+    "<h4>🦋</h4>",
+    "<h4><strong>Butterfly Guard</strong></h4>",
+    "<h4>Bottom</h4>",
+    "<h4>🕸️</h4>",
+    "<h4>Rubber Guard</h4>",
+    "<h4>Bottom (<strong>No-Gi</strong>)</h4>",
+    "<h4>🏔️</h4>",
+    "<h4><strong>Mount</strong></h4>",
+    "<h4>Top</h4>",
+    "<h4>⬛</h4>",
+    "<h4><strong>Side Control</strong></h4>",
+    "<h4>Top</h4>",
+    "<h4>🦵</h4>",
+    "<h4>Knee on Belly</h4>",
+    "<h4>Top</h4>",
+    "<h4>🧭</h4>",
+    "<h4>North-South</h4>",
+    "<h4>Top</h4>",
+    "<h4>🐢</h4>",
+    "<h4>Turtle (Top)</h4>",
+    "<h4>Top</h4>",
+    "<h4>🎯</h4>",
+    "<h4>Back Control</h4>",
+    "<h4>Hooks / Seatbelt</h4>",
+    "<h4>🔗</h4>",
+    "<h4>Leg Entanglement</h4>",
+    "<h4>Ashi / Saddle / 50/50</h4>",
+    "<h4>🐢</h4>",
+    "<h4>Turtle (Bottom)</h4>",
+    "<h4>Defensive</h4>",
+    "<h4>—</h4>",
+    "<h4>—</h4>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Position Map",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
+    "<h3>Skipping <strong>Drilling</strong></h3>",
+    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Position Map",
+   "id": null,
+   "blocks": [
+    "<h3>Shadow Drill at Full Speed</h3>",
+    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
+    "<h3>Use a Skilled Partner</h3>",
+    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
+    "<h3>Isolate Weak Phases</h3>",
+    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
+    "<h3>Compete in Tournaments</h3>",
+    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
+   ]
+  },
+  {
+   "heading": "Learning Progression for Position Map",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start with controlled drilling of the core mechanics at 30% resistance.</li><li>Progress to positional <strong>sparring</strong>: your partner starts in the relevant position and you practice Position Map with moderate resistance.</li><li>Integrate into flow rolling — actively hunt for Position Map opportunities without forcing.</li><li>Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li>Record and review footage to identify timing gaps and mechanical errors.</li></ol>"
+   ]
+  },
+  {
+   "heading": "Recommended Drills for Position Map",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Isolated Entry Drill</strong> — With a cooperative partner, repeat the entry sequence for Position Map 20 times each side. Focus on timing and body positioning.</li><li><strong>Reaction Drill</strong> — Partner resists at 40–60%. Practice recognizing when the Position Map window opens and executing within 1–2 seconds.</li><li><strong>Chain Drill</strong> — Link Position Map with 2 follow-up attacks. If the primary is defended, flow immediately into the backup without pausing.</li><li><strong>Timed Round</strong> — 3-minute positional round: start in the setup position and apply Position Map as many times as possible. Track completions per session.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Position Map?",
+   "a": "Most practitioners develop functional competency with Position Map within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Position Map effective for beginners?",
+   "a": "Yes. Position Map is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Position Map?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Position Map?",
+   "a": "BJJ is a linked system. Position Map flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What is the BJJ Position Map?",
+   "a": "The BJJ Position Map is a conceptual tool that helps visualize the hierarchy and relationships between different grappling positions. It shows which positions are dominant, neutral, or disadvantageous, guiding practitioners on how to advance or escape."
+  },
+  {
+   "q": "Why is understanding the Position Map important for beginners?",
+   "a": "For beginners, the Position Map provides a foundational understanding of control and submission opportunities. It helps you prioritize your goals on the mat, like escaping bad positions and working towards dominant ones, rather than feeling lost."
+  },
+  {
+   "q": "How can I use the Position Map in live rolling?",
+   "a": "As you roll, constantly assess your position relative to the map. Ask yourself: 'Am I in a dominant position? If not, how can I get there?' or 'Am I in a bad spot? What's the quickest escape route?' This mental checklist will improve your strategic thinking."
+  },
+  {
+   "q": "As a beginner in BJJ, I'm struggling to understand the 'BJJ Position Map' and keep getting stuck in bad spots, what's a fundamental principle to remember to move through the positions efficiently?",
+   "a": "To progress through the BJJ Position Map, focus on controlling your opponent's hips and base; by preventing them from hip-wremoving, you can maintain superior leverage and drive forward to dominant positions like side control or mount. Think of it as anchoring their mobility to create your own offensive opportunities."
+  },
+  {
+   "q": "When I'm in guard and trying to pass, I feel like my opponent's legs are just trapping me, how can I use the 'BJJ Position Map' to break their leg grips and establish a dominant position?",
+   "a": "To break guard grips and advance on the BJJ Position Map, focus on breaking their knee-to-hip connection by driving your shoulder into their hip joint while simultaneously pulling their leg away with your arm; this creates space to either step around or establish a dominant control position."
+  },
+  {
+   "q": "I'm a smaller white belt and feel overwhelmed when bigger opponents get on top of me, how does the 'BJJ Position Map' help me escape bad positions like side control or mount when I'm outmatched in strength?",
+   "a": "When facing larger opponents on the BJJ Position Map, prioritize creating frames with your forearms and elbows to prevent them from collapsing your chest and hips, then utilize explosive hip escapes (shrimping) to create space and re-establish guard or sweep them. The key is to use your body's structure to resist their weight and generate movement."
+  }
+ ],
+ "videos": [
+  "mDyR_oDNn6s"
+ ],
+ "related": [
+  "bjj-411-position-guide",
+  "bjj-bad-position-survival",
+  "bjj-crossbody-position",
+  "bjj-crucifix-position-system",
+  "bjj-crucifix-position",
+  "bjj-dog-bar-position"
+ ],
+ "notes": {},
+ "source_sha1": "d4e42c6e0b912f496a9275c14c2a963429576035"
+}

@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "guard-pass",
+ "lang": "en",
+ "title": "BJJ Guard Pass: White Belt Biomechanical Guide",
+ "description": "Learn the biomechanically sound Guard Pass for BJJ white belts. Master grips, weight distribution, and avoid injury with this precise guide.",
+ "noindex": false,
+ "h1": "Guard Pass: A White Belt's Biomechanical Blueprint",
+ "category": [
+  "Passing"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Guard Pass is initiated from a standing or kneeling position against an opponent who is controlling you with their legs. Its objective is to bypass their legs and establish a dominant control position like <a href=\"../en/side-control.html\">Side Control</a> or mount.</p>",
+    "<p>White belts often struggle because they rely on brute strength or uncontrolled movements, neglecting the crucial biomechanical principles of leverage and weight distribution.</p>",
+    "<p>The singular key to a successful Guard Pass is controlling your opponent's hips and base while maintaining your own structural integrity, forcing them to break their posture and open their guard.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Grip:</strong> Establish a double overhook grip on the opponent's upper back/shoulders, or a grip on their hips with your hands just inside their hip bones.</li><li><strong>Base:</strong> Maintain a wide, stable base with your knees slightly bent, feet shoulder-width apart, ensuring your center of gravity is low.</li><li><strong>Hip Angle:</strong> Drive your hips forward and down, creating a forward pressure that disrupts the opponent's balance.</li><li><strong>Weight Transfer:</strong> Shift your weight onto your lead leg, then drive your hips through, aiming to break their hip connection to the mat.</li><li><strong>Head Position:</strong> Keep your head up and chest down, applying downward pressure through your grips.</li><li><strong>Leg Action:</strong> As you drive forward, step one leg (your lead leg) outside their hip, then drive your other leg through the space created.</li><li><strong>Secure Position:</strong> Once their legs are cleared, immediately establish a strong side control grip (e.g., cross-face and underhook) and lower your hips to the mat, maintaining pressure.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Knee hyperextension:</strong> Applying forward pressure without a stable base, causing the knee to buckle and hyperextend, potentially tearing the ACL or PCL.</li><li><strong>Correct:</strong> Maintain a slight bend in your knees and a wide base, ensuring your weight is distributed evenly.</li><li><strong>Lumbar spine flexion under load:</strong> Trying to 'hunch' over your opponent to pass, excessively rounding the lower back, which can lead to disc compression and injury.</li><li><strong>Correct:</strong> Keep your chest up and back straight, driving with your hips and legs, not your upper back.</li><li><strong>Wrist sprains from gripping:</strong> Gripping too tightly with the wrist bent backward or forward while the opponent resists, leading to ligamentous damage.</li><li><strong>Correct:</strong> Maintain a neutral wrist position, engaging your forearm muscles for grip strength.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Static Grip and Posture Drill:</strong> Opponent lies on their back, you kneel or stand. Practice establishing your grips and maintaining your posture without movement. (10 reps per side)</li><li><strong>Hip Pressure Drill:</strong> From the same position, practice driving your hips forward and down, focusing on the feeling of pressure. (10 reps)</li><li><strong>Step-Over Progression:</strong> Opponent lies on their back. Practice the hip drive and stepping one leg outside their hip, then bringing the other leg through, without full pressure. (10 reps per side)</li><li><strong>Controlled Pass Drill (0% Resistance):</strong> Opponent lies on their back, passively allows the pass. Focus on executing all steps precisely. (10 reps per side)</li><li><strong>Light Resistance Drill (25% Resistance):</strong> Opponent offers minimal resistance, just enough to feel their base. Focus on overcoming light framing. (10 reps per side)</li><li><strong>Moderate Resistance Drill (50% Resistance):</strong> Opponent actively tries to keep their guard closed or frame against your pass. Focus on maintaining posture and hip drive. (5 reps per side)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>When the opponent attempts to close their guard after you have broken their grip or posture.</li><li>When the opponent has a weak or broken grip on your sleeves or collar.</li><li>When the opponent's hips are not firmly connected to the mat, creating an opportunity for forward pressure.</li><li><strong>PRIMARY COUNTERS (to the Guard Pass attempt):</strong></li><li><strong>Hip Escape and Re-Guard:</strong> If the opponent drives forward, immediately shrimp your hips away to re-establish distance and create space to bring your legs back up into guard.</li><li><strong>Frame and Push:</strong> Use your forearms (biceps to opponent's shoulders/hips) to create a frame, pushing them away as they drive forward to prevent them from collapsing your base.</li><li><strong>Knee Shield:</strong> If your guard is broken but you can still get a knee between your hips and the opponent's chest, use it as a strong barrier to prevent them from advancing past your legs.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my lower back hurt when I try to pass the guard?",
+   "a": "This pain is likely due to excessive lumbar flexion under load. Instead of rounding your back, keep your chest up and your spine neutral. Drive your hips forward and down using your glutes and hamstrings, like performing a squat, to maintain a strong, flat back and protect your lumbar spine."
+  },
+  {
+   "q": "How do I pass a much bigger opponent's guard?",
+   "a": "Against a larger opponent, brute strength is less effective. Focus on biomechanical leverage: control their hips with your grips to limit their ability to <a href=\"../en/hip-escape.html\">Hip Escape</a> or shrimp. Drive your hips forward and down to break their base, then use precise footwork to step around their legs rather than trying to force your way through."
+  },
+  {
+   "q": "When is the best time to attempt a Guard Pass?",
+   "a": "The optimal time is when the opponent's posture is broken, or their hips are off the mat. This instability makes their guard easier to penetrate. Look for moments when they reach for grips, try to sit up, or shift their weight, creating a momentary opening to apply pressure and advance."
+  }
+ ],
+ "videos": [
+  "r6OXHhvKaSA"
+ ],
+ "related": [
+  "torreando-pass",
+  "knee-slice-pass",
+  "leg-drag-pass",
+  "headquarters-pass",
+  "stack-pass",
+  "closed-guard",
+  "half-guard"
+ ],
+ "notes": {},
+ "source_sha1": "25b1ae74f1229d196259ba45a78895dfc1e3dbda"
+}

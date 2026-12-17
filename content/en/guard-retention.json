@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "guard-retention",
+ "lang": "en",
+ "title": "BJJ Guard Retention: White Belt Biomechanics",
+ "description": "Master BJJ Guard Retention with this biomechanically precise guide for white belts. Learn to defend passes and maintain position safely.",
+ "noindex": false,
+ "h1": "Guard Retention: A White Belt's Biomechanical Guide",
+ "category": [
+  "Defense"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Guard retention is the act of preventing your opponent from passing your guard and achieving a dominant position like <a href=\"../en/side-control.html\">Side Control</a> or mount.</p>",
+    "<p>White belts often struggle with this due to a lack of body awareness and relying on brute strength instead of leverage.</p>",
+    "<p>The core principle is creating a strong, mobile frame with your limbs to control distance and angles, making it difficult for your opponent to establish control.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From closed guard, establish **collar and sleeve grips** on your opponent's gi, pulling them slightly forward.</li><li>Simultaneously, place your **forearms against their biceps**, creating a frame.</li><li>Keep your **hips low and close** to the mat, forming a stable base.</li><li>**Tuck your chin** and maintain a slight curve in your upper back.</li><li>When your opponent attempts a pass (e.g., knee-slice), **shift your hips laterally** away from their pressure.</li><li>Use your **forearm frame** to push their bicep away, creating space.</li><li>**Angle your body** by bringing your knee towards their hip, disrupting their forward momentum.</li><li>Maintain **active feet** on their hips or biceps to constantly adjust distance and angles.</li><li>**Control their posture** by pulling their collar grip, preventing them from posturing up to pass.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Arching your back excessively to create distance: This puts extreme stress on the lumbar spine, potentially causing disc herniation.</li><li>Correct: Maintain a neutral spine and use hip movement and frames to create space.</li><li>Grabbing the opponent's wrists and pulling them directly towards you: This can lead to wrist hyperextension and ligament tears.</li><li>Correct: Use collar and sleeve grips to control posture and angle, and forearm frames to create space.</li><li>Extending your legs straight out to push the opponent away: This can hyperextend your knees, risking ACL or meniscus tears.</li><li>Correct: Keep a slight bend in your knees and use your hips and frames to push, not your straight legs.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Hip Escapes and Framing:</strong> Practice hip escapes (shrimping) and forearm framing against an imaginary opponent for 5 minutes.</li><li><strong>Partnered Framing (0% Resistance):</strong> Your partner lies on their back; you are in closed guard. Practice establishing collar/sleeve grips and forearm frames, and resisting their attempts to stand up or flatten you. 10 reps each side.</li><li><strong>Partnered Hip Escapes (25% Resistance):</strong> Your partner attempts to flatten your guard. Practice shrimping and framing to maintain your guard. 10 reps.</li><li><strong>Introduction to Guard Passes (50% Resistance):</strong> Your partner attempts a simple pass (e.g., knee-slice). Focus on using your frames and hip movement to prevent the pass. 5 reps each side.</li><li><strong>Controlled Guard Retention (75% Resistance):</strong> Your partner attempts a guard pass with moderate resistance. Your goal is to retain guard, not to sweep or submit. 3 minutes.</li><li><strong>Live Rolling (90-100% Resistance):</strong> Focus solely on guard retention during rolling. Do not attempt sweeps or submissions. 3 rounds.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent attempts to stand up from closed guard to pass.</li><li>Opponent attempts to drive forward and flatten your guard.</li><li>Opponent is postured up and trying to create space to transition to a pass.</li><li>PRIMARY COUNTERS:</li><li><strong>Shrimping and Framing:</strong> When opponent drives forward, shift hips away (shrimp), place forearm on their bicep/shoulder, and push to create space and re-angle.</li><li><strong>Hip Angles and Knee-to-Bicep:</strong> When opponent tries to flatten, bring your knee towards their bicep and hip, creating a powerful frame to prevent them from driving through.</li><li><strong>Posture Control with Grips:</strong> Maintain collar and sleeve grips, pulling their head down and slightly forward. This makes it harder for them to establish a strong base for passing.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to keep my opponent from passing my guard?",
+   "a": "Wrist pain often occurs from gripping too tightly with the wrist bent or from being pulled into awkward positions. Ensure you are using a strong grip with your fingers and thumb, keeping your wrist straight, and utilizing your forearm frames to absorb pressure rather than relying solely on your grip strength."
+  },
+  {
+   "q": "How can I retain my guard against a much bigger and stronger opponent?",
+   "a": "Against a larger opponent, leverage and precise angles are para<a href=\"../en/mount.html\">Mount</a>. Focus on creating a strong frame with your forearms against their biceps or shoulders, and use your hips to shrimp away and create space. Your goal is to prevent them from establishing a solid base and driving forward; don't try to muscle them."
+  },
+  {
+   "q": "Is it better to keep my guard closed or open when I'm a white belt trying to retain my guard?",
+   "a": "For white belts, starting with <a href=\"../en/closed-guard.html\">Closed Guard</a> is generally recommended for retention. It offers a more secure initial connection and allows you to practice fundamental framing and hip movement. As you progress, you'll learn to transition to open guard positions while maintaining retention principles."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "hip-escape",
+  "frame",
+  "sprawl",
+  "back-defense",
+  "closed-guard",
+  "guard-pass",
+  "half-guard"
+ ],
+ "notes": {},
+ "source_sha1": "7ea0c365470d5887db60eb9fc827c6aecf4b923b"
+}

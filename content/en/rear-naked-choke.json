@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "slug": "rear-naked-choke",
+ "lang": "en",
+ "title": "Rear Naked Choke BJJ: White Belt Biomechanics",
+ "description": "Master the Rear Naked Choke with this biomechanically accurate guide for white belts. Learn grips, execution, and common mistakes.",
+ "noindex": false,
+ "h1": "Rear Naked Choke: A White Belt's Biomechanical Guide",
+ "category": [
+  "Choke"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This choke is applied from the back control position, aiming to restrict blood flow to the brain via carotid artery compression. White belts often fail by relying on brute strength rather than precise leverage and body alignment. The key mechanical insight is to use your bicep and forearm to create a vise around the opponent's neck, anchored by your other arm's bicep. This choke achieves a submission by inducing temporary unconsciousness due to cerebral ischemia.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Secure the opponent's back with both hooks (feet inside opponent's thighs, knees bent at 90 degrees).</li><li>Place your right arm's bicep firmly against the left side of the opponent's neck, ensuring the shoulder is high.</li><li>Grip your own right bicep with your left hand, creating a 'figure-four' or 'seatbelt' grip around the neck.</li><li>Drive your right shoulder forward and down, creating pressure into the carotid artery.</li><li>Simultaneously, pull your opponent's head down and towards your right side with your left hand.</li><li>Ensure your chest is tight against the opponent's back, preventing them from creating space.</li><li>Apply steady, controlled pressure by squeezing your arms together and driving your shoulder forward.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Applying the choke by simply pulling the opponent's head back with one arm: This can strain the cervical spine ligaments and cause neck hyperextension injuries. The correct method is to use the bicep and forearm to compress the artery, with the secondary arm providing stability and leverage.</li><li>Gripping the opponent's shoulder or head with the choking arm: This reduces the surface area for compression and can lead to elbow or shoulder joint injuries from twisting. The grip should be on your own bicep for a secure, biomechanically sound choke.</li><li>Allowing the opponent to create space between your chest and their back: This compromises the control needed for the choke and can lead to wrist or finger sprains if you try to compensate with excessive force. Maintain tight chest-to-back contact to prevent escape.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the grip and body positioning without a partner. Focus on the 'figure-four' grip and shoulder drive. (10 reps)</li><li>Partner drill (no resistance): With a compliant partner, practice the entire sequence from securing the back to applying the choke. Focus on correct body alignment. (10 reps per side)</li><li>Partner drill (light resistance): Partner offers minimal resistance, allowing you to feel the correct pressure points. Focus on maintaining control and applying the choke. (5 reps per side)</li><li>Partner drill (medium resistance): Partner actively tries to defend, but without full power. Work on overcoming light defense and securing the submission. (5 reps per side)</li><li>Live rolling (controlled): Attempt the choke during a controlled roll. Focus on setting up the position and executing the technique. (3-5 minutes)</li><li>Live rolling (full resistance): Apply the choke during a live roll with full intensity, aiming for submission. (5 minutes)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When you have secured the opponent's back control position.</li><li>When the opponent is turtled and you can establish hooks.</li><li>When the opponent attempts to escape from the back and you can re-secure.</li><li>PRIMARY COUNTERS:</li><li>Defense 1 (Chin Tuck): The opponent tucks their chin tightly to their chest, preventing the choking arm from reaching the carotid artery. The attacker must then adjust by driving the head forward and slightly to the side to expose the artery.</li><li>Defense 2 (Arm Escape): The opponent uses their free arm to push against the attacker's choking arm or bicep to create space. The attacker counters by tightening their grip and driving their shoulder into the opponent's neck to maintain pressure.</li><li>Defense 3 (Bridging/Shrimping): The opponent attempts to bridge or shrimp to create space and off-balance the attacker. The attacker maintains tight hooks and uses their weight to stay attached, preventing the escape.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to do the Rear Naked Choke?",
+   "a": "Wrist pain often occurs when you grip your own shoulder or the opponent's head instead of your own bicep. This puts your wrist in an extended position under pressure. To fix this, ensure your grip is on your own bicep, creating a stable 'figure-four' around the neck, which aligns your forearm for a powerful and pain-free choke."
+  },
+  {
+   "q": "How can I Rear Naked Choke a bigger opponent if I'm smaller?",
+   "a": "Against a larger opponent, leverage and precision are para<a href=\"../en/mount.html\">Mount</a>. Focus on establishing a tight back control with your hooks, preventing them from using their size to power out. Ensure your choking arm's bicep is deep against their neck and your shoulder is high. Squeeze with your own bicep and forearm, not just raw strength, to restrict blood flow effectively."
+  },
+  {
+   "q": "Why can't I finish the Rear Naked Choke even when it feels tight?",
+   "a": "Often, the choke feels tight because you're applying pressure to the trachea (windpipe) instead of the carotid arteries. The trachea is in the front of the neck. Ensure your choking arm's bicep is deep on the side of their neck, compressing the artery. Also, make sure your chest is tight against their back to prevent them from creating space."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "triangle-choke",
+  "guillotine-choke",
+  "bow-and-arrow-choke",
+  "ezekiel-choke",
+  "darce-choke",
+  "back-mount"
+ ],
+ "notes": {},
+ "source_sha1": "840f011947292a37ca4df8c0f2f2b0eb496be6d2"
+}

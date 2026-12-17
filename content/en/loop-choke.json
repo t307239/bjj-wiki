@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "slug": "loop-choke",
+ "lang": "en",
+ "title": "Loop Choke BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Loop Choke with this biomechanically precise guide for white belts. Learn grips, execution, warnings, drills, and counters.",
+ "noindex": false,
+ "h1": "Loop Choke: A White Belt's Biomechanical Guide",
+ "category": [
+  "Choke"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Loop Choke is typically initiated from <a href=\"../en/closed-guard.html\">Closed Guard</a>, aiming to submit the opponent by compressing the carotid arteries. White belts often struggle due to a lack of control and understanding of the precise angles required for leverage. Success hinges on isolating one arm and creating a tight, continuous loop with your own arm and the opponent's collar.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish closed guard with opponent's head and one arm inside your legs.</li><li>Grip opponent's gi collar with your left hand, thumb inside, fingers gripping the fabric near the lapel.</li><li>With your right hand, reach under opponent's right armpit, securing a grip on the same gi collar, thumb inside.</li><li>Walk your hips slightly to your left, creating a slight angle and driving your left shoulder towards their right hip.</li><li>Begin to slide your right arm's grip up the collar towards their neck, creating a \"loop\" around their neck and your own left arm.</li><li>Drive your chest into their chest while simultaneously pulling your right elbow down and back, creating downward pressure.</li><li>Maintain hip pressure and keep your left forearm tight against their throat, preventing them from posturing up.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to crank the neck with excessive shoulder rotation: This can lead to hyperextension of the cervical spine, risking disc damage or nerve impingement.</li><li>Correct movement: Focus on driving the chest forward and pulling the elbow down, not rotating the neck.</li><li>Gripping too loosely on the collar, causing the \"loop\" to slip: This can result in a failed submission and loss of positional advantage, often leading to the opponent escaping.</li><li>Correct grip: Ensure a firm thumb-in grip on the collar fabric, creating maximum friction.</li><li>Arching the back excessively to generate pressure: This strains the lumbar spine and can cause facet joint irritation or disc compression.</li><li>Correct posture: Maintain a neutral spine and drive with your hips and chest.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling of collar grip and arm positioning: 10 repetitions per side, 0% resistance.</li><li>Partner drilling of collar grips and body angle adjustment: 10 repetitions per side, 25% resistance (no choking pressure).</li><li>Practicing the \"loop\" formation with light pressure: 10 repetitions per side, 50% resistance.</li><li>Executing the choke with controlled pressure: 5 repetitions per side, 75% resistance.</li><li>Applying the choke with increasing speed and power: 5 repetitions per side, 90% resistance.</li><li>Live rolling attempts from closed guard: 5 attempts, 100% resistance.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When opponent is postured up in your closed guard, creating space between your chest and theirs.</li><li>When opponent attempts to stack you from closed guard, bringing their head closer to your body.</li><li>When opponent is attempting to pass your guard and their head is within striking distance of your collar grips.</li><li>PRIMARY COUNTERS:</li><li>Posture Up and Grip Break: Opponent must immediately break the collar grip by reaching inside your arms and prying your fingers open, then forcefully posturing up to relieve pressure.</li><li>Head and Arm Control: Opponent can defend by tucking their chin tightly to their chest and bringing their free arm across to block your choking arm, preventing the loop from tightening.</li><li>Hip Escape and Frame Creation: Opponent can hip escape to the side and use their free arm to create a frame between your chest and theirs, breaking the connection and allowing them to untangle.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to do the Loop Choke from closed guard?",
+   "a": "Wrist pain often stems from over-gripping the gi collar with your fingers extended or from trying to generate all the choking force through wrist flexion. Ensure your thumb is securely inside the collar and focus on driving your chest into your opponent while pulling your elbow down. This distributes the force across your forearm and shoulder, not just your wrist."
+  },
+  {
+   "q": "How can I effectively apply the Loop Choke against a much larger opponent?",
+   "a": "Against a larger opponent, leverage is para<a href=\"../en/mount.html\">Mount</a>. Focus on creating a tight, inescapable loop by getting your arm deep under their chin and securing a firm grip on their collar. Use your hip movement to create an angle and drive your chest into them, making it difficult for them to use their size to simply push away. A strong leg squeeze to maintain control of their posture is also vital."
+  },
+  {
+   "q": "When is the best time to transition to a Loop Choke if my opponent is defending my closed guard?",
+   "a": "The ideal moment is when your opponent attempts to posture up or create space to pass. As they try to break your guard or push off your chest, use that slight separation to quickly establish your collar grips and begin forming the loop. If they are actively trying to stack you, this can also create the necessary tightness for the choke to be effective."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "rear-naked-choke",
+  "triangle-choke",
+  "guillotine-choke",
+  "bow-and-arrow-choke",
+  "ezekiel-choke",
+  "closed-guard",
+  "lapel-choke"
+ ],
+ "notes": {},
+ "source_sha1": "2f05284584db70f03dac98f41e975e0b3771a813"
+}

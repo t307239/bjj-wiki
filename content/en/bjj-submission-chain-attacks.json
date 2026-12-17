@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "slug": "bjj-submission-chain-attacks",
+ "lang": "en",
+ "title": "BJJ Submission Chain Attacks | BJJ App Wiki",
+ "description": "How to link submissions together for unstoppable attack sequences",
+ "noindex": false,
+ "h1": "BJJ Submission Chain Attacks",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p><strong>Submission</strong> chains are the hallmark of high-level BJJ. Rather than attacking a single submission, elite grapplers flow between multiple attacks, using each defense as an entry to the next threat.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles of Chaining",
+   "id": null,
+   "blocks": [
+    "<p>Every submission attempt creates a reaction. A good chain attack anticipates that reaction and has a follow-up ready. The <strong>triangle</strong>–<strong>armbar</strong>–omoplata chain from <strong>closed <strong>guard</strong></strong> is the most studied example: when the opponent postures to defend the triangle, the arm becomes available for the armbar; when they stack to defend the armbar, the omoplata opens.</p>"
+   ]
+  },
+  {
+   "heading": "Kimura Trap System",
+   "id": null,
+   "blocks": [
+    "<p>The <strong>kimura</strong> is perhaps the most versatile submission for chaining. From <strong>side control</strong>, a kimura <strong>grip</strong> can lead to the kimura itself, a straight armbar, a <strong>guillotine</strong>, or a back take depending on how the opponent reacts. Players like Marcelo Garcia built entire games around this single grip.</p>"
+   ]
+  },
+  {
+   "heading": "Leg Lock Chains",
+   "id": null,
+   "blocks": [
+    "<p>Modern leg locking involves constant position exchanges. An outside <strong>heel hook</strong> attempt may transition to a <strong>kneebar</strong>, then to an inside heel hook, then to a straight <strong>ankle lock</strong>. Mastery of the ashi garami family allows seamless transitions between these attacks.</p>"
+   ]
+  },
+  {
+   "heading": "Upper Body Chains",
+   "id": null,
+   "blocks": [
+    "<ul><li>Triangle → armbar → omoplata (closed guard classic)</li><li>Guillotine → arm drag → back take</li><li>RNC → armbar from back (when opponent defends the choke)</li><li>Kimura → guillotine → back <strong>mount</strong></li></ul>"
+   ]
+  },
+  {
+   "heading": "Drilling Chain Attacks",
+   "id": null,
+   "blocks": [
+    "<p>Train chain attacks in dedicated <strong>drilling</strong> sessions. Drill A→B 50 times, then B→A, then A→B→C. The goal is to make transitions automatic so they happen in live <strong>sparring</strong> without conscious thought.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles of Chaining' involve in this context?",
+   "a": "The core principles of chaining phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Kimura Trap System' involve in this context?",
+   "a": "The kimura trap system phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Leg Lock Chains' involve in this context?",
+   "a": "The leg lock chains phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Upper Body Chains' involve in this context?",
+   "a": "The upper body chains phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What is a submission chain in BJJ and why is it important?",
+   "a": "A submission chain is a sequence of attacks where if one submission is defended, you transition smoothly into another. It's crucial for increasing your success rate by always having a follow-up option and preventing your opponent from settling into a defense."
+  },
+  {
+   "q": "How do I practice submission chains effectively?",
+   "a": "Start by drilling individual submissions from a specific position, then link two together. Gradually add more submissions to the chain and practice transitioning between them live with a partner. Focus on maintaining control and pressure throughout the transitions."
+  },
+  {
+   "q": "What are common submission chain examples from guard?",
+   "a": "A common chain from closed guard might involve attacking an armbar, transitioning to a triangle choke if the opponent defends the armbar, and then potentially to an omoplata if they stack or try to escape the triangle. The key is to anticipate their defense and have a pre-planned counter-attack."
+  },
+  {
+   "q": "When I try to transition from an armbar to a triangle choke in BJJ, why does my opponent often escape by simply turning their hips away?",
+   "a": "When your opponent turns their hips away, they are creating space by straightening their arm and disengaging the bicep from your shoulder. To counter this, ensure your hip is elevated and pressing into their hip pocket, preventing them from rotating, and keep your shin across their neck to maintain the triangle's structure."
+  },
+  {
+   "q": "How can I effectively chain an Americana submission into a kimura when my opponent is defending the first grip by tucking their elbow?",
+   "a": "If they tuck their elbow to defend the Americana, use that as an opportunity to secure the kimura grip by reaching your opposite hand *underneath* their armpit and grabbing your own wrist. Then, drive your shoulder into their elbow to break their posture and finish the kimura by extending their arm."
+  },
+  {
+   "q": "What's the biomechanical reason why my armbar transitions to an omoplata often fail when my opponent tries to stand up?",
+   "a": "When your opponent stands, they are using their legs to create leverage and drive their weight upwards, effectively pushing your hips away from their torso. To prevent this, as they attempt to stand, immediately drive your hips forward and into their back, using your legs to 'climb' their back and maintain tightness on the omoplata shoulder lock."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-butterfly-submissions",
+  "bjj-dlr-submissions-guide",
+  "bjj-injury-from-submissions",
+  "bjj-no-gi-submissions-guide",
+  "bjj-nogi-submissions",
+  "bjj-position-before-submission",
+  "bjj-armbar-setup-guide",
+  "bjj-triangle-setup-guide",
+  "bjj-collar-choke-system"
+ ],
+ "notes": {},
+ "source_sha1": "bb2ee359f1c49635acf1feefd374eb6680791be5"
+}

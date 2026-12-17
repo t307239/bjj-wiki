@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "slug": "bjj-competition-prep-advanced",
+ "lang": "en",
+ "title": "Advanced BJJ Competition Preparation | BJJ App Wiki",
+ "description": "Elite-level competition preparation strategies for experienced BJJ competitors",
+ "noindex": false,
+ "h1": "Advanced BJJ Competition Preparation",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 5,
+  "label": "Expert"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Advanced competition preparation transforms raw skill into peak performance at the right moment. The difference between training ability and competition performance is often mental and logistical rather than technical.</p>"
+   ]
+  },
+  {
+   "heading": "Periodization for Competition",
+   "id": null,
+   "blocks": [
+    "<p>Elite competitors structure their training in phases: <strong>base</strong> building (general conditioning), specific preparation (competition-focused), peaking (reducing volume, sharpening), and taper (cutting volume dramatically in final week). This cycle ensures peak physical and mental readiness on competition day.</p>"
+   ]
+  },
+  {
+   "heading": "A-Game Development and Protection",
+   "id": null,
+   "blocks": [
+    "<p>Your A-game is the small set of techniques you execute with near-perfect consistency under <strong>pressure</strong>. In competition, use only your A-game. Never try to test new techniques or explore B-game in competition unless you're experimenting consciously. Protect your A-game in training by not over-<strong>drilling</strong> it against people who will develop specific counters.</p>"
+   ]
+  },
+  {
+   "heading": "Bracket and Opponent Analysis",
+   "id": null,
+   "blocks": [
+    "<p>When the bracket is released, immediately identify likely semifinal and final opponents. Watch their competition footage. Look for patterns in their <strong>takedown</strong> entries, favorite submissions, and responses to specific attacks. Build a specific game plan for each likely opponent.</p>"
+   ]
+  },
+  {
+   "heading": "Weight Management",
+   "id": null,
+   "blocks": [
+    "<p>Chronic dehydration from aggressive weight cutting impairs cognition and physical performance. Unless competing at elite levels where points differences are marginal, competing at your natural weight class is often better. If cutting weight, use gradual water reduction starting 48 hours out, and ensure complete rehydration before competition.</p>"
+   ]
+  },
+  {
+   "heading": "Competition Day Protocol",
+   "id": null,
+   "blocks": [
+    "<ul><li>Arrive 30+ minutes early for warm-up</li><li>Light movement warm-up: hip escapes, <strong>shrimping</strong>, technical stand-ups</li><li>Mental imagery: visualize winning exchanges 5 minutes before match</li><li>Control breathing: box breathing to manage adrenaline</li><li>After match review: immediate 3-point analysis while fresh</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Competition Prep Advanced?",
+   "a": "Most practitioners develop functional competency with Competition Prep Advanced within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Competition Prep Advanced effective for beginners?",
+   "a": "Yes. Competition Prep Advanced is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Competition Prep Advanced?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Competition Prep Advanced?",
+   "a": "BJJ is a linked system. Competition Prep Advanced flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How can I improve my posture and base to prevent getting swept when I'm in a dominant position during advanced BJJ competition preparation?",
+   "a": "To improve posture and base, focus on keeping your hips low and connected to the mat, creating a solid foundation. Actively engage your core by drawing your navel towards your spine, which stabilizes your torso and resists forward or backward pressure from your opponent."
+  },
+  {
+   "q": "What are the key biomechanical adjustments I need to make to effectively execute a triangle choke from guard during advanced BJJ competition preparation against someone who is defending by posturing up?",
+   "a": "When your opponent postures up, you need to break their posture by pulling their head down with your arm and hip escaping to create a tighter angle. Then, as you lock your triangle, drive your hips forward and slightly upwards, using your hamstring to apply pressure to the carotid artery and your shin to control their shoulder."
+  },
+  {
+   "q": "My arms feel weak and fatigued quickly when I'm trying to maintain control from side control during advanced BJJ competition preparation, what specific body mechanics can I adjust?",
+   "a": "To conserve arm energy in side control, shift your weight distribution to your hips and chest, making your opponent carry more of their own weight. Instead of relying solely on arm strength, use your shoulder and bicep to pin their arm across their body, while your hips apply constant pressure to their diaphragm."
+  },
+  {
+   "q": "How do I peak physically and mentally for a BJJ competition?",
+   "a": "Peaking involves a strategic taper in training volume leading up to the event, focusing on recovery and mental visualization. Prioritize sleep, nutrition, and stress management to ensure you're at your absolute best on competition day."
+  },
+  {
+   "q": "What are the most effective strategies for scouting opponents in advanced BJJ competitions?",
+   "a": "Advanced scouting involves analyzing multiple matches of potential opponents, looking for their preferred positions, submission setups, and common reactions to pressure. Focus on identifying their weaknesses and developing counter-strategies tailored to their tendencies."
+  },
+  {
+   "q": "How do I manage my weight cut effectively and safely for a BJJ tournament?",
+   "a": "A safe weight cut focuses on gradual dehydration and caloric restriction in the days leading up to the weigh-in, avoiding extreme measures that compromise performance. Consult with a nutritionist or experienced coach to develop a personalized plan that prioritizes your health and energy levels."
+  }
+ ],
+ "videos": [
+  "Jekd1ruohpw"
+ ],
+ "related": [
+  "bjj-competition-tactics-advanced",
+  "bjj-adcc-rules-complete",
+  "adcc-rules",
+  "bjj-back-system-advanced",
+  "bjj-flow-rolling-advanced",
+  "bjj-training-with-advanced",
+  "bjj-competition-prep-checklist",
+  "bjj-advanced-transitions-guide",
+  "bjj-advanced-concepts-guide",
+  "bjj-transition-game-advanced"
+ ],
+ "notes": {},
+ "source_sha1": "7db8f57a92df9c61b13ace13cbdc9256823eec36"
+}

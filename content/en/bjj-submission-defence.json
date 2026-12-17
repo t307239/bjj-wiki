@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "slug": "bjj-submission-defence",
+ "lang": "en",
+ "title": "BJJ Submission Defence: When to Tap and How to Survive | BJJ App Wiki",
+ "description": "BJJ submission defence guide: when to tap, how to defend armbars, chokes and leg locks before they're locked in.",
+ "noindex": false,
+ "h1": "🛡️ BJJ Submission Defence",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>BJJ submission defence guide: when to tap, how to defend armbars, chokes and leg locks before they're locked in.</p>",
+    "<p>Knowing when to tap and how to defend submissions early keeps you training without injury. This guide covers the key defensive principles for all major submission categories.</p>"
+   ]
+  },
+  {
+   "heading": "Choke Defence Principles",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Protect the neck:</strong> Chin down, tuck the neck, hands in — before the choke is set.</li><li><strong>Roll early:</strong> Once a rear choke is set, try to roll your opponent to stack, not fight it.</li><li><strong>Two-on-one the arm:</strong> Against front chokes, two-on-one the choking arm and pull down.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Armlock Defence Principles",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Stack:</strong> Stand into the armbar to stack the opponent and reduce extension.</li><li><strong>Hitchhiker escape:</strong> Rotate the thumb down and turn into the opponent.</li><li><strong>Never straighten the arm late:</strong> If the armbar is fully extended, tap — extension injuries happen instantly.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Leg Lock Defence Principles",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Tap to heel hooks immediately</strong> — knee damage is silent and fast.</li><li><strong>Don't rotate:</strong> The rotation is what tears the ligament in a heel hook.</li><li><strong>Stay tight:</strong> In ashi garami, keep the knee close to your chest to reduce exposure.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Submission Defence",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When should I tap in BJJ?",
+   "a": "Tap when you feel the submission is locked in and you cannot escape without injury. Tapping early is always better than risking joint damage. There is no shame in tapping — it's how you train for decades."
+  },
+  {
+   "q": "How do I improve my submission defence?",
+   "a": "Three approaches: 1) Learn to recognise the position (understand what submissions are available from each position), 2) Drill specific defences, 3) Spar with the goal of surviving — not just avoiding — bad positions."
+  },
+  {
+   "q": "What submissions are most dangerous to defend late?",
+   "a": "Heel hooks are the most dangerous to defend once locked because the damage to the knee happens before pain is felt. Always tap immediately to heel hooks."
+  },
+  {
+   "q": "What's the most important principle when defending submissions in BJJ?",
+   "a": "The most crucial principle is to stay calm and breathe. Panicking leads to poor decisions and makes it harder to escape. Focus on maintaining good posture and base to prevent being controlled."
+  },
+  {
+   "q": "How do I defend against a triangle choke when I'm on the bottom?",
+   "a": "To defend a triangle from the bottom, your primary goal is to prevent your opponent from locking it up completely. If they have it locked, try to create space by posturing up and driving your hips forward, or by stepping over their head to break the angle."
+  },
+  {
+   "q": "What's the best way to escape an armbar attempt?",
+   "a": "When defending an armbar, prioritize keeping your elbow protected and try to bring your hips away from your opponent's hips. If they have the arm extended, look to roll towards the side of the trapped arm or to step over their head to relieve pressure."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-butterfly-submissions",
+  "bjj-dlr-submissions-guide",
+  "bjj-injury-from-submissions",
+  "bjj-no-gi-submissions-guide",
+  "bjj-nogi-submissions",
+  "bjj-position-before-submission"
+ ],
+ "notes": {},
+ "source_sha1": "8a045cfa34fc2a807a7bc58d4c849028d824d67f"
+}

@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "slug": "bjj-omoplata",
+ "lang": "en",
+ "title": "BJJ Omoplata: Complete Shoulder Lock Guide | BJJ App Wiki",
+ "description": "Master the BJJ omoplata: setups, finishing mechanics and sweep options.",
+ "noindex": false,
+ "h1": "🌀 BJJ Omoplata Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Setups from guard, finishing mechanics, sweep options and common mistakes.</p>"
+   ]
+  },
+  {
+   "heading": "Omoplata Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>The omoplata is a versatile attack from guard. When you can't finish the triangle, the omoplata is often there. It can be a high-percentage submission or used as a platform for sweeps and back takes.</p>"
+   ]
+  },
+  {
+   "heading": "Omoplata Setup from Closed Guard",
+   "id": null,
+   "blocks": [
+    "<ol><li>Break posture, pull their arm across your body</li><li>Hip out to the side of the arm you're attacking</li><li>Throw your inside leg over their shoulder/arm</li><li>Rotate your body to face the same direction as them</li><li>Sit up and apply shoulder pressure downward</li></ol>"
+   ]
+  },
+  {
+   "heading": "Omoplata Sweep vs Submission",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Option</th><th>When to Use</th><th>Key Detail</th></tr><tr><td>Submission</td><td>They are flat, not posting their free hand</td><td>Sit up, drive hip into shoulder</td></tr><tr><td>Sweep</td><td>They post their hand on the mat</td><td>Grab their collar/belt, roll them over that arm</td></tr><tr><td>Back Take</td><td>They roll to escape</td><td>Follow the roll, end up on their back</td></tr></table>",
+    "<p><strong>💡 Pro Tip:</strong> Don't let them post their free arm on the mat. Grab their belt or far collar as you rotate to prevent the post and force the submission.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Omoplata",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Omoplata",
+   "id": null,
+   "blocks": [
+    "<h3>Build Active Hip Movement</h3>",
+    "<p>Hip mobility is the engine of guard play. Drill hip escapes, bridges, and granby rolls daily — 50+ reps per session — to develop the automatic responses needed in live rolling.</p>",
+    "<h3>Drill Combinations, Not Isolates</h3>",
+    "<p>Guard attacks rarely work in isolation. Chain sweeps and submissions: if the armbar is defended, flow to the triangle; if blocked, transition to the omoplata.</p>",
+    "<h3>Study Your Escapes</h3>",
+    "<p>Understanding how opponents escape strengthens your guard. Deliberately practice the top position to identify and close the holes in your game.</p>",
+    "<h3>Train Both Sides Equally</h3>",
+    "<p>Developing guard attacks from both sides doubles your options and prevents opponents from predicting your go-to moves.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the omoplata?",
+   "a": "The omoplata (shoulder lock) is a technique where you rotate your body and use your legs to attack your opponent's shoulder joint. It comes from guard and can be both a submission and a sweep."
+  },
+  {
+   "q": "How do I finish the omoplata?",
+   "a": "Rotate your body perpendicular to your opponent, sit up, and apply downward pressure on their elbow while their arm is locked. Drive your hip into their shoulder to increase leverage."
+  },
+  {
+   "q": "What do I do when they roll out of the omoplata?",
+   "a": "When they roll, follow them and use the momentum to take the back or transition to a triangle. Anticipate the roll and keep your hip glued to their arm."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me during an Omoplata?",
+   "a": "To counter the stack, focus on keeping your hips heavy and close to your opponent's. You can also try to hip escape away or use your free leg to push off their hips to create space and prevent them from driving their weight directly onto you."
+  },
+  {
+   "q": "What are the common mistakes beginners make with the Omoplata?",
+   "a": "A common mistake is not securing the arm properly, allowing the opponent to escape. Another is trying to finish the Omoplata too quickly without establishing control, which can lead to losing the position or giving up a sweep."
+  },
+  {
+   "q": "How do I transition from the Omoplata to another submission if it's not working?",
+   "a": "If the Omoplata is being defended, you can transition to a triangle choke by scooping their head and bringing your leg over. Alternatively, you can use the leg entanglement to set up an armbar or even a sweep if they posture up aggressively."
+  }
+ ],
+ "videos": [
+  "dpuKJPsq84g"
+ ],
+ "related": [
+  "bjj-armbar-details-bjj",
+  "bjj-armbar-finishing-details",
+  "bjj-armbar-omoplata-chain",
+  "bjj-armbar-setup-guide",
+  "bjj-armbar-from-back",
+  "omoplata",
+  "bjj-omoplata-to-triangle",
+  "bjj-omoplata-system",
+  "bjj-omoplata-details",
+  "bjj-triangle-to-omoplata-flow"
+ ],
+ "notes": {},
+ "source_sha1": "49e9f93b068200e4009f8e66c49bc46b829bf731"
+}

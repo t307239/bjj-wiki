@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "slug": "bjj-counter-attack-system",
+ "lang": "en",
+ "title": "BJJ Counter Attack System | Turn Defense Into Offense",
+ "description": "Master the BJJ counter attack system. Capitalize on opponent mistakes, turn defense into offense, and counter common attacks effectively.",
+ "noindex": true,
+ "h1": "BJJ Counter Attack System",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The ability to counter-attack is what separates reactive BJJ from proactive BJJ. Learning to immediately capitalize on opponent errors creates winning opportunities from defensive positions.</p>"
+   ]
+  },
+  {
+   "heading": "The Counter-Attack Mindset",
+   "id": null,
+   "blocks": [
+    "<p>See the comprehensive guide at <a href=\"https://wiki.bjj-app.net/en/bjj-counter-attack-system.html\">BJJ Wiki</a> for full details on The Counter-Attack Mindset.</p>"
+   ]
+  },
+  {
+   "heading": "Countering Guard Passes",
+   "id": null,
+   "blocks": [
+    "<p>See the comprehensive guide at <a href=\"https://wiki.bjj-app.net/en/bjj-counter-attack-system.html\">BJJ Wiki</a> for full details on Countering Guard Passes.</p>"
+   ]
+  },
+  {
+   "heading": "Countering Takedown Attempts",
+   "id": null,
+   "blocks": [
+    "<p>See the comprehensive guide at <a href=\"https://wiki.bjj-app.net/en/bjj-counter-attack-system.html\">BJJ Wiki</a> for full details on Countering Takedown Attempts.</p>"
+   ]
+  },
+  {
+   "heading": "Submission Counter-Attack Chain",
+   "id": null,
+   "blocks": [
+    "<p>See the comprehensive guide at <a href=\"https://wiki.bjj-app.net/en/bjj-counter-attack-system.html\">BJJ Wiki</a> for full details on Submission Counter-Attack Chain.</p>"
+   ]
+  },
+  {
+   "heading": "Drills for Counter-Attack Reflexes",
+   "id": null,
+   "blocks": [
+    "<p>See the comprehensive guide at <a href=\"https://wiki.bjj-app.net/en/bjj-counter-attack-system.html\">BJJ Wiki</a> for full details on Drills for Counter-Attack Reflexes.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Counter Attack System?",
+   "a": "Most practitioners develop functional competency with Counter Attack System within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Counter Attack System effective for beginners?",
+   "a": "Yes. Counter Attack System is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Counter Attack System?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Counter Attack System?",
+   "a": "BJJ is a linked system. Counter Attack System flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "I'm a beginner in BJJ and I keep getting stuck in bad positions. How can I use a BJJ counter attack system to escape when my opponent is on top and I can't move?",
+   "a": "When stuck on your back, focus on creating space by bridging your hips explosively, driving your feet into your opponent's hips to push them away. Simultaneously, use your arms to frame against their neck or chest, preventing them from collapsing their weight onto you and allowing you to shrimp out to a safer position."
+  },
+  {
+   "q": "When I try to counter an armbar in BJJ, my opponent seems to just hold on tighter. What's the proper biomechanical way to escape an armbar using a counter attack system?",
+   "a": "To escape an <a href=\"../en/armbar.html\">Armbar</a>, instead of pulling your arm away, drive your hips towards your opponent's hips and simultaneously bring your trapped arm across your body, keeping your elbow tucked tight. This action creates a fulcrum, allowing you to use your hip drive to break their grip and potentially roll them over or recover guard."
+  },
+  {
+   "q": "I'm a smaller white belt and I'm having trouble using BJJ counter attacks against bigger, stronger opponents. How can I effectively counter their pressure and weight?",
+   "a": "Against larger opponents, your counter-attack system should focus on leverage and hip movement. Instead of trying to match their strength, use your hips to create angles and off-balance them, like shrimping out to create space or bridging to lift their weight momentarily. Then, immediately use that created space to secure a better grip or transition to a dominant position."
+  },
+  {
+   "q": "What is the core principle of a BJJ counter attack system?",
+   "a": "The core principle is to anticipate your opponent's intended move and exploit the opening they create when committing to it. It's about using their momentum and aggression against them rather than passively defending."
+  },
+  {
+   "q": "How does a counter attack system differ from a simple defense?",
+   "a": "A simple defense aims to stop an attack, while a counter attack system aims to transition immediately from defense to offense. It's about turning a defensive posture into an offensive opportunity, often leading to a submission or dominant position."
+  },
+  {
+   "q": "What are some common mistakes beginners make when trying to counter attack?",
+   "a": "A common mistake is being too eager to counter, leading to overcommitment and leaving themselves vulnerable. Another is not understanding the opponent's primary threat, resulting in ineffective or predictable counters."
+  }
+ ],
+ "videos": [
+  "CjJibH91RkE"
+ ],
+ "related": [
+  "bjj-counter-attack-bjj",
+  "bjj-mount-attack-system",
+  "bjj-turtle-attack-system",
+  "bjj-back-system-advanced",
+  "bjj-andre-galvao-system"
+ ],
+ "notes": {},
+ "source_sha1": "411931a3d62f64f3182384b14cf3e11d48969fd5"
+}

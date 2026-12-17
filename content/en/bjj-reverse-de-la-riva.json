@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "bjj-reverse-de-la-riva",
+ "lang": "en",
+ "title": "Reverse De La Riva Guard: RDLR System",
+ "description": "Reverse De La Riva guard mechanics, RDLR to back take, berimbolo connections, leg lock entries from RDLR, and how RDLR fits into the modern guard system.",
+ "noindex": false,
+ "h1": "Reverse De La Riva Guard: RDLR System",
+ "category": [],
+ "difficulty": {
+  "belt": "brown",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": "The Position",
+   "id": null,
+   "blocks": [
+    "<p>In RDLR, the guard player's hook goes around the outside of the opponent's near leg (behind the knee), with the foot hooking in front. This is the reverse of DLR, where the hook goes inside. The body position faces slightly more toward the opponent's outside hip.</p>"
+   ]
+  },
+  {
+   "heading": "Key Differences from De La Riva",
+   "id": null,
+   "blocks": [
+    "<ul><li>RDLR hook is on the outside of the leg (not inside)</li><li>RDLR naturally attacks toward the opponent's back (outside line)</li><li>RDLR is more naturally connected to back takes than sweeps</li><li>RDLR connects more naturally to outside leg lock attacks (outside heel hook)</li></ul>"
+   ]
+  },
+  {
+   "heading": "Primary Attacks",
+   "id": null,
+   "blocks": [
+    "<h3>Back Take</h3>",
+    "<p>The most natural attack from RDLR. The outside hook position naturally creates the angle for a back take — when the opponent's weight shifts to the hooked leg, a push-pull mechanism launches the guard player behind them.</p>",
+    "<h3>Outside Leg Lock Entry</h3>",
+    "<p>The RDLR hook position puts the outside of the leg in perfect position for transitioning to outside ashi garami and outside heel hook attacks. This is why RDLR is a favorite among leg lock practitioners.</p>",
+    "<h3>Berimbolo Connection</h3>",
+    "<p>RDLR can connect to the berimbolo — the inversion from RDLR position uses the outside hook to control the opponent's movement during the roll.</p>",
+    "<p><strong>⚡ Pro Tip:</strong> RDLR and DLR are complementary systems. When the opponent defends DLR by switching their lead leg, they often give RDLR. Drilling the transition between DLR and RDLR creates a two-way attack system that's much harder to defend.</p>"
+   ]
+  },
+  {
+   "heading": "Defending RDLR",
+   "id": null,
+   "blocks": [
+    "<p>The RDLR hook is more exposed than the DLR hook — it can be attacked (torreando, leg drag) more easily. Quick footwork to \"clear\" the RDLR hook before it's fully established is the most efficient defense.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Reverse De La Riva",
+   "id": null,
+   "blocks": []
+  },
+  {
+   "heading": "Rushing the Setup",
+   "id": null,
+   "blocks": [
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>"
+   ]
+  },
+  {
+   "heading": "Using Strength Over Technique",
+   "id": null,
+   "blocks": [
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>"
+   ]
+  },
+  {
+   "heading": "Skipping Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Ignoring Defensive Reactions",
+   "id": null,
+   "blocks": [
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When I try to set up the Reverse De La Riva Guard, why does my opponent's leg keep getting out of my hook and what can I do to stop it?",
+   "a": "Your opponent's leg escapes because your hooking leg's ankle is too far away from their hip, creating a gap. To prevent this, ensure your hooking foot's instep is pressed firmly against the outside of their thigh, close to their hip joint, and actively use your knee to drive their leg inward."
+  },
+  {
+   "q": "How can I effectively transition from a Reverse De La Riva Guard to a sweep when my opponent is much bigger than me and has a strong base?",
+   "a": "Against a larger opponent, focus on using your RDLR hook to off-balance their weight distribution by pulling their knee towards your chest while simultaneously pushing their hip away with your free leg's foot. This creates a lever; as their weight shifts, drive your hooking leg's hip forward and upward to initiate the sweep."
+  },
+  {
+   "q": "What is the correct body positioning for my upper body and hips when I'm in Reverse De La Riva Guard to maintain control and prevent them from passing?",
+   "a": "Your upper body should be angled towards your opponent's hip on the side of your hooking leg, with your chest in contact or close proximity to their torso to prevent them from creating space. Your hips should be tucked underneath you and slightly elevated, creating a strong base and preventing them from easily driving forward and passing."
+  }
+ ],
+ "videos": [
+  "9pj9LUV3uoY"
+ ],
+ "related": [
+  "bjj-guard-retention-active",
+  "bjj-arm-drag-guard",
+  "bjj-closed-guard-armlocks",
+  "bjj-closed-guard-attacks",
+  "bjj-closed-guard-systems",
+  "reverse-de-la-riva",
+  "de-la-riva-guard",
+  "bjj-reverse-mount-guide",
+  "bjj-de-la-riva-system",
+  "bjj-de-la-riva-guard",
+  "bjj-de-la-riva-attacks"
+ ],
+ "notes": {},
+ "source_sha1": "89f85e8d5310d96d871c6b0ddb22186512a2ab7a"
+}

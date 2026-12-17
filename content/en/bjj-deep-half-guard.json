@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "bjj-deep-half-guard",
+ "lang": "en",
+ "title": "BJJ Deep Half Guard: Jeff Glover's Game | BJJ App Wiki",
+ "description": "Master BJJ deep half guard: entries, sweeps, back takes, and why this inverted guard position is one of the most effective in modern BJJ.",
+ "noindex": false,
+ "h1": "🌊 BJJ Deep Half Guard",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ deep half guard: entries, sweeps, back takes, and why this inverted guard position is one of the most effective in modern BJJ.</p>"
+   ]
+  },
+  {
+   "heading": "What Is Deep Half Guard?",
+   "id": null,
+   "blocks": [
+    "<p>Deep half guard is a variation of half guard where the bottom player goes deeper under the opponent's hips — almost beneath them — creating unique sweep and back take opportunities. Jeff Glover popularized the modern system.</p>"
+   ]
+  },
+  {
+   "heading": "Entries to Deep Half",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>From half guard:</strong> Shrimp deeper, swim under their near hip</li><li><strong>From guard pass defense:</strong> As they attempt knee slice, dive under</li><li><strong>Standing:</strong> Pull deep half directly by shooting under their hips</li></ul>"
+   ]
+  },
+  {
+   "heading": "Key Attacks from Deep Half",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Attack</th><th>Direction</th><th>Key Detail</th></tr><tr><td>Elevator Sweep</td><td>Lift near leg, roll toward them</td><td>Hip to hip contact essential</td></tr><tr><td>Homer Simpson Sweep</td><td>Roll away (toward far side)</td><td>Hook near knee, roll away</td></tr><tr><td>Waiter Sweep</td><td>Extend their leg up</td><td>Catch their ankle, thrust up</td></tr><tr><td>Back Take</td><td>Underhook + come up</td><td>Overhook their far arm while rising</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Deep Half Defense (Top Game)",
+   "id": null,
+   "blocks": [
+    "<p><strong>⚠️ Top player note:</strong> Flatten your hips, strip the underhook, and sprawl to prevent deep half entries. Once they're under you, circling away creates the back take danger.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is deep half guard hard to learn?",
+   "a": "It has a moderate learning curve. The entry and basic elevator sweep can be learned quickly, but the full system with back takes and waiter sweep takes longer to develop."
+  },
+  {
+   "q": "Is deep half guard good in no-gi?",
+   "a": "Yes — the deep half system translates well to no-gi using body locks and underhooks instead of cloth grips. It's one of the better guards in no-gi due to control achieved without grips."
+  },
+  {
+   "q": "What are the weaknesses of deep half guard?",
+   "a": "The top player can flatten you, strip your underhook, and pass. Leg locks are also a risk — as you enter deep half, your legs can be vulnerable to leg entanglement attacks."
+  },
+  {
+   "q": "When should I transition to deep half guard?",
+   "a": "Deep half guard is best used when your opponent has established a strong top pressure and is looking to pass your guard. It's a good defensive position to create space and look for sweeps or transitions."
+  },
+  {
+   "q": "What are the common submissions from deep half guard?",
+   "a": "The most common submissions from deep half guard are the ankle lock (straight footlock) and the kimura. You can also transition to other guards or attack the armbar if the opportunity arises."
+  },
+  {
+   "q": "How do I prevent my opponent from passing when I'm in deep half guard?",
+   "a": "Maintaining a strong grip on your opponent's leg and using your hips to create space are crucial. Actively framing with your free arm and keeping your base tight will make it much harder for them to advance their pass."
+  }
+ ],
+ "videos": [
+  "WNXrZjz8nFU"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "4b94c0ada1a77a394bfe7b2d5bf322753ed65a57"
+}

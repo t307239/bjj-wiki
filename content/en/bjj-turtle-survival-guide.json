@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "slug": "bjj-turtle-survival-guide",
+ "lang": "en",
+ "title": "Turtle Survival Guide | BJJ App Wiki",
+ "description": "Survive turtle position: prevent back takes, defend neck attacks, escape to safer positions.",
+ "noindex": false,
+ "h1": "Turtle Survival Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Turtle is a vulnerable position: you're facing the mat, opponent can attack your back or neck. Surviving turtle means preventing back takes and creating escape routes to standing or more stable guard positions.</p>"
+   ]
+  },
+  {
+   "heading": "Turtle Fundamentals",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Neck Safety</strong>: Protect your neck at all costs. Keep chin tucked, prevent front-facing attacks.</li><li><strong>Hip Engagement</strong>: Keep hips engaged. Don't sit flat; maintain active positioning.</li><li><strong>Hand Placement</strong>: Hands ready to defend or frame out of turtle.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Back Take Prevention",
+   "id": null,
+   "blocks": [
+    "<p>Opponent wants hooks. Prevent by turning away from the attack. If they get hooks, immediately look for escape: bump hips, dislodge hooks, rotate away.</p>"
+   ]
+  },
+  {
+   "heading": "Escaping Turtle",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Sit-Up Escape</strong>: Pop hips up, stand up explosively. Requires good timing.</li><li><strong>Roll Escape</strong>: Use hands to turn, prevent complete back control.</li><li><strong>Guard Reconstruction</strong>: Recover guard position instead of escaping completely.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Turtle Escapes",
+   "id": null,
+   "blocks": [
+    "<p>Turtle escapes are timing-dependent. Practice daily against a passive partner first, then increase pressure. Build confidence in these escapes before trusting them in competition.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Turtle Survival Guide?",
+   "a": "Most practitioners develop functional competency with Turtle Survival Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Turtle Survival Guide effective for beginners?",
+   "a": "Yes. Turtle Survival Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Turtle Survival Guide?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Turtle Survival Guide?",
+   "a": "BJJ is a linked system. Turtle Survival Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What is the goal when I'm in the turtle position?",
+   "a": "The primary goal in turtle is to protect your back and prevent your opponent from securing dominant positions like the back mount or side control. You also want to create opportunities to escape or regain guard."
+  },
+  {
+   "q": "How do I stop my opponent from attacking my arm when I'm in turtle?",
+   "a": "Keep your elbows tucked tightly to your body and your hands clasped in front of your chest or head. This creates a strong defensive shell, making it much harder for your opponent to isolate and attack your limbs."
+  },
+  {
+   "q": "What are some basic escapes from the turtle position?",
+   "a": "Common escapes involve creating space by shrimping out, turning to your knees to face your opponent, or attempting to roll them over to regain guard. The key is to move with purpose and anticipate their next move."
+  },
+  {
+   "q": "Why does my neck feel strained and sore after trying to defend from the Turtle position in Brazilian Jiu-Jitsu?",
+   "a": "Neck strain in the Turtle often occurs from tucking your chin too tightly to your chest without engaging your posterior chain. To alleviate this, focus on keeping your head slightly elevated, creating space between your chin and sternum, and actively using your traps and upper back to absorb pressure rather than just your cervical spine."
+  },
+  {
+   "q": "How can I effectively protect my back from being taken when I'm stuck in the Turtle position against a larger, stronger opponent in BJJ?",
+   "a": "To prevent back control from a larger opponent in Turtle, maintain a tight, compact base by driving your hips into the mat and tucking your knees towards your chest, creating a solid shield. Simultaneously, use your forearms to frame against their hips and thighs, preventing them from establishing a deep seatbelt grip and driving their hips in to off-balance you."
+  },
+  {
+   "q": "What are the most common mistakes beginners make that allow opponents to easily pass their guard when they are trying to turtle up defensively in BJJ?",
+   "a": "A frequent mistake is leaving your elbows flared out, creating large openings for your opponent to attack. Instead, keep your elbows tucked tightly to your sides, forming a protective shell, and ensure your forearms are actively posting on the mat or against your opponent's legs to prevent them from easily penetrating your defensive posture."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-attacking-from-turtle-advanced",
+  "bjj-attacking-from-turtle",
+  "bjj-turtle-attack-system",
+  "bjj-turtle-attacks-guide",
+  "bjj-turtle-attacks",
+  "bjj-turtle-system-overview"
+ ],
+ "notes": {},
+ "source_sha1": "ccb1c9f6302da592feaac88ec0dbe4738cd71b55"
+}

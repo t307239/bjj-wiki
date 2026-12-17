@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-escapes-from-bad-positions",
+ "lang": "en",
+ "title": "BJJ Escapes From Bad Positions: Side Control, Mount & Back | BJJ App Wiki",
+ "description": "Master BJJ escapes from side control, mount and back control with step-by-step techniques for every level.",
+ "noindex": false,
+ "h1": "🚪 BJJ Escapes From Bad Positions",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ escapes from side control, mount and back control with step-by-step techniques for every level.</p>",
+    "<p>Getting stuck under side control, mount, or back control is inevitable in BJJ. Having reliable escapes transforms these situations from panic-inducing to manageable.</p>"
+   ]
+  },
+  {
+   "heading": "Side Control Escapes",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Elbow-knee escape:</strong> Frame across hips, shrimp to create space, insert knee, re-guard.</li><li><strong>Granby roll:</strong> Invert under pressure to recover guard or take turtle.</li><li><strong>Underhook escape:</strong> Fight for underhook, come to knees, take shots.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Mount Escapes",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Upa (bridge &amp; roll):</strong> Trap arm and leg, bridge explosively, roll to guard.</li><li><strong>Elbow-knee escape:</strong> Create space by framing knee, shrimp out, recover half or full guard.</li><li><strong>Technical stand-up:</strong> Post, clear the leg, stand to wrestling range.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Back Control Escapes",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Seat-belt strip:</strong> Two-on-one the choking arm, turn in to face the opponent.</li><li><strong>Chin-pull defense:</strong> Tuck chin, hands in, rotate hips to the mat.</li><li><strong>Body triangle escape:</strong> Foot-lock the crossed ankle, then strip the seat-belt.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Escapes From Bad Positions",
+   "id": null,
+   "blocks": [
+    "<h3>Sitting Too High</h3>",
+    "<p>Mounting high on the chest gives your partner room to bridge and roll. Sit low — hips near the belt line — and sprawl your weight through your knees.</p>",
+    "<h3>Reaching Forward Too Early</h3>",
+    "<p>Leaning forward to grab the collar before establishing hooks invites the upa escape. Secure weight distribution before attacking.</p>",
+    "<h3>Neglecting Hip Control</h3>",
+    "<p>Without controlling the hips through knee pressure and foot hooks, escapes become trivially easy. Drive knees inward and maintain active pressure.</p>",
+    "<h3>Abandoning Base</h3>",
+    "<p>Losing base while attacking submissions allows reversals. Keep your base wide, weight centered, and never over-commit to a single attack.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the hardest position to escape in BJJ?",
+   "a": "Back control with a body triangle is generally considered the hardest position to escape because it limits hip movement and provides stable control for the top player."
+  },
+  {
+   "q": "Should I escape immediately or wait?",
+   "a": "Move early. The longer you wait, the more settled and heavy your opponent becomes. Begin your escape framework as soon as the position is established."
+  },
+  {
+   "q": "What is the best escape from side control?",
+   "a": "The elbow-knee escape (also called the frame and recover). Frame with the near forearm across the hips, create space, bring the knee in and re-guard."
+  },
+  {
+   "q": "What is the most important thing to remember when escaping a bad position in BJJ?",
+   "a": "Always focus on creating space and improving your position, even if it's just a small step. Don't get discouraged; consistent effort is key to escaping."
+  },
+  {
+   "q": "How can I prevent myself from getting stuck in bad positions?",
+   "a": "Good defense and posture are crucial. Learn to recognize when you're in danger and actively work to maintain a strong base and prevent your opponent from establishing dominant control."
+  },
+  {
+   "q": "What are some common mistakes beginners make when trying to escape?",
+   "a": "A common mistake is panicking and flailing, which often leads to giving up more advantageous positions. Another is not understanding the concept of 'hip escape' or 'shrimping' to create space."
+  }
+ ],
+ "videos": [
+  "QhvavBJ2-y4"
+ ],
+ "related": [
+  "bjj-back-escape-counter-guide",
+  "bjj-back-escape-guide",
+  "bjj-back-escape-roll-guide",
+  "bjj-back-escape-seat-belt-guide",
+  "bjj-back-escape-system",
+  "bjj-back-escape-to-turtle"
+ ],
+ "notes": {},
+ "source_sha1": "a971e2b0a52cd2c0f95508e1cb19b54d551529b6"
+}

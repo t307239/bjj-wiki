@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "slug": "bjj-flow-rolling",
+ "lang": "en",
+ "title": "BJJ Flow Rolling Guide | BJJ App Wiki",
+ "description": "Master flow rolling in BJJ: how to roll light, build technique, reduce injury, and get the most out of low-intensity sparring sessions.",
+ "noindex": false,
+ "h1": "🌊 BJJ Flow Rolling Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master flow rolling in BJJ: how to roll light, build technique, reduce injury, and get the most out of low-intensity sparring sessions.</p>"
+   ]
+  },
+  {
+   "heading": "What Is Flow Rolling?",
+   "id": null,
+   "blocks": [
+    "<p>Flow rolling is low-intensity sparring where both partners move cooperatively through positions without applying full resistance. The goal is not to win — it's to explore movement, practice transitions, and build muscle memory in a relaxed environment.</p>",
+    "<p><strong>💡 Key mindset:</strong> Flow rolling is a conversation, not a debate. When your partner gives you a position, you explore it — then reciprocate.</p>"
+   ]
+  },
+  {
+   "heading": "Benefits of Flow Rolling",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Accelerates technique:</strong> You can practice more reps in a 10-minute flow session than 3 hard rounds.</li><li><strong>Reduces injury risk:</strong> Lower intensity means less chance of muscular strain or joint stress.</li><li><strong>Builds transitions:</strong> Hard rolling often stalls at positions; flow reveals the paths between them.</li><li><strong>Accessible at any belt:</strong> Useful for white belts learning movement and for black belts refining details.</li><li><strong>Recovery training:</strong> Flow rolling on rest days keeps you on the mats without taxing your body.</li></ul>"
+   ]
+  },
+  {
+   "heading": "How to Flow Roll Correctly",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Set intention before starting:</strong> Agree with your partner — \"let's flow, no submissions to 100%\".</li><li><strong>Breathe and slow down:</strong> If you find yourself holding your breath, you're going too hard.</li><li><strong>Give positions:</strong> If someone is sweeping you, let them complete it. Explore the position you end up in.</li><li><strong>No ego:</strong> Being \"tapped\" during flow rolling means nothing. It's not a competition round.</li><li><strong>Focus on one thing:</strong> Choose a technique (e.g., de la Riva guard) and flow through it with purpose.</li></ol>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<p><strong>⚠️ Creeping intensity:</strong> Flow rolling often starts light and gradually becomes a hard round. If you notice yourself gripping tight and muscle-forcing, reset. Say \"let's slow down.\"</p>",
+    "<ul><li>Treating flow as \"just easy sparring\" rather than purposeful practice</li><li>Stopping after each position instead of chaining transitions</li><li>Only flowing with easy partners — flowing with higher belts is invaluable</li><li>Skipping flow and going straight to hard rounds every session</li></ul>"
+   ]
+  },
+  {
+   "heading": "Flow Rolling Drills",
+   "id": null,
+   "blocks": [
+    "<h3>Guard Pass / Guard Retain</h3>",
+    "<p>One person tries to pass guard, the other retains. Neither person stops moving. When the pass succeeds, immediately reset or reverse roles.</p>",
+    "<h3>Submission / Escape Chain</h3>",
+    "<p>Apply a submission slowly. Your partner escapes slowly. You transition to the next submission. Continuous chain — no stopping.</p>",
+    "<h3>Positional Cycle</h3>",
+    "<p>Move through: closed guard → half guard → side control → mount → back → and reverse. Feel how each position connects.</p>"
+   ]
+  },
+  {
+   "heading": "Integrating Flow Rolling Into Your Training Week",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Start of class:</strong> 5–10 minutes of flow after drilling, before hard rounds — warms up the nervous system.</li><li><strong>Recovery days:</strong> A 20–30 minute flow session keeps you sharp without taxing your body.</li><li><strong>End of class:</strong> After hard rounds, finish with 5 minutes of flow to decompress and review what happened.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is flow rolling good for beginners?",
+   "a": "Yes — flow rolling is especially valuable for beginners because it allows you to practice movements without the pressure of hard resistance. It builds coordination and pattern recognition faster than drilling alone."
+  },
+  {
+   "q": "How do I stop my partner from going too hard?",
+   "a": "Simply say 'let's slow this down' or 'I want to flow today'. Most training partners respect this. If they don't, choose a different partner."
+  },
+  {
+   "q": "Can I practice submissions during flow rolling?",
+   "a": "Yes — apply submissions slowly and with control, giving your partner time to tap or escape. The goal is to feel the finish and the escape, not to actually submit them at full speed."
+  },
+  {
+   "q": "What is the main goal of flow rolling in BJJ?",
+   "a": "The primary objective of flow rolling is to practice techniques and transitions smoothly and continuously, without the intensity of a hard roll. It emphasizes control, connection, and understanding movement patterns over submission hunting or winning."
+  },
+  {
+   "q": "How can I improve my flow rolling without getting stuck?",
+   "a": "To avoid getting stuck, focus on maintaining connection and always having a follow-up option. If a technique doesn't work, immediately transition to a defensive posture or a different offensive attempt, rather than freezing or forcing a bad position."
+  },
+  {
+   "q": "Is flow rolling good for beginners, or is it more for advanced practitioners?",
+   "a": "While flow rolling is highly beneficial for all levels, it's particularly valuable for intermediate practitioners looking to refine their game. Beginners can benefit from it to learn positional control and basic movements, but it's often introduced after fundamental techniques are understood."
+  }
+ ],
+ "videos": [
+  "8DXySewfXAg"
+ ],
+ "related": [
+  "bjj-flow-rolling-advanced",
+  "bjj-flow-rolling-benefits",
+  "bjj-flow-state-bjj",
+  "bjj-drilling-vs-rolling",
+  "bjj-submission-flow-guide",
+  "bjj-rolling-tips",
+  "bjj-rolling-kneebar-guide",
+  "bjj-foam-rolling-bjj"
+ ],
+ "notes": {},
+ "source_sha1": "5b06b06d09b2abd20e10c691f5a1d361de7492ee"
+}

@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "slug": "bjj-back-take-concepts",
+ "lang": "en",
+ "title": "BJJ Back Take Concepts: How to Get and Keep the Back | BJJ App Wiki",
+ "description": "Learn BJJ back take concepts: seat belt control, back takes from guard, turtle, and scrambles. Dominate from the back position.",
+ "noindex": false,
+ "h1": "🪝 BJJ Back Take Concepts",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Learn BJJ back take concepts: seat belt control, back takes from guard, turtle, and scrambles. Dominate from the back position.</p>"
+   ]
+  },
+  {
+   "heading": "Why the Back Is the Most Dominant Position",
+   "id": null,
+   "blocks": [
+    "<p>Back control offers the highest submission rate in BJJ competition. Your opponent cannot see your attacks and has no offensive options — every moment on the back is pressure on them.</p>"
+   ]
+  },
+  {
+   "heading": "Core Back Take Entries",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Entry</th><th>Starting Point</th><th>Key Move</th></tr><tr><td>Turtle back take</td><td>Opponent turtled</td><td>Clock choke fake → around the body</td></tr><tr><td>Guard pass to back</td><td>Leg drag completion</td><td>Rotate around hips as they defend</td></tr><tr><td>Armbar to back</td><td>Failed armbar from guard</td><td>Belly down pivot → seat belt</td></tr><tr><td>Scramble back take</td><td>Standup/takedown</td><td>Body lock → rear body position</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Seat Belt Mechanics",
+   "id": null,
+   "blocks": [
+    "<ul><li>Top arm is the choking arm (goes over shoulder to chest)</li><li>Bottom arm is the anchor arm (under armpit)</li><li>Hands clasp — never interlace fingers (gets broken)</li><li>Hooks in: one hook per hip, keep chest glued to their back</li></ul>",
+    "<p><strong>💡 Pro Tip:</strong> Stay chest-to-back at all times. Space = escape. Use your weight and hooks to eliminate every gap.</p>"
+   ]
+  },
+  {
+   "heading": "Common Back Retention Errors",
+   "id": null,
+   "blocks": [
+    "<p>Reaching for the choke too early loses the position. First establish both hooks and seat belt, then hunt the submission.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I get to back control from guard?",
+   "a": "The leg drag and over-under pass both naturally transition to back control when your opponent defends by turning away. As they rotate, follow their hips and establish the seat belt grip."
+  },
+  {
+   "q": "What are the best chokes from back control?",
+   "a": "The rear naked choke (RNC) is the highest-percentage submission in BJJ. The bow and arrow choke (gi only) is equally powerful. Both require proper seat belt and hook control first."
+  },
+  {
+   "q": "How do I stop opponents from escaping my back control?",
+   "a": "Keep your chest glued to their back, maintain both hooks, and never let them flatten out. When they try to peel hooks, attack the choke to distract them."
+  },
+  {
+   "q": "What are the most common mistakes when trying to take the back?",
+   "a": "Common mistakes include over-committing to the initial entry, losing body control, and not securing the hooks properly. It's crucial to maintain a strong base and connect your hips to your opponent's before fully committing to the take."
+  },
+  {
+   "q": "How do I prevent my opponent from escaping once I have the back?",
+   "a": "Once you have the back, prioritize securing your hooks and maintaining chest-to-back connection. Continuously adjust your body positioning to prevent them from turning into you or clearing your hooks."
+  },
+  {
+   "q": "What are the key principles of a good back take?",
+   "a": "Key principles include establishing dominant body positioning, creating opportunities through transitions, and securing your hooks firmly. Always look to control your opponent's posture and movement to set up your attack."
+  }
+ ],
+ "videos": [
+  "ArB48LddQeI"
+ ],
+ "related": [
+  "back-control",
+  "back-take",
+  "backtake",
+  "bjj-arm-drag-to-back",
+  "bjj-arm-trap-from-back",
+  "bjj-armbar-from-back"
+ ],
+ "notes": {},
+ "source_sha1": "ea2c9f60522d7c271ded12a22043f790071f0212"
+}

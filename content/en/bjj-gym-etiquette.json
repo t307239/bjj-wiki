@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-gym-etiquette",
+ "lang": "en",
+ "title": "BJJ Gym Etiquette: The Unwritten Rules | BJJ App Wiki",
+ "description": "Master BJJ gym etiquette: hygiene, bowing, tapping, rolling intensity, and the unwritten rules that every BJJ practitioner needs to know.",
+ "noindex": false,
+ "h1": "🤝 BJJ Gym Etiquette Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ gym etiquette: hygiene, bowing, tapping, rolling intensity, and the unwritten rules that every BJJ practitioner needs to know.</p>"
+   ]
+  },
+  {
+   "heading": "Why Etiquette Matters in BJJ",
+   "id": null,
+   "blocks": [
+    "<p>BJJ is a contact sport where you're in close physical proximity with training partners for hours. The culture of respect, hygiene, and mutual care is what makes the environment safe and sustainable. Break these norms and you'll find training partners avoid you — or you'll get injured.</p>"
+   ]
+  },
+  {
+   "heading": "Hygiene — Non-Negotiable",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Wash your gi after every class.</strong> No exceptions. A dirty gi harbors bacteria and is deeply disrespectful to training partners.</li><li><strong>Shower before training</strong> if you've been sweating during the day.</li><li><strong>Cut fingernails and toenails.</strong> Long nails scratch faces and rip skin. Check before every class.</li><li><strong>Cover cuts and wounds.</strong> Any open wound must be covered with a bandage and medical tape before stepping on the mat.</li><li><strong>No shoes on the mat.</strong> Shoes track bacteria from the floor. Remove them before the mat line, every time.</li><li><strong>If you're sick, stay home.</strong> Training through illness spreads it to everyone.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Bowing and Respect",
+   "id": null,
+   "blocks": [
+    "<ul><li>Bow when you step on and off the mat — this is standard in most Brazilian and Japanese-influenced schools.</li><li>Address the head instructor respectfully. \"Professor\" or \"Coach\" is standard; follow your gym's convention.</li><li>When a higher belt is instructing, listen fully — don't do reps while they're talking.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Rolling Etiquette",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Ask before rolling:</strong> A nod or \"want to roll?\" is the standard invitation. Never grab someone and start rolling without their acknowledgment.</li><li><strong>Match intensity:</strong> If a higher belt rolls light with you, reciprocate. If a visibly smaller/newer person asks to roll, dial down.</li><li><strong>Tap early:</strong> Don't make your partner wonder if they should release. Tap clearly and immediately.</li><li><strong>When your partner taps — release immediately.</strong> This is the cardinal rule. Holding after a tap, even a second, is a serious breach of trust.</li><li><strong>No slamming:</strong> In a gym setting, you don't slam your partner to escape a submission. Period.</li><li><strong>Control your strength:</strong> Strength is fine; uncontrolled explosive force on a smaller partner is not.</li></ul>"
+   ]
+  },
+  {
+   "heading": "During Class",
+   "id": null,
+   "blocks": [
+    "<ul><li>Arrive on time — or early. Walking in late disrupts warmups and instruction.</li><li>Line up by rank when the instructor calls for it.</li><li>Don't coach your drilling partner unless they ask. Let them figure it out first.</li><li>If you need to leave early, inform the instructor before class starts.</li><li>Phone on silent. Emergency calls outside the mat area.</li></ul>"
+   ]
+  },
+  {
+   "heading": "At Open Mat / Competition Events",
+   "id": null,
+   "blocks": [
+    "<ul><li>If you visit another gym's open mat, introduce yourself to the instructor first.</li><li>Be a guest — match the room's energy, don't impose your gym's style.</li><li>Win and lose with class. Don't celebrate submissions loudly; don't pout at losses.</li></ul>",
+    "<p><strong>💡 The golden rule of gym etiquette:</strong> Treat every training partner the way you'd want to be treated if you were the smallest, newest person in the room. That mindset covers 99% of etiquette situations.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is it okay to say no to rolling with someone?",
+   "a": "Yes — absolutely. You can decline any roll for any reason. Common reasons: you're tired, injured, or the person has a reputation for being rough. A simple 'I'm going to sit this one out, thanks' is sufficient and no explanation is owed."
+  },
+  {
+   "q": "What do I do if someone is rolling too hard and it feels unsafe?",
+   "a": "You have two options: (1) verbally say 'can we slow it down?' mid-round, (2) end the round early by tapping and explaining you need to stop. If someone consistently rolls dangerously, talk to the instructor. You are never obligated to continue a roll that feels unsafe."
+  },
+  {
+   "q": "How long should a round be?",
+   "a": "Most gyms run 5-minute rounds with 1-minute rest. Some run 6 or 7. Follow your gym's convention. For open mat, 5–6 minutes per round is standard — starting the next round immediately after a tap is considered bad form."
+  },
+  {
+   "q": "What should I do if I need to leave the mat during class?",
+   "a": "Always ask the instructor for permission before leaving the mat. If possible, step off the mat quietly and without disrupting the ongoing roll. Inform the instructor where you are going and when you expect to return."
+  },
+  {
+   "q": "How should I greet my training partners?",
+   "a": "A handshake before and after the roll is standard practice. It signifies respect and sportsmanship. Maintain eye contact and offer a genuine smile."
+  },
+  {
+   "q": "Is it okay to talk during rolling?",
+   "a": "Generally, it's best to keep talking to a minimum while rolling. Focus on your technique and your partner's. Save conversations for after the roll or during instruction."
+  }
+ ],
+ "videos": [
+  "2AQxrT1e4tM"
+ ],
+ "related": [
+  "bjj-gi-culture-etiquette",
+  "bjj-etiquette-dojo-guide",
+  "bjj-gym-culture-guide",
+  "bjj-home-gym",
+  "bjj-mat-etiquette",
+  "bjj-opening-gym-guide",
+  "bjj-gi-etiquette"
+ ],
+ "notes": {},
+ "source_sha1": "8005aee1f12128f4c92b413513295f79db5f0251"
+}

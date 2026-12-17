@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "slug": "bjj-kneebar-guide",
+ "lang": "en",
+ "title": "Kneebar Guide: Setup, Finish & Defense",
+ "description": "Kneebar mechanics, entries from leg entanglements and passing attempts, finishing mechanics, and defending against the kneebar in BJJ and no-gi.",
+ "noindex": false,
+ "h1": "Kneebar Guide: Setup, Finish & Defense",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The kneebar is a powerful straight-line attack on the knee joint that appears throughout leg lock exchanges. Unlike the heel hook which uses rotation, the kneebar uses extension — making it biomechanically similar to the armbar but for the knee.</p>"
+   ]
+  },
+  {
+   "heading": "Kneebar Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>The kneebar uses the armpit or elbow as a fulcrum over the knee joint, with the hands controlling the foot/ankle. Hip extension and body rotation drive the shin down while the fulcrum point drives upward, hyperextending the knee.</p>"
+   ]
+  },
+  {
+   "heading": "Grip Setup",
+   "id": null,
+   "blocks": [
+    "<p>The standard grip cups the heel with both hands in a reverse armbar configuration. The opponent's kneecap should be pressed against the top of the attacker's forearm. Some grapplers use a cross-grip (one hand on the heel, one on the toe) for different leverage.</p>"
+   ]
+  },
+  {
+   "heading": "Primary Entries",
+   "id": null,
+   "blocks": [
+    "<h3>From Leg Entanglement</h3>",
+    "<p>When transitioning between ashi garami and 50/50, the kneebar often becomes available as the opponent rotates away from a heel hook attempt. It's a natural counter-to-the-counter in leg lock exchanges.</p>",
+    "<h3>From Guard Passing</h3>",
+    "<p>When passing guard and the opponent extends a leg to frame, the kneebar can be attacked directly. Torreando pass and leg drag pass both create kneebar opportunities if the passer recognizes the exposed knee geometry.</p>",
+    "<h3>From Turtle/Scrambles</h3>",
+    "<p>In scramble situations, a near-side kneebar can be attached quickly when the opponent's knee geometry creates the fulcrum point naturally.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Losing hip control (opponent bridges out of the finish)</li><li>Incorrect fulcrum placement (elbow not centered over the knee)</li><li>Finishing with arms only (need full body extension)</li><li>Not controlling the hip rotation</li></ul>",
+    "<p><strong>⚡ Pro Tip:</strong> The kneebar threat often forces opponents to give up ashi garami position. Even if the kneebar isn't finished, threatening it can open back attacks and other leg lock entries.</p>"
+   ]
+  },
+  {
+   "heading": "Defense",
+   "id": null,
+   "blocks": [
+    "<p>The primary defense is preventing the fulcrum from being established. Once the fulcrum is in place, tapping before the extension completes is the safest option. Rotating toward the attacker can reduce pressure but requires significant hip flexibility.</p>"
+   ]
+  },
+  {
+   "heading": "Frequently Asked Questions",
+   "id": null,
+   "blocks": [
+    "<p><strong>Is the kneebar allowed in BJJ competitions?</strong></p>",
+    "<p>The kneebar is restricted in IBJJF gi competitions (brown belt and above). It is generally allowed at brown/black belt in no-gi. Submission wrestling events typically allow kneebars at all levels.</p>",
+    "<p><strong>How is the kneebar different from the heel hook?</strong></p>",
+    "<p>The kneebar hyperextends the knee joint in a straight line (like an armbar). The heel hook uses rotation to attack the knee ligaments. Both can cause serious knee injuries but through different mechanical pathways.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "As a beginner white belt, what's the most common mistake I make when trying to set up a kneebar from side control, and how can I fix it for a better finish?",
+   "a": "The most common mistake is not isolating the leg properly, often leaving the opponent's hips too mobile. To fix this, ensure your chest is heavy on their hip and your opposite arm is actively hooking their thigh, preventing them from bridging or turning out to escape the setup."
+  },
+  {
+   "q": "When I'm caught in a kneebar, what specific body mechanics can I use to defend it effectively, especially against a stronger opponent?",
+   "a": "To defend, immediately try to bring your heel towards your glutes, creating a tighter angle and reducing the hyperextension pressure on your knee joint. Simultaneously, use your free leg to push against your opponent's hips or torso, creating space to potentially escape or turn your body to relieve the pressure."
+  },
+  {
+   "q": "How do I prevent my opponent from escaping my kneebar attempt when I'm trying to finish it, and what subtle adjustments can I make to increase the pressure?",
+   "a": "To prevent escape, ensure your hips are driving forward into their thigh while your grip on their ankle is secure and your other leg is wrapped tightly around their hamstring. Increase pressure by arching your back and driving your hips forward, simultaneously pulling their heel towards your chest to create a greater lever arm on the knee joint."
+  }
+ ],
+ "videos": [
+  "oBlMI4iKm3c"
+ ],
+ "related": [
+  "bjj-kneebar-finish-guide",
+  "bjj-kneebar-system",
+  "bjj-kneebar",
+  "bjj-rolling-kneebar-guide",
+  "kneebar"
+ ],
+ "notes": {},
+ "source_sha1": "deb3f4b3952dbe7047a876b53a298ce4e56c5cb2"
+}

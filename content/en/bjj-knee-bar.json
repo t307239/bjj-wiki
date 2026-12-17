@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "slug": "bjj-knee-bar",
+ "lang": "en",
+ "title": "BJJ Kneebar: Setup and Mechanics | BJJ App Wiki",
+ "description": "Learn the BJJ kneebar: legal positions, setup from top and bottom, mechanical application, and safety considerations for this powerful leg submission.",
+ "noindex": false,
+ "h1": "🦵 BJJ Kneebar",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Learn the BJJ kneebar: legal positions, setup from top and bottom, mechanical application, and safety considerations for this powerful leg submission.</p>"
+   ]
+  },
+  {
+   "heading": "What Is a Kneebar?",
+   "id": null,
+   "blocks": [
+    "<p>A kneebar hyperextends the knee joint by using the hip as a fulcrum. The attacker controls the leg with arms while driving the hip into the back of the knee, creating extension pressure. It's legal in IBJJF from brown belt up in gi competitions.</p>"
+   ]
+  },
+  {
+   "heading": "Kneebar Setups",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Position</th><th>Entry</th><th>Key Detail</th></tr><tr><td>From Passing Guard</td><td>Catch the far leg as you clear guard</td><td>Rotate body perpendicular to their leg</td></tr><tr><td>From Side Control</td><td>Isolate near leg, spin toward their feet</td><td>Overhook the leg, hip to back of knee</td></tr><tr><td>From Leg Entanglement</td><td>Saddle or SLX position</td><td>Drive hip forward, arm controls foot</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Kneebar Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>The finishing mechanics: cradle the leg with both arms (like an RNC on the leg), place your hip socket directly behind their kneecap, and extend your hips forward while pulling the ankle toward you. The hip acts as the pressure point.</p>"
+   ]
+  },
+  {
+   "heading": "Safety Note",
+   "id": null,
+   "blocks": [
+    "<p><strong>⚠️ High injury risk:</strong> Kneebars engage suddenly — there is very little warning before the joint is stressed. Tap immediately when caught, and release the moment you feel a tap.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Knee Bar",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is the kneebar legal in BJJ?",
+   "a": "In IBJJF gi competitions, kneebars are legal from brown belt and above. In no-gi IBJJF, they're allowed from adult blue belt and above. Rules vary by organization."
+  },
+  {
+   "q": "How do I defend against a kneebar?",
+   "a": "Prevent the hip-to-knee alignment by keeping your legs moving, never let them get perpendicular to your leg, and tap early — the kneebar has minimal warning time."
+  },
+  {
+   "q": "What is the best position to attack a kneebar from?",
+   "a": "The saddle (inside heel hook position) and top-of-guard-pass transitions offer the cleanest kneebar entries with good mechanical leverage."
+  },
+  {
+   "q": "How do I avoid getting my kneebar reversed?",
+   "a": "Maintain tight control of your opponent's hips and leg. Keep your hips up and away from their body to prevent them from bridging or turning into you. A strong grip on their ankle and shin is crucial."
+  },
+  {
+   "q": "What's the best way to finish a kneebar safely?",
+   "a": "The key is to apply pressure gradually and with control. Extend your hips while keeping their knee bent, creating a lever action. Always be ready to release the submission if your opponent taps."
+  },
+  {
+   "q": "When is a good time to transition to a kneebar?",
+   "a": "Kneebars are often set up from positions where you have control of your opponent's leg, such as from a failed leg lock attempt, from side control when they try to shrimp, or from guard when they attempt to pass."
+  }
+ ],
+ "videos": [
+  "6Rg0vq0i2x8"
+ ],
+ "related": [
+  "ankle-lock",
+  "bjj-straight-ankle-lock-finish",
+  "bjj-calf-slicer-guide",
+  "bjj-inside-heel-hook-guide",
+  "bjj-knee-bar-guide",
+  "knee-bar",
+  "knee-shield",
+  "knee-on-belly",
+  "bjj-knee-pick-guide",
+  "bjj-knee-on-belly-guide"
+ ],
+ "notes": {},
+ "source_sha1": "9872e9fa7d22e495d07e21cf108e8b29985737ff"
+}

@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "double-leg-takedown",
+ "lang": "en",
+ "title": "Double Leg Takedown BJJ: White Belt Biomechanics",
+ "description": "Master the Double Leg Takedown in BJJ. Precise biomechanical guide for white belts, covering execution, injury risks, drills, and counters.",
+ "noindex": false,
+ "h1": "Double Leg Takedown: A White Belt's Biomechanical Blueprint",
+ "category": [
+  "Takedown"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This technique initiates from a standing position, aiming to bring your opponent to the mat by securing both of their legs and driving forward.</p>",
+    "<p>White belts often struggle due to a lack of coordinated hip drive and a tendency to rely on upper body strength alone.</p>",
+    "<p>The key is to use your hips to initiate the lift and your legs to drive through the opponent's base, creating a powerful forward momentum.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Initiate with a slight forward lean, keeping your base wide (shoulder-width apart) and your knees bent. Your hips should be below your opponent's hips.</li><li>Secure a 'collar and elbow' grip: your lead hand grips their gi collar, and your rear hand grips their gi sleeve or wrist on the same side.</li><li>Step your lead leg forward, aiming to place your lead knee slightly outside and in front of your opponent's lead knee. Ensure your lead shin is perpendicular to the mat.</li><li>Simultaneously, drive your hips forward and down, lowering your center of gravity. Your torso should be tight against your opponent's torso.</li><li>Drive your lead leg backward and powerfully extend your rear leg, creating a scooping motion with your hips and driving your shoulder into their torso.</li><li>As you drive, lift your opponent's legs by extending your hips and straightening your legs, maintaining contact with your shoulder and chest.</li><li>Continue to drive forward, not upward, until your opponent is on the mat. Maintain your base and control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Lunging forward with straight legs: This can cause hyperextension of the knee joint, leading to ACL or MCL tears. The correct movement is to bend your knees and drive with your hips.</li><li>Grabbing too high on the torso or arms: This limits your ability to drive through their base and can lead to shoulder or elbow injuries from awkward leverage. Secure a collar and elbow grip for proper control.</li><li>Failing to drive forward, instead trying to lift straight up: This puts excessive strain on your lower back and can result in disc herniation. The biomechanically sound action is to drive your hips through their base.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo Shadow Drilling: Practice the steps without a partner, focusing on hip movement and leg drive. (10 reps)</li><li>Partner Static Position Drilling: With a compliant partner, practice the initial entry and grip acquisition. (10 reps)</li><li>Controlled Entry with Hip Drive: Partner offers minimal resistance, you practice the step, hip drive, and initial lift. (10 reps)</li><li>Driven Takedown with Minimal Resistance: Partner provides a slight brace, you execute the full double leg with forward drive. (20 reps, 25% resistance)</li><li>Controlled Takedown with Moderate Resistance: Partner actively defends but allows the takedown to be completed. Focus on maintaining control and drive. (30 reps, 50% resistance)</li><li>Live Rolling Application: Attempt the double leg takedown during live rolling, prioritizing safe execution and learning from attempts. (5 minutes, 75-90% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent exhibits a wide, stable base while standing, making them susceptible to a penetration step.</li><li>Opponent attempts to initiate a takedown themselves, creating an opening for a reactive double leg.</li><li>Opponent is leaning too far forward, presenting an easy target for your hips to get underneath theirs.</li><li>PRIMARY COUNTERS:</li><li>Whizzer (Overhook): If the opponent secures a collar grip and begins to penetrate, immediately secure an overhook on their lead arm and use your hips to angle away, preventing them from driving through.</li><li>Sprawl: As the opponent penetrates, quickly extend your hips backward and flatten your body to the mat, creating a barrier with your legs and preventing them from securing the leg grip.</li><li>Head Outside Single Leg Defense: If the opponent attempts a double leg but you manage to get your head to the outside of their penetration, you can often circle away and secure a single leg takedown yourself.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I try the double leg takedown?",
+   "a": "Knee pain during the double leg takedown often stems from lunging with straight legs or failing to drive your hips forward. This puts excessive shear force on your knee joint. Ensure you bend your knees deeply, keep your shin perpendicular to the mat upon penetration, and drive your hips forward and through your opponent, not just lifting upwards."
+  },
+  {
+   "q": "How do I perform a double leg takedown against a much bigger opponent?",
+   "a": "Against a larger opponent, the key is to use their size against them by getting lower and driving *through* them, not trying to lift them. Focus on a deep penetration step, ensuring your lead knee is outside their lead leg, and drive your shoulder into their sternum. Your forward momentum and hip drive become the primary force, rather than brute strength."
+  },
+  {
+   "q": "When is the best time to shoot for a double leg takedown in BJJ?",
+   "a": "The ideal time to shoot for a double leg is when your opponent's base is slightly compromised or when they are actively engaging in a forward posture, such as during a <a href=\"../en/guard-pass.html\">Guard Pass</a> attempt or when they are leaning in to attack. Avoid shooting when they have a very wide, stable stance or are actively posturing up, as this makes it harder to penetrate effectively."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "single-leg-takedown",
+  "osoto-gari",
+  "ankle-pick",
+  "harai-goshi",
+  "ippon-seoi-nage",
+  "guard-pass",
+  "snap-down"
+ ],
+ "notes": {},
+ "source_sha1": "bfd93832e0bd5abb752d9c5b51a6ab132452898b"
+}

@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-dlr-passing-counter",
+ "lang": "en",
+ "title": "De La Riva Passing Counter | BJJ App Wiki",
+ "description": "Counter De La Riva guard passes using proper timing, foot placement, and advanced defensive systems.",
+ "noindex": false,
+ "h1": "De La Riva Passing Counter",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Counter De La Riva guard passes using proper timing, foot placement, and advanced defensive systems. This comprehensive guide covers fundamental and advanced techniques used by elite competitors worldwide.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the foundational principles is essential for developing proficiency in this technique:</p>",
+    "<ul><li>Proper body positioning and weight distribution</li><li><strong>Grip</strong> control and hand placement sequencing</li><li>Hip movement and momentum generation</li><li>Timing and rhythm development</li><li><strong>Pressure</strong> management and control principles</li></ul>"
+   ]
+  },
+  {
+   "heading": "Technical Setup",
+   "id": null,
+   "blocks": [
+    "<p>Master the setup phase with attention to detail and precise positioning:</p>",
+    "<ul><li>Entry positioning and grip establishment</li><li>Control point development and sequencing</li><li>Pressure application and weight distribution</li><li>Transition mechanics and flow systems</li><li>Defense and counter-positioning strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Advanced Applications",
+   "id": null,
+   "blocks": [
+    "<p>Develop higher-level proficiency through advanced applications and combinations:</p>",
+    "<ul><li>Competition-proven combinations and sequences</li><li>Pressure-based control systems</li><li>Advanced grip variations and modifications</li><li><strong>No-gi</strong> adaptations and transitions</li><li>High-level timing and sensitivity development</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training and Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Build proficiency through structured training and deliberate <strong>drilling</strong>:</p>",
+    "<ul><li>Solo drilling progressions and exercises</li><li>Partner drilling systems and setups</li><li>Positional <strong>sparring</strong> protocols</li><li>Flow <strong>rolling</strong> and free sparring integration</li><li>Competition preparation strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes and Corrections",
+   "id": null,
+   "blocks": [
+    "<p>Avoid typical errors that limit effectiveness and create vulnerabilities:</p>",
+    "<ul><li>Improper body positioning and alignment</li><li>Inadequate grip control and hand placement</li><li>Incorrect weight distribution and pressure</li><li>Poor timing and rhythm development</li><li>Defensive vulnerabilities and counter-positioning</li></ul>",
+    "<p>Consistent practice of these techniques develops the muscle memory and sensitivity needed for reliable performance under pressure.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles' involve in this context?",
+   "a": "The core principles phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Technical Setup' involve in this context?",
+   "a": "The technical setup phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Advanced Applications' involve in this context?",
+   "a": "The advanced applications phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Training and Drilling' involve in this context?",
+   "a": "The training and drilling phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "Why do I feel like I'm losing my balance when I try to pass the De La Riva guard by stepping over their leg?",
+   "a": "You're likely losing balance because you're not maintaining a strong base and keeping your hips low; as you step over, your hips must remain anchored and aligned with your opponent's hips to prevent them from using the overhook to sweep you."
+  },
+  {
+   "q": "How can I prevent my opponent from hooking my leg so deeply when I'm trying to pass their De La Riva guard?",
+   "a": "To prevent the deep hook, focus on keeping your knee close to your chest as you enter, creating a tight wedge, and simultaneously use your free hand to control their hip or bicep, preventing them from extending their leg to secure the hook."
+  },
+  {
+   "q": "What's the best way to transition from a failed De La Riva pass attempt to a more dominant position without getting swept?",
+   "a": "If your pass is failing, immediately drive your hips down and forward, creating a strong base, and use your free hand to push their knee away while your passing leg pulls their leg across your body, allowing you to secure a side control or knee-on-belly position."
+  },
+  {
+   "q": "What is the main goal when countering De La Riva guard?",
+   "a": "The primary objective is to break the opponent's grips and control their legs to prevent them from sweeping or attacking. This often involves establishing a strong base and pressure to advance your position."
+  },
+  {
+   "q": "How do I prevent the opponent from re-establishing their De La Riva hook?",
+   "a": "Once you've broken the hook, immediately work to establish cross-face pressure and hip control. Keep your weight heavy and use your free leg to either step over or pin their attacking leg."
+  },
+  {
+   "q": "What are common mistakes beginners make when passing De La Riva?",
+   "a": "Beginners often try to rip the hook off with brute force, which can lead to losing balance or getting swept. They also tend to stand too upright, making them vulnerable to sweeps and leg entanglements."
+  }
+ ],
+ "videos": [
+  "jeSHE1-C55U"
+ ],
+ "related": [
+  "bjj-ashi-from-passing",
+  "bjj-back-step-pass",
+  "bjj-bullfighter-pass-guide",
+  "bjj-cartwheel-pass-technique",
+  "bjj-counter-leg-drag-pass",
+  "bjj-counter-pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "87de10ccf48da5234b4f7c74fdfd8254867b3178"
+}

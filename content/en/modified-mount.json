@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "modified-mount",
+ "lang": "en",
+ "title": "Modified Mount BJJ: White Belt Biomechanics",
+ "description": "Master Modified Mount in BJJ. Precise biomechanical guide for white belts, focusing on control, weight distribution, and injury prevention.",
+ "noindex": false,
+ "h1": "Modified Mount: A White Belt's Biomechanical Guide",
+ "category": [
+  "Position"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Modified <a href=\"../en/mount.html\">Mount</a> is a dominant control position achieved from the standard mount, offering superior leverage and pinning ability.</p>",
+    "<p>White belts often struggle by neglecting hip pressure and allowing their opponent to create space or bridge effectively.</p>",
+    "<p>The key insight is maintaining a low center of gravity and distributing weight directly over the opponent's sternum and hips.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From standard mount, secure both of your opponent's wrists with a \"palm-to-palm\" grip, thumbs pointing upwards.</li><li>Simultaneously, shift your hips forward and slightly to your left, creating a diagonal line from your hips to their shoulders.</li><li>Drive your sternum down onto their chest, initiating a \"smash\" pressure, forcing their upper body flat.</li><li>Bring your right knee (if hips are shifted left) closer to their hip bone, tucking your foot behind their thigh.</li><li>Extend your left leg straight along their side, with your foot planted firmly on the mat for base.</li><li>Ensure your hips are lower than their hips, creating a \"hip-to-hip\" connection.</li><li>Maintain your palm-to-palm grip, actively pulling their wrists towards your chest to prevent them from framing.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Gripping opponent's sleeves with hands only: This allows the opponent to easily pull their arms free, and can lead to wrist hyperextension injuries (ulnar/radial collateral ligament sprains) if the opponent forcefully pulls away while your wrist is trapped.</li><li>Allowing hips to float high: This gives the opponent room to bridge and escape, and can cause your knees to dig painfully into their ribs, potentially leading to rib contusions or fractures for the opponent, and strained hip flexors for you.</li><li>Forward pressure without hip connection: This leads to \"bouncing\" on the opponent, which is ineffective and can cause your own knee to buckle or twist, risking ACL or MCL tears.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo Hip Shift &amp; Grip Practice: From a seated position, practice shifting hips forward and to the side, maintaining palm-to-palm wrist grips. (50 reps, 0% resistance).</li><li>Partner Hip Shift &amp; Grip (No Movement): Partner lies on their back, you mount. Practice the hip shift and grip without applying pressure. (30 reps, 10% resistance).</li><li>Static Modified Mount Hold: Mount your partner and hold the Modified Mount position for 30 seconds, focusing on hip pressure and weight distribution. (5 sets, 25% resistance).</li><li>Slow Transition to Modified Mount: Start in standard mount, slowly transition to Modified Mount. Partner offers minimal resistance. (20 reps, 40% resistance).</li><li>Controlled Modified Mount Flow: Practice transitioning to Modified Mount and holding for 15 seconds, then returning to standard mount. Partner allows the transition. (15 reps, 50% resistance).</li><li>Live Rolling - Focus on Modified Mount: During rolling, actively look to achieve and maintain Modified Mount for at least 10 seconds per attempt. (5 minutes, 75% resistance).</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent is turtled or trying to bridge from standard mount.</li><li>Opponent's hips are flat on the mat and they are struggling to create frames.</li><li>You have established strong chest-to-chest pressure from standard mount.</li><li>PRIMARY COUNTERS:</li><li><strong>Hip Escape &amp; Frame:</strong> If the opponent attempts to establish Modified Mount, immediately shrimp your hips away and create a frame with your forearms between your chest and their hips. This breaks their connection and provides space to recover guard.</li><li><strong>Bridge &amp; Roll:</strong> If they are slow to secure their grip or their weight distribution is off, initiate a powerful bridge upwards, driving your hips into their chest while simultaneously attempting to roll them over your shoulder. This disrupts their base and can lead to a reversal.</li><li><strong>Elbow Push &amp; Knee Shield:</strong> As they shift their hips, use your elbow to push against their hip bone while bringing your knee up to create a shield between your body and theirs. This creates space and allows you to begin to untangle your legs and regain guard.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my opponent's arm get stuck when I try Modified Mount and my wrist hurts?",
+   "a": "This usually happens when you are using a \"palm-to-palm\" grip and your opponent forcefully pulls their arm outwards while you are driving forward. The force creates a shearing action on your wrist joint. To avoid this, ensure your grip is tight and your elbows are bent, absorbing some of the pull with your biceps. Also, maintain hip connection to prevent them from generating full leverage."
+  },
+  {
+   "q": "How do I achieve Modified Mount against a much bigger opponent?",
+   "a": "Against a larger opponent, your weight distribution is paramount. Focus on getting your hips significantly lower than theirs, almost touching the mat. Use your chest to actively smash their sternum down, preventing them from using their size to create upward pressure. Your palm-to-palm grip becomes even more critical for control; ensure it's tight and you are actively pulling their wrists into your chest."
+  },
+  {
+   "q": "When should I transition from standard mount to Modified Mount?",
+   "a": "The ideal time to transition is when you feel your opponent's hips are relatively flat and they are struggling to create significant upward pressure or bridge. If they are actively bridging or have their knees tucked to their chest, attempting Modified Mount can be premature and allow them to escape. Look for moments of stillness or when their weight is settled on their back."
+  }
+ ],
+ "videos": [
+  "0vCEly857xA"
+ ],
+ "related": [
+  "mount",
+  "back-mount",
+  "side-control",
+  "north-south",
+  "knee-on-belly",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "30848d875b73c1d7352461d80ac37d94643f62f5"
+}

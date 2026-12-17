@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-mastery-vs-breadth",
+ "lang": "en",
+ "title": "Mastery vs Breadth in BJJ",
+ "description": "Balancing depth of mastery versus breadth of technique knowledge",
+ "noindex": false,
+ "h1": "Mastery vs Breadth in BJJ",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers mastery vs breadth in bjj. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master mastery vs breadth in bjj through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Mastery Vs Breadth?",
+   "a": "Most practitioners develop functional competency with Mastery Vs Breadth within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Mastery Vs Breadth effective for beginners?",
+   "a": "Yes. Mastery Vs Breadth is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Mastery Vs Breadth?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Mastery Vs Breadth?",
+   "a": "BJJ is a linked system. Mastery Vs Breadth flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "Should I focus on mastering a few techniques or learn many BJJ techniques?",
+   "a": "As you progress, the debate between mastery and breadth becomes crucial. Focusing on mastering a few techniques allows for deeper understanding and execution, making them reliable in high-pressure situations. However, neglecting breadth can lead to predictable gameplay and vulnerabilities against opponents with a wider skillset."
+  },
+  {
+   "q": "When is the right time to shift from learning new techniques to mastering existing ones in BJJ?",
+   "a": "Generally, the transition occurs around the purple or brown belt level. At this stage, you should have a solid foundation of fundamental techniques. The focus then shifts to refining these core movements, understanding their nuances, and developing counters and variations."
+  },
+  {
+   "q": "How does mastering a technique make me a better BJJ player than knowing many techniques superficially?",
+   "a": "Mastery means you understand the 'why' and 'how' of a technique at a profound level, allowing you to adapt it to different body types, situations, and even to set up other attacks. This deep understanding translates to higher percentage success rates and the ability to troubleshoot when things go wrong, which is often more effective than a broad but shallow knowledge base."
+  },
+  {
+   "q": "As a complete beginner in BJJ, should I focus on learning a few techniques perfectly or try to learn as many different moves as possible?",
+   "a": "For white belts, prioritizing mastery of fundamental positions and a few core escapes/submissions is more effective. Focusing on a few techniques allows you to understand the precise body mechanics, like hip extension for bridging escapes or shoulder rotation for armbar defense, leading to deeper comprehension and better execution."
+  },
+  {
+   "q": "I'm struggling to make my techniques work in live rolling. Should I be drilling one move until it's perfect or learning more variations of common BJJ positions?",
+   "a": "Focus on drilling a few core techniques until you can execute them with proper biomechanics in dynamic situations, such as maintaining hip pressure for side control or creating space with your elbow and knee for guard retention. Learning too many variations without solidifying the fundamentals can lead to sloppy execution and a lack of understanding of the underlying principles."
+  },
+  {
+   "q": "When I try to learn new moves, they feel awkward and I don't understand why they work. Is it better to get really good at one specific sweep or learn a broad range of sweeps from different positions?",
+   "a": "It's more beneficial to develop a deep understanding of the biomechanics behind a few fundamental sweeps, like the technical stand-up sweep or the hip bump sweep, focusing on leveraging your body weight and generating momentum through hip movement. Trying to learn a broad range without mastering the core principles can lead to inefficient movements and a superficial understanding of how leverage is applied."
+  }
+ ],
+ "videos": [
+  "ST8Fo5KXMxQ"
+ ],
+ "related": [
+  "bjj-back-mastery-guide",
+  "bjj-guard-mastery-guide",
+  "bjj-mastery-concepts",
+  "bjj-mount-mastery-guide",
+  "bjj-passing-mastery-guide",
+  "bjj-takedown-mastery-guide"
+ ],
+ "notes": {},
+ "source_sha1": "9d42a1fd31a8b7a83caa172d98ce3fd86e0cdd8c"
+}

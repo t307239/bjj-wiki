@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-no-gi-fundamentals",
+ "lang": "en",
+ "title": "BJJ No-Gi Fundamentals: Grips, Guards and Submissions Without the Kimono | BJJ App Wiki",
+ "description": "Master BJJ no-gi fundamentals: wrist control, underhooks, body lock, submission chains and best guards for no-gi.",
+ "noindex": false,
+ "h1": "🩳 BJJ No-Gi Fundamentals",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ no-gi fundamentals: wrist control, underhooks, body lock, submission chains and best guards for no-gi.</p>",
+    "<p>No-gi BJJ removes the friction and grips of the gi, making movement faster and guard passing easier. Mastering no-gi requires understanding alternative grip systems, positional priorities and submission chains specific to no-gi.</p>"
+   ]
+  },
+  {
+   "heading": "No-Gi Grip Alternatives",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Gi Grip</th><th>No-Gi Alternative</th></tr><tr><td>Collar grip</td><td>Neck tie (overhook neck)</td></tr><tr><td>Sleeve grip</td><td>Wrist control</td></tr><tr><td>Both sleeves</td><td>Two-on-one (Russian grip)</td></tr><tr><td>Lapel control</td><td>Body lock / waist grip</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Best No-Gi Guards",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Butterfly guard:</strong> Inside hooks, arm drags and back takes — no grips needed.</li><li><strong>Single leg X (SLX):</strong> Leg entanglement with outside heel hook and kneebar.</li><li><strong>Half guard:</strong> Deep half and lockdown work in no-gi with wrist control replacing sleeve grip.</li><li><strong>Closed guard:</strong> Still effective but less controlling without collar grips.</li></ul>"
+   ]
+  },
+  {
+   "heading": "No-Gi Submission Priority",
+   "id": null,
+   "blocks": [
+    "<ul><li>Rear naked choke is the highest-percentage no-gi choke.</li><li>Guillotine (arm-in or arm-out) is the most common standing/guard submission.</li><li>Heel hooks are high-percentage where allowed — learn inside heel hook from the saddle position.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in No Gi Fundamentals",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the biggest difference between gi and no-gi BJJ?",
+   "a": "The absence of collar and sleeve grips changes everything. No-gi relies on wrist control, underhooks, overhooks and body lock control. Positions are less stable and transitions happen faster."
+  },
+  {
+   "q": "What guards work best in no-gi?",
+   "a": "Butterfly guard, single leg X (ashi garami), half guard, leg entanglement guards (50/50, saddle) and wrestling-based guards all work well in no-gi. Spider and lasso guard are gi-specific."
+  },
+  {
+   "q": "Do submissions change in no-gi BJJ?",
+   "a": "Chokes rely on arm and neck mechanics rather than collar grips. The rear naked choke, guillotine and arm triangle replace collar chokes. Leg locks become more important — heel hooks are available in many no-gi rule sets."
+  },
+  {
+   "q": "What are the most important concepts for BJJ no-gi fundamentals?",
+   "a": "Focus on grip fighting, establishing dominant positions like side control and mount, and understanding basic submissions like armbars and chokes. Movement and hip escapes are crucial for defense and creating opportunities."
+  },
+  {
+   "q": "How does no-gi differ from gi BJJ for beginners?",
+   "a": "Without the gi, grips are harder to establish and maintain, making positional control and body mechanics even more vital. Expect more slippery situations and a greater emphasis on wrestling-based movements and pressure."
+  },
+  {
+   "q": "What are common mistakes beginners make in no-gi?",
+   "a": "Over-reliance on grips that don't exist, neglecting hip movement for escapes, and not understanding how to use body weight effectively for control are frequent issues. Also, forgetting to keep their elbows in tight can lead to easy arm attacks."
+  }
+ ],
+ "videos": [
+  "qSF2WZ4zyqk"
+ ],
+ "related": [
+  "bjj-fundamentals-guide",
+  "bjj-gi-grip-fundamentals",
+  "bjj-leg-entanglement-fundamentals",
+  "bjj-no-gi-fundamentals-advanced",
+  "bjj-pressure-fundamentals",
+  "bjj-top-game-fundamentals"
+ ],
+ "notes": {},
+ "source_sha1": "cbb5c495e9fec09a130c2305d45bc1e1246db075"
+}

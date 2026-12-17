@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "straight-armbar",
+ "lang": "en",
+ "title": "Straight Armbar BJJ: White Belt Biomechanics",
+ "description": "Master the Straight Armbar with this precise, biomechanically accurate guide for BJJ white belts. Learn setup, execution, and common mistakes to avoid.",
+ "noindex": false,
+ "h1": "The Straight Armbar: A White Belt's Biomechanical Blueprint",
+ "category": [
+  "Joint Lock"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Straight <a href=\"../en/armbar.html\">Armbar</a> is a joint lock targeting the elbow, typically initiated from closed guard. Its goal is to hyperextend the opponent's elbow joint, forcing a submission.</p>",
+    "<p>White belts often fail by muscling the submission or not understanding the critical hip and shoulder mechanics. This leads to poor control and potential injury.</p>",
+    "<p>The key to a successful Straight Armbar is isolating the opponent's arm and using your hips to create leverage, not brute strength.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From closed guard, secure a high **collar grip** with your right hand on the opponent's left lapel, and your left hand on their left sleeve, near the wrist.</li><li>Shift your hips to your left, creating an angle. Your right knee should be slightly elevated, and your left foot planted firmly on their hip.</li><li>Untuck your right leg and swing it over the opponent's head, aiming to place your shin across their face.</li><li>As your right leg comes over, simultaneously bring your left leg up, trapping their left arm between your thighs. Your right shin should be perpendicular to their upper arm.</li><li>Your hips should now be perpendicular to the opponent's torso. Your right hip should be elevated, driving towards their head.</li><li>Control the opponent's wrist with your left hand, ensuring your palm is facing upwards and your thumb is pointing towards the ceiling.</li><li>Lean back, extending your hips upwards. Your chest should be driving towards their shoulder, and your legs should form a tight \"V\" shape around their trapped arm.</li><li>Maintain control of the wrist with your left hand. Your right arm should be extended, with your right hand gripping your own left wrist.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Incorrectly applying pressure before the arm is fully isolated: This can cause a **torn UCL (ulnar collateral ligament)** in the elbow due to premature valgus stress, especially if the opponent resists by bending their arm.</li><li>Squeezing legs too early or too wide: This allows the opponent to pull their arm out or create space, leading to a **shoulder dislocation** as you may pull their arm across their body at an unnatural angle.</li><li>Lifting hips without proper leg control: If your legs are not securely trapping the arm, the opponent can escape, and you might hyperextend your own elbow or shoulder trying to force the lock, risking **ligamentous strain**.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling of hip movement and leg swing over the head: 10 repetitions per side, 0% resistance.</li><li>Partner drilling of grip acquisition and hip angle shift: 10 repetitions per side, 0% resistance.</li><li>Partner drilling of leg over head and trapping the arm: 10 repetitions per side, 25% resistance (light, no defense).</li><li>Partner drilling of hip elevation and wrist control without submission attempt: 10 repetitions per side, 50% resistance.</li><li>Controlled submission attempts with verbal cueing: 5 repetitions per side, 75% resistance (opponent taps early).</li><li>Live rolling integration: Attempt the Straight Armbar from closed guard during rolling, 90% resistance.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent is posturing up from closed guard, creating space between your legs.</li><li>Opponent attempts to stack you from closed guard, bringing their weight forward.</li><li>Opponent frames with their hands on your hips, attempting to create distance.</li><li>PRIMARY COUNTERS:</li><li><strong>The \"Tower of Pisa\" Escape:</strong> If the opponent secures the arm and begins to lean back, they should extend their hips towards the opponent's head while keeping their feet connected. They then drive their hips forward and attempt to roll their opponent over their own shoulder, breaking the angle and escaping the lock.</li><li><strong>The \"Elbow Pull\" Defense:</strong> As the opponent begins to extend their hips, the defender must actively pull their elbow towards their own chest, trying to bend their arm. Simultaneously, they can attempt to drive their hips forward to create space and relieve pressure on the joint.</li><li><strong>The \"Head and Arm Trap\" Counter:</strong> If the opponent secures the arm but their hips are not yet aligned, the defender can attempt to drive their head into the opponent's chest and trap the opponent's free arm. This allows them to \"swim\" their free arm underneath the opponent's trapped arm and begin to \"bridge\" out, creating an escape opportunity.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to do a Straight Armbar?",
+   "a": "Wrist pain during the Straight Armbar is often caused by gripping the opponent's wrist too loosely or with the wrong orientation. Ensure your palm is facing upwards and your thumb is pointing towards the ceiling, creating a solid \"post\" with your forearm. If you are gripping the wrist with your palm facing down, you are putting your own wrist in a vulnerable hyperextended position."
+  },
+  {
+   "q": "How can I Straight Armbar a much bigger opponent from closed guard?",
+   "a": "Against a larger opponent, leverage is para<a href=\"../en/mount.html\">Mount</a>. Focus on creating a strong angle with your hips before initiating the arm isolation. Ensure your shin is firmly across their face, preventing them from posturing up. Drive your hips aggressively upwards towards their head, creating a fulcrum around their elbow. Do not try to match their strength; use your body weight and the mechanics of the joint lock."
+  },
+  {
+   "q": "When should I stop trying to finish the Straight Armbar and let go?",
+   "a": "You should immediately release the Straight Armbar submission if you feel your opponent's arm bending at an unnatural angle or if they are not tapping. The goal is to submit, not injure. If you are not getting the tap and the opponent is resisting effectively, it's often better to disengage and transition to another position or submission rather than risk damaging their elbow or your own."
+  }
+ ],
+ "videos": [
+  "8X6boV7a9DU"
+ ],
+ "related": [
+  "armbar",
+  "kimura",
+  "americana",
+  "omoplata",
+  "wrist-lock",
+  "closed-guard",
+  "bjj-white-belt-curriculum"
+ ],
+ "notes": {},
+ "source_sha1": "b55780642060b1b4d45d56a3d97470e7224bb800"
+}

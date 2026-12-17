@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-diet-nutrition",
+ "lang": "en",
+ "title": "BJJ Diet & Nutrition Guide for Grapplers | BJJ App Wiki",
+ "description": "Optimize your BJJ nutrition: what to eat before and after training, hydration, supplements, and how to fuel for competition without cutting weight unsafely.",
+ "noindex": false,
+ "h1": "🥗 BJJ Diet & Nutrition Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Optimize your BJJ nutrition: what to eat before and after training, hydration, supplements, and how to fuel for competition without cutting weight unsafely.</p>"
+   ]
+  },
+  {
+   "heading": "Nutrition Principles for BJJ",
+   "id": null,
+   "blocks": [
+    "<p>BJJ is a high-intensity, intermittent sport that demands both aerobic and anaerobic energy systems. Your nutrition strategy needs to fuel training, support recovery, maintain your competition weight, and sustain focus over long sessions and tournament days.</p>"
+   ]
+  },
+  {
+   "heading": "Macronutrient Basics for Grapplers",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Macro</th><th>Role in BJJ</th><th>Target (per day)</th></tr><tr><td>Protein</td><td>Muscle repair after hard rolling</td><td>1.6–2.2g per kg bodyweight</td></tr><tr><td>Carbohydrates</td><td>Primary fuel for explosive movements and endurance</td><td>3–5g/kg on training days</td></tr><tr><td>Fat</td><td>Hormone production, joint health, sustained energy</td><td>0.8–1.2g/kg</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Pre-Training Nutrition",
+   "id": null,
+   "blocks": [
+    "<h3>2–3 Hours Before Training</h3>",
+    "<p>This is the ideal window for a full meal. Include: lean protein + complex carbohydrates + minimal fat (fat slows digestion).</p>",
+    "<ul><li>Rice + chicken + vegetables</li><li>Sweet potato + salmon</li><li>Oats + eggs + banana</li></ul>",
+    "<h3>30–60 Minutes Before Training</h3>",
+    "<p>If you can't eat a full meal, a light snack works:</p>",
+    "<ul><li>Banana + small amount of peanut butter</li><li>Rice cake + honey</li><li>Small serving of Greek yogurt</li></ul>",
+    "<p><strong>⚠️ Don't train on empty:</strong> Fasted BJJ training can cause energy crashes mid-session, reduced reaction time, and impaired technique execution. Always eat something if training is within 4 hours of waking.</p>"
+   ]
+  },
+  {
+   "heading": "Post-Training Recovery Nutrition",
+   "id": null,
+   "blocks": [
+    "<p>The 30–60 minute window after training is the most important for recovery. Prioritize:</p>",
+    "<ul><li><strong>Protein:</strong> 20–40g within 60 minutes. Whey protein shake is the easiest option.</li><li><strong>Carbohydrates:</strong> Replenish glycogen — rice, fruit, or potatoes work well.</li><li><strong>Hydration:</strong> Rehydrate with water + electrolytes, not just plain water.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Hydration for BJJ",
+   "id": null,
+   "blocks": [
+    "<p>Dehydration of just 2% of body weight impairs strength, reaction time, and decision-making — all critical in BJJ. On training days:</p>",
+    "<ul><li>Drink 500ml water 2 hours before training.</li><li>Sip water during class if possible.</li><li>Rehydrate fully after training — weigh yourself before/after to measure sweat loss.</li><li>Urine color is a fast hydration check — pale yellow is good, dark yellow means drink more.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Competition Day Nutrition",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Timing</th><th>What to Eat</th></tr><tr><td>Night before</td><td>Normal meal — don't overeat. Familiar, easy-to-digest food.</td></tr><tr><td>Morning of (3+ hours before first match)</td><td>Rice + eggs + banana. No new foods.</td></tr><tr><td>Between matches</td><td>Banana, rice balls, electrolyte drink. Small portions only.</td></tr><tr><td>After competition</td><td>Reward meal — whatever you want. You earned it.</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Supplements Worth Considering",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Creatine monohydrate:</strong> 3–5g daily. Best-studied supplement for combat sports. Improves strength and power output.</li><li><strong>Protein powder (whey or plant):</strong> Convenient way to hit protein targets post-training.</li><li><strong>Electrolytes:</strong> Sodium, potassium, magnesium. Essential on heavy training days.</li><li><strong>Vitamin D + Magnesium:</strong> Most grapplers are deficient in both. Support recovery and sleep quality.</li><li><strong>Skip:</strong> Most pre-workouts, BCAAs (redundant if protein is adequate), testosterone boosters.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much protein does a BJJ athlete need?",
+   "a": "Aim for 1.6–2.2g of protein per kilogram of bodyweight per day. For a 75kg grappler, that's 120–165g protein daily. Prioritize whole food sources (chicken, fish, eggs, legumes) and use protein shakes as a convenient supplement when whole foods aren't available."
+  },
+  {
+   "q": "Should I train BJJ while intermittent fasting?",
+   "a": "You can, but performance will suffer for high-intensity sessions. Intermittent fasting works better for lighter technique classes than for hard sparring sessions. If you use IF, time your eating window so you've had a meal 2–3 hours before your training session."
+  },
+  {
+   "q": "What's the best diet for BJJ competition?",
+   "a": "There's no magic competition diet — the best approach is to eat what you've been eating in training (your body is adapted to it), avoid new foods the day before and day of competition, stay well hydrated, and eat small frequent meals on tournament day to maintain energy without bloating."
+  },
+  {
+   "q": "What are the best pre-workout foods for BJJ?",
+   "a": "Focus on easily digestible carbohydrates for quick energy, such as a banana, a small bowl of oatmeal, or a slice of whole-wheat toast. Avoid heavy fats or large amounts of protein right before training as they can slow digestion and lead to discomfort."
+  },
+  {
+   "q": "How much protein do I need for BJJ recovery?",
+   "a": "Aim for roughly 1.6 to 2.2 grams of protein per kilogram of body weight daily. This helps your muscles repair and rebuild after intense grappling sessions, so distribute your protein intake throughout the day."
+  },
+  {
+   "q": "Is it okay to eat junk food after BJJ training?",
+   "a": "While occasional treats are fine, relying on junk food for post-training recovery is counterproductive. Prioritize nutrient-dense foods like lean proteins, complex carbohydrates, and healthy fats to optimize muscle repair and energy replenishment."
+  }
+ ],
+ "videos": [
+  "6deDPi7Suvo"
+ ],
+ "related": [
+  "bjj-competition-diet-guide",
+  "bjj-nutrition-guide",
+  "bjj-diet-for-bjj",
+  "bjj-nutrition-science",
+  "bjj-nutrition-timing",
+  "bjj-competition-day-nutrition"
+ ],
+ "notes": {},
+ "source_sha1": "32f741e548d6fd647517998af52f2f9c63c53d45"
+}

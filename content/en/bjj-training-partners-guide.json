@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "slug": "bjj-training-partners-guide",
+ "lang": "en",
+ "title": "Being a Good Training Partner: Guide",
+ "description": "Learn how to be a good BJJ training partner — control, feedback, injury prevention.",
+ "noindex": false,
+ "h1": "Being a Good Training Partner: Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Control & Pressure Management",
+   "id": null,
+   "blocks": [
+    "<p>Use appropriate pressure for your partner's level. New white belts need light rolls to learn; advanced students can handle intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Ego Management",
+   "id": null,
+   "blocks": [
+    "<ul><li>Don't always win</li><li>Let people work techniques</li><li>Encourage learning over winning</li></ul>"
+   ]
+  },
+  {
+   "heading": "Safety First",
+   "id": null,
+   "blocks": [
+    "<p>Tap early when caught in submissions. Never crank submissions to prove a point. Protect joints and communicate discomfort immediately.</p>"
+   ]
+  },
+  {
+   "heading": "Feedback & Encouragement",
+   "id": null,
+   "blocks": [
+    "<p>Offer constructive feedback after <strong>rolling</strong>. Point out good techniques your partner used. Help them improve rather than compete.</p>"
+   ]
+  },
+  {
+   "heading": "Consistency",
+   "id": null,
+   "blocks": [
+    "<p>Show up regularly, warm up properly, and maintain good hygiene. A good training partner builds strong, supportive training environments.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Training Partners Guide?",
+   "a": "Most practitioners develop functional competency with Training Partners Guide within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Training Partners Guide effective for beginners?",
+   "a": "Yes. Training Partners Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Training Partners Guide?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Training Partners Guide?",
+   "a": "BJJ is a linked system. Training Partners Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What's the most important thing to remember when I'm new to BJJ?",
+   "a": "Your primary goal as a beginner is to learn safely and consistently. Focus on understanding the fundamental movements and concepts, and always tap early to avoid injury. Listen to your instructors and senior belts."
+  },
+  {
+   "q": "How do I avoid injuring my training partners?",
+   "a": "Always be mindful of your strength and speed, especially with newer partners. Control your movements, don't force submissions, and communicate if something feels wrong. Tapping is a sign of respect and intelligence, not weakness."
+  },
+  {
+   "q": "When should I go 'light' versus 'hard' in rolling?",
+   "a": "Generally, you should always aim for control and technique over brute force. 'Hard' rolling is usually reserved for specific situations, like competition training with a willing partner, and even then, safety should be paramount. For most training, focus on making your partner feel the pressure and position, not on overpowering them."
+  },
+  {
+   "q": "I keep getting elbow pain when I'm drilling the 'Being a Good Training Partner: Guide' techniques, what am I doing wrong biomechanically?",
+   "a": "Elbow pain often stems from hyperextending your arm when applying pressure or resisting. Ensure your elbow joint remains slightly bent and that you're using your core and shoulder musculature to drive through the movement, rather than solely relying on your elbow as a rigid lever."
+  },
+  {
+   "q": "How can I effectively practice 'Being a Good Training Partner: Guide' without getting completely squashed by a much larger training partner, especially when I'm a smaller white belt?",
+   "a": "Focus on creating frames with your forearms and elbows, keeping them tight to your body and perpendicular to your partner's pressure. Utilize your hips to shrimp and create space, and always aim to connect your shoulder blades to the mat to prevent them from being pinned and exploited."
+  },
+  {
+   "q": "When trying to escape from side control using the 'Being a Good Training Partner: Guide' principles, why do I feel like my neck is being crunched and how can I avoid it?",
+   "a": "Neck pain usually occurs when your head is allowed to be trapped against the mat or your partner's chest. Actively keep your chin tucked to your chest and use your forearm to create a wedge between your neck and your partner's shoulder or the mat, promoting a safe and effective escape."
+  }
+ ],
+ "videos": [
+  "DfIhDlN-G1k"
+ ],
+ "related": [
+  "bjj-adaptation-bjj",
+  "bjj-drilling-methodology",
+  "bjj-drilling-vs-rolling",
+  "bjj-flow-state-training",
+  "bjj-injury-prevention-training",
+  "bjj-travel-training",
+  "bjj-transfer-of-training",
+  "bjj-training-with-beginners",
+  "bjj-training-with-advanced",
+  "bjj-training-tips",
+  "bjj-training-schedule"
+ ],
+ "notes": {},
+ "source_sha1": "b12d4a20eb9c9df1800876a3be9185f6d0192cb9"
+}

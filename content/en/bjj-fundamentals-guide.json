@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-fundamentals-guide",
+ "lang": "en",
+ "title": "BJJ Fundamentals Guide: The Core Concepts Every Practitioner Must Master",
+ "description": "Master the core BJJ fundamentals — base, posture, frames, grips, leverage, and the positional hierarchy that governs all grappling.",
+ "noindex": false,
+ "h1": "BJJ Fundamentals Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Fundamentals are not beginner concepts — they're the foundation that advanced practitioners return to repeatedly because they underpin everything else. Understanding why techniques work is more valuable than knowing hundreds of individual moves.</p>"
+   ]
+  },
+  {
+   "heading": "Base and Posture",
+   "id": null,
+   "blocks": [
+    "<p>Base is your structural stability — resistance to being moved or toppled. Wide stance, low center of gravity, and weight distributed evenly builds base. Posture is your spinal alignment relative to your opponent. Good posture prevents choking, creates power, and allows effective movement. These two concepts solve more problems than any individual technique.</p>"
+   ]
+  },
+  {
+   "heading": "Frames and Levers",
+   "id": null,
+   "blocks": [
+    "<p>Frames are structural braces using your skeletal system to create and maintain distance or redirect force. A properly placed knee frame against a closing guard can hold a 250-pound opponent at bay. Understanding frames is understanding that BJJ is physics — bone structure and alignment, not muscle strength, determines effectiveness.</p>",
+    "<p><strong>💡 Fundamental Law:</strong> Leverage defeats strength. A bent joint can be straightened by your entire body weight; a straight joint can be bent by two fingers. Understanding joint mechanics is understanding submission defense and offense simultaneously.</p>"
+   ]
+  },
+  {
+   "heading": "Grips and Connection",
+   "id": null,
+   "blocks": [
+    "<p>The quality of your connection to your opponent determines the quality of everything else. Sleeve grips, collar grips, wrist grips — each has optimal positioning that maximizes control while minimizing energy expenditure. Grip fighting is often where matches are won before any technique begins.</p>"
+   ]
+  },
+  {
+   "heading": "The Positional Hierarchy",
+   "id": null,
+   "blocks": [
+    "<p>BJJ has a clear hierarchy of positions from worst to best: guard → half guard → side control → knee on belly → mount → back control. Understanding this hierarchy guides decision-making at every moment: always work toward a higher position, never give up a higher position unnecessarily. Submission attempts from lower positions are riskier; from higher positions, safer and more numerous.</p>"
+   ]
+  },
+  {
+   "heading": "Transitions and Connection",
+   "id": null,
+   "blocks": [
+    "<p>The space between positions is where most mistakes happen. Sharp transitions — moving quickly and maintaining connection through the transition — prevent opponents from recovering. Slow, disconnected transitions give space and time to re-guard, create frames, and escape.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do my arms get tired so quickly when I'm trying to learn basic BJJ escapes from the bottom position, like the shrimp or bridging?",
+   "a": "When escaping from the bottom, excessive tension in your arms and shoulders leads to rapid fatigue. Instead, focus on using your hips and legs to create space: actively drive your hips away from your opponent during the shrimp, and use your legs to generate upward force during the bridge, minimizing arm engagement."
+  },
+  {
+   "q": "How can I effectively maintain a stable base and prevent my opponent from passing my guard in BJJ Fundamentals Guide when I'm still a beginner?",
+   "a": "To maintain a stable base, keep your hips low and connected to the mat, forming a solid foundation. Utilize your legs to control your opponent's hips and posture by keeping your knees inside their hip line and actively engaging your hamstrings and glutes to drive them away."
+  },
+  {
+   "q": "What's the best way to apply a basic BJJ choke, like a cross-collar choke from mount, without hurting my own neck or using too much strength?",
+   "a": "For a cross-collar choke from mount, focus on controlling your opponent's head and shoulders with your arms and chest, not just your grip. Drive your hips down to create pressure, and use your body weight to cinch the choke by squeezing your elbows together and rotating your forearms inward, rather than relying solely on arm strength."
+  },
+  {
+   "q": "What is the main goal of the BJJ Fundamentals Guide?",
+   "a": "The BJJ Fundamentals Guide aims to introduce new practitioners to the core principles and essential techniques of Brazilian Jiu-Jitsu. It focuses on building a solid foundation in grappling, positional control, and basic submissions."
+  },
+  {
+   "q": "Why is it important to focus on fundamentals in BJJ?",
+   "a": "Mastering fundamentals is crucial for long-term success in BJJ. A strong understanding of basic movements, grips, and positions allows for efficient problem-solving and adaptation as you progress to more complex techniques."
+  },
+  {
+   "q": "What are some common mistakes beginners make when learning fundamentals?",
+   "a": "Common mistakes include neglecting proper posture, using too much strength instead of technique, and not understanding the importance of hip movement. Focusing on these elements early on will prevent bad habits from forming."
+  }
+ ],
+ "videos": [
+  "d1MqX3GwrO0"
+ ],
+ "related": [
+  "bjj-gi-grip-fundamentals",
+  "bjj-leg-entanglement-fundamentals",
+  "bjj-no-gi-fundamentals-advanced",
+  "bjj-no-gi-fundamentals",
+  "bjj-pressure-fundamentals",
+  "bjj-top-game-fundamentals"
+ ],
+ "notes": {},
+ "source_sha1": "2956864f4b8f7dfd759e8cf35b4aa7a0905198e3"
+}

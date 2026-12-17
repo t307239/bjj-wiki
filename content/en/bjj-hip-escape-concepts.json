@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "slug": "bjj-hip-escape-concepts",
+ "lang": "en",
+ "title": "BJJ Hip Escape Concepts: Shrimp, Bridge, and Frame Fundamentals | BJJ App Wiki",
+ "description": "Master BJJ hip escape concepts: shrimping, bridging, framing, and elbow-knee connection to escape bad positions and recover guard.",
+ "noindex": false,
+ "h1": "🔄 BJJ Hip Escape Concepts",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ hip escape concepts: shrimping, bridging, framing, and elbow-knee connection to escape bad positions and recover guard.</p>"
+   ]
+  },
+  {
+   "heading": "Hip Escapes: The Foundation of BJJ Defense",
+   "id": null,
+   "blocks": [
+    "<p>If you can move your hips, you can escape. Hip escapes are the single most important defensive movement in BJJ — everything from guard recovery to escaping mount flows from shrimping and bridging mechanics.</p>"
+   ]
+  },
+  {
+   "heading": "Core Hip Escape Movements",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Movement</th><th>Purpose</th><th>Key Cue</th></tr><tr><td>Shrimp (elbow-knee)</td><td>Create space, recover guard</td><td>Drive knee to elbow, hip away from opponent</td></tr><tr><td>Bridge (upa)</td><td>Break grips, reverse mount</td><td>Foot flat, explosive bridge to one side</td></tr><tr><td>Sit-out</td><td>Escape turtle, turn in</td><td>Rotate around inside arm</td></tr><tr><td>Roll (granby)</td><td>Escape leg attacks, leg drag</td><td>Shoulder roll, protect neck</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Framing: Create Space Before Escaping",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Frame on chin/neck:</strong> Prevents face smashing, creates hip space</li><li><strong>Frame on hip:</strong> Pushes opponent's weight off your hips</li><li><strong>Elbow-knee frame:</strong> Protects ribs from knee-on-belly crushing</li></ul>",
+    "<p><strong>💡 Pro Tip:</strong> Shrimp before they establish grips, not after. Proactive hip movement is 10× easier than reactive hip movement under weight.</p>"
+   ]
+  },
+  {
+   "heading": "The Elbow-Knee Connection",
+   "id": null,
+   "blocks": [
+    "<p>In every guard recovery, your goal is to connect your elbow to your knee on the same side. This closed structure protects your guard and prevents passes.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is shrimping in BJJ?",
+   "a": "Shrimping is the core defensive movement where you push off your feet, bridge your hips away from the opponent, and bring your knee toward your elbow to create space. It is the primary way to recover guard from bottom positions."
+  },
+  {
+   "q": "How do I escape mount using hip escapes?",
+   "a": "The bridge-and-roll (upa) uses explosive bridging to topple the opponent sideways when they overhook one arm. The elbow-knee escape shrimps out laterally to insert a knee and rebuild guard. Most mount escapes combine both movements."
+  },
+  {
+   "q": "Why are hip escapes so important in BJJ?",
+   "a": "All BJJ defense is based on hip movement. Without effective hip escapes, every bad position becomes permanent. Drilling shrimping and bridging until they are instinctive is one of the highest-value investments for any BJJ student."
+  },
+  {
+   "q": "What is the main purpose of a hip escape in BJJ?",
+   "a": "The primary goal of a hip escape, also known as a shrimp, is to create space between yourself and your opponent. This space is crucial for regaining guard, escaping bad positions like side control, or setting up sweeps and submissions."
+  },
+  {
+   "q": "How do I generate power for my hip escape?",
+   "a": "Power comes from the coordinated movement of your entire body, not just your hips. Push off the mat with your foot on the side you're moving towards, and simultaneously drive your hips away while keeping your knees tucked."
+  },
+  {
+   "q": "What are common mistakes beginners make with hip escapes?",
+   "a": "A common mistake is not creating enough space, often by keeping the knees too close to the chest. Another error is trying to move the hips without using the foot to push off the mat, which limits mobility and power."
+  }
+ ],
+ "videos": [
+  "D0rTw8IfJDE"
+ ],
+ "related": [
+  "bjj-back-escape-counter-guide",
+  "bjj-back-escape-guide",
+  "bjj-back-escape-roll-guide",
+  "bjj-back-escape-seat-belt-guide",
+  "bjj-back-escape-system",
+  "bjj-back-escape-to-turtle"
+ ],
+ "notes": {},
+ "source_sha1": "57217b1660fe4ea0192df90c58a67edded790a0b"
+}

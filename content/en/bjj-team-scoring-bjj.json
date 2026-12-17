@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "slug": "bjj-team-scoring-bjj",
+ "lang": "en",
+ "title": "Team Scoring in BJJ",
+ "description": "Understanding team scoring systems and team competition strategies",
+ "noindex": false,
+ "h1": "Team Scoring in BJJ",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers team scoring in bjj. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master team scoring in bjj through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Team Scoring Bjj?",
+   "a": "Most practitioners develop functional competency with Team Scoring Bjj within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Team Scoring Bjj effective for beginners?",
+   "a": "Yes. Team Scoring Bjj is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Team Scoring Bjj?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Team Scoring Bjj?",
+   "a": "BJJ is a linked system. Team Scoring Bjj flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How does team scoring work in BJJ tournaments?",
+   "a": "Team points are awarded based on the performance of individual competitors within a team. Wins by submission, points, or advantages all contribute to the team's overall score, with submissions typically earning the most points."
+  },
+  {
+   "q": "What are the main ways to earn points for my team?",
+   "a": "You earn points for your team by winning your individual matches. Different victory methods (submission, points, advantages, disqualification) award varying amounts of points to your team's total score."
+  },
+  {
+   "q": "Does my individual medal count for the team score?",
+   "a": "Yes, your individual medal is crucial for team scoring. Winning your division and placing high directly contributes points to your team's standing, often with gold medals being worth the most."
+  },
+  {
+   "q": "When we are competing in a Team Scoring in BJJ tournament, what's the most efficient way to maintain a dominant position like side control for a long time without getting tired?",
+   "a": "To maintain side control efficiently, focus on hip pressure by driving your hip bone into your opponent's solar plexus, keeping your weight distributed across their chest. Utilize your shoulder to pin their far arm across their body, creating a strong chest-to-chest connection that limits their ability to bridge or shrimp away."
+  },
+  {
+   "q": "During a Team Scoring in BJJ match, how can I effectively transition from a sweep to a submission without giving my opponent an opportunity to escape or recover guard?",
+   "a": "Immediately after executing a sweep, drive your hips forward and down to flatten your opponent, simultaneously bringing your chest to their chest to prevent them from reguarding. As you establish this dominant top position, use your shoulder and arm to secure a grip on their head or arm, initiating your chosen submission while maintaining constant pressure."
+  },
+  {
+   "q": "In Team Scoring in BJJ, when I'm trying to pass my opponent's guard, why do I feel like they can always push my head away and regain their guard, and what can I do biomechanically to stop this?",
+   "a": "Your opponent is likely pushing your head away because your base is too high and your head is too far forward, allowing them to create space with their hands on your forehead. To counter this, lower your hips, bring your chest closer to their body, and use your shoulder to drive into their chest or shoulder, preventing them from creating leverage to push your head."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-ibjjf-scoring-guide",
+  "bjj-points-scoring-guide",
+  "bjj-team-training",
+  "bjj-scoring-system",
+  "bjj-points-scoring-strategy"
+ ],
+ "notes": {},
+ "source_sha1": "f739e1ca7ee1a77e792ccc57c01c26aee774db7c"
+}

@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "slug": "bjj-no-gi-passing-guide",
+ "lang": "en",
+ "title": "No-Gi Passing Guide | BJJ App Wiki",
+ "description": "No-gi passing techniques: body fold, torreando, leg weave, and pressure passing systems.",
+ "noindex": false,
+ "h1": "No-Gi Passing Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers all aspects of no gi passing guide in Brazilian Jiu-Jitsu.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Understanding fundamentals and advanced principles</li><li>Practical applications in training and competition</li><li>Progressive development and skill building</li><li>Integration with other BJJ systems</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Recommendations",
+   "id": null,
+   "blocks": [
+    "<p>Consistent practice of these techniques will develop your skills and improve your overall BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Further Reading",
+   "id": null,
+   "blocks": [
+    "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in No Gi Passing Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
+    "<h3>Using Strength Over <strong>Technique</strong></h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
+    "<h3>Skipping <strong>Drilling</strong></h3>",
+    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn No Gi Passing Guide?",
+   "a": "Most practitioners develop functional competency with No Gi Passing Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is No Gi Passing Guide effective for beginners?",
+   "a": "Yes. No Gi Passing Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill No Gi Passing Guide?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to No Gi Passing Guide?",
+   "a": "BJJ is a linked system. No Gi Passing Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What's the most important principle for successful no-gi passing?",
+   "a": "The most crucial principle is maintaining a strong, dominant base and connection with your opponent. This means keeping your hips low, your weight distributed effectively, and your grips or pressure points consistently applied to prevent them from establishing their own guard or recovering."
+  },
+  {
+   "q": "How do I deal with leg locks when passing in no-gi?",
+   "a": "Prioritize controlling your opponent's hips and legs to prevent them from attacking your own legs. This often involves keeping your knees tucked, maintaining distance with your feet, and being ready to immediately counter or escape any submission attempts by clearing their legs."
+  },
+  {
+   "q": "What are some common mistakes beginners make when trying to pass no-gi guard?",
+   "a": "A common mistake is trying to force passes without establishing control, leading to them getting swept or submitting. Another frequent error is neglecting their base and posture, allowing the opponent to easily invert or create space to re-guard."
+  },
+  {
+   "q": "Why do I keep losing my balance when I try to pass the guard in No-Gi BJJ, especially against someone with strong grips?",
+   "a": "Your base is likely too narrow or your weight isn't distributed over your opponent's hips. To maintain balance, keep your hips low and your knees bent, creating a wide, stable base, and actively drive your weight forward and down through your chest into their hips, not just your hands."
+  },
+  {
+   "q": "How can I effectively break grips and pass the guard in No-Gi when my opponent is much larger and stronger than me?",
+   "a": "Focus on using leverage and momentum rather than pure strength. Instead of trying to rip their hands off, use your hips and core to create angles and off-balance them, then drive your chest into their hips to break their posture and create space to pass."
+  },
+  {
+   "q": "What's the best way to transition from a failed pass attempt in No-Gi without getting swept or giving up a dominant position?",
+   "a": "Immediately lower your hips and widen your base to regain a strong, stable posture, even if it means briefly returning to a defensive stance. Simultaneously, use your free limbs to either frame against their body or re-establish grips to prevent them from capitalizing on the transition and initiating a sweep."
+  }
+ ],
+ "videos": [
+  "isv_6Hd1Iac"
+ ],
+ "related": [
+  "bjj-ashi-from-passing",
+  "bjj-back-step-pass",
+  "bjj-bullfighter-pass-guide",
+  "bjj-cartwheel-pass-technique",
+  "bjj-counter-leg-drag-pass",
+  "bjj-counter-pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "33f747399be5322632f1dd12396fa23e01a20c6a"
+}

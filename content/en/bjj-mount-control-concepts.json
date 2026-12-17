@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "slug": "bjj-mount-control-concepts",
+ "lang": "en",
+ "title": "BJJ Mount Control: How to Hold and Attack from Mount | BJJ App Wiki",
+ "description": "Master BJJ mount control: high mount vs low mount, prevent escapes, advance to back, and attack with armbar, triangle, and chokes.",
+ "noindex": false,
+ "h1": "⬆️ BJJ Mount Control Concepts",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ mount control: high mount vs low mount, prevent escapes, advance to back, and attack with armbar, triangle, and chokes.</p>"
+   ]
+  },
+  {
+   "heading": "Mount: The Second Most Dominant Position",
+   "id": null,
+   "blocks": [
+    "<p>Mount is the most submission-rich top position in BJJ. Your opponent's entire game from bottom mount is defensive — your job is to maintain position, advance to high mount or back, and execute submissions under pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Mount Variations",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Mount Type</th><th>Position</th><th>Primary Attacks</th></tr><tr><td>Low mount</td><td>Hips at mid-torso</td><td>Americana, armbar, collar choke</td></tr><tr><td>High mount</td><td>Knees in armpits</td><td>Triangle, armbar, arm lock variations</td></tr><tr><td>S-mount</td><td>Leg over shoulder</td><td>Armbar, triangle (immediate finish threat)</td></tr><tr><td>Technical mount</td><td>Transition to back</td><td>Back take entry point</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Mount Retention Principles",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Post early:</strong> When they bridge, post your hand/foot before the bridge completes</li><li><strong>Low hips:</strong> Heavy hips eliminate space for the elbow-knee escape</li><li><strong>Advance constantly:</strong> Move toward high mount whenever they defend submissions</li></ul>",
+    "<p><strong>💡 Pro Tip:</strong> Use submission threats to advance mount. When they defend an armbar, their arms move away from the elbow-knee escape path — advance your hips higher.</p>"
+   ]
+  },
+  {
+   "heading": "Transitioning to Back from Mount",
+   "id": null,
+   "blocks": [
+    "<p>When they turn away to escape, follow with technical mount → seat belt → back control. Many high-level players prefer back over mount for the choke finishing rate.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I stop people escaping my mount?",
+   "a": "The two main mount escapes are bridge-and-roll and elbow-knee escape. Counter bridge-and-roll by posting a foot/hand when they bridge. Counter elbow-knee by keeping your hips low and heavy, eliminating the space to insert a knee."
+  },
+  {
+   "q": "Should I stay in mount or take the back?",
+   "a": "Both are excellent. Mount offers more submission variety; back control offers the highest submission rate (RNC). If your opponent turns to escape mount, follow them to back control. If they stay flat, attack from mount."
+  },
+  {
+   "q": "How do I advance from low mount to high mount?",
+   "a": "When they defend a submission by reaching for your arm or pushing, walk your knees up toward their armpits. Each defensive reaction is an opportunity to advance your hips. Make it a habit to inch forward after every submission attempt."
+  },
+  {
+   "q": "How do I stop my opponent from bridging out of mount?",
+   "a": "To prevent bridging, focus on maintaining tight hip pressure and keeping your weight distributed over their chest and shoulders. Use your knees to control their hips and try to keep your shins across their body, not just on the mat."
+  },
+  {
+   "q": "What are the most common mistakes when trying to maintain mount?",
+   "a": "Common mistakes include being too high on the chest, allowing the opponent to create space for their hips, or having your knees too far apart, which gives them room to shrimp. Also, don't let your arms get trapped by their legs."
+  },
+  {
+   "q": "How do I transition from mount to other dominant positions?",
+   "a": "Once you have solid mount control, you can look to transition to submissions like armbars or kimuras, or to other dominant positions like S-mount for further control or to set up other attacks. Always maintain pressure and control during transitions."
+  }
+ ],
+ "videos": [
+  "_1CrMowmTwc"
+ ],
+ "related": [
+  "back-mount",
+  "bjj-arm-triangle-from-mount",
+  "bjj-armbar-from-mount-details",
+  "bjj-armbar-from-mount-guide",
+  "bjj-back-to-mount-transition",
+  "bjj-cross-collar-from-mount"
+ ],
+ "notes": {},
+ "source_sha1": "38390ac5e0072afed902a637da8c6fdbe4c4b55a"
+}

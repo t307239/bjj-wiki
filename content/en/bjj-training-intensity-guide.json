@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "slug": "bjj-training-intensity-guide",
+ "lang": "en",
+ "title": "BJJ Training Intensity: Managing Effort for Long-Term Progress | BJJ App Wiki",
+ "description": "Learn how to calibrate BJJ training intensity through periodization, flow rolling vs.",
+ "noindex": false,
+ "h1": "BJJ Training Intensity Management",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 3,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<h4>🥋 Training MethodologyWhite Belt+</h4>",
+    "<p>Learn how to calibrate BJJ training intensity through periodization, flow rolling vs. hard drilling, and managing fatigue to maximize long-term improvement without injury.</p>",
+    "<p>Training intensity is one of the most misunderstood aspects of BJJ development. Many beginners go too hard all the time; experienced practitioners learn to modulate intensity for maximum long-term gains.</p>"
+   ]
+  },
+  {
+   "heading": "The Intensity Spectrum",
+   "id": null,
+   "blocks": [
+    "<p>BJJ training exists on a spectrum from pure flow to maximum competition effort:</p>",
+    "<ol><li><strong>Solo drilling (0% intensity)</strong> — Pure technique repetition, no resistance</li><li><strong>Flow rolling (30-40%)</strong> — Cooperative movement, technique focus, light resistance</li><li><strong>Positional drilling (50-60%)</strong> — Resistance in specific positions, problem-solving</li><li><strong>Hard sparring (70-85%)</strong> — Competitive training, full resistance but controlled</li><li><strong>Competition simulation (90-100%)</strong> — Full intensity, used sparingly</li></ol>"
+   ]
+  },
+  {
+   "heading": "Why Flow Rolling Matters",
+   "id": null,
+   "blocks": [
+    "<p>Flow rolling allows you to practice transitions and combinations at a speed where your brain can process and learn. High-intensity sparring moves too fast for many technique improvements to occur.</p>",
+    "<ul><li>Use flow rolling to experiment with new techniques</li><li>Try positions that feel uncomfortable when going hard</li><li>Focus on movement quality, not winning</li></ul>"
+   ]
+  },
+  {
+   "heading": "Weekly Intensity Distribution",
+   "id": null,
+   "blocks": [
+    "<p>A well-structured BJJ week might look like:</p>",
+    "<ul><li><strong>Monday:</strong> Technical drilling + light flow rolling (30-40%)</li><li><strong>Wednesday:</strong> Positional rounds + medium sparring (60-70%)</li><li><strong>Friday:</strong> Hard sparring rounds (75-85%)</li><li><strong>Saturday:</strong> Open mat — mixed intensity based on partners</li></ul>"
+   ]
+  },
+  {
+   "heading": "Signs You Are Training Too Hard",
+   "id": null,
+   "blocks": [
+    "<ul><li>Joint pain that persists between sessions</li><li>Dreading training sessions</li><li>Plateau or regression in technique quality</li><li>Frequent illness (suppressed immune system)</li><li>Sleep disturbances after evening training</li></ul>"
+   ]
+  },
+  {
+   "heading": "Periodization for BJJ",
+   "id": null,
+   "blocks": [
+    "<p>Periodization means planned variation in training load over weeks or months to optimize performance and recovery:</p>",
+    "<ul><li><strong>Base phase:</strong> 3-4 weeks of moderate volume, technique focus</li><li><strong>Build phase:</strong> 3-4 weeks of increasing intensity</li><li><strong>Peak phase:</strong> 1-2 weeks of high intensity (pre-competition)</li><li><strong>Recovery phase:</strong> 1 week of light drilling and rest</li></ul>"
+   ]
+  },
+  {
+   "heading": "Adjusting Intensity by Injury Status",
+   "id": null,
+   "blocks": [
+    "<ul><li>Active injury: technical drilling only, avoid positions that stress the injury</li><li>Recovering: flow rolling with trusted partners who understand your limitations</li><li>Healthy: full program with planned hard days</li></ul>",
+    "<p>PR</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How can I avoid getting too tired during BJJ rolling?",
+   "a": "Focus on conserving energy by using efficient movements and avoiding unnecessary exertion. Breathe deeply and consistently, and try to stay relaxed even when in a difficult position."
+  },
+  {
+   "q": "What's the difference between training hard and training smart in BJJ?",
+   "a": "Training hard means pushing your physical limits, while training smart involves focusing on technique, strategy, and recovery. Smart training leads to consistent progress and injury prevention, whereas only hard training can lead to burnout."
+  },
+  {
+   "q": "How do I know if I'm going too hard in BJJ training?",
+   "a": "If you're consistently gassing out quickly, experiencing excessive soreness that hinders your next session, or feeling mentally drained, you're likely pushing too hard. Listen to your body and adjust your intensity accordingly."
+  },
+  {
+   "q": "Why do I feel so gassed out and my muscles burn after only a few minutes of rolling in BJJ, even when I'm not trying to submit anyone?",
+   "a": "This often stems from excessive isometric muscle contractions to maintain positions and resist movement, which depletes ATP stores rapidly without efficient oxygen replenishment. Focus on maintaining structural integrity through skeletal alignment rather than brute muscular force, and utilize controlled breathing to maximize oxygen intake and CO2 expulsion."
+  },
+  {
+   "q": "How can I conserve energy when someone much bigger and stronger than me is trying to control me in BJJ, and I feel like I'm just struggling and tiring myself out?",
+   "a": "Instead of directly opposing their strength with your own, focus on creating angles and disrupting their base by shifting your weight and hips. Utilize your smaller frame to create leverage points, such as framing with your arms and legs against their joints or torso to break their posture and create space, rather than engaging in a static strength battle."
+  },
+  {
+   "q": "I'm finding that when I try to apply techniques in BJJ, I'm either too slow or I expend too much energy and get tired before I can even finish the move. What am I doing wrong biomechanically?",
+   "a": "This is likely due to inefficient movement patterns and unnecessary muscle tension. Focus on generating power from your core and hips through rotational movements, and ensure your limbs are moving in a fluid, connected manner rather than in isolation. Practice isolating the specific joint actions and body mechanics of each technique at a slow pace to build muscle memory and efficiency."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-adaptation-bjj",
+  "bjj-drilling-methodology",
+  "bjj-drilling-vs-rolling",
+  "bjj-flow-state-training",
+  "bjj-injury-prevention-training",
+  "bjj-travel-training",
+  "bjj-transfer-of-training",
+  "bjj-training-with-beginners",
+  "bjj-training-with-advanced",
+  "bjj-training-tips",
+  "bjj-training-schedule"
+ ],
+ "notes": {},
+ "source_sha1": "451a76c47bc4b7f1d1a39571b016873e09cb5f61"
+}

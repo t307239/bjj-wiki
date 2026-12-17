@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "slug": "bjj-knee-injury-prevention",
+ "lang": "en",
+ "title": "BJJ Knee Injury Prevention Guide | ACL, MCL & Meniscus Protection",
+ "description": "Comprehensive knee injury prevention for BJJ athletes. Protect your ACL, MCL, and meniscus with targeted exercises, safe training practices, and recovery...",
+ "noindex": false,
+ "h1": "BJJ Knee Injury Prevention Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 5,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Knee injuries are among the most common and career-threatening injuries in BJJ. This guide provides strategies to train safely while minimizing knee injury risk.</p>"
+   ]
+  },
+  {
+   "heading": "Common BJJ Knee Injuries",
+   "id": null,
+   "blocks": [
+    "<p>See the comprehensive guide at <a href=\"https://wiki.bjj-app.net/en/bjj-knee-injury-prevention.html\">BJJ Wiki</a> for full details on Common BJJ Knee Injuries.</p>"
+   ]
+  },
+  {
+   "heading": "ACL Protection Strategies",
+   "id": null,
+   "blocks": [
+    "<p>See the comprehensive guide at <a href=\"https://wiki.bjj-app.net/en/bjj-knee-injury-prevention.html\">BJJ Wiki</a> for full details on ACL Protection Strategies.</p>"
+   ]
+  },
+  {
+   "heading": "Safe Leg Lock Training",
+   "id": null,
+   "blocks": [
+    "<p>See the comprehensive guide at <a href=\"https://wiki.bjj-app.net/en/bjj-knee-injury-prevention.html\">BJJ Wiki</a> for full details on Safe Leg Lock Training.</p>"
+   ]
+  },
+  {
+   "heading": "Knee Strengthening Exercises",
+   "id": null,
+   "blocks": [
+    "<p>See the comprehensive guide at <a href=\"https://wiki.bjj-app.net/en/bjj-knee-injury-prevention.html\">BJJ Wiki</a> for full details on Knee Strengthening Exercises.</p>"
+   ]
+  },
+  {
+   "heading": "Return to Training After Knee Injury",
+   "id": null,
+   "blocks": [
+    "<p>See the comprehensive guide at <a href=\"https://wiki.bjj-app.net/en/bjj-knee-injury-prevention.html\">BJJ Wiki</a> for full details on Return to Training After Knee Injury.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Knee Injury Prevention?",
+   "a": "Most practitioners develop functional competency with Knee Injury Prevention within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Knee Injury Prevention effective for beginners?",
+   "a": "Yes. Knee Injury Prevention is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Knee Injury Prevention?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Knee Injury Prevention?",
+   "a": "BJJ is a linked system. Knee Injury Prevention flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What are the most common BJJ knee injuries?",
+   "a": "The most common BJJ knee injuries are MCL and ACL tears, meniscus tears, and patellar tendonitis. These often occur from hyperextension, twisting forces, or direct impact during grappling."
+  },
+  {
+   "q": "How can I protect my knees when drilling BJJ?",
+   "a": "Always warm up thoroughly, focusing on dynamic stretching for the hips and knees. Ensure proper technique, avoid forcing movements, and communicate with your training partners about pressure and control."
+  },
+  {
+   "q": "What should I do if I feel pain in my knee during BJJ?",
+   "a": "Immediately stop the movement and assess the pain. If it's sharp or significant, cease training and consider seeing a medical professional. For mild discomfort, rest and ice are often recommended."
+  },
+  {
+   "q": "What is the most common way white belts injure their knees during BJJ rolling and how can I avoid it?",
+   "a": "The most common knee injury for white belts is a hyperextension or twisting of the knee, often occurring when defending leg locks or during scrambles. To prevent this, actively keep your knees bent and slightly tucked towards your hips when on the bottom, and avoid straightening your legs completely when pressure is applied or when moving explosively."
+  },
+  {
+   "q": "How can I protect my knees when someone is trying to pass my guard with a knee slide, and what specific body movements should I focus on?",
+   "a": "When facing a knee slide pass, keep your hips mobile and actively use your legs to create frames, pushing your opponent's knee away with your shin and foot. Maintain a slight bend in your knees to absorb pressure and avoid locking them out, which makes them vulnerable to twisting forces."
+  },
+  {
+   "q": "When I'm in a bad position and need to escape, what specific knee positioning should I adopt to minimize the risk of injury during rapid movements?",
+   "a": "During escapes, prioritize keeping your knees bent and your feet active, creating a stable base rather than stiffening your legs. This allows for controlled absorption of impact and prevents your knee joint from being forced into awkward, injurious angles during dynamic shifts in body weight."
+  }
+ ],
+ "videos": [
+  "TevEvK8UOAE"
+ ],
+ "related": [
+  "ankle-lock",
+  "bjj-straight-ankle-lock-finish",
+  "bjj-calf-slicer-guide",
+  "bjj-inside-heel-hook-guide",
+  "bjj-outside-heel-hook-guide",
+  "bjj-injury-prevention-guide",
+  "bjj-injury-prevention",
+  "bjj-injury-prevention-training",
+  "knee-shield",
+  "knee-on-belly",
+  "knee-bar"
+ ],
+ "notes": {},
+ "source_sha1": "de09d261c44786241bc770aab24931391d81f88c"
+}

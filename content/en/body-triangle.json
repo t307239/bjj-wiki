@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "body-triangle",
+ "lang": "en",
+ "title": "Body Triangle BJJ: White Belt Biomechanics & Drills",
+ "description": "Master the BJJ Body Triangle with precise biomechanical breakdowns, injury prevention tips, and progressive drills for white belts.",
+ "noindex": false,
+ "h1": "Body Triangle: A White Belt's Biomechanical Guide",
+ "category": [
+  "Position"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Body Triangle is a control position often initiated from <a href=\"../en/closed-guard.html\">Closed Guard</a>, aiming to restrict the opponent's hip movement and create leverage for submissions. White belts often struggle by creating tension in the wrong places, leading to loss of control and potential injury. The key insight is using your hips to actively \"hug\" the opponent's torso, creating a powerful, stable frame.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From closed guard, secure your opponent's hips with your legs, ensuring your knees are slightly wider than shoulder-width apart.</li><li>Untuck your right leg and swing it over your opponent's left shoulder, aiming to place your right foot on your own left shin.</li><li>Ensure your right shin is pressed firmly against your opponent's left side, with your right knee driving towards their right hip.</li><li>Bring your left leg across your opponent's back, tucking your left foot behind your right knee.</li><li>Lock your ankles by pressing your right foot into your left shin, creating a figure-four shape around your opponent's torso.</li><li>Actively squeeze your thighs together, driving your hips forward and upward to create a \"hug\" around their midsection.</li><li>Maintain head and arm control, preventing them from posturing up or turning into you.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Extending your legs straight and attempting to \"lock\" with minimal hip pressure: This strains your knee ligaments (ACL/MCL) as they are forced into hyperextension, and allows the opponent to easily \"stack\" you.</li><li>Gripping your own shin with your foot instead of pressing it into your own calf: This creates a loose connection, allowing the opponent to create space by shrugging their shoulders, potentially leading to a neck crank if your head is not controlled.</li><li>Trying to \"pull\" the opponent down with arm grips without hip engagement: This compromises your base and can lead to your hips being lifted or your guard being passed, risking shoulder impingement from awkward arm positioning.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the leg movement and locking mechanism without a partner, focusing on smooth transitions and proper ankle lock. (10 reps per side)</li><li>Partner drill (0% resistance): Partner stands passively; you practice entering the Body Triangle and establishing the lock. (5 reps per side)</li><li>Partner drill (25% resistance): Partner offers minimal resistance to the entry, allowing you to focus on the hip drive and squeeze. (5 reps per side)</li><li>Partner drill (50% resistance): Partner attempts to create space by shrugging or turning slightly; you practice maintaining the lock and hip pressure. (5 reps per side)</li><li>Partner drill (75% resistance): Partner actively tries to break the Body Triangle by shrugging, bridging, or turning. (3 reps per side)</li><li>Live rolling (90% resistance): Implement the Body Triangle in a controlled roll, focusing on maintaining the position and setting up submissions. (2 minutes)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is postured up in your closed guard and you have an opportunity to \"hug\" their torso.</li><li>As a transition from closed guard when your opponent attempts to \"stack\" pass.</li><li>To create a stable platform for transitioning to submissions like triangle chokes or armbars from guard.</li><li>PRIMARY COUNTERS:</li><li>\"Stack\" and \"Hip Escape\": Opponent stacks their weight onto your hips, then hip escapes to their right (if you have them in a right-side body triangle), creating space to peel your legs off.</li><li>\"Knee to Chest\" and \"Walk Back\": Opponent drives their knee into your chest and walks their hips away, creating space to turn and face you.</li><li>\"Elbow Push and Turn\": Opponent uses their elbow to push against your hip or thigh, creating leverage to create space and turn into you.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my hip hurt when I try to lock the Body Triangle?",
+   "a": "Your hip pain is likely due to trying to force the lock without proper hip rotation and flexibility. Instead of jamming your shin directly into your own calf, focus on rotating your hip outwards and allowing your foot to gently rest on your shin. The \"hug\" should come from squeezing your thighs and driving your hips forward, not from a rigid, forced lock that strains your joint."
+  },
+  {
+   "q": "How can I use the Body Triangle against a much bigger opponent?",
+   "a": "Against a bigger opponent, the Body Triangle becomes about leverage and control, not raw squeezing power. Focus on getting your hips underneath their torso as much as possible, creating a tight \"hug\" by squeezing your thighs. Use your head to control their posture and prevent them from driving their weight directly down on you. Aim to use it as a platform to initiate submissions that exploit their size, like <a href=\"../en/triangle-choke.html\">Triangle Choke</a>s."
+  },
+  {
+   "q": "When should I abandon the Body Triangle if it's not working?",
+   "a": "You should abandon the Body Triangle when your opponent has successfully created significant space by shrugging their shoulders, bridging effectively, or turning into you. If you feel your legs becoming too extended or your hips are being lifted excessively, it's a sign the lock is compromised. Immediately transition to a more stable guard position like closed guard or <a href=\"../en/butterfly-guard.html\">Butterfly Guard</a> to avoid being swept or having your guard passed."
+  }
+ ],
+ "videos": [
+  "-2ei5smf_SA"
+ ],
+ "related": [
+  "mount",
+  "back-mount",
+  "side-control",
+  "north-south",
+  "knee-on-belly",
+  "closed-guard",
+  "triangle-choke",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "52e4bc53701f3aa845f4d9fccd5b9206e3e0d98e"
+}

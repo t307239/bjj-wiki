@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "slug": "quarter-guard",
+ "lang": "en",
+ "title": "Quarter Guard in BJJ: Escapes, Sweeps & Attacks | BJJ App Wiki",
+ "description": "Complete guide to the Quarter Guard position in BJJ — what it is, how to escape, sweep, and attack from it, and why it matters for both guard players and...",
+ "noindex": false,
+ "h1": "Quarter Guard",
+ "category": [
+  "Guard Position",
+  "All Levels",
+  "Gi & No-Gi"
+ ],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The <strong>Quarter Guard</strong> is a common transitional position in BJJ and grappling that occurs when a guard player's half guard has been partially passed — the passer has cleared one leg but the guard player retains a foot or ankle hook on the passer's lower leg. Understanding quarter guard is essential for both the bottom and top player: the passer must complete the pass cleanly, while the guard player must recover guard, create a sweep, or attack a leg lock before being fully passed.</p>"
+   ]
+  },
+  {
+   "heading": "What Is Quarter Guard?",
+   "id": null,
+   "blocks": [
+    "<p>Quarter guard occurs when you are playing <a href=\"half-guard.html\">half guard</a> and your opponent has partially passed — they have cleared one of your legs and their hip or chest is beginning to flatten you out. You retain a single hook (foot or ankle) on their far leg, creating a \"quarter\" of the original guard entanglement.</p>",
+    "<p>It is inherently a precarious position for the bottom player. The top player has significant upper body and hip control. The bottom player must act quickly: either recover to half guard, attempt a sweep, or transition to a leg entanglement.</p>",
+    "<p>Quarter guard appears constantly in competitive grappling — most half guard passes go through quarter guard before completion. Mastering the transitions from this position is a high-leverage skill.</p>"
+   ]
+  },
+  {
+   "heading": "Position Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>In quarter guard, the bottom player typically has one ankle or foot hook around the passer's far knee or ankle. The passer is angled across the bottom player's body — their hip is past the bottom player's near hip, but the hook prevents flat completion of the pass.</p>",
+    "<p>The bottom player's near-side arm is usually trapped or pressured. Framing on the passer's hip or thigh with the far-side arm is essential to create space. The bottom player's head should be turned away from the passer to prevent the passer from using head control to flatten them.</p>"
+   ]
+  },
+  {
+   "heading": "Bottom Player: Escapes & Sweeps",
+   "id": null,
+   "blocks": [
+    "<h3>Re-Guard Recovery (Half Guard)</h3>",
+    "<p>The primary goal from quarter guard is to re-establish half guard. Use a hip escape (shrimp) toward the trapped hook side. As you create space, re-insert the top leg back into a full half guard hook. Once both legs are engaged, you've recovered guard successfully.</p>",
+    "<h3>Electric Chair / Dogfight Transition</h3>",
+    "<p>If you can get your hook deep (into the crook of their knee), look to come up on your near-side elbow to the dogfight position — this is the gateway to the electric chair sweep, back-take, or half guard sweeps.</p>",
+    "<h3>Quarter Guard Leg Lock Entry</h3>",
+    "<p>From quarter guard, your hook leg is already entangled with the passer's far leg. If the passer's leg alignment is favorable, you can transition directly into a heel hook entry by rotating your hips under them and capturing their knee in an outside ashi garami configuration. This is legal in advanced adult divisions (no-gi) and increasingly used in competition.</p>",
+    "<h3>Back Roll Sweep</h3>",
+    "<p>When the passer is heavy on top and pushing forward, use their pressure against them: curl your top knee in, use your far-side arm to post on the mat behind you, and roll backward to take top position. This works best when the passer is base-heavy and not protecting their far side.</p>"
+   ]
+  },
+  {
+   "heading": "Top Player: Passing Through Quarter Guard",
+   "id": null,
+   "blocks": [
+    "<h3>Hip Smash (Flatten &amp; Step Over)</h3>",
+    "<p>Drive your hip into the bottom player's hip to flatten them, then step your trapped leg free by lifting the knee and circling it over the hook. Secure side control immediately after clearing the hook.</p>",
+    "<h3>Knee Slide Completion</h3>",
+    "<p>If already in a knee slice position, continue driving the knee across their thigh to break the hook. Use your gripping arm to push their knee down while driving your hip to the mat.</p>",
+    "<h3>Cartwheel Pass</h3>",
+    "<p>Advanced passers use a cartwheel or leg drag over the bottom player's legs to clear the quarter guard hook quickly and arrive in side control on the other side before the guard player can react.</p>"
+   ]
+  },
+  {
+   "heading": "Leg Lock Opportunities",
+   "id": null,
+   "blocks": [
+    "<p>Quarter guard is a natural entry point for leg locks in no-gi grappling. The bottom player's hook already puts them in early ashi garami alignment. From quarter guard, transitions to:</p>",
+    "<ul><li><a href=\"inside-heel-hook.html\">Inside Heel Hook</a> — rotate under the passer's body, capture the heel in ashi garami.</li><li><a href=\"outside-heel-hook.html\">Outside Heel Hook</a> — if the passer's far leg is exposed, go to 411/saddle.</li><li><a href=\"kneebar.html\">Kneebar</a> — if the passer straightens their leg to step over, catch the hyperextension.</li></ul>",
+    "<p>In gi competition below brown belt, heel hooks are not available, so quarter guard leg entries should focus on the back take or guard recovery instead.</p>",
+    "<h3>⚡ Training Tips</h3>",
+    "<ul><li>Drill the quarter guard hip escape daily — re-guarding is the most important skill from this position.</li><li>When passing half guard, always be aware of the quarter guard moment — have your \"step over\" ready before the hook engages.</li><li>In no-gi, never ignore the quarter guard leg lock threat from the bottom player. Stay stacked and angled.</li><li>Study deep half guard — many deep half guard players use quarter guard as an intermediate step.</li><li>From the top: posting your hand on the mat to the inside of the bottom player's hook gives you base to break the hook safely.</li></ul>",
+    "<h4>📍 Track Your Progress</h4>",
+    "<h4>Mark this technique as learned in your BJJ Skill Tree</h4>",
+    "<p><a href=\"../en/skill-tree.html\">🌳 Open Skill Tree →</a></p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is quarter guard the same as half guard?",
+   "a": "No. Half guard means both your legs are entangling one of your opponent's legs. Quarter guard means you only have a single foot or ankle hook on their far leg — the pass is partially complete. Quarter guard is generally a worse position for the bottom player than half guard."
+  },
+  {
+   "q": "Should I attack leg locks from quarter guard?",
+   "a": "In no-gi competition (advanced divisions where heel hooks are legal), yes — quarter guard leg lock entries are high-percentage because you're already in early ashi garami alignment. In gi or beginner no-gi divisions, focus on re-guarding or the dogfight sweep instead."
+  },
+  {
+   "q": "What is the main goal of Quarter Guard in BJJ?",
+   "a": "The primary goal of Quarter Guard is to prevent your opponent from passing your guard by creating a strong frame and controlling their base. It allows you to set up sweeps, submissions, or transition to other guards."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me in Quarter Guard?",
+   "a": "To prevent a stack pass, focus on maintaining a strong frame with your forearm against their hip or shoulder, and use your free leg to hook their leg or push off their body. Keeping your hips active and away from their pressure is also crucial."
+  },
+  {
+   "q": "What are some common attacks from Quarter Guard?",
+   "a": "Common attacks from Quarter Guard include sweeps like the 'knee-slide sweep' or 'hook sweep', and submissions such as the 'armbar' or 'kimura' when your opponent overcommits. You can also transition to other guards like Half Guard or Butterfly Guard."
+  }
+ ],
+ "videos": [
+  "9YEcY0Smj88"
+ ],
+ "related": [
+  "bjj-guard-retention-active",
+  "bjj-arm-drag-guard",
+  "bjj-closed-guard-armlocks",
+  "bjj-closed-guard-attacks",
+  "bjj-closed-guard-systems",
+  "bjj-quarter-guard-survival",
+  "z-guard",
+  "x-guard",
+  "bjj-z-guard-guide",
+  "bjj-x-guard",
+  "bjj-k-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "e62ee9c8e59f05ce292d5283e3c5a57b50dc4e76"
+}

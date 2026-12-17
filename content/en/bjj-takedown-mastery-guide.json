@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "slug": "bjj-takedown-mastery-guide",
+ "lang": "en",
+ "title": "BJJ Takedown Mastery Guide | BJJ App Wiki",
+ "description": "Master takedowns: wrestling entries, clinch control, and explosive takedown techniques.",
+ "noindex": false,
+ "h1": "BJJ Takedown Mastery Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Takedowns transition the match from standing to ground control. Mastery means reliable takedown options and safe entry into ground fighting. Many BJJ competitors neglect takedowns; this is a significant competitive disadvantage.</p>"
+   ]
+  },
+  {
+   "heading": "Fundamental Takedowns",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Double Leg</strong>: Classic. Drive forward explosively, control legs, drop them.</li><li><strong>Single Leg</strong>: Control one leg, drive into opponent, pass control to side.</li><li><strong>Hip Throw (Seoi Nage)</strong>: Use hips to throw. Requires excellent timing.</li><li><strong>Collar Drag Takedown</strong>: Control collar, drag down. Safe for both.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Clinch Control",
+   "id": null,
+   "blocks": [
+    "<p>Before takedown, establish clinch control: control head, neck, or arms. This prevents opponent from controlling your entry. Strong clinch work = strong takedowns.</p>"
+   ]
+  },
+  {
+   "heading": "Explosive Entries",
+   "id": null,
+   "blocks": [
+    "<p>Takedowns require explosiveness. Step with front leg, drive hips forward, shoot with arms. Common mistake: hesitation. Hesitation gets stuffed. Commit fully.</p>"
+   ]
+  },
+  {
+   "heading": "Safe Landings",
+   "id": null,
+   "blocks": [
+    "<p>After takedown, land in dominant position (side control or mount), not in bottom half-guard or guard. Control the landing position carefully.</p>"
+   ]
+  },
+  {
+   "heading": "Training Takedowns",
+   "id": null,
+   "blocks": [
+    "<p>Drill takedowns on mat, not hard floor initially. Build mechanics first, then increase intensity. Always practice landing safely.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are the most common mistakes beginners make when trying takedowns in BJJ?",
+   "a": "Beginners often overcommit to a single takedown without having a backup plan, leading to poor balance and vulnerability. They also tend to rely too much on raw strength instead of proper technique and timing."
+  },
+  {
+   "q": "How can I improve my grip fighting for takedowns?",
+   "a": "Focus on establishing dominant grips that control your opponent's posture and movement, such as collar and sleeve or wrist control. Practice actively breaking your opponent's grips and re-establishing your own with speed and precision."
+  },
+  {
+   "q": "What are some good follow-up techniques after a failed takedown attempt?",
+   "a": "If your takedown fails, immediately focus on maintaining your base and preventing your opponent from passing or taking your back. Transitioning to a scramble for a better position or even initiating a guard pull can be effective."
+  },
+  {
+   "q": "Why do I keep losing my balance and falling over when I try to initiate a BJJ takedown from my guard?",
+   "a": "You're likely overextending your hips away from your opponent's base. To maintain balance, keep your hips connected to their center of gravity by driving your hips forward and slightly under their weight as you initiate the sweep or pull, ensuring your base remains wider than your shoulders."
+  },
+  {
+   "q": "How can I effectively transition from a standing grip fight to a successful BJJ takedown without getting swept myself?",
+   "a": "Focus on creating a strong, off-balancing grip break by pulling your opponent's elbow towards their opposite shoulder while simultaneously stepping your outside leg in to create an angle. This asymmetrical pull and step disrupts their base, allowing you to drive forward with your hips and chest for the takedown."
+  },
+  {
+   "q": "What's the best way to use my legs to generate power for a BJJ takedown when my opponent is much heavier than me?",
+   "a": "Instead of relying on upper body strength, drive through your heels and extend your hips explosively, using your powerful leg muscles like pistons. Simultaneously, maintain a tight grip and maintain a low center of gravity by bending your knees, ensuring your body acts as a unified unit to drive their weight forward."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-arm-drag-takedown",
+  "bjj-clinch-to-takedown",
+  "bjj-collar-tie-takedowns",
+  "bjj-double-leg-takedown-system",
+  "bjj-double-leg-takedown",
+  "bjj-high-crotch-takedown"
+ ],
+ "notes": {},
+ "source_sha1": "42291f6043120784350b37b7e017204c608a3d8e"
+}

@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "slug": "bjj-mount-control-guide",
+ "lang": "en",
+ "title": "Mount Control Guide | BJJ App Wiki",
+ "description": "Perfect your mount control: maintaining position, improving pressure, and executing submissions.",
+ "noindex": false,
+ "h1": "Mount Control Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers all aspects of mount control guide in Brazilian Jiu-Jitsu.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Understanding fundamentals and advanced principles</li><li>Practical applications in training and competition</li><li>Progressive development and skill building</li><li>Integration with other BJJ systems</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Recommendations",
+   "id": null,
+   "blocks": [
+    "<p>Consistent practice of these techniques will develop your skills and improve your overall BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Further Reading",
+   "id": null,
+   "blocks": [
+    "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Mount Control Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Sitting Too High</h3>",
+    "<p>Mounting high on the chest gives your partner room to bridge and roll. Sit low — hips near the <strong>belt</strong> line — and sprawl your weight through your knees.</p>",
+    "<h3>Reaching Forward Too Early</h3>",
+    "<p>Leaning forward to grab the collar before establishing hooks invites the upa <strong>escape</strong>. Secure weight distribution before attacking.</p>",
+    "<h3>Neglecting Hip Control</h3>",
+    "<p>Without controlling the hips through knee <strong>pressure</strong> and foot hooks, escapes become trivially easy. Drive knees inward and maintain active pressure.</p>",
+    "<h3>Abandoning <strong>Base</strong></h3>",
+    "<p>Losing base while attacking submissions allows reversals. Keep your base wide, weight centered, and never over-commit to a single <strong>attack</strong>.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Mount Control Guide?",
+   "a": "Most practitioners develop functional competency with Mount Control Guide within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Mount Control Guide effective for beginners?",
+   "a": "Yes. Mount Control Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Mount Control Guide?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Mount Control Guide?",
+   "a": "BJJ is a linked system. Mount Control Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How do I stop my opponent from escaping mount?",
+   "a": "Focus on maintaining tight hips and controlling their arms. Keep your weight distributed evenly, preventing them from bridging or shrimping effectively."
+  },
+  {
+   "q": "What are the basic grips for mount control?",
+   "a": "Common grips include cross-collar and sleeve grips, or grapevining the legs around their hips. These help limit their movement and establish a dominant position."
+  },
+  {
+   "q": "My opponent keeps turning into me in mount, what should I do?",
+   "a": "If they turn in, you can transition to an armbar or keep your hips tight and adjust your position to re-establish control. Don't let them create space."
+  },
+  {
+   "q": "Why do I feel like I'm constantly losing my balance and falling off my opponent when I try to maintain mount control?",
+   "a": "You're likely not driving your hips down and forward, creating a stable base. Your weight needs to be directly over your opponent's center of gravity, with your knees digging into their hips and your toes tucked underneath their glutes for grip and leverage. This low, forward pressure prevents them from bridging or shrimping effectively."
+  },
+  {
+   "q": "How can I stop my opponent from bucking me off when I'm in mount, especially if they are much heavier than me?",
+   "a": "Focus on sinking your chest into their sternum and driving your hips down, almost like you're trying to pin them to the mat with your entire body weight. Simultaneously, keep your knees tight to their hips and your feet anchored, creating a 'crab' like grip that prevents them from generating upward force."
+  },
+  {
+   "q": "My arms get tired very quickly when I try to hold mount, and I can't seem to keep my opponent controlled for long. What am I doing wrong biomechanically?",
+   "a": "You're probably relying too much on muscular grip strength rather than using your skeletal structure for support. Instead of squeezing with your arms, drive your elbows down and in towards your own body, creating a strong frame, and keep your hips low and heavy, allowing your skeleton to bear the weight and pressure."
+  }
+ ],
+ "videos": [
+  "_1CrMowmTwc"
+ ],
+ "related": [
+  "back-mount",
+  "bjj-arm-triangle-from-mount",
+  "bjj-armbar-from-mount-details",
+  "bjj-armbar-from-mount-guide",
+  "bjj-back-to-mount-transition",
+  "bjj-cross-collar-from-mount"
+ ],
+ "notes": {},
+ "source_sha1": "ff30b83e4af7b400eeb56ad4cba39c1dc1147423"
+}

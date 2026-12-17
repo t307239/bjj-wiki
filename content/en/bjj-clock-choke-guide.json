@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "slug": "bjj-clock-choke-guide",
+ "lang": "en",
+ "title": "Clock Choke Guide | BJJ App Wiki",
+ "description": "The BJJ clock choke: setup from turtle and guard top, grip options, pressure mechanics, combination attacks, and gi vs. no-gi variations.",
+ "noindex": false,
+ "h1": "⏰ Clock Choke Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The clock choke is a powerful collar choke applied against the turtle position — a high-percentage gi attack that also has no-gi variations using arm pressure.</p>"
+   ]
+  },
+  {
+   "heading": "What Is the Clock Choke?",
+   "id": null,
+   "blocks": [
+    "<p>The clock choke (tokei-jime in Japanese) is a collar choke applied from the top turtle position. You grip the opponent's near collar deep, walk in a clockwise or counter-clockwise direction around their head (like a clock hand), and drive your forearm across the neck, forcing them to submit from the collar and forearm pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Entry from Top Turtle",
+   "id": null,
+   "blocks": [
+    "<p>Standard entry: from top turtle, establish a knee-on-back or knee-on-ribs position, reach under their neck and grip the far collar deep with your first hand, post your other hand on the mat or grip the gi, then walk around toward their head in a circular motion while driving your body weight down.</p>"
+   ]
+  },
+  {
+   "heading": "Grip Variations",
+   "id": null,
+   "blocks": [
+    "<p>Three grip options: (1) Standard collar grip — deep first four fingers in the collar, (2) Cross collar grip — grip across to the other side for more pressure, (3) Arm-in variation — no collar needed, use the forearm across the neck directly (works in gi and no-gi). Each variation applies slightly different pressure to the neck.</p>"
+   ]
+  },
+  {
+   "heading": "Pressure Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>The clock choke works by compressing the carotid arteries with the collar and forearm combination. The walking motion (clockwise or counter) increases pressure progressively. Critical: drive your shoulder/chest down as you walk — the submission fails if you are upright. Your body weight is the engine.</p>"
+   ]
+  },
+  {
+   "heading": "Combination Attacks from Turtle",
+   "id": null,
+   "blocks": [
+    "<p>Clock choke combines well with: bow-and-arrow choke (when they turn to defend), crab ride entry (when they stand up), back take (when they flatten out), and neck crank (as a pain compliance follow-up). Always have a second attack ready when they defend the clock choke.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is the clock choke legal in IBJJF?",
+   "a": "Yes, the clock choke is legal in IBJJF gi competition at all belt levels. In no-gi, collar grips are not available, but the forearm pressure variation (using the arm against the neck) is still applicable."
+  },
+  {
+   "q": "Why is my clock choke not submitting anyone?",
+   "a": "Two common issues: (1) Not walking far enough around the head — the more you walk, the more pressure you create, (2) Not driving your body weight down — if you are kneeling upright, you lose the compression force that makes the choke work."
+  },
+  {
+   "q": "Can the clock choke be applied in no-gi?",
+   "a": "Yes with modifications — replace the collar grip with a deep grip on the chin or use a palm-on-palm grip across the neck. The walking motion and body weight mechanics remain the same. Ryan Hall has used a similar pressure choke from the turtle in no-gi competition."
+  },
+  {
+   "q": "Why does my neck feel strained and not hurt when I try to finish the clock choke?",
+   "a": "Neck strain typically occurs when you're using muscular force to constrict the trachea and carotid arteries. For a proper clock choke, focus on driving your shoulder into their carotid artery and using your hips to create a tight seal, rather than squeezing with your arms and neck muscles."
+  },
+  {
+   "q": "How can I effectively apply the clock choke against a much larger opponent who has good posture?",
+   "a": "Against a larger opponent, you need to prioritize breaking their posture and controlling their base before committing to the choke. Use your legs to hook their hips and pull them into your guard, then transition to the clock position by driving your shoulder into their neck and using your hips to flatten them out."
+  },
+  {
+   "q": "What's the most common mistake beginners make when setting up the clock choke from side control?",
+   "a": "A common mistake is not establishing a strong shoulder and chest pressure into the opponent's neck and shoulder joint. Ensure your shoulder is deep in their carotid artery and your chest is firmly against their upper back, preventing them from posturing up or creating space to escape."
+  },
+  {
+   "q": "How do I prevent my opponent from defending the Clock Choke?",
+   "a": "Control their posture by keeping their head down and their body tight to yours. Use your legs to create a strong base and prevent them from posturing up or turning their head away. Your free arm should also be actively controlling their arm or shoulder to limit their defensive options."
+  },
+  {
+   "q": "What if my opponent tries to stack me during the Clock Choke?",
+   "a": "If they attempt to stack, focus on maintaining your hip pressure and keeping your legs tight around their body. You can often use this stack to your advantage by driving your hips forward and tightening the choke further, or by transitioning to a different submission like a triangle if the opportunity arises."
+  },
+  {
+   "q": "When is the best time to attempt the Clock Choke?",
+   "a": "The Clock Choke is most effective when your opponent is on their side or attempting to turn away from you, especially from guard or side control. It's also a great submission to transition into if your opponent is defending a different choke or submission attempt poorly."
+  }
+ ],
+ "videos": [
+  "SNASDxyjcAA"
+ ],
+ "related": [
+  "bjj-submission-chain-guide",
+  "bjj-high-percentage-attacks",
+  "bjj-back-attacks-guide",
+  "bjj-guard-types-guide",
+  "bjj-no-gi-concepts",
+  "anaconda-choke",
+  "arm-triangle-choke",
+  "baseball-choke",
+  "bjj-anaconda-choke-guide",
+  "bjj-anaconda-choke",
+  "bjj-baseball-bat-choke-guide"
+ ],
+ "notes": {},
+ "source_sha1": "93857ad562073bdb5060dc5fe2d3831de1a4789d"
+}

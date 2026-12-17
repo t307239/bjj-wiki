@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "spider-guard",
+ "lang": "en",
+ "title": "Spider Guard BJJ: White Belt Biomechanical Guide",
+ "description": "Master Spider Guard with this biomechanically precise guide for white belts. Learn grips, setups, counters, and avoid injury.",
+ "noindex": false,
+ "h1": "Spider Guard: A White Belt's Biomechanical Guide",
+ "category": [
+  "Guard"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Spider Guard is an open guard position where you control your opponent's sleeves with your feet, creating distance and angles. It aims to off-balance and create submission or sweep opportunities by manipulating their posture.</p>",
+    "<p>White belts often struggle by collapsing their structure or overextending, losing control and creating openings for passes. They might also grip too tightly without understanding the leverage.</p>",
+    "<p>The key mechanical insight is using your feet on the sleeves to create a \"frame\" that dictates your opponent's posture and allows you to generate sweeping or attacking angles with minimal effort.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Initiate from a seated or slightly reclined open guard. Your hips should be slightly elevated off the mat, creating space.</li><li>Grip both of your opponent's sleeves with your hands, palms facing inwards, thumbs wrapped around the fabric just above the wrist bone (sleeve grip).</li><li>Place the soles of your feet high on your opponent's biceps, just below the elbow joint, with your knees slightly bent and angled outwards.</li><li>Maintain tension by extending your legs slightly, creating a strong frame against their arms. Your hips remain mobile, allowing you to shift your weight.</li><li>To sweep, choose one sleeve (e.g., opponent's left sleeve). \"Pull\" their left arm across their body by straightening your left leg and simultaneously \"pushing\" their right shoulder away with your right foot, hip-checking to your left.</li><li>As they fall, transition your right foot from their bicep to their hip or shoulder for balance and to follow the movement.</li><li>The goal is to break their posture by pulling one arm across and pushing the opposite shoulder, forcing them to lean into your control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Gripping the opponent's gi too low on the forearm or wrist can lead to accidental wrist hyperextension if they posture up suddenly, damaging the wrist ligaments (ulnar collateral ligament).</li><li>Correct: Grip the sleeve firmly just above the wrist bone, maintaining a stable frame.</li><li>Allowing your knees to collapse inwards while in Spider Guard puts excessive strain on your knee joints (ACL, MCL) when the opponent applies pressure or attempts a pass.</li><li>Correct: Keep your knees slightly bent and angled outwards, maintaining a wide base.</li><li>Overextending your legs and pushing too hard against the opponent's biceps without proper hip positioning can lead to shoulder impingement or rotator cuff tears if they force their arm through.</li><li>Correct: Use controlled extension and leverage from your hips to dictate their posture, not brute force.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice gripping your own sleeves and placing your feet on imaginary biceps, focusing on hip movement and leg extension. (50 reps).</li><li>Solo drill: With a training dummy or a sturdy object, practice the sleeve grips and foot placement, then execute the sweep mechanics (leg extension, hip shift) without resistance. (30 reps per side).</li><li>Partner drill (0% resistance): Your partner stands, allowing you to establish sleeve grips and foot placement. Practice the controlled leg extension and hip movement to create angles. Partner offers no resistance to movement. (20 reps).</li><li>Partner drill (25% resistance): Partner attempts to posture up slightly. You practice maintaining your frame and controlling their posture with your feet and hips. (20 reps).</li><li>Partner drill (50% resistance): Partner attempts basic guard passes (e.g., knee-slice). You focus on using your Spider Guard grips to prevent the pass and initiate a sweep. (15 reps per side).</li><li>Live rolling (75% resistance): Implement Spider Guard against a resisting opponent, focusing on establishing grips and creating opportunities for sweeps or submissions. (3 rounds).</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent is postured up and trying to pass your guard.</li><li>Opponent is standing and attempting a takedown.</li><li>You are in open guard and need to create distance and control.</li><li>PRIMARY COUNTERS:</li><li>Collar and sleeve pass: Opponent grabs your collar and sleeve. Use your free foot to push their hip away while pulling their sleeve across your body to break their grip and reset.</li><li>Knee slice pass: Opponent drives their knee into your guard. Use your foot on their bicep to push their knee away and maintain your frame, or transition to a different guard.</li><li>Standing up to pass: Opponent stands up and tries to rip their arms free. Maintain your grips, shift your hips to create an angle, and use your leg on the bicep to destabilize them, either sweeping or transitioning to a single leg.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to do Spider Guard?",
+   "a": "Wrist pain in Spider Guard often stems from gripping the gi too low on the opponent's forearm or wrist. When they posture up or apply pressure, this creates a \"lever\" that hyperextends your wrist, damaging the ligaments. Always grip the sleeve fabric just above the opponent's wrist bone, keeping your own wrist straight and supported by your forearm."
+  },
+  {
+   "q": "How can I use Spider Guard against a much bigger and stronger opponent?",
+   "a": "Against a larger opponent, leverage and angles are para<a href=\"../en/mount.html\">Mount</a>. Focus on using your feet on their biceps to control their posture, not to push them away with brute strength. \"Pulling\" one sleeve across their body while \"pushing\" their opposite shoulder with your other foot is key. This creates an off-balancing effect that negates their size advantage, allowing you to initiate sweeps or submissions."
+  },
+  {
+   "q": "When should I transition out of Spider Guard if it's not working?",
+   "a": "If your opponent consistently prevents you from creating leverage, breaks your grips easily, or is effectively countering your sweeps, it's time to transition. Common signs are your feet slipping off the biceps, your opponent closing the distance significantly, or them successfully passing your guard. Be ready to switch to <a href=\"../en/closed-guard.html\">Closed Guard</a>, Half Guard, or even stand up if the opportunity arises to reset."
+  }
+ ],
+ "videos": [
+  "k3HbojWciwk"
+ ],
+ "related": [
+  "closed-guard",
+  "open-guard",
+  "half-guard",
+  "de-la-riva-guard",
+  "berimbolo",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "ea0a6c52570fcfd35447425337962aa96bb0a3e6"
+}

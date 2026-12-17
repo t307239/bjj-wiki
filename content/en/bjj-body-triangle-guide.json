@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "slug": "bjj-body-triangle-guide",
+ "lang": "en",
+ "title": "Body Triangle Guide | BJJ App Wiki",
+ "description": "Master the body triangle in BJJ: how to lock it from back mount, squeezing technique, defending it, and why it beats the hooks in some situations.",
+ "noindex": false,
+ "h1": "🔺 Body Triangle Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The body triangle is an alternative to back hooks that applies crushing pressure to the torso — making escapes from back control significantly harder.</p>"
+   ]
+  },
+  {
+   "heading": "What Is the Body Triangle?",
+   "id": null,
+   "blocks": [
+    "<p>The body triangle is a leg configuration used from back control where one leg is bent and the other leg is crossed over the ankle (like a triangle choke but around the body). Unlike the standard back hooks, it constricts the torso and limits breathing, adding significant squeeze pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Body Triangle vs. Standard Hooks",
+   "id": null,
+   "blocks": [
+    "<p>Standard hooks (feet inside the thighs) allow for more dynamic back attacks but can be removed if the opponent works the feet. The body triangle is harder to remove and adds constant pressure — forcing the opponent to address the escape before attacking. Trade-off: less positional flexibility.</p>"
+   ]
+  },
+  {
+   "heading": "How to Lock the Body Triangle",
+   "id": null,
+   "blocks": [
+    "<p>From back mount with seatbelt: wrap one leg around the torso, place that shin across the stomach, bend the other leg, and lock your ankle in the crook of your first knee. Squeeze the knees together. Adjust position: higher placement = rib compression; lower = hip compression.</p>"
+   ]
+  },
+  {
+   "heading": "Attacks from Body Triangle",
+   "id": null,
+   "blocks": [
+    "<p>The body triangle is primarily a control position. From it you can attack with rear naked choke (your primary finish), bow-and-arrow choke (with gi), arm bar by releasing the triangle, or use the squeeze itself to tire the opponent.</p>"
+   ]
+  },
+  {
+   "heading": "Defending and Escaping the Body Triangle",
+   "id": null,
+   "blocks": [
+    "<p>To defend: keep your chin down to protect against the choke, work to get a full turn into the opponent, try to unlock the triangle by gripping the ankle and pulling it loose, or create space to turn into half guard.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is the body triangle better than hooks?",
+   "a": "It depends on the situation. Against a very flexible or strong opponent who can strip hooks, the body triangle is superior. In gi, hooks are often preferred because gi grips assist with control. Many elite grapplers switch between both."
+  },
+  {
+   "q": "Does the body triangle score points in competition?",
+   "a": "In IBJJF, you score for taking the back (hooks). A body triangle alone does not score — you need at least one hook to score back control points. However, it is a valid control position for submission hunting."
+  },
+  {
+   "q": "Can the body triangle cause injury?",
+   "a": "If squeezed too hard, body triangle pressure can crack ribs. Tap if you feel rib or breathing pressure during training — it is a legitimate concern, especially against heavier opponents."
+  },
+  {
+   "q": "Why does my opponent's hip seem to escape easily when I try to lock the 🔺 Body Triangle from side control?",
+   "a": "Ensure you are actively driving your shin across their hip bone, not just their thigh, and simultaneously tucking your heel towards your own knee. This creates a fulcrum point, preventing their hip from pivoting outwards."
+  },
+  {
+   "q": "How can I apply more pressure and control with the 🔺 Body Triangle when my opponent is much bigger and heavier than me?",
+   "a": "Focus on squeezing your glutes and hamstrings to constrict their waist, and use your top leg's foot to hook behind their shoulder blade. This leverages your body weight and creates a strong, constricting force."
+  },
+  {
+   "q": "My knee gets really sore and uncomfortable when I hold the 🔺 Body Triangle for a while, what am I doing wrong?",
+   "a": "You are likely placing excessive pressure directly on your knee joint. Try to ensure your shin is snug against their hip and your heel is tucked towards your opposite hamstring, distributing the pressure more evenly across your calf and thigh."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me when I have a body triangle?",
+   "a": "To counter stacking, focus on keeping your hips low and tight to your opponent's body. You can also use your arms to push their hips away or create frames to maintain distance and prevent them from collapsing on you."
+  },
+  {
+   "q": "What are the main submission options from a body triangle?",
+   "a": "The most common submissions from a body triangle are the armbar and the triangle choke. You can also transition to other attacks like kimuras or omoplatas if your opponent defends the primary submissions."
+  },
+  {
+   "q": "How do I get out of a body triangle if I'm on the bottom?",
+   "a": "The most effective way to escape a body triangle is to 'unwind' by turning your hips towards the side of the leg that is trapping you. Once you create space, you can try to relieve the pressure and potentially pass the leg or escape to a better position."
+  }
+ ],
+ "videos": [
+  "ifx3fKFAWRY"
+ ],
+ "related": [
+  "bjj-leg-entanglement",
+  "bjj-submission-chain-guide",
+  "bjj-back-attacks-guide",
+  "bjj-guard-types-guide",
+  "bjj-no-gi-concepts",
+  "arm-triangle",
+  "bjj-arm-triangle-details",
+  "bjj-body-triangle-control",
+  "bjj-body-triangle-system",
+  "bjj-omoplata-to-triangle",
+  "bjj-triangle-finish-guide"
+ ],
+ "notes": {},
+ "source_sha1": "d4d22612e3da657fa63b3fb1fc6abdb32e13fd66"
+}

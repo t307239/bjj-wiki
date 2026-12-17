@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "x-pass",
+ "lang": "en",
+ "title": "X-Pass BJJ: White Belt Biomechanical Guide",
+ "description": "Master the X-Pass in BJJ with this detailed biomechanical guide for white belts. Learn precise grips, weight distribution, and common pitfalls to avoid injury.",
+ "noindex": false,
+ "h1": "X-Pass: A White Belt's Biomechanical Guide",
+ "category": [
+  "Passing"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The X-Pass is a fundamental guard passing technique initiated from a standing or kneeling position against an opponent's open or <a href=\"../en/closed-guard.html\">Closed Guard</a>. It aims to bypass the opponent's legs and establish side control or mount.</p>",
+    "<p>White belts often struggle with the X-Pass due to a lack of understanding of weight transfer and insufficient core engagement, leading to predictable and easily countered attempts.</p>",
+    "<p>The core mechanical principle is creating a strong, off-angled base to drive your shoulder into the opponent's hip while simultaneously clearing their legs with your own, achieving a superior positional advantage.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start in a staggered stance, knees bent, one foot slightly forward. Grip opponent's right pant leg with your right hand, just above the ankle, thumb-down.</li><li>With your left hand, secure a grip on the opponent's left hip or waistline, preventing them from shrimping away.</li><li>Drive your left shoulder into the opponent's right hip pocket, creating a wedge and initiating forward pressure.</li><li>Simultaneously, step your right foot outside the opponent's right knee, angling your body approximately 45 degrees away from their centerline.</li><li>Begin to transfer your weight onto your left leg, bending your knee and keeping your hips low, while your right leg remains extended and stable.</li><li>As you drive forward, use your left hip to sweep the opponent's right leg outward and away from your body.</li><li>Continue driving your shoulder into their hip, maintaining a strong base, and bring your right leg through to establish side control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to force the pass by pushing straight forward with your chest instead of driving your shoulder into the hip. This can lead to knee hyperextension or ligament tears (ACL/MCL) if the opponent shifts their weight unexpectedly.</li><li>Gripping too high on the pants (e.g., the thigh) and trying to yank the leg. This compromises your base and can cause shoulder impingement or rotator cuff strain from the awkward pulling motion.</li><li>Not maintaining a tight frame with your arms and hips, allowing the opponent to create space and re-guard. This can lead to lower back strain as you overextend your spine trying to compensate.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo footwork and hip-driving drill: Practice the staggered stance, hip-to-shoulder connection, and leg sweep motion without a partner (50 reps).</li><li>Static partner drill (0% resistance): Opponent maintains a passive guard. Focus on executing the grip changes, hip drive, and leg clear with perfect form (10 reps per side).</li><li>Light resistance drill (25% resistance): Opponent offers minimal resistance, allowing you to feel the hip frame and leg movement. Focus on maintaining your base (10 reps per side).</li><li>Controlled resistance drill (50% resistance): Opponent actively tries to prevent the pass but without aggressive counter-attacks. Focus on breaking their base and driving through (10 reps per side).</li><li>Dynamic resistance drill (75% resistance): Opponent uses their legs and hips to actively resist the pass. Work on adapting your angle and pressure (5 reps per side).</li><li>Live rolling (90-100% resistance): Attempt the X-Pass in a live rolling scenario, focusing on applying the learned mechanics and adapting to your opponent's reactions.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When the opponent is actively trying to create space or is in an open guard with their legs slightly separated.</li><li>When you have successfully established a strong hip grip and can control their base.</li><li>After a failed attempt at another pass, if the opponent's legs are in a compromised position.</li><li>PRIMARY COUNTERS:</li><li><strong>The Knee-Shield Re-Guard:</strong> If the passer drives their shoulder into your hip and their leg is outside your knee, push your knee into their shoulder and use your free leg to create a barrier, re-establishing guard.</li><li><strong>The Hip Escape and Switch:</strong> If the passer drives forward, actively hip escape away from their pressure and immediately look to underhook their arm or secure a grip to transition to your guard or a sweep.</li><li><strong>The Guard Retention:</strong> If the passer's lead leg is too far inside, use your foot on their hip to push them away and simultaneously bring your other leg back to re-establish guard, preventing them from clearing.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I try the X-Pass?",
+   "a": "Knee pain during the X-Pass often occurs when your lead leg is not properly aligned or is forced into hyperextension. Ensure your driving knee is tracking over your toes and not collapsing inward. Maintain a strong base with your hips low, preventing excessive forward momentum that strains the knee joint."
+  },
+  {
+   "q": "How do I X-Pass against a much bigger opponent?",
+   "a": "Against a larger opponent, leverage and precise angles are crucial. Focus on getting your shoulder deep into their hip pocket to off-balance them. Instead of trying to muscle through, use their weight against them by angling your body and driving your hips low to create a fulcrum. Secure strong grips to control their mobility."
+  },
+  {
+   "q": "When should I use the X-Pass instead of a Knee-Slice Pass?",
+   "a": "The X-Pass is more effective when the opponent's legs are relatively close together or when you can create a significant off-angle. The Knee-Slice is generally better for breaking down a tighter guard or when you can establish a dominant side-control posture. If you can get your shoulder into their hip and their legs are somewhat open, the X-Pass is a good choice."
+  }
+ ],
+ "videos": [
+  "yDuu8PwtpvQ"
+ ],
+ "related": [
+  "guard-pass",
+  "torreando-pass",
+  "knee-slice-pass",
+  "leg-drag-pass",
+  "headquarters-pass",
+  "closed-guard",
+  "half-guard"
+ ],
+ "notes": {},
+ "source_sha1": "91cdba774574b6db29f978dd2f492caa91d9df16"
+}

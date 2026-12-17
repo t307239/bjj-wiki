@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "stack-pass",
+ "lang": "en",
+ "title": "Stack Pass BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Stack Pass in BJJ with this precise, biomechanically accurate guide for white belts. Learn grips, weight distribution, and injury prevention.",
+ "noindex": false,
+ "h1": "Stack Pass: A White Belt's Biomechanical Guide",
+ "category": [
+  "Passing"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Stack Pass is a fundamental guard pass initiated from a <a href=\"../en/closed-guard.html\">Closed Guard</a> or open guard scenario, aiming to break the opponent's guard and achieve side control or mount. White belts often struggle due to improper weight distribution and lack of controlled hip movement, leading to ineffective passes or injury. The key insight is to use your opponent's legs as levers to drive your hips forward, creating a powerful base and breaking their posture.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Grip opponent's pant legs just above the knee with both hands, thumbs outside the fabric (pant cuff grip).</li><li>Establish a strong base by widening your stance slightly, knees bent, and chest close to their hips.</li><li>Drive your hips forward and down, aiming to place your sternum onto their pelvis.</li><li>As your hips drive forward, simultaneously bring your knees towards your chest, creating a \"stacking\" effect.</li><li>Use your grip to pull their legs apart and up, creating space to drive your chest through.</li><li>Shift your weight onto your shoulders and upper back, allowing your hips to continue the forward drive.</li><li>Once their legs are separated and their posture is broken, step one leg through and secure side control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to lift the opponent by their legs without driving your hips forward can strain your lower back and shoulders, as the lifting force is applied incorrectly through the spine.</li><li>Driving your head directly into the opponent's chest without a strong base can lead to neck hyperextension and potential injury; always maintain head-up posture with your gaze forward.</li><li>Grabbing the opponent's ankles instead of the pant legs above the knee reduces leverage and can lead to your hands slipping, resulting in a loss of control and potential wrist sprains from uncontrolled movements.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the hip drive and knee tuck motion without a partner, focusing on hip forward motion and chest-to-pelvis contact. (50 reps)</li><li>Partner drill (static): Start with the opponent in closed guard. Practice establishing grips and driving hips forward to break the guard. (20 reps per side)</li><li>Partner drill (slow resistance): Opponent offers minimal resistance, allowing you to practice the full stack pass sequence. (10 reps per side)</li><li>Partner drill (moderate resistance): Opponent actively tries to maintain their guard, requiring more hip pressure and precise weight transfer. (10 reps per side)</li><li>Live rolling (controlled): Implement the stack pass in sparring with a focus on timing and execution, not necessarily completion. (5 minutes)</li><li>Live rolling (full): Attempt the stack pass during regular sparring, aiming to complete the pass. (10 minutes)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When opponent is in closed guard and has not established tight hip control.</li><li>When opponent attempts a sweep that opens their guard slightly, creating an entry point.</li><li>When opponent is posturing up and you can secure pant grips effectively.</li><li>PRIMARY COUNTERS:</li><li>Hip Escape to Open Guard: If the stacker drives too far forward, hip escape to create space and transition to an open guard like spider guard or de la riva guard.</li><li>Shrimp and Re-guard: As the stacker drives, shrimp your hips away and bring your knees to your chest to re-establish guard, potentially from a half guard position.</li><li>Knee Tap/Sweep Counter: If the stacker's base is too narrow, use a knee tap to destabilize them and transition to a sweep or a better passing position.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my lower back hurt when I try to Stack Pass?",
+   "a": "Your lower back likely hurts because you are trying to lift your opponent with your back muscles instead of driving your hips forward. The Stack Pass relies on hip extension and forward momentum, using your body's weight and leverage. Ensure your hips are driving low and forward, and keep your chest pressed against their pelvis to transfer weight effectively."
+  },
+  {
+   "q": "How can I Stack Pass against a much bigger opponent?",
+   "a": "Against a larger opponent, focus on superior hip pressure and precise timing. Secure very strong pant grips above the knee. Instead of trying to overpower them, use their weight against them by driving your hips *under* their center of gravity. Think of it as a controlled 'rocking' motion where you use your forward hip drive to unbalance them, rather than a direct lift."
+  },
+  {
+   "q": "When is the best time to attempt a Stack Pass from closed guard?",
+   "a": "The optimal time to attempt a Stack Pass from closed guard is when your opponent is posturing up, creating a slight gap between your hips and theirs. It's also effective if they are trying to pass your guard themselves, as their forward pressure can be used against them. Avoid attempting it when they have tight control of your hips or knees, as this makes it very difficult to generate forward pressure."
+  }
+ ],
+ "videos": [
+  "-q-NI3m3AI0"
+ ],
+ "related": [
+  "guard-pass",
+  "torreando-pass",
+  "knee-slice-pass",
+  "leg-drag-pass",
+  "headquarters-pass",
+  "closed-guard",
+  "pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "22f64f6cc640e3816ca7a693599db5300b2a0f39"
+}

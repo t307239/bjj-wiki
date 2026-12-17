@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-turtle-escape-guide",
+ "lang": "en",
+ "title": "Turtle Escape Guide — BJJ Wiki",
+ "description": "BJJ turtle escape guide — granby roll, sit out, stand up, Peterson roll, and recovering guard from turtle position.",
+ "noindex": false,
+ "h1": "Turtle Escape Guide",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Escaping from turtle position is crucial because staying too long invites back takes and chokes. Multiple escape options exist — the right choice depends on where your opponent is positioned.</p>"
+   ]
+  },
+  {
+   "heading": "Granby Roll (Shoulder Roll)",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Place one hand flat on the mat for the roll direction. Tuck your chin and roll over that shoulder as your opponent reaches for seat belt.</p>",
+    "<h3>Execution</h3>",
+    "<p>Roll onto your back, extend your legs up, and continue rotating to recover guard position. Time this to their forward pressure or seat belt attempt.</p>"
+   ]
+  },
+  {
+   "heading": "Sit Out",
+   "id": null,
+   "blocks": [
+    "<h3>When to Use</h3>",
+    "<p>When they're directly behind you (not at the side). Shoot one leg under your body and sit through to face them. Creates scramble situations and single leg opportunities.</p>"
+   ]
+  },
+  {
+   "heading": "Technical Stand Up from Turtle",
+   "id": null,
+   "blocks": [
+    "<h3>Base and Timing</h3>",
+    "<p>Post one hand and one foot, then explosively stand while protecting against their takedown attempts. Best when they loosen control to reposition.</p>"
+   ]
+  },
+  {
+   "heading": "Peterson Roll",
+   "id": null,
+   "blocks": [
+    "<h3>When They Have Seat Belt</h3>",
+    "<p>When they have seat belt, roll INTO them rather than away. Reach across their body with your top arm, bridge, and roll them over you for a reversal.</p>",
+    "<p><strong>Pro Tip:</strong> The granby roll is most effective when they're reaching over your back for the seat belt. The moment you feel them commit to one side, that's your window. Practice the timing with a partner who applies controlled pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Recovery Priority",
+   "id": null,
+   "blocks": [
+    "<ol><li>Prevent seat belt from being established (highest priority)</li><li>Granby roll to guard</li><li>Sit out to scramble</li><li>Stand up (highest risk, highest reward)</li></ol>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the turtle position in BJJ?",
+   "a": "The turtle position is a defensive stance where a practitioner tucks their head and curls their body into a ball, protecting their back and vital areas. It's often adopted when someone's back is taken or they are in a compromising position."
+  },
+  {
+   "q": "Why is escaping the turtle important?",
+   "a": "Escaping the turtle is crucial for survival and to avoid giving up dominant positions like the back mount or side control. A good escape allows you to regain guard or create space to stand up."
+  },
+  {
+   "q": "What's the most common mistake when escaping turtle?",
+   "a": "The most common mistake is trying to force an escape without establishing a strong base or creating sufficient space. This often leads to being controlled more tightly or even having your back taken."
+  },
+  {
+   "q": "Why do I get stuck in turtle and can't escape when my training partner is on my back?",
+   "a": "When your partner is on your back in turtle, they are likely controlling your hips and shoulders with their hooks and chest pressure. To escape, you need to create space by driving your hips into their chest and simultaneously shrugging your shoulders to break their grip, allowing you to roll to your side."
+  },
+  {
+   "q": "How can I prevent my training partner from getting an arm around my neck when I'm turtled?",
+   "a": "To prevent an arm-around-the-neck, keep your chin tucked tightly to your chest and create a strong \"shell\" by bringing your elbows together in front of your face, forming a protective barrier. This tight posture makes it difficult for your opponent to isolate and secure a choke."
+  },
+  {
+   "q": "What's the best way to escape the turtle when my opponent is much bigger than me?",
+   "a": "Against a larger opponent, focus on using your hips to generate power for the escape. Drive your hips forcefully into their chest to create a momentary gap, then use that momentum to roll explosively to the side, aiming to get your hips away from their base and create an angle for recovery."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-back-escape-counter-guide",
+  "bjj-back-escape-guide",
+  "bjj-back-escape-roll-guide",
+  "bjj-back-escape-seat-belt-guide",
+  "bjj-back-escape-system",
+  "bjj-back-escape-to-turtle"
+ ],
+ "notes": {},
+ "source_sha1": "bafb1369cbde92f7a290aeabba015b4d9b30af0a"
+}

@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "slug": "bjj-grip-fighting-guide",
+ "lang": "en",
+ "title": "BJJ Grip Fighting Guide — Establishing, Breaking & Controlling Grips",
+ "description": "Master BJJ grip fighting — establishing dominant grips, breaking opponent grips, grip sequences for gi and no-gi, and grip fatigue strategy.",
+ "noindex": false,
+ "h1": "",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": "Why Grips Decide the Match Before It Starts",
+   "id": null,
+   "blocks": [
+    "<p>In BJJ, the player who establishes dominant grips first controls the pace, direction, and available techniques of the match. Grip fighting is the pre-game that sets up everything else. Neglecting it means starting every exchange at a disadvantage.</p>"
+   ]
+  },
+  {
+   "heading": "Dominant Grip Positions (Gi)",
+   "id": null,
+   "blocks": [
+    "<p>The most valuable gi grips: collar grip (controls posture), sleeve grip (controls arm position), cross-collar grip (creates choke threat), hip/pants grip (controls movement). Prioritize the collar and sleeve on the same side — this is the most control-efficient grip combination.</p>",
+    "<h3>Gi Grip Hierarchy</h3>",
+    "<ul><li>Deep collar grip: controls posture, sets up collar chokes</li><li>Collar + opposite sleeve: controls arm position, sets up sweeps and throws</li><li>Two-on-one (Russian tie): controls the arm, sets up takedowns and back takes</li><li>Hip + collar: classic guard passing grip</li></ul>"
+   ]
+  },
+  {
+   "heading": "No-Gi Grip Fighting",
+   "id": null,
+   "blocks": [
+    "<p>Without fabric, grips become wrist control, underhooks, overhooks, neck ties, and body locks. The underhook is the most powerful no-gi control — it lifts the center of gravity and creates takedown and back-take opportunities. Fight aggressively for underhooks on both sides.</p>"
+   ]
+  },
+  {
+   "heading": "Breaking Grips",
+   "id": null,
+   "blocks": [
+    "<p>Grip breaks should attack the weakest point: the thumb. Rotate your wrist toward their thumb-side (not away) and pull sharply. For collar grips: use two hands on their grip hand, twist and push simultaneously. Speed and surprise matter more than strength in grip breaking.</p>",
+    "<p><strong>🥋 Pro Tip:</strong> Grip fatigue is a real phenomenon in longer matches. Establish secondary grip options when your primary grips weaken. High-grip fighters often lose matches in the final minutes when their grip strength depletes — conditioning grip strength is as important as technique.</p>"
+   ]
+  },
+  {
+   "heading": "Grip Sequences",
+   "id": null,
+   "blocks": [
+    "<p>Effective grip fighting flows in sequences: establish collar → control sleeve → execute technique → re-establish after the technique. Plan the grip sequence before engaging — knowing what you want to establish guides your entire approach.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the most important grip in BJJ?",
+   "a": "The collar grip is the most control-efficient gi grip because it directly controls posture. In no-gi, the underhook is the equivalent — it controls the center of gravity and opens the most attack paths."
+  },
+  {
+   "q": "How do I break a strong collar grip?",
+   "a": "Use both hands on the grip, turn your body to the side (not backward), and push or pull sharply toward the thumb. Speed and rotation matter more than pulling strength."
+  },
+  {
+   "q": "How do I train grip strength for BJJ?",
+   "a": "Dead hangs, towel pull-ups, gi pull-ups, and farmer carries all develop BJJ-specific grip strength. Specific grip drilling (grip-fighting rounds) during warm-up builds the reactive grip skills needed in competition."
+  },
+  {
+   "q": "Why do my hands and wrists get so tired so quickly when I'm trying to establish grips in BJJ?",
+   "a": "Your hands and wrists fatigue because you're likely using a lot of isometric tension in your forearms and finger flexors to maintain a static grip. To conserve energy, focus on using your entire arm and body structure to 'frame' and 'pin' your opponent's grips, rather than solely relying on finger strength."
+  },
+  {
+   "q": "How can I effectively break my opponent's grips in BJJ when they are much stronger than me?",
+   "a": "To break stronger grips, avoid directly pulling against their force; instead, use leverage by creating angles and moving your body. For example, to break a sleeve grip, drive your elbow forward and slightly down while simultaneously rotating your forearm outwards to exploit the weaker joint angle."
+  },
+  {
+   "q": "What are the most common mistakes white belts make when trying to break grips in BJJ, and how can I avoid them?",
+   "a": "A common mistake is trying to muscle through a grip by pulling directly back, which plays into your opponent's strength. Instead, focus on breaking the grip by attacking the structure of their hand and forearm, often by creating space with your hips and shoulders to apply a shearing or twisting motion that disrupts their finger placement."
+  },
+  {
+   "q": "What are the most basic grips to learn in BJJ?",
+   "a": "For beginners, focus on fundamental grips like the cross-collar grip, same-side collar grip, and sleeve grips. These provide a solid foundation for controlling your opponent and initiating attacks."
+  },
+  {
+   "q": "How do I break my opponent's grips effectively?",
+   "a": "To break grips, use a combination of leverage and movement. Try to 'peel' their fingers off by using your body weight and creating angles, or 'shear' their grip by moving your limb in the opposite direction of their fingers."
+  },
+  {
+   "q": "Why is grip fighting so important in Brazilian Jiu-Jitsu?",
+   "a": "Grip fighting is crucial because it dictates control and opportunity. Strong grips allow you to dictate the pace, prevent your opponent from attacking, and set up your own submissions or sweeps."
+  }
+ ],
+ "videos": [
+  "n6EUwvCkWJ8"
+ ],
+ "related": [
+  "bjj-collar-grip-fighting",
+  "bjj-grip-strip-guide",
+  "bjj-two-on-one-guide",
+  "bjj-collar-grip-guide",
+  "bjj-collar-sleeve-system",
+  "bjj-grip-fighting",
+  "bjj-grip-fighting-advanced",
+  "bjj-gi-grip-fighting",
+  "bjj-no-gi-grip-fighting",
+  "bjj-sleeve-grip-guide"
+ ],
+ "notes": {},
+ "source_sha1": "849f52556c2024042313b3c9ba85a7e968386bb9"
+}

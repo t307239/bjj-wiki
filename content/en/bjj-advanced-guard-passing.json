@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "slug": "bjj-advanced-guard-passing",
+ "lang": "en",
+ "title": "Advanced Guard Passing Systems | BJJ App Wiki",
+ "description": "Advanced guard passing for BJJ — torreando, leg drag, knee cut combinations, pressure passing vs. speed passing, and systematic passing game design.",
+ "noindex": false,
+ "h1": "Advanced Guard Passing Systems",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Advanced guard passing is about systems, not individual passes. This guide explains how elite passers combine pressure and mobility techniques into complete passing games that shut down modern guards.</p>"
+   ]
+  },
+  {
+   "heading": "Pressure Passing System",
+   "id": null,
+   "blocks": [
+    "<p>Pressure passing flattens the guard player and removes their ability to create frames and angles. The over-under control, headquarters position, and torreando-to-knee-cut combination are the core of this system. Weight distribution and hip control prevent inversions.</p>"
+   ]
+  },
+  {
+   "heading": "Speed Passing System",
+   "id": null,
+   "blocks": [
+    "<p>Speed passing uses mobility and misdirection to pass before the guard can recover. Leg drag, Sao Paulo pass, and floating passes work on opponents who react slowly. Speed passing is more effective in no-gi where grips are unavailable.</p>"
+   ]
+  },
+  {
+   "heading": "Combining Systems",
+   "id": null,
+   "blocks": [
+    "<p>The most dangerous passers switch between pressure and speed depending on the guard player's reactions. Heavy opponent — speed pass. Active legs — pressure pass. Reading the reaction and choosing the correct system is the mark of a black belt passer.</p>"
+   ]
+  },
+  {
+   "heading": "Guard-Specific Counters",
+   "id": null,
+   "blocks": [
+    "<p>De la Riva — knee cut through the sleeve grip. Spider guard — torreando break then knee cut. Lasso — stack and stack rotation. Half guard — underhook battle then knee cut or headquarters. X-guard — beat the legs before they lock.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the single most important guard passing concept?",
+   "a": "Hip control. Whoever controls the hip of their opponent in the passing exchange almost always wins. All pressure passing systems prioritize hip control above everything else."
+  },
+  {
+   "q": "How do I pass the de la Riva guard?",
+   "a": "The torreando and knee cut are the highest-percentage counters to de la Riva. Attack the sleeve grip with a grip break, then knee cut through. This is why sleeve grip control is so critical for the de la Riva player."
+  },
+  {
+   "q": "Should I focus on pressure or speed passing?",
+   "a": "Start with pressure passing — it is more forgiving and teaches body weight distribution. Add speed passing later to become unpredictable. Elite passers use both."
+  },
+  {
+   "q": "When I try to pass the guard using an over-under pass, why does my opponent's leg keep slipping out of my grasp and I can't get to side control?",
+   "a": "This often happens when your hips are not sufficiently low and your weight isn't driving forward through your opponent's center of gravity. Ensure your chest is pressed firmly against their hip and your hips are driving forward, creating a tight connection that prevents them from creating space to extract their leg."
+  },
+  {
+   "q": "How can I effectively use a knee slice pass when my opponent is very flexible and keeps bridging to create space to recover guard?",
+   "a": "To counter the bridge, as you drive your knee through, actively post your opposite foot on the mat and use your hips to drive *down* and *forward*, not just sideways. This downward pressure pins their hips, limiting their ability to generate the upward force needed for a strong bridge."
+  },
+  {
+   "q": "When attempting a toreando pass, my opponent always seems to be able to spin back into guard. What specific body mechanics should I focus on to prevent this?",
+   "a": "The key is to maintain a strong grip on their leg and immediately transition your weight to the side you are passing to, creating a post with your opposite foot. As you pull their leg across, your hips should be low and driving towards the mat on the side of the leg you've captured, preventing them from spinning their hips back underneath."
+  }
+ ],
+ "videos": [
+  "WTWxpJsmcqc"
+ ],
+ "related": [
+  "bjj-passing-styles-guide",
+  "bjj-passing-concepts",
+  "bjj-guard-types-guide",
+  "bjj-top-game-guide",
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "034a7471d8479bdb94ff5e84f96b1744b19d5f17"
+}

@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "slug": "granby-roll",
+ "lang": "en",
+ "title": "Granby Roll BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Granby Roll transition in BJJ. A precise, biomechanically accurate guide for white belts, focusing on safety and effectiveness.",
+ "noindex": false,
+ "h1": "Granby Roll: A White Belt's Biomechanical Guide",
+ "category": [
+  "Transition"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Granby Roll is a dynamic transition used to escape bad positions or advance your own. It's often employed from bottom positions like <a href=\"../en/closed-guard.html\">Closed Guard</a> or half guard when under pressure.</p>",
+    "<p>White belts often rush this technique, leading to loss of control and increased injury risk. They focus on speed over precise body mechanics, failing to generate leverage.</p>",
+    "<p>The key insight is using your head and shoulders as a pivot point, driving your hips through your opponent's base to create space and momentum.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>**Starting Position**: From closed guard, secure opponent's collar with your right hand (cross-collar grip) and their left sleeve with your left hand (standard sleeve grip).</li><li>**Initiate Hip Escape**: Shimmy your hips to your right, creating a small space between your hips and your opponent's.</li><li>**Head and Shoulder Drive**: Tuck your chin to your chest. Drive your right shoulder and the crown of your head into the mat, initiating a forward roll.</li><li>**Leg Action**: As your upper body rolls, explosively extend your right leg and drive your left leg forward, creating a powerful 'kick' action.</li><li>**Hip Propulsion**: This leg drive propels your hips forward and over your right shoulder, acting as the primary engine for the roll.</li><li>**Weight Transfer**: Your weight should shift from your back to your right side, then pivot through your rolling shoulder and head.</li><li>**Completion**: Aim to land on your feet or knees, facing your opponent, ready to establish a new dominant position.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>**Hyperextending Neck**: Tucking the chin too far or rolling with the head at an awkward angle can lead to cervical spine hyperextension or compression, damaging discs and ligaments.</li><li>**Knee Impact**: Landing with knees directly on the mat without proper hip extension can cause patellar tendonitis or direct knee joint impact injuries.</li><li>**Shoulder Rotation Injury**: Forcing a roll without sufficient hip drive can result in excessive internal shoulder rotation, tearing the rotator cuff or labrum.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>**Solo Visualization and Air Drilling**: Mentally rehearse the steps, then perform the motion without a partner, focusing on hip movement and leg drive. (10 reps)</li><li>**Solo Mat Drills**: Perform the Granby Roll motion on the mat, focusing on the body mechanics and weight transfer without resistance. (15 reps)</li><li>**Partner Assisted (No Resistance)**: Your partner stands, providing a stable base. You perform the Granby Roll, focusing on hip drive and leg extension. Partner offers minimal feedback. (20 reps)</li><li>**Partner Assisted (Light Resistance)**: Partner offers light pressure, simulating a slight hold. You must generate enough force to overcome this. (25 reps, 50% resistance)</li><li>**Controlled Transition Drilling**: Start from closed guard. Partner provides moderate control. Execute the Granby Roll with the intention of transitioning. (30 reps, 75% resistance)</li><li>**Live Rolling Application**: Integrate the Granby Roll into live rolling scenarios when the opportunity arises. Focus on timing and execution under pressure. (Ongoing, 90-100% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>**WHEN TO ATTEMPT**:</li><li>When your opponent is posturing up heavily in your closed guard, creating a space to initiate the roll.</li><li>When you are being stacked in half guard and need to create immediate space and escape pressure.</li><li>As a response to certain guard passes where you can anticipate the direction and use their momentum.</li><li>**PRIMARY COUNTERS**:</li><li>**The 'Seatbelt' Counter**: If the opponent anticipates the roll and tries to prevent it by securing a seatbelt grip, immediately transition your hips to face them and drive your shoulder into their chest, using the momentum to create a trip or guard retention.</li><li>**The 'Post and Push' Defense**: If the opponent is too heavy or static, instead of rolling, use your hands to post on their hips or shoulders and push them away, creating space to either re-guard or transition to a different position.</li><li>**The 'Forward Roll to Mount'**: If the roll is successful but the opponent recovers quickly, use the forward momentum to continue the roll into a position where you can immediately attempt to take mount.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my neck hurt when I try to Granby Roll?",
+   "a": "Neck pain often stems from tucking your chin too aggressively or not driving your shoulders and head into the mat with proper alignment. Ensure your chin is tucked to your chest, not forced into it, and that your rolling axis is aligned with your spine. Focus on driving your shoulder and the crown of your head simultaneously."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "arm-drag",
+  "backtake",
+  "technical-standup",
+  "stand-in-base",
+  "closed-guard",
+  "half-guard",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "37adeb5ca9c1dd4ea1300bcc6adab37897a5d7ae"
+}

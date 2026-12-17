@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-retention",
+ "lang": "en",
+ "title": "BJJ Guard Retention: Keep Your Guard Against Any Pass | BJJ App Wiki",
+ "description": "Master BJJ guard retention: frames, hip movement, and systematic techniques to stop guard passes and maintain position.",
+ "noindex": false,
+ "h1": "🛡️ BJJ Guard Retention Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Keep your guard against any passing attempt with frames, hip movement, and systematic technique.</p>"
+   ]
+  },
+  {
+   "heading": "The Three Pillars of Guard Retention",
+   "id": null,
+   "blocks": [
+    "<p>Guard retention is not about reaction — it's about proactive positioning. The three pillars: <strong>frames</strong> (structural barriers), <strong>hip movement</strong> (creating and closing distance), and <strong>grips</strong> (controlling the pass before it happens).</p>"
+   ]
+  },
+  {
+   "heading": "Frame Management",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Hip-chin frame:</strong> Hand at hip, forearm at chin — creates a structural barrier across the body</li><li><strong>Double shin frame:</strong> Both shins on hips to manage distance in open guard</li><li><strong>Knee-elbow frame:</strong> Used to recover from side control danger zone</li></ul>"
+   ]
+  },
+  {
+   "heading": "Hip Movement Drills",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Drill</th><th>Purpose</th><th>Sets/Reps</th></tr><tr><td>Hip escape (shrimp)</td><td>Creating distance to re-guard</td><td>3×20/side</td></tr><tr><td>Reverse shrimp</td><td>Closing distance when opponent backs up</td><td>3×15/side</td></tr><tr><td>Hip circles</td><td>Recovering from knee-on-belly</td><td>3×10/side</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Preventing Common Passes",
+   "id": null,
+   "blocks": [
+    "<h3>Against Torreando</h3>",
+    "<p>Keep at least one hip off the mat. The moment both hips touch, torreando becomes much easier. Maintain an active base with one knee up.</p>",
+    "<h3>Against Knee Slice</h3>",
+    "<p>Post the far elbow to the mat as a frame, hip escape to create space, then bring the bottom knee in as a shield.</p>",
+    "<h3>Against Double Under</h3>",
+    "<p>The danger moment is the stackl. Reach for a cross-collar grip to prevent the stack, or grab the pants to disrupt the pass.</p>",
+    "<p><strong>💡 Guard retention principle:</strong> Always retain before sweeping. A solid guard that can't be passed is more valuable than an aggressive guard that breaks down.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I improve guard retention quickly?",
+   "a": "Positional sparring is the fastest method — have your partner start in guard passing position and their only job is to pass. Your only job is to retain. 5-minute rounds with this specific goal will improve retention faster than any other method."
+  },
+  {
+   "q": "Should I be active or passive in guard retention?",
+   "a": "Active. Guard retention is not about holding on — it is about constantly adjusting frames, grips, and hip position to stay ahead of the pass. Passive retention loses; active retention wins."
+  },
+  {
+   "q": "What is the hardest pass to retain against?",
+   "a": "Leg drag is considered by many to be the most difficult pass to defend because it removes your legs from the equation. Developing sensitivity to when a leg drag is coming and early hip-based reactions is key."
+  },
+  {
+   "q": "What is the most important thing for BJJ guard retention?",
+   "a": "The most crucial element is maintaining your frames and hip connection to your opponent. This creates space and prevents them from passing your guard."
+  },
+  {
+   "q": "How do I stop my opponent from getting their knee inside my guard?",
+   "a": "Actively use your shins and feet to block their knee. Keep your hips mobile and be ready to shrimp your hips away to create space and re-establish your guard."
+  },
+  {
+   "q": "My opponent keeps passing my legs, what can I do?",
+   "a": "Focus on keeping your legs between you and your opponent at all times. Use your feet to push off their hips and shoulders to maintain distance and prevent them from flattening you out."
+  }
+ ],
+ "videos": [
+  "URGwWYwdoAs"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "706f0d748ff5aaad613b6979c6bd99b986fecfe8"
+}

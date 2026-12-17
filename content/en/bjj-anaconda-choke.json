@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-anaconda-choke",
+ "lang": "en",
+ "title": "BJJ Anaconda Choke | BJJ App Wiki",
+ "description": "Master the BJJ anaconda choke: the arm-in guillotine from turtle position, setup mechanics, and how it differs from the D'Arce choke.",
+ "noindex": false,
+ "h1": "🐍 BJJ Anaconda Choke",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master the BJJ anaconda choke: the arm-in guillotine from turtle position, setup mechanics, and how it differs from the D'Arce choke.</p>"
+   ]
+  },
+  {
+   "heading": "What Is the Anaconda Choke?",
+   "id": null,
+   "blocks": [
+    "<p>The anaconda choke is a front headlock submission where the attacker's arm goes under the opponent's armpit and around the neck, creating a blood choke. Unlike the guillotine (arm over), the anaconda arm goes under — making it ideal from turtle and sprawl positions.</p>"
+   ]
+  },
+  {
+   "heading": "Anaconda vs D'Arce",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Feature</th><th>Anaconda</th><th>D'Arce</th></tr><tr><td>Arm position</td><td>Under the armpit</td><td>Under the neck (different entry)</td></tr><tr><td>Best from</td><td>Turtle, sprawl facing down</td><td>Side control, guard pass</td></tr><tr><td>Choke type</td><td>Blood choke</td><td>Blood choke</td></tr><tr><td>Roll direction</td><td>Away from opponent</td><td>Into opponent</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Anaconda Execution",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish front headlock from sprawl or turtle — one arm under their armpit, one arm around their neck</li><li>Grip: figure-four (Gable grip) with your arms, or clasp hands together</li><li>Roll in the direction that brings their body toward you (away from the trapped side)</li><li>As you roll, squeeze the neck with the bony part of your forearm</li></ol>",
+    "<p><strong>💡 Key detail:</strong> The roll is what finishes the anaconda — the squeeze alone rarely works. The barrel roll brings their body over and automatically tightens the choke as you complete the roll.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Anaconda Choke",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between anaconda and D'Arce choke?",
+   "a": "Both are arm-in chokes but the arm positioning differs. Anaconda goes under the armpit with the arm, D'Arce threads under the neck from the opposite side. Anaconda is better from turtle; D'Arce is better from side control/guard pass."
+  },
+  {
+   "q": "Does the anaconda require a roll?",
+   "a": "The roll version is most reliable as it tightens the choke through mechanics rather than pure strength. A static squeeze is possible against weaker opponents, but the roll is the standard finishing technique."
+  },
+  {
+   "q": "Can anaconda be finished from guard?",
+   "a": "Less commonly — the anaconda is primarily a top-position submission from sprawl and turtle. Arm-in guillotines from guard are more typical than anacondas."
+  },
+  {
+   "q": "How do I prevent my opponent from defending the Anaconda choke?",
+   "a": "Focus on maintaining tight head and arm control. Keep your chest pressed into their neck and use your hips to drive forward, limiting their ability to create space or turn their head."
+  },
+  {
+   "q": "What's the difference between an Anaconda and a D'Arce choke?",
+   "a": "The Anaconda choke involves securing the opponent's arm and head together with your arm wrapped around their neck, while the D'Arce choke (or Brabo choke) typically starts from a more forward-facing position where your arm goes under their armpit and around their neck."
+  },
+  {
+   "q": "My Anaconda choke feels weak, what am I doing wrong?",
+   "a": "Ensure your choking arm is deep enough, ideally past their shoulder. Focus on squeezing by driving your hips forward and pulling their head into your shoulder, creating a powerful crushing pressure."
+  }
+ ],
+ "videos": [
+  "Q8KO-Ncfrfo"
+ ],
+ "related": [
+  "anaconda-choke",
+  "arm-triangle-choke",
+  "baseball-choke",
+  "bjj-anaconda-choke-guide",
+  "bjj-baseball-bat-choke-guide",
+  "bjj-baseball-choke-details"
+ ],
+ "notes": {},
+ "source_sha1": "6925b947b7feceaeebce8d93aef060ff35cf03fb"
+}

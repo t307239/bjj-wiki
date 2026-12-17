@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "slug": "bjj-bottom-game-guide",
+ "lang": "en",
+ "title": "Bottom Game Guide | BJJ App Wiki",
+ "description": "Master bottom position: guard attacks, sweeps, escapes, and counter-attacks.",
+ "noindex": false,
+ "h1": "Bottom Game Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Bottom position offers significant advantages: multiple guard types, sweep opportunities, and submission attacks. Mastering bottom game means controlling matches from underneath and maintaining offensive pressure despite being underneath.</p>"
+   ]
+  },
+  {
+   "heading": "Guard Dominance From Bottom",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Closed Guard Attacks</strong>: Control posture, attack arms and neck simultaneously.</li><li><strong>Open Guard Sweeps</strong>: Butterfly guard, de la Riva, leg lock threats.</li><li><strong>Half-Guard Retention</strong>: Prevent side control, escape or sweep.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Sweep Execution",
+   "id": null,
+   "blocks": [
+    "<p>Sweeps require timing: catch opponent off-balance, transfer weight to your side, rotate hips explosively. Most beginners fail because they lack explosiveness or commit too early.</p>"
+   ]
+  },
+  {
+   "heading": "Submission Attacks From Bottom",
+   "id": null,
+   "blocks": [
+    "<p>Arm locks, triangles, and leg locks work exceptionally well from guard. Learn chains: if armbar fails, transition to triangle. If triangle fails, escape to leg lock position.</p>"
+   ]
+  },
+  {
+   "heading": "Controlling The Match From Bottom",
+   "id": null,
+   "blocks": [
+    "<p>Top position doesn't guarantee winning. With strong bottom game, you control the match despite position disadvantage. Force opponent to defend constantly, wear them down, create openings.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Bottom Game Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Guard Dominance From Bottom' involve in this context?",
+   "a": "The guard dominance from bottom phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Sweep Execution' involve in this context?",
+   "a": "The sweep execution phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Submission Attacks From Bottom' involve in this context?",
+   "a": "The submission attacks from bottom phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Controlling The Match From Bottom' involve in this context?",
+   "a": "The controlling the match from bottom phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "Why does my neck hurt so much when I try to defend sweeps from the bottom in BJJ, and what can I do to stop it?",
+   "a": "Neck pain often stems from extending your neck to create space, which exposes it to chokes and strains. Instead, focus on tucking your chin to your chest and using your shoulders to create a strong base, keeping your head neutral and protected."
+  },
+  {
+   "q": "How can I effectively use my hips to create space and escape bad positions when I'm stuck on the bottom against a much larger opponent in Brazilian Jiu-Jitsu?",
+   "a": "To generate space, actively bridge your hips by driving your feet into the mat and lifting your pelvis off the ground, creating a gap. Simultaneously, use your forearms to frame against their hips or chest, pushing them away to create the necessary room for movement."
+  },
+  {
+   "q": "What's the best way to keep my opponent from passing my guard when I'm on my back, especially if they're strong and persistent with their pressure?",
+   "a": "Maintain active guard retention by constantly adjusting your hips to face your opponent and using your legs to control their base and posture. Keep your knees tight and your feet on their hips or biceps, ready to shrimp or hip escape to re-establish guard or create angles."
+  },
+  {
+   "q": "What are the most important principles for a good bottom game in BJJ?",
+   "a": "Key principles include maintaining a strong base, controlling distance, and constantly looking for opportunities to improve your position or attack. Active hips and good framing are crucial for preventing your opponent from passing your guard."
+  },
+  {
+   "q": "How can I improve my guard retention when my opponent is trying to pass?",
+   "a": "Focus on keeping your knees tight to your chest and using your feet to create frames against your opponent's hips and shoulders. Always be ready to shrimp or bridge to re-establish your guard if they start to break it down."
+  },
+  {
+   "q": "What are some common submissions I can work on from the bottom?",
+   "a": "From closed guard, the armbar and triangle choke are fundamental. When playing open guard, you have access to sweeps like the scissor sweep, and submissions like the kimura or omoplata."
+  }
+ ],
+ "videos": [
+  "otskR_OjuBU"
+ ],
+ "related": [
+  "bjj-bottom-game-mastery",
+  "bjj-bottom-game-system",
+  "bjj-athletic-bjj-game",
+  "bjj-game-plan",
+  "bjj-game-planning-guide",
+  "bjj-top-game-guide",
+  "bjj-technical-bjj-game",
+  "bjj-pressure-pressure-game-guide",
+  "bjj-mental-game"
+ ],
+ "notes": {},
+ "source_sha1": "bc471e54f055d024c43f5ae72cee60b228507392"
+}

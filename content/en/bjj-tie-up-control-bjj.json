@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "bjj-tie-up-control-bjj",
+ "lang": "en",
+ "title": "Tie-Up Control in BJJ",
+ "description": "Muay Thai style tie-up adapted for BJJ grappling exchanges",
+ "noindex": false,
+ "h1": "Tie-Up Control in BJJ",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers everything you need to know about Tie-Up Control in BJJ. Learn from fundamentals to advanced applications in a structured, progressive manner.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles",
+   "id": null,
+   "blocks": [
+    "<ul><li>Precise positioning forms the foundation of all techniques</li><li>Timing and reading your opponent's reactions are critical</li><li>Consistent practice builds technical fluency</li><li>Safety always comes first in training</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Positioning</h3>",
+    "<p>Master the correct body positioning, distance, and balance before attempting any technique.</p>",
+    "<h3>Timing</h3>",
+    "<p>Recognize the ideal moment to execute the technique when your opponent is vulnerable and off-balance.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Execute the technique cleanly and always respect your partner's tap—training is mutual learning.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes to Avoid",
+   "id": null,
+   "blocks": [
+    "<ul><li>Forcing techniques without proper positional setup</li><li>Ignoring your partner's discomfort signals</li><li>Training beyond your current physical capacity</li></ul>",
+    "<p><strong>💡 Pro Tip:</strong> Drill this technique at least 5 times per session to build the muscle memory required for automatic execution.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Tie Up Control Bjj",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles' involve in this context?",
+   "a": "The core principles phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Step-by-Step Guide' involve in this context?",
+   "a": "The step-by-step guide phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Common Mistakes to Avoid' involve in this context?",
+   "a": "The common mistakes to avoid phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What is the main goal of a tie-up in BJJ?",
+   "a": "The primary goal of a tie-up is to establish dominant grips and positional control over your opponent. This allows you to dictate the pace of the engagement and set up your preferred takedowns or sweeps."
+  },
+  {
+   "q": "How do I prevent my opponent from breaking my tie-up?",
+   "a": "To maintain your tie-up, keep your grips tight and actively use your head and shoulder pressure to control their posture and balance. Continuously adjust your grips and body position to counter their attempts to escape."
+  },
+  {
+   "q": "What are common mistakes beginners make in tie-ups?",
+   "a": "Common mistakes include having loose grips, relying solely on arm strength, and not using their entire body to apply pressure. Overextending or becoming too rigid can also make you vulnerable to sweeps or takedowns."
+  },
+  {
+   "q": "What are the most common mistakes white belts make when trying to establish Tie-Up Control from the clinch, and how can I fix them?",
+   "a": "White belts often make the mistake of relying solely on arm strength to pull their opponent in, leading to a loss of posture and an open guard. Instead, focus on using your hips and core to drive forward and create leverage, keeping your elbows tucked to maintain a strong, connected frame."
+  },
+  {
+   "q": "How can I effectively use Tie-Up Control to prevent a larger opponent from overpowering me and passing my guard?",
+   "a": "Against a bigger opponent, prioritize establishing a strong base by widening your stance and keeping your hips low to the mat, making it harder for them to generate forward pressure. Utilize your underhooks to control their posture by driving your shoulder into their chest and pulling down on their head, disrupting their balance."
+  },
+  {
+   "q": "When I'm in Tie-Up Control, my opponent keeps breaking my grip and getting out; what specific hand and arm positioning can I use to maintain a more secure hold?",
+   "a": "To maintain a secure grip in Tie-Up Control, avoid gripping with open palms which are easily broken; instead, use a gable grip or a palm-to-palm grip with your fingers interlaced tightly. Ensure your forearms are tight against your opponent's arms and your elbows are tucked in, creating a 'frame' that uses your skeletal structure for resistance rather than just muscular effort."
+  }
+ ],
+ "videos": [
+  "uZt4c2yEETc"
+ ],
+ "related": [
+  "bjj-angles-control",
+  "bjj-arm-control-bjj",
+  "bjj-armpit-control-bjj",
+  "bjj-breath-control-bjj",
+  "bjj-chest-to-chest-control",
+  "bjj-collar-and-elbow-control"
+ ],
+ "notes": {},
+ "source_sha1": "933d93efcb31adf63b0bd56c3ef92efd6010933f"
+}

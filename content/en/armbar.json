@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "slug": "armbar",
+ "lang": "en",
+ "title": "Armbar BJJ: White Belt Biomechanics | BJJ Wiki",
+ "description": "Master the BJJ armbar with this precise biomechanical guide for white belts. Learn grips, hip control, and common pitfalls to avoid injury.",
+ "noindex": false,
+ "h1": "Armbar: A White Belt's Biomechanical Guide",
+ "category": [
+  "Joint Lock"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The armbar is a fundamental joint lock applied to the opponent's elbow, forcing extension and submission. It's typically initiated from dominant positions like mount or <a href=\"../en/closed-guard.html\">Closed Guard</a>.</p>",
+    "<p>White belts often struggle due to a lack of body awareness, applying excessive force rather than precise leverage, leading to ineffective attempts and potential injury.</p>",
+    "<p>The key is isolating the arm and controlling the opponent's hips to create a fulcrum, allowing a small hip movement to generate significant torque on the elbow joint.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From closed guard, secure a \"S-grip\" around the opponent's bicep with your right arm, palm facing your body. Your left hand grips the opponent's wrist, fingers pointing towards their elbow.</li><li>Swing your right leg over the opponent's head, landing your right foot on the mat outside their left shoulder. Your left leg remains across their hips.</li><li>Rotate your hips ninety degrees to your right, bringing your left hip closer to their shoulder. Your back should be flat on the mat.</li><li>Bring your right knee across their face, creating a \"head and arm trap\" with your thigh pressed against their neck.</li><li>Extend your left leg, driving your heel towards the ceiling. This action pulls their wrist towards your chest.</li><li>Lift your hips vertically, pushing your pelvis upwards. This is the primary lever.</li><li>Keep your head up and your chest tight against their armpit. Maintain the S-grip and wrist control to prevent them from posturing up.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Applying pressure with your shins directly onto the opponent's face instead of using your thighs to control their head. This can cause neck strain or injury to the carotid arteries.</li><li>Squeezing your knees together tightly around the opponent's head without proper hip elevation. This fails to create the necessary leverage and can hyperextend your own knees.</li><li>Releasing the S-grip prematurely while attempting to lift the hips. This allows the opponent to escape their arm and potentially counter the submission.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the hip rotation, leg swing, and hip lift motion without a partner. Focus on smooth, controlled movements. (5 minutes, 0% resistance)</li><li>Partner drilling (no resistance): With a willing partner, execute the armbar sequence from closed guard. Partner remains passive. (5 reps per side, 0% resistance)</li><li>Partner drilling (light resistance): Apply the armbar, and the partner offers minimal resistance to arm extension. Focus on maintaining control. (5 reps per side, 25% resistance)</li><li>Partner drilling (controlled resistance): Partner attempts to defend by posturing or turning. You practice maintaining control and adjusting your hips. (5 reps per side, 50% resistance)</li><li>Live rolling (short bursts): Attempt the armbar during rolling, stopping immediately if the submission is achieved or if control is lost. (10 x 30-second bursts, 75% resistance)</li><li>Live rolling (full intent): Apply the armbar with full intention during rolling, focusing on correct mechanics and finishing the submission. (5 minutes, 90-100% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When the opponent is in your closed guard and attempts to posture up, creating space.</li><li>When the opponent attempts to pass your guard and their arm becomes isolated.</li><li>When you achieve a dominant position like side control or mount and can isolate an arm.</li><li>PRIMARY COUNTERS:</li><li>\"Stacking\": The opponent drives their weight forward, attempting to flatten you out. To counter, keep your hips heavy and use your legs to push their head away, maintaining the arm isolation.</li><li>\"Escape\": The opponent attempts to roll or walk their free leg out. To counter, immediately adjust your hips and maintain a tight grip on their arm and wrist, preventing them from creating space.</li><li>\"Defending the Grip\": The opponent tries to break your S-grip or wrist grip. To counter, use your free hand to secure their wrist tightly and pull it towards your chest, reinforcing the grip.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to do an armbar from closed guard?",
+   "a": "Your wrist likely hurts because you are gripping the opponent's wrist with your palm flat against theirs, applying direct pressure. The correct grip is to have your fingers pointing towards their elbow, creating a \"figure-four\" or \"S-grip\" on their forearm. This transfers the pressure to your forearm and biceps, not your wrist."
+  },
+  {
+   "q": "How can I armbar a much bigger opponent from closed guard?",
+   "a": "Against a larger opponent, leverage and precision are para<a href=\"../en/mount.html\">Mount</a>. Focus on isolating their arm completely by bringing your hips close to their shoulder. When you swing your leg over, ensure your shin is tight against their neck, preventing them from posturing up. The key is lifting your hips vertically and driving your heel towards the ceiling to extend their arm, rather than trying to out-muscle them."
+  },
+  {
+   "q": "When is the best time to go for an armbar from closed guard, and what if they defend too early?",
+   "a": "The ideal time is when the opponent attempts to posture up or break your guard, creating a slight opening. If they defend too early by tucking their chin or posturing aggressively, do not force the armbar. Instead, use this opportunity to transition to another submission, like a <a href=\"../en/triangle-choke.html\">Triangle Choke</a>, or to reset your guard and look for a sweep. Patience and observation are crucial."
+  }
+ ],
+ "videos": [
+  "GshEzcqlUbY"
+ ],
+ "related": [
+  "kimura",
+  "americana",
+  "omoplata",
+  "wrist-lock",
+  "straight-armbar",
+  "closed-guard",
+  "bjj-joint-lock-mechanics",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "533abdcee9a64f8273d6e09114500fd1fb7df30a"
+}

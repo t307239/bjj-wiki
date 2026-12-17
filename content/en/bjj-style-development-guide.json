@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "slug": "bjj-style-development-guide",
+ "lang": "en",
+ "title": "BJJ Style Development Guide | BJJ App Wiki",
+ "description": "Develop your unique BJJ style: understand personality traits, physical attributes, and build a personal system.",
+ "noindex": false,
+ "h1": "BJJ Style Development Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Your BJJ style should reflect your personality and physical attributes. A short grappler can't copy John Kavanagh's system; a slower athlete can't mimic John Danaher. The goal is finding YOUR style—the techniques that suit your body, mind, and preferences.</p>"
+   ]
+  },
+  {
+   "heading": "Self-Assessment",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Physical</strong>: Are you tall, short, lean, heavy? Fast-twitch or slow-twitch? Flexible?</li><li><strong>Mental</strong>: Are you aggressive or methodical? Patient or impatient? Risk-taker or conservative?</li><li><strong>Preference</strong>: Do you love leg locks or hate them? Guard passer or guard player?</li></ul>"
+   ]
+  },
+  {
+   "heading": "Matching Style to Attributes",
+   "id": null,
+   "blocks": [
+    "<p>Heavy athlete? Develop pressure-based top game. Flexible? Develop guard game. Aggressive personality? Develop explosive attacks. Fast athlete? Speed-based passing game. Adapt systems to YOU, not vice versa.</p>"
+   ]
+  },
+  {
+   "heading": "Building Your System",
+   "id": null,
+   "blocks": [
+    "<p>Select 2-3 primary techniques you love. Build chains around them. Example: \"I love heelhooks. I'll play 50-50 and saddle. From there, I chain heelhooks into ankle locks.\" Now you have a coherent system.</p>"
+   ]
+  },
+  {
+   "heading": "Evolution Over Time",
+   "id": null,
+   "blocks": [
+    "<p>Your style will evolve. Young, athletic? Play explosive guard. Older, less athletic? Develop efficient pressure-based system. Same person, different styles at different ages. That's healthy.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Style Development Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Style Development Guide?",
+   "a": "Most practitioners develop functional competency with Style Development Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Style Development Guide effective for beginners?",
+   "a": "Yes. Style Development Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Style Development Guide?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Style Development Guide?",
+   "a": "BJJ is a linked system. Style Development Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What is the most important thing to focus on when starting BJJ?",
+   "a": "The most important thing is to consistently attend classes and actively listen to your instructors. Focus on understanding the fundamental movements and positions before attempting complex techniques."
+  },
+  {
+   "q": "How often should I train BJJ as a beginner?",
+   "a": "Aim for at least 2-3 times per week if your schedule allows. Consistency is key for muscle memory and understanding the flow of techniques. Don't be afraid to ask questions after class."
+  },
+  {
+   "q": "What are the basic positions I should learn first in BJJ?",
+   "a": "You should prioritize learning the fundamental positions like Mount, Side Control, Guard (both closed and open), and Back Control. Understanding how to maintain and escape these positions is crucial for survival and offense."
+  },
+  {
+   "q": "I keep getting stuck in side control during BJJ Style Development Guide drills, how can I improve my escapes?",
+   "a": "To escape side control, focus on creating space by bridging your hips towards your opponent's knee, then using your forearm to frame against their hip or bicep. As you create that space, shrimp your hips out to re-establish guard, ensuring your knees are tight to your chest for protection."
+  },
+  {
+   "q": "What's the best way to keep my opponent from passing my guard in BJJ Style Development Guide if they are much stronger than me?",
+   "a": "Against a stronger opponent, prioritize maintaining a tight, active guard by keeping your knees close to your chest and your feet on their hips. Use your legs to control their posture and hip mobility, preventing them from establishing a solid base to drive through your legs."
+  },
+  {
+   "q": "My arms get tired very quickly when learning BJJ Style Development Guide submissions, especially armbars, what am I doing wrong?",
+   "a": "Ensure you are using your body's leverage rather than just arm strength to finish submissions. For armbars, focus on driving your hips up and back, creating a strong fulcrum with your body to hyperextend their elbow, rather than solely squeezing with your arms."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-fight-iq-development",
+  "bjj-attribute-development",
+  "bjj-game-plan-development",
+  "bjj-guard-development-system",
+  "bjj-long-game-development",
+  "bjj-grip-strength-development"
+ ],
+ "notes": {},
+ "source_sha1": "48f64c1d6e2566df3061d6ecc3d6dc29aa70e78f"
+}

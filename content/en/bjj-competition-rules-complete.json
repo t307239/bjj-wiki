@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "slug": "bjj-competition-rules-complete",
+ "lang": "en",
+ "title": "BJJ Competition Rules: IBJJF, ADCC & More | BJJ App Wiki",
+ "description": "A complete guide to BJJ competition rules covering IBJJF, ADCC, FloGrappling events, submission-only formats, and the key differences between major rulesets.",
+ "noindex": false,
+ "h1": "BJJ Competition Rules: Complete Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 4,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>CompetitionWhite Belt+</p>",
+    "<p>Understanding BJJ competition rules is essential for anyone who trains with competition in mind. Different organizations use vastly different rulesets, and misunderstanding the rules can cost you matches that you should have won.</p>"
+   ]
+  },
+  {
+   "heading": "IBJJF Rules Overview",
+   "id": null,
+   "blocks": [
+    "<p>The International Brazilian Jiu-Jitsu Federation (IBJJF) uses the most widely-recognized ruleset in gi BJJ competition.</p>",
+    "<h3>Point System</h3>",
+    "<ul><li><strong>Takedown:</strong> 2 points (must control for 3 seconds)</li><li><strong>Sweep:</strong> 2 points (must control for 3 seconds)</li><li><strong>Knee on belly:</strong> 2 points (must control for 3 seconds)</li><li><strong>Guard pass:</strong> 3 points (must control for 3 seconds)</li><li><strong>Mount:</strong> 4 points (must control for 3 seconds)</li><li><strong>Back control (with hooks):</strong> 4 points (must control for 3 seconds)</li></ul>",
+    "<h3>Advantages</h3>",
+    "<p>Advantages are awarded for near-submissions and near-scoring positions. They serve as tiebreakers when scores are equal.</p>",
+    "<h3>Illegal Techniques by Belt Level</h3>",
+    "<ul><li><strong>White/Blue:</strong> No reaping, no heel hooks, no knee locks, no cervical locks</li><li><strong>Purple:</strong> Straight knee locks allowed, still no heel hooks or reaping</li><li><strong>Brown/Black:</strong> Heel hooks allowed in no-gi, all inside heel hooks allowed</li></ul>"
+   ]
+  },
+  {
+   "heading": "ADCC Rules",
+   "id": null,
+   "blocks": [
+    "<p>ADCC (Abu Dhabi Combat Club) is the premier no-gi submission wrestling competition. The ruleset is very different from IBJJF.</p>",
+    "<h3>ADCC Point System</h3>",
+    "<ul><li>No points in the first half of the match (time varies by division)</li><li>Negative points for pulling guard in the second half</li><li>Guard pass: 2 points</li><li>Takedown: 2 points</li><li>Knee on belly: 2 points</li><li>Mount/Back: 3 points</li></ul>",
+    "<h3>ADCC Technique Legality</h3>",
+    "<ul><li>All leg locks allowed including heel hooks and reaping</li><li>No points for takedown followed immediately by guard pull</li><li>Overtime: first submission or first 5 points wins</li></ul>"
+   ]
+  },
+  {
+   "heading": "Submission-Only Formats",
+   "id": null,
+   "blocks": [
+    "<p>Submission-only (SO) events have grown massively in popularity due to their exciting nature.</p>",
+    "<h3>Common SO Rules</h3>",
+    "<ul><li>No point system — win only by submission</li><li>Overtime: usually starts from a specific position (referee's position)</li><li>Many SO events allow all leg locks including heel hooks</li><li>EBI (Eddie Bravo Invitational) overtime: attacker starts from back take or leg lock</li></ul>"
+   ]
+  },
+  {
+   "heading": "FloGrappling Rules",
+   "id": null,
+   "blocks": [
+    "<p>FloGrappling hosts many high-profile events with varying rulesets. Events like Who's Number One (WNO) and FloGrappling's Grand Prix use a combination of submission hunting with points available.</p>"
+   ]
+  },
+  {
+   "heading": "Stalling and Passivity Rules",
+   "id": null,
+   "blocks": [
+    "<p>Most rulesets penalize stalling — the referee will warn the staller and may award the opponent an advantage or point.</p>",
+    "<ul><li>IBJJF: Medical clock for bleeding, warnings then DQ for stalling</li><li>ADCC: Referee cautions, then penalties for passivity</li><li>SO: Usually no stalling rules — must try to submit or advance</li></ul>"
+   ]
+  },
+  {
+   "heading": "Competition Categories",
+   "id": null,
+   "blocks": [
+    "<p>BJJ tournaments categorize competitors by age, belt, and weight:</p>",
+    "<ul><li><strong>Adult:</strong> Under 29 years old</li><li><strong>Master 1+:</strong> 30 years and older, with sub-divisions</li><li><strong>Weight classes:</strong> Vary by organization (IBJJF has 9 male weight classes)</li><li><strong>Absolute:</strong> Open weight division, no weight limit</li></ul>",
+    "<p><strong>Competitor Tip:</strong> Always read the specific ruleset for any event you enter. Don't assume all tournaments use the same rules — differences in leg lock legality alone have resulted in many DQs at major events.</p>"
+   ]
+  },
+  {
+   "heading": "Match Preparation by Ruleset",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>IBJJF:</strong> Train guard pulls, improve guard game, understand points timing</li><li><strong>ADCC:</strong> Train wrestling and takedowns (guard pull penalized in 2nd half)</li><li><strong>Submission-only:</strong> Train from bad positions, deep in submissions, overtime scenarios</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do referees in BJJ competitions often tell me to 'watch my leg' during submissions like armbars or kimuras, and what does that specifically mean for my body mechanics?",
+   "a": "Referees warn you to 'watch your leg' because if your opponent's leg is trapped between your hips and their own body during an armbar or kimura, it can lead to a knee injury. Specifically, the pressure from your hips can hyperextend or twist their knee joint in an unnatural direction."
+  },
+  {
+   "q": "How can I effectively defend against a triangle choke in a BJJ competition if my opponent has a really strong grip and is cutting off my breathing?",
+   "a": "To defend a triangle choke, prioritize breaking the grip by driving your opponent's shoulder into their own chest, creating space to turn your head and look towards their hip. Then, use your free arm to post on their hip and push away, allowing you to untangle your leg and relieve the pressure on your carotid artery."
+  },
+  {
+   "q": "What's the best way to escape side control in a BJJ competition when my opponent is heavy and has their weight distributed perfectly to stop me from moving?",
+   "a": "To escape heavy side control, focus on creating space by shrimping your hips away from their pressure, then bridging your hips upwards while simultaneously looking to bring your bottom knee inside to establish guard. This coordinated movement of hips and knees disrupts their weight distribution and allows you to regain a more advantageous position."
+  },
+  {
+   "q": "What are the most common penalties in BJJ competitions?",
+   "a": "The most common penalties are for stalling, fleeing the mat, or illegal techniques. Referees issue warnings for minor infractions, which can escalate to points deductions or disqualification for repeated offenses."
+  },
+  {
+   "q": "How do I score points in a BJJ match?",
+   "a": "Points are awarded for takedowns, sweeps, passes, and dominant positions like mount and back control. The specific point values vary depending on the governing body's rule set, so it's important to familiarize yourself with them."
+  },
+  {
+   "q": "What are the different ways a BJJ match can end?",
+   "a": "A match can end by submission, where one opponent taps out due to a joint lock or choke. It can also end by points if neither fighter submits and the time limit expires, or by disqualification for rule violations."
+  }
+ ],
+ "videos": [
+  "4WVhVyNeCn8"
+ ],
+ "related": [
+  "bjj-adcc-rules-complete",
+  "adcc-rules",
+  "bjj-competition-anxiety-guide",
+  "bjj-belt-system",
+  "bjj-bottom-game-mastery",
+  "bjj-ibjjf-rules-complete-guide",
+  "ibjjf-rules",
+  "bjj-stalling-rules-bjj",
+  "bjj-rules-for-beginners",
+  "bjj-referee-rules-guide"
+ ],
+ "notes": {},
+ "source_sha1": "546586677df7369cd1e8ac7652194770c4cbd728"
+}

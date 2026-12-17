@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-game-strategy",
+ "lang": "en",
+ "title": "BJJ Guard Game Strategy: Building a Systematic Guard | BJJ App Wiki",
+ "description": "Build a strategic BJJ guard game: choose your primary guard, connect sweeps to submissions, and create a systematic attack chain.",
+ "noindex": false,
+ "h1": "🛡️ BJJ Guard Game Strategy",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Build a strategic BJJ guard game: choose your primary guard, connect sweeps to submissions, and create a systematic attack chain.</p>"
+   ]
+  },
+  {
+   "heading": "Why You Need a Guard Strategy",
+   "id": null,
+   "blocks": [
+    "<p>Random guard attacks get stacked and passed. A systematic guard game creates dilemmas — your opponent cannot stop everything at once. Build a primary guard with connected sweeps and submissions.</p>"
+   ]
+  },
+  {
+   "heading": "Guard Selection Framework",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Guard Type</th><th>Best For</th><th>Primary Weapons</th></tr><tr><td>Closed guard</td><td>Beginners, slower pace grapplers</td><td>Hip bump, armbar, triangle, scissor sweep</td></tr><tr><td>Half guard</td><td>All levels, strong frames</td><td>Old school sweep, kimura, lockdown</td></tr><tr><td>Spider guard (gi)</td><td>Athletic, long-armed grapplers</td><td>Triangle, omoplata, elevator sweep</td></tr><tr><td>Butterfly guard</td><td>Active hip movers, wrestlers</td><td>Basic sweep, hook sweep, x-guard entry</td></tr><tr><td>De la Riva</td><td>Gi players, guard retention</td><td>DLR sweep, berimbolo, x-guard</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "The Attack Chain Principle",
+   "id": null,
+   "blocks": [
+    "<p>Every sweep should threaten a submission. Every submission attempt should threaten a sweep. When your opponent blocks your triangle, they open the armbar. When they defend the armbar, they give back the triangle.</p>",
+    "<p><strong>💡 Pro Tip:</strong> Pick one guard and drill it deeply rather than knowing five guards superficially. Depth beats breadth in guard development.</p>"
+   ]
+  },
+  {
+   "heading": "Guard vs. Guard Passer Dynamics",
+   "id": null,
+   "blocks": [
+    "<p>The passer wants pressure, grips, and posture. Your guard wants to disrupt all three: break grips actively, prevent posture, and stay off your back (angle your hips).</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best guard for beginners in BJJ?",
+   "a": "Closed guard is universally recommended for beginners. It is the safest position (opponent cannot pass while it is closed), teaches hip mechanics, and contains the most fundamental submissions and sweeps in BJJ."
+  },
+  {
+   "q": "How do I stop my guard from getting passed?",
+   "a": "Guard retention is about hip mobility, frames, and reaction speed. Shrimp away from passing pressure, use your frames to block knee slice and torreando passes, and work on guard retention drills specifically."
+  },
+  {
+   "q": "Should I have one guard or learn many?",
+   "a": "Develop one primary guard deeply first — to the point where you are comfortable attacking and sweeping. Then add a secondary guard that complements it. For example, closed guard + butterfly guard creates both closed and open options."
+  },
+  {
+   "q": "How do I transition between different guards effectively?",
+   "a": "Effective transitions involve understanding the momentum of your opponent and anticipating their movements. Practice flowing from open guard to half guard, or from butterfly to closed guard, by using grips and body positioning to create opportunities."
+  },
+  {
+   "q": "What are the most common mistakes beginners make in guard?",
+   "a": "A common mistake is staying too flat and giving up your base, making sweeps and submissions difficult. Another is not maintaining active hips and legs, which are crucial for controlling distance and creating leverage."
+  },
+  {
+   "q": "How can I improve my guard retention against aggressive passers?",
+   "a": "Focus on framing with your arms and legs to create space and prevent your opponent from flattening you out. Continuously adjust your hips and use your feet to 'climb' your opponent's body or maintain distance."
+  }
+ ],
+ "videos": [
+  "otskR_OjuBU"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "e07531f58d8e3f1b3c1bf040792ef551a5513ecf"
+}

@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "slug": "bjj-wrestling-for-guards",
+ "lang": "en",
+ "title": "BJJ Wrestling: Guard Pulling Strategy | BJJ App Wiki",
+ "description": "Learn when to pull guard vs shoot for takedown in BJJ competition. Timing, risk assessment, and how to set up guard pulls cleanly.",
+ "noindex": false,
+ "h1": "🤼 BJJ Guard Pulling Strategy",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Learn when to pull guard vs shoot for takedown in BJJ competition. Timing, risk assessment, and how to set up guard pulls cleanly.</p>"
+   ]
+  },
+  {
+   "heading": "Guard Pull vs Takedown: The Choice",
+   "id": null,
+   "blocks": [
+    "<p>Every BJJ match begins standing. The decision to shoot for a takedown (2 pts) or pull guard (0 pts, bottom position) depends on your game, opponent, and strategy. Neither is inherently better — the best choice maximizes your competitive advantage.</p>"
+   ]
+  },
+  {
+   "heading": "When to Pull Guard",
+   "id": null,
+   "blocks": [
+    "<ul><li>Your guard is significantly stronger than your wrestling</li><li>Opponent is a significantly better wrestler</li><li>You need to avoid a defensive, time-wasting match</li><li>Your submission game from bottom is elite</li></ul>"
+   ]
+  },
+  {
+   "heading": "How to Pull Guard Cleanly",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Guard Pull Type</th><th>Setup</th><th>Landing Position</th></tr><tr><td>Collar Drag Pull</td><td>Grip collar, step outside, sit</td><td>DLR or collar sleeve guard</td></tr><tr><td>Sleeve/Ankle Pull</td><td>Grip sleeve + ankle, sit to butterfly</td><td>Butterfly or half guard</td></tr><tr><td>Flying Triangle/Armbar</td><td>Jump to submission entry</td><td>Triangle or armbar setup</td></tr></table>",
+    "<p><strong>💡 IBJJF rule:</strong> You must have grip contact when you sit/pull — jumping guard without a grip is a DQ (illegal flying scissors). Always establish your grip before pulling.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Wrestling For Guards",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is guard pulling considered bad sportsmanship?",
+   "a": "No — guard pulling is a legitimate BJJ competition strategy. However, repeated stalling from guard can result in advantages or penalties depending on the ruleset."
+  },
+  {
+   "q": "How do I prevent my opponent from pulling guard?",
+   "a": "Stay mobile, don't let them establish sleeve/collar grips, and have a shot ready when they hesitate. If they sit, immediately pass or attack their guard — don't hesitate."
+  },
+  {
+   "q": "What is the best guard to pull to?",
+   "a": "Spider guard (gi) and butterfly guard (gi/no-gi) are common. DLR is aggressive. Half guard is safe but passive. Choose based on your strongest guard game."
+  },
+  {
+   "q": "When is the best time to pull guard in BJJ?",
+   "a": "Pulling guard is most effective when your opponent is postured up and driving forward, creating an opportunity to disrupt their balance. It can also be a good option if you're struggling to establish grips or pass their guard from a standing position."
+  },
+  {
+   "q": "What are the risks of pulling guard?",
+   "a": "The primary risks involve ending up in a bad position if the guard pull is poorly executed, such as being stacked or swept immediately. You also give up the initiative and your opponent gains a potential advantage if they are skilled at defending or passing from top."
+  },
+  {
+   "q": "How do I transition from a guard pull to an offensive sweep or submission?",
+   "a": "After successfully pulling guard, focus on establishing strong grips and controlling your opponent's posture. From there, look for opportunities to create angles, off-balance them, and then execute a sweep or transition to a submission attempt."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "aa8a33a7bfd0bb41b94e511f3bdbbed54d86e8eb"
+}

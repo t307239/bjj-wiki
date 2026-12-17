@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "slug": "bjj-mount-escapes",
+ "lang": "en",
+ "title": "BJJ Mount Escapes: Bridge and Roll, Elbow-Knee, Trap and Roll | BJJ App Wiki",
+ "description": "Master BJJ mount escapes: bridge and roll, elbow-knee escape and trap and roll technique.",
+ "noindex": false,
+ "h1": "🏃 BJJ Mount Escapes Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 3,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Bridge and roll, elbow-knee escape and trap and roll techniques from under mount.</p>"
+   ]
+  },
+  {
+   "heading": "Why Mount Escapes Are Critical",
+   "id": null,
+   "blocks": [
+    "<p>Being mounted is the most dangerous position in BJJ. Developing reliable escapes is as important as learning attacks. The three foundational mount escapes cover most scenarios you will encounter.</p>"
+   ]
+  },
+  {
+   "heading": "Bridge and Roll (Upa)",
+   "id": null,
+   "blocks": [
+    "<ol><li>Trap their near arm by pulling it across your chest</li><li>Hook their same-side foot with your foot</li><li>Bridge explosively to the trapped-arm side</li><li>As they tip, roll on top into their guard</li></ol>"
+   ]
+  },
+  {
+   "heading": "Elbow-Knee Escape (Shrimp Escape)",
+   "id": null,
+   "blocks": [
+    "<ol><li>Frame on their hip with your elbows</li><li>Create a small frame, push them up</li><li>Shrimp your hips out to one side</li><li>Bring your knee across to your elbow</li><li>Replace with half guard or full guard</li></ol>",
+    "<p><strong>💡 Pro Tip:</strong> Combine both escapes. Start with the bridge and roll — if they base out, transition immediately to the elbow-knee escape while their weight is off-center.</p>"
+   ]
+  },
+  {
+   "heading": "Mount Escape Decision Tree",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Situation</th><th>Best Escape</th></tr><tr><td>High mount, they lean forward</td><td>Bridge and roll</td></tr><tr><td>Low mount, they are heavy</td><td>Elbow-knee escape</td></tr><tr><td>They go for armbar</td><td>Frame and shrimp out, recover guard</td></tr></table>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best escape from mount?",
+   "a": "The bridge and roll (upa) is the best escape for beginners because it requires minimal technique and uses explosive hip movement. The elbow-knee escape (shrimp escape) is the best long-term escape for advanced players because it creates guard recovery."
+  },
+  {
+   "q": "How do I do the bridge and roll from mount?",
+   "a": "Trap one arm and the same-side foot of your opponent. Bridge (thrust hips up and over) explosively to the trapped arm side. As they tip over, roll on top of them into their guard."
+  },
+  {
+   "q": "What do I do if my bridge and roll is blocked?",
+   "a": "When they base out against the bridge, switch to the elbow-knee escape: shrimp to create space, bring your knee to your elbow, and work your bottom leg out to recover half guard or full guard."
+  },
+  {
+   "q": "What is the most fundamental mount escape in BJJ?",
+   "a": "The most fundamental mount escape is the Upa (or Bridge and Roll). It involves using your hips to create space and then bridging to roll your opponent over."
+  },
+  {
+   "q": "How do I prevent my opponent from getting a good grip when I'm in mount?",
+   "a": "Focus on controlling your opponent's hips and arms as soon as they establish mount. Try to keep your elbows tight to your body and use your forearms to frame against their hips or chest."
+  },
+  {
+   "q": "What if my opponent has a really tight mount and I can't create space?",
+   "a": "Even in a tight mount, you can often create small amounts of space by shrimping (hip escaping) and trying to get your knees to your chest. This can create enough room to start framing or attempt a basic escape like the Upa."
+  }
+ ],
+ "videos": [
+  "EMEueexp9zU"
+ ],
+ "related": [
+  "back-mount",
+  "bjj-arm-triangle-from-mount",
+  "bjj-armbar-from-mount-details",
+  "bjj-armbar-from-mount-guide",
+  "bjj-back-to-mount-transition",
+  "bjj-cross-collar-from-mount"
+ ],
+ "notes": {},
+ "source_sha1": "759efec72a3529e81035606d3721920f700294bb"
+}

@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "slug": "bjj-crab-ride-guide",
+ "lang": "en",
+ "title": "Crab Ride Guide | BJJ App Wiki",
+ "description": "Complete guide to the crab ride position in BJJ: entry, control, back take, and leg lock entries from saddle.",
+ "noindex": false,
+ "h1": "🦀 Crab Ride Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The crab ride is a powerful back-body control position that serves as a gateway to back takes, leg locks, and twister entries.</p>"
+   ]
+  },
+  {
+   "heading": "What Is the Crab Ride?",
+   "id": null,
+   "blocks": [
+    "<p>The crab ride (also called the body lock or hook position) is a wrestling/BJJ hybrid position where you control your opponent's body from behind with a seatbelt or body lock while threatening multiple attacks. It is used extensively in no-gi and MMA.</p>"
+   ]
+  },
+  {
+   "heading": "How to Enter the Crab Ride",
+   "id": null,
+   "blocks": [
+    "<p>Common entries include: from a scramble when opponent attempts to stand, from turtle position by inserting inside hooks, or after a failed takedown by your opponent. Secure a body lock, insert inside knee hooks, and maintain head position to the side.</p>"
+   ]
+  },
+  {
+   "heading": "Attacks from Crab Ride",
+   "id": null,
+   "blocks": [
+    "<p>From the crab ride you can threaten: back take by inserting both hooks, inside heel hook via ashi garami entry, knee reap and outside heel hook, or the twister by establishing a spine lock before rolling through.</p>"
+   ]
+  },
+  {
+   "heading": "Crab Ride vs. Back Mount",
+   "id": null,
+   "blocks": [
+    "<p>Crab ride differs from back mount — it is a transitional body control position, not a stable scoring position. Use it as a launchpad for back takes and leg lock entries rather than a destination. Transitioning quickly is key.</p>"
+   ]
+  },
+  {
+   "heading": "Crab Ride in Competition",
+   "id": null,
+   "blocks": [
+    "<p>The crab ride is heavily used at high-level no-gi competitions like ADCC. Athletes like Gordon Ryan and Nicky Rodriguez use body-lock passing systems that incorporate crab ride concepts for back takes and leg lock chains.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is the crab ride legal in gi BJJ?",
+   "a": "The body lock portion is legal; however, reaping the knee for heel hooks depends on the ruleset and belt level. Check IBJJF rules before competing."
+  },
+  {
+   "q": "How is the crab ride different from turtle attacks?",
+   "a": "Turtle attacks are typically done from top position on a turtled opponent. The crab ride involves a full body lock with hooks, often used in scrambles or from standing."
+  },
+  {
+   "q": "What belt level should I learn the crab ride?",
+   "a": "The concepts can be introduced at blue belt, but the full leg lock chain from crab ride is best learned at purple belt or above when heel hooks are permitted in training."
+  },
+  {
+   "q": "Why does my knee hurt so much when I try to maintain the 🦀 Crab Ride Guide?",
+   "a": "Your knee pain is likely due to excessive internal rotation and pressure directly on the kneecap. To alleviate this, focus on hip angling your body so your shin is across their hip, not directly on their knee, and use your glutes and hamstrings to drive your hips forward, creating pressure with your outer thigh and hip bone."
+  },
+  {
+   "q": "How can I effectively transition to a 🦀 Crab Ride Guide when my opponent is constantly trying to turn into me?",
+   "a": "When they turn in, use their momentum against them by stepping your outside leg over their hip and driving your hips down and to the side, creating a wedge. Simultaneously, reach under their armpit with your opposite arm to secure a strong grip on their far hip or belt, preventing their escape and solidifying your control."
+  },
+  {
+   "q": "What's the best way to keep my 🦀 Crab Ride Guide secure against a much larger and stronger opponent who keeps trying to buck me off?",
+   "a": "To counter their size, focus on driving your hips low and into their core, almost like you're trying to 'sit' on their pelvis. Use your free leg to hook their far ankle or calf, creating a strong base and preventing them from generating upward bucking pressure. Maintain a tight chest-to-back connection with your upper body to further limit their movement."
+  },
+  {
+   "q": "How do I prevent my opponent from turning into me when I have the crab ride?",
+   "a": "To prevent them from turning in, focus on keeping your hips heavy and driving them towards the mat. Use your top leg to hook their hip or thigh, creating a strong anchor and limiting their mobility."
+  },
+  {
+   "q": "What are the common submissions from the crab ride?",
+   "a": "The most common submissions are the armbar and the kimura. From the crab ride, you can isolate an arm for an armbar by controlling their posture and stepping over their head, or secure a kimura grip by reaching across their body."
+  },
+  {
+   "q": "How do I transition to other positions if the crab ride isn't working?",
+   "a": "If your opponent is defending well, you can transition to a side control or mount by using your top leg to clear their hips and drive forward. Alternatively, you can use the crab ride to set up a back take by unhooking your leg and swinging it around to their back."
+  }
+ ],
+ "videos": [
+  "RCBRlcFORIw"
+ ],
+ "related": [
+  "bjj-leg-entanglement",
+  "bjj-submission-chain-guide",
+  "bjj-back-attacks-guide",
+  "bjj-guard-types-guide",
+  "bjj-no-gi-concepts",
+  "bjj-crab-guard"
+ ],
+ "notes": {},
+ "source_sha1": "8760bd471bb147a05cc853535802273d54442242"
+}

@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-open-guard-passing",
+ "lang": "en",
+ "title": "BJJ Open Guard Passing: Torreando, Leg Weave and Speed Passes | BJJ App Wiki",
+ "description": "Master BJJ open guard passing: torreando, leg weave, bullfighter and knee cut passes to defeat open guards.",
+ "noindex": false,
+ "h1": "🏃 BJJ Open Guard Passing",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ open guard passing: torreando, leg weave, bullfighter and knee cut passes to defeat open guards.</p>",
+    "<p>Open guard passing requires reading the guard player's grips and hips and moving faster than they can react. This guide covers the most reliable open guard passes for gi and <strong>no-gi</strong>.</p>"
+   ]
+  },
+  {
+   "heading": "Open Guard Pass Categories",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Category</th><th>Passes</th><th>Entry Requirement</th></tr><tr><td>Redirecting</td><td>Torreando, bullfighter</td><td>Both pants/ankle grips</td></tr><tr><td>Smashing</td><td>Leg weave, knee slice</td><td>HQ <strong>position</strong> + one leg control</td></tr><tr><td>Speed</td><td>Long step, backstep</td><td>Reading hip movement</td></tr><tr><td>Leg entanglement</td><td>Over-under pass, stack</td><td>Both legs stacked</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Torreando Pass Step by Step",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Grip</strong> both pants at the knees or ankles.</li><li>Push both legs to one side (right or left).</li><li>Step around the legs to <strong>side control</strong>.</li><li>Establish crossface and hip block simultaneously.</li></ol>"
+   ]
+  },
+  {
+   "heading": "Passing Open Guard — Key Principles",
+   "id": null,
+   "blocks": [
+    "<ul><li>Kill grips first: strip sleeve or collar grips before attempting any pass.</li><li>Move on the beat: pass in the same motion as the hip move, not after.</li><li>Angle your <strong>base</strong>: never pass straight forward — pass on an angle.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Open Guard Passing",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is open guard passing in BJJ?",
+   "a": "Open guard passing is the set of techniques used to move around or through the opponent's guard when their legs are not locked around you. It requires grip fighting, <strong>posture</strong> and decisive movement."
+  },
+  {
+   "q": "What is the torreando pass?",
+   "a": "The torreando (bullfighter) pass grips both of the guard player's pants or ankles and redirects them to one side while stepping around to side control. It is one of the most reliable passes against open guards."
+  },
+  {
+   "q": "What is the leg weave pass?",
+   "a": "The leg weave pass (also called the headquarters pass) weaves one leg between the opponent's legs and drives the knee to the mat, removing the guard and advancing to side control or <strong>half guard</strong>."
+  },
+  {
+   "q": "How do I deal with an opponent's strong leg entanglement in open guard?",
+   "a": "Focus on breaking their structure by attacking the hips and knees. Techniques like knee slices and leg drags are effective for clearing entanglements and establishing control."
+  },
+  {
+   "q": "What are the most common mistakes people make when passing open guard?",
+   "a": "A common mistake is trying to force a pass without establishing control or breaking the opponent's base. Overcommitting to a single pass attempt without adapting to their reactions also leads to failure."
+  },
+  {
+   "q": "How can I prevent my opponent from re-guarding after I've cleared their legs?",
+   "a": "Maintain constant pressure and forward weight as you pass, always looking to advance your hips. Simultaneously, use your arms and shoulders to control their hips and prevent them from re-establishing their guard."
+  }
+ ],
+ "videos": [
+  "pn59xw1z9nE"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "c7e9ca9041f22ba1768e78caa87498b7304d51c1"
+}

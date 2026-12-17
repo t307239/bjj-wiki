@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "slug": "ippon-seoi-nage",
+ "lang": "en",
+ "title": "Ippon Seoi Nage BJJ: White Belt Guide",
+ "description": "Master Ippon Seoi Nage with this biomechanically precise guide for BJJ white belts. Learn grips, footwork, and common pitfalls to avoid injury.",
+ "noindex": false,
+ "h1": "Ippon Seoi Nage: A White Belt's Biomechanical Guide",
+ "category": [
+  "Takedown"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Ippon Seoi Nage, a standing judo throw adapted for BJJ, starts from a standing clinch and aims to off-balance and throw the opponent. White belts often struggle due to a lack of coordinated weight transfer and grip fighting. The key mechanical insight is using your entire body's kinetic chain, from your feet to your gripping hand, to generate rotational force and leverage the opponent's weight against them.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Collar Grip:</strong> Secure a firm grip on the opponent's left lapel with your right hand, thumb inside the collar. Ensure your knuckles are pointing towards their sternum.</li><li><strong>Sleeve Grip:</strong> With your left hand, establish a grip on the opponent's right sleeve, just above the wrist. This grip should be tight but allow for wrist mobility.</li><li><strong>Foot Placement:</strong> Step your right foot forward and slightly to the left of the opponent's right foot, creating a staggered stance. Your left foot should be behind your right, providing a stable base.</li><li><strong>Hip Angle:</strong> Rotate your hips inward and down, turning your body so your right hip is directly behind the opponent's right hip. Your back should be relatively straight.</li><li><strong>Arm Insertion:</strong> Bend your right elbow and insert your right arm (your throwing arm) underneath the opponent's right armpit, securing a grip around their torso or belt if possible.</li><li><strong>Weight Transfer &amp; Pull:</strong> Simultaneously, pull down and across with your right collar grip and pull forward and slightly up with your left sleeve grip. Your hips should drive forward and rotate, lifting the opponent onto your back.</li><li><strong>Rotation and Throw:</strong> Continue the hip rotation and forward drive, leading with your shoulder. The opponent's weight will naturally shift over your right hip as you rotate your torso and complete the throw.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Incorrect Hip Rotation:</strong> Attempting to throw by only using arm strength, leading to a rounded back and potential lumbar strain. The spine is flexed incorrectly under load. **Correct:** Drive with your hips, keeping your back straight and engaging your core.</li><li><strong>Over-extension of the Throwing Arm:</strong> Reaching too far with the right arm during the insertion phase, causing shoulder impingement or rotator cuff strain. The humerus is forced into an unnatural abduction and external rotation. **Correct:** Keep your elbow bent and your arm close to your body as you insert.</li><li><strong>Stiff-legged Entry:</strong> Failing to bend your knees and hips, resulting in a direct impact to your own lower back and knees when the opponent lands or resists. The axial load travels directly to the spine and knee joints. **Correct:** Maintain bent knees throughout the entry and rotation.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Shadow Drilling (0%):</strong> Practice the footwork, hip rotation, and arm insertion motions without a partner. Focus on body mechanics. (50 reps)</li><li><strong>Partner Assisted Entry (25%):</strong> With a compliant partner, practice the grip fighting and initial body turn. Partner offers minimal resistance. (25 reps)</li><li><strong>Controlled Throw Entry (50%):</strong> Focus on gripping, footwork, hip insertion, and the initial pull. Partner helps guide the throw. (25 reps)</li><li><strong>Partial Resistance Throwing (75%):</strong> Partner offers some resistance to the throw, allowing you to feel the weight transfer and leverage. (20 reps)</li><li><strong>Full Resistance Throwing (90%):</strong> Practice the throw against a resisting partner, focusing on maintaining grips and executing the throw under pressure. (15 reps)</li><li><strong>Live Rolling (100%):</strong> Attempt Ippon Seoi Nage during rolling rounds, focusing on timing and application. (5-10 attempts per round)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li><strong>Opponent leaning forward:</strong> When the opponent's weight is distributed forward, creating an opening for a forward throw.</li><li><strong>Opponent attempts a forward grip:</strong> When the opponent tries to establish a collar or sleeve grip, you can counter with your own.</li><li><strong>During a clinch exchange:</strong> When both parties are engaged in a standing clinch, creating opportunities for a dynamic throw.</li><li>PRIMARY COUNTERS:</li><li><strong>Leg Sweep Defense:</strong> If the opponent attempts to sweep your leg during your entry, immediately widen your base and drop your hips lower, creating a more stable base. This prevents your supporting leg from being compromised.</li><li><strong>Uchi Mata Counter:</strong> If the opponent attempts an Uchi Mata (inner thigh throw) as you enter, maintain your grip and drive your hips forward and slightly to the side, using your body to block their leg and create a scramble for dominant position.</li><li><strong>Postural Break and Recovery:</strong> If the throw is failing, immediately break grips, widen your base, and establish a strong defensive posture. Regain your balance and transition to a guard-passing or submission attempt.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my right shoulder hurt when I try Ippon Seoi Nage?",
+   "a": "This often happens when you over-extend your throwing arm, forcing your shoulder into an unnatural position. Ensure your right elbow remains bent and close to your body as you insert your arm under the opponent's armpit. Focus on driving with your hips and rotating your torso, rather than reaching with your arm."
+  },
+  {
+   "q": "How can I perform Ippon Seoi Nage against a much bigger opponent?",
+   "a": "Against a larger opponent, leverage and timing are crucial. Focus on breaking their posture by pulling down on their collar grip and forward on their sleeve grip before initiating your entry. Exploit any forward lean they exhibit. Your hip insertion must be deep and your rotation explosive to lift their weight effectively."
+  },
+  {
+   "q": "When is the best time to attempt Ippon Seoi Nage in a standing exchange?",
+   "a": "The optimal time is when the opponent's weight is forward and they are slightly off-balance, making them susceptible to a forward throw. Look for moments when they are reaching for a grip or have committed to a forward movement. Avoid attempting it when they have a strong, stable base or are actively pulling you backward."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "double-leg-takedown",
+  "single-leg-takedown",
+  "osoto-gari",
+  "ankle-pick",
+  "harai-goshi",
+  "snap-down"
+ ],
+ "notes": {},
+ "source_sha1": "092fd2e7cf21d8a181d1955b4970744cc85a9915"
+}

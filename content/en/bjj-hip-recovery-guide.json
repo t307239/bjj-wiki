@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "slug": "bjj-hip-recovery-guide",
+ "lang": "en",
+ "title": "Hip Recovery Guide | BJJ App Wiki",
+ "description": "Master hip escape and recovery sequences for escaping dominant positions into guard.",
+ "noindex": false,
+ "h1": "Hip Recovery Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master hip escape and recovery sequences for escaping dominant positions into guard. This comprehensive guide covers fundamental and advanced techniques used by elite competitors worldwide.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the foundational principles is essential for developing proficiency in this technique:</p>",
+    "<ul><li>Proper body positioning and weight distribution</li><li><strong>Grip</strong> control and hand placement sequencing</li><li>Hip movement and momentum generation</li><li>Timing and rhythm development</li><li><strong>Pressure</strong> management and control principles</li></ul>"
+   ]
+  },
+  {
+   "heading": "Technical Setup",
+   "id": null,
+   "blocks": [
+    "<p>Master the setup phase with attention to detail and precise positioning:</p>",
+    "<ul><li>Entry positioning and grip establishment</li><li>Control point development and sequencing</li><li>Pressure application and weight distribution</li><li>Transition mechanics and flow systems</li><li>Defense and counter-positioning strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Advanced Applications",
+   "id": null,
+   "blocks": [
+    "<p>Develop higher-level proficiency through advanced applications and combinations:</p>",
+    "<ul><li>Competition-proven combinations and sequences</li><li>Pressure-based control systems</li><li>Advanced grip variations and modifications</li><li><strong>No-gi</strong> adaptations and transitions</li><li>High-level timing and sensitivity development</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training and Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Build proficiency through structured training and deliberate <strong>drilling</strong>:</p>",
+    "<ul><li>Solo drilling progressions and exercises</li><li>Partner drilling systems and setups</li><li>Positional <strong>sparring</strong> protocols</li><li>Flow <strong>rolling</strong> and free sparring integration</li><li>Competition preparation strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes and Corrections",
+   "id": null,
+   "blocks": [
+    "<p>Avoid typical errors that limit effectiveness and create vulnerabilities:</p>",
+    "<ul><li>Improper body positioning and alignment</li><li>Inadequate grip control and hand placement</li><li>Incorrect weight distribution and pressure</li><li>Poor timing and rhythm development</li><li>Defensive vulnerabilities and counter-positioning</li></ul>",
+    "<p>Consistent practice of these techniques develops the muscle memory and sensitivity needed for reliable performance under pressure.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles' involve in this context?",
+   "a": "The core principles phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Technical Setup' involve in this context?",
+   "a": "The technical setup phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Advanced Applications' involve in this context?",
+   "a": "The advanced applications phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Training and Drilling' involve in this context?",
+   "a": "The training and drilling phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "Why does my lower back feel strained when I try to do the hip escape (shrimping) to create space?",
+   "a": "This often happens when you're pushing with your feet and lifting your hips excessively, engaging your lower back muscles. Instead, focus on driving through the balls of your feet and the heel of your opposite foot, while simultaneously flexing your glutes to lift your hips in a controlled, wave-like motion, keeping your core engaged."
+  },
+  {
+   "q": "How can I effectively hip escape (shrimp) when a much larger opponent is on top of me and crushing me?",
+   "a": "Against a larger opponent, you need to create a precise angle and leverage. Instead of a broad push, drive the heel of the foot *closest* to their hips into the mat, while simultaneously bringing your knees towards your chest and leading with your hips to create a small, sharp angle away from their pressure. This utilizes your body's structure to generate movement rather than brute force."
+  },
+  {
+   "q": "What's the correct way to use my hips to recover guard after being passed, and why does it feel like I'm just flailing?",
+   "a": "Guard recovery through hip escape requires generating power from your base. Initiate by driving the heel of your foot into the mat on the side you want to move towards, while simultaneously tucking your other knee towards your chest and engaging your core to 'scoop' your hips under your opponent's weight. This coordinated movement, focusing on the ground connection and hip drive, creates the necessary space to re-establish your guard."
+  },
+  {
+   "q": "What is hip recovery in BJJ?",
+   "a": "Hip recovery is the fundamental movement of repositioning your hips to create space and regain a dominant or neutral position, often used to escape bad spots like being flattened out or stuck in side control."
+  },
+  {
+   "q": "How do I use my hips to escape side control?",
+   "a": "To recover your hips, you'll typically shrimp (or hip escape) away from your opponent's weight, creating a gap. Then, you'll drive your hips back towards them to regain guard or a more advantageous position."
+  },
+  {
+   "q": "Why is hip recovery important for beginners?",
+   "a": "Hip recovery is crucial because it's the foundation for many escapes and defensive movements. Mastering it allows you to prevent your opponent from establishing dominant positions and gives you the opportunity to initiate your own offense."
+  }
+ ],
+ "videos": [
+  "86eSdQYSjxA"
+ ],
+ "related": [
+  "bjj-active-recovery-bjj",
+  "bjj-recovery-optimization-guide",
+  "bjj-recovery-protocols",
+  "bjj-recovery-science",
+  "bjj-guard-recovery-no-gi",
+  "hip-throw",
+  "hip-escape",
+  "bjj-sleep-recovery",
+  "bjj-recovery-protocols-bjj"
+ ],
+ "notes": {},
+ "source_sha1": "45ee578174244e2fd2429595ee4e67169c66fc85"
+}

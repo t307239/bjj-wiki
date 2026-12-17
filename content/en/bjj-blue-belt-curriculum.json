@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "slug": "bjj-blue-belt-curriculum",
+ "lang": "en",
+ "title": "BJJ Blue Belt Curriculum: Techniques, Strategy & Progression Guide | BJJ App Wiki",
+ "description": "Complete BJJ blue belt curriculum: essential techniques, training strategy, and a step-by-step path from white to purple belt.",
+ "noindex": false,
+ "h1": "Blue Belt Curriculum",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers blue belt curriculum. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master blue belt curriculum through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Blue Belt Curriculum?",
+   "a": "Most practitioners develop functional competency with Blue Belt Curriculum within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Blue Belt Curriculum effective for beginners?",
+   "a": "Yes. Blue Belt Curriculum is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Blue Belt Curriculum?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Blue Belt Curriculum?",
+   "a": "BJJ is a linked system. Blue Belt Curriculum flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "I'm having trouble maintaining a stable base when I try to execute the basic armbar from guard, and I feel like my opponent can easily escape. What specific body mechanics should I focus on to prevent this during my blue belt curriculum training?",
+   "a": "To maintain a stable base for your armbar, ensure your hips are elevated and your shoulder is firmly pressed into your opponent's bicep, creating a strong connection. Drive your hips towards your opponent's head while keeping your legs tight around their torso, preventing them from posturing up or bridging effectively."
+  },
+  {
+   "q": "When I'm practicing the technical stand-up from the bottom position as part of my blue belt curriculum, my opponent often uses their weight to keep me down. How can I use my body mechanics to generate enough force to get back to my feet against a heavier opponent?",
+   "a": "To execute a successful technical stand-up against resistance, drive your weight through your supporting elbow and knee while simultaneously pulling your opponent's gi towards you with your free hand. Focus on creating a diagonal line of force from your supporting foot through your hips and up to your pulling hand, using your core to initiate the upward movement."
+  },
+  {
+   "q": "During the side control escape drills in my blue belt curriculum, I feel like my opponent's weight is crushing me, and I can't create space to shrimp out. What precise body mechanics can I use to generate leverage and escape their pressure?",
+   "a": "To escape side control, focus on driving your hips into your opponent's hip on the side you want to escape to, creating a wedge with your own hip. Simultaneously, use your elbow and knee on that same side to create a frame, pushing away and generating space to shrimp your hips underneath your opponent."
+  },
+  {
+   "q": "What are the fundamental positions I should master for my blue belt?",
+   "a": "As a blue belt, you should focus on mastering fundamental positions like mount, side control, back control, and guard. Understanding how to maintain these dominant positions and transition between them effectively is crucial for developing a solid BJJ game."
+  },
+  {
+   "q": "What are some common submissions for blue belts?",
+   "a": "Common submissions for blue belts include the armbar, triangle choke, and rear-naked choke. Learning to set these up from dominant positions and understanding the basic mechanics of each submission is key at this level."
+  },
+  {
+   "q": "How do I escape bad positions as a blue belt?",
+   "a": "Escapes from bad positions like side control and mount are paramount for blue belts. Focus on fundamental escapes like bridging from mount and shrimping from side control to regain guard or a neutral position."
+  }
+ ],
+ "videos": [
+  "rlLxf3e2tWs"
+ ],
+ "related": [
+  "bjj-belt-promotion-guide",
+  "bjj-belt-promotion-tips",
+  "bjj-black-belt-guide",
+  "bjj-black-belt-mindset",
+  "bjj-blue-belt-game",
+  "blue-belt-bjj-guide",
+  "bjj-blue-belt-guide",
+  "bjj-white-belt-curriculum",
+  "bjj-purple-belt-curriculum",
+  "bjj-blue-belt-requirements"
+ ],
+ "notes": {},
+ "source_sha1": "f2e4507a83ab9207e8ecc789a2e4020029f2d4ad"
+}

@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "slug": "bjj-no-gi-concepts",
+ "lang": "en",
+ "title": "No-Gi BJJ Concepts | BJJ App Wiki",
+ "description": "No-gi BJJ concepts — friction-based control, pummeling, underhook hierarchy, neck wrestling, and grip adaptations that make BJJ work without fabric.",
+ "noindex": false,
+ "h1": "No-Gi BJJ Concepts",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>No-gi BJJ removes the friction and grip leverage of the gi, fundamentally changing how control, passing, and submissions work. This guide explains the core concepts that make no-gi BJJ functional at every level.</p>"
+   ]
+  },
+  {
+   "heading": "Friction-Based Control",
+   "id": null,
+   "blocks": [
+    "<p>Without gi grips, control shifts to body position, friction, and weight distribution. Underhooks, overhooks, head control, and inside leg position replace collar and sleeve grips. The pummeling exchange — fighting for underhooks — is the no-gi equivalent of the gi grip fight. Whoever wins inside position controls the exchange.</p>"
+   ]
+  },
+  {
+   "heading": "Neck Wrestling",
+   "id": null,
+   "blocks": [
+    "<p>Neck wrestling (front headlock game) is a dominant no-gi control position. The front headlock controls posture, enables guillotine and D'Arce choke entries, and creates takedown opportunities. Defending the front headlock and wrestling out are essential no-gi skills.</p>"
+   ]
+  },
+  {
+   "heading": "Guard Adjustments for No-Gi",
+   "id": null,
+   "blocks": [
+    "<p>Closed guard in no-gi is less dominant because the hip control grips are harder to maintain. Butterfly guard and single leg X-guard work better in no-gi because they use hook control rather than fabric control. Rubber guard (high guard) maintains head control without grips.</p>"
+   ]
+  },
+  {
+   "heading": "Leg Lock Importance in No-Gi",
+   "id": null,
+   "blocks": [
+    "<p>Leg locks are significantly more available in no-gi because there are no gi pants to defend foot positioning. Heel hook, kneebar, and straight ankle lock have higher finish rates in no-gi. Understanding the leg lock hierarchy — inside heel hook priority — is essential for competitive no-gi.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in No Gi Concepts",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Should I learn gi or no-gi BJJ first?",
+   "a": "Gi BJJ first is the traditional and widely recommended approach because it forces slower, more technical development. Gi grips slow things down and teach movement principles. No-gi can come later with a stronger foundation."
+  },
+  {
+   "q": "What is the biggest difference between gi and no-gi BJJ?",
+   "a": "The grip system and submission hierarchy. In gi, collar and sleeve grips create structure. In no-gi, underhooks and head control create structure. Heel hooks are far more common in no-gi competition."
+  },
+  {
+   "q": "How do I improve faster in no-gi?",
+   "a": "Focus on underhook battles, inside position, and front headlock control first. These three concepts transfer the most value in the shortest time. Supplement with leg lock fundamentals after establishing these positions."
+  },
+  {
+   "q": "Why do I keep slipping off my opponent's back when I'm trying to establish control in No-Gi BJJ?",
+   "a": "In No-Gi, the lack of a gi to grip means you rely heavily on body positioning and leverage. Ensure your hooks are deep inside your opponent's thighs, with your shins pressing against their hips, creating a strong 'seatbelt' grip with your arms to prevent them from creating space and escaping your back control."
+  },
+  {
+   "q": "How can I effectively set up submissions from the guard in No-Gi BJJ when my opponent can easily slip out of my grips?",
+   "a": "Focus on using your legs and hips to create angles and pressure, rather than solely relying on hand grips. Drive your hips into your opponent to create openings, and use your legs to control their posture and limb positioning, allowing you to transition to submissions like triangles or armbars with consistent pressure."
+  },
+  {
+   "q": "What are the most important biomechanical concepts to focus on for maintaining top control in No-Gi BJJ against someone who is trying to buck or shrimp away?",
+   "a": "Maintain a low center of gravity by driving your hips down and forward, pinning your opponent's hips to the mat. Use your shoulder pressure and chest-to-chest connection to prevent them from creating space, and actively use your legs to block their escape routes by keeping your knees tight and your feet planted."
+  }
+ ],
+ "videos": [
+  "d1MqX3GwrO0"
+ ],
+ "related": [
+  "bjj-no-gi-guide",
+  "bjj-leg-lock-concepts",
+  "bjj-butterfly-guard-guide",
+  "bjj-50-50-guard-guide",
+  "bjj-ibjjf-nogi-strategy",
+  "bjj-no-gi-strategy-guide",
+  "bjj-absolute-division-bjj",
+  "bjj-absolute-division-strategy",
+  "bjj-adcc-rules-strategy",
+  "bjj-no-gi-wrestling",
+  "bjj-no-gi-takedowns-guide",
+  "bjj-no-gi-submissions-guide",
+  "bjj-no-gi-passing-guide"
+ ],
+ "notes": {},
+ "source_sha1": "02cb599d4d018ddf6cfc56121c7aab609adb1371"
+}

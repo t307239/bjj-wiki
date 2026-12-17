@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "slug": "bjj-s-mount-attacks",
+ "lang": "en",
+ "title": "BJJ S-Mount Attack Guide | BJJ App Wiki",
+ "description": "Master submissions and attacks specifically from the high s-mount position.",
+ "noindex": false,
+ "h1": "BJJ S-Mount Attack Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers bjj s-mount attack guide in Brazilian Jiu-Jitsu with detailed mechanics, variations, and training methods.</p>"
+   ]
+  },
+  {
+   "heading": "Fundamental Principles",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the fundamental principles of this <strong>technique</strong> is essential for proper execution and improvement.</p>",
+    "<ul><li>Core mechanics and positioning</li><li>Proper weight distribution</li><li>Movement sequencing</li><li>Common application errors</li></ul>"
+   ]
+  },
+  {
+   "heading": "Technique Variations",
+   "id": null,
+   "blocks": [
+    "<p>Different variations allow adaptation to various situations and opponent styles. Master multiple approaches for maximum flexibility.</p>",
+    "<ul><li>Basic variation</li><li>Advanced variation</li><li><strong>Position</strong>-specific variation</li><li>High-percentage variation</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Methods",
+   "id": null,
+   "blocks": [
+    "<p>Effective training combines <strong>drilling</strong>, positional <strong>sparring</strong>, and live <strong>rolling</strong>. Build technique reliability through progressive training.</p>",
+    "<ul><li>Isolated drill work</li><li>Positional sparring</li><li>Integration training</li><li>Live rolling application</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<p>Avoid these common errors when learning and applying this technique.</p>",
+    "<ul><li>Poor timing</li><li>Incorrect positioning</li><li>Insufficient <strong>pressure</strong></li><li>Lack of follow-up</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn S Mount Attacks?",
+   "a": "Most practitioners develop functional competency with S Mount Attacks within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is S Mount Attacks effective for beginners?",
+   "a": "Yes. S Mount Attacks is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill S Mount Attacks?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to S Mount Attacks?",
+   "a": "BJJ is a linked system. S Mount Attacks flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How do I prevent my opponent from turning into me when I have the S-mount?",
+   "a": "Maintain strong hip pressure and keep your weight forward. Use your free leg to hook their far hip or ankle to control their movement and prevent them from bridging or turning into you."
+  },
+  {
+   "q": "What are the primary submission options from S-mount?",
+   "a": "The most common submissions are the armbar and the triangle choke. You can also transition to a kimura or an americana if the armbar is defended."
+  },
+  {
+   "q": "How do I maintain control of the S-mount if my opponent is very flexible?",
+   "a": "Focus on controlling their hips and shoulders. Continuously adjust your base and pressure to prevent them from creating space. Your knee on their hip should be actively pushing and controlling their base."
+  },
+  {
+   "q": "I'm finding it really hard to keep my opponent's arm trapped when I'm trying to set up an armbar from the S-Mount, what am I doing wrong biomechanically?",
+   "a": "Ensure your choking arm's bicep is pressed firmly against their shoulder joint, preventing their elbow from extending. Simultaneously, use your hips to drive your knee further over their shoulder, creating a strong fulcrum and limiting their ability to pull their arm out."
+  },
+  {
+   "q": "When I transition to the S-Mount, my opponent often manages to turn into me and escape, what specific body mechanics can I use to prevent this turn?",
+   "a": "As you establish the S-Mount, keep your hips low and tight to their body, preventing them from creating space to turn. Drive your opposite knee (the one not hooking their armpit) into their hip crease, effectively pinning their hips and limiting their rotational movement."
+  },
+  {
+   "q": "I feel like I'm not generating enough leverage to finish the armbar from S-Mount, especially against larger opponents. How can I improve my hip mechanics for a stronger finish?",
+   "a": "To maximize leverage, focus on driving your hips *upwards* and *towards* their head, rather than just arching your back. This hip elevation creates a more acute angle at their elbow joint, allowing your body weight to apply maximum pressure for the submission."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "back-mount",
+  "bjj-arm-triangle-from-mount",
+  "bjj-armbar-from-mount-details",
+  "bjj-armbar-from-mount-guide",
+  "bjj-back-to-mount-transition",
+  "bjj-cross-collar-from-mount"
+ ],
+ "notes": {},
+ "source_sha1": "f1b15956f9eb2257d10a5668063b1b92dadf1fb9"
+}

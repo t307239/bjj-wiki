@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "bjj-grip-fighting",
+ "lang": "en",
+ "title": "BJJ Grip Fighting: Win the Hand Battle Before the Technique | BJJ App Wiki",
+ "description": "Master BJJ grip fighting: collar, sleeve and wrist grips, grip breaks and how controlling grips wins positions.",
+ "noindex": false,
+ "h1": "✋ BJJ Grip Fighting",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ grip fighting: collar, sleeve and wrist grips, grip breaks and how controlling grips wins positions.</p>",
+    "<p>Grip fighting is the battle that happens before any technique. Whoever establishes dominant grips controls the pace, direction and outcome of the exchange.</p>"
+   ]
+  },
+  {
+   "heading": "Core BJJ Grips",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Grip</th><th>Position</th><th>Purpose</th></tr><tr><td>Collar grip</td><td>Gi only</td><td>Choke entries, guard control</td></tr><tr><td>Sleeve / wrist</td><td>Gi + No-Gi</td><td>Guard retention, sweeps</td></tr><tr><td>Underhook</td><td>Both</td><td>Clinch, takedowns, escapes</td></tr><tr><td>Overhook</td><td>Both</td><td>Guard, clinch, submissions</td></tr><tr><td>Body lock</td><td>Both</td><td>Takedowns, back control</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Grip Fighting Principles",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Establish first:</strong> The first person to grip typically gets the better position.</li><li><strong>Posture while gripping:</strong> Never let your posture break while fighting for grips.</li><li><strong>Strip before passing:</strong> Remove guard player's grips before attempting any pass.</li></ul>"
+   ]
+  },
+  {
+   "heading": "No-Gi Grip Fighting",
+   "id": null,
+   "blocks": [
+    "<ul><li>Wrist control replaces sleeve grip.</li><li>Two-on-one (Russian grip) is the dominant no-gi control.</li><li>Underhooks win most clinch exchanges — fight for them aggressively.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Grip Fighting",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Grip Fighting",
+   "id": null,
+   "blocks": [
+    "<h3>Shadow Drill at Full Speed</h3>",
+    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
+    "<h3>Use a Skilled Partner</h3>",
+    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
+    "<h3>Isolate Weak Phases</h3>",
+    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
+    "<h3>Compete in Tournaments</h3>",
+    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is grip fighting important in BJJ?",
+   "a": "Grips dictate which techniques are available. A good grip gives you control and removes your opponent's options. Poor grip fighting leads to reactive, defensive BJJ."
+  },
+  {
+   "q": "What is a collar-and-sleeve grip?",
+   "a": "The collar-and-sleeve grip controls the lapel with one hand and the sleeve or wrist with the other. It is the fundamental controlling grip in gi BJJ for passing and sweeping."
+  },
+  {
+   "q": "How do I break my opponent's grips?",
+   "a": "Use the rule of circles: strip grips by rotating the limb in the direction that weakens the fingers (rotate wrist outward to break a sleeve grip). Never try to pull straight against a strong grip."
+  },
+  {
+   "q": "What is grip fighting in BJJ?",
+   "a": "Grip fighting is the process of establishing and breaking grips on your opponent to control their posture, movement, and create opportunities for attacks or defense. It's a fundamental aspect of BJJ that starts from the very first moment of engagement."
+  },
+  {
+   "q": "Why is grip fighting so important for beginners?",
+   "a": "For beginners, understanding and practicing basic grip fighting helps you learn to control your opponent without relying on strength alone. It teaches you to manage distance and prevent them from easily executing their own techniques."
+  },
+  {
+   "q": "What are some common mistakes beginners make in grip fighting?",
+   "a": "Beginners often grip too tightly, leading to fatigue, or they grip with their palms open, making it easy for opponents to break. Another common mistake is neglecting to fight for grips, allowing the opponent to dictate the engagement."
+  }
+ ],
+ "videos": [
+  "rhl0V14I6gc"
+ ],
+ "related": [
+  "bjj-collar-grip-fighting",
+  "bjj-grip-fighting-guide",
+  "bjj-grip-strip-guide",
+  "bjj-two-on-one-guide",
+  "bjj-collar-grip-guide",
+  "bjj-grip-fighting-advanced",
+  "bjj-gi-grip-fighting",
+  "bjj-no-gi-grip-fighting",
+  "bjj-sleeve-grip-guide"
+ ],
+ "notes": {},
+ "source_sha1": "8973f1539f65f0678fcb8fc03441fd0cd3df55c4"
+}

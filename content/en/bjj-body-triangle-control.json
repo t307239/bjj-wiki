@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-body-triangle-control",
+ "lang": "en",
+ "title": "Body Triangle: Leg Control & Constriction",
+ "description": "Learn body triangle mechanics — setup, control, submissions, and how to maintain dominance.",
+ "noindex": false,
+ "h1": "Body Triangle: Leg Control & Constriction",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>The body triangle is a powerful control tool that restricts breathing and movement using both your legs.</p>"
+   ]
+  },
+  {
+   "heading": "Setup",
+   "id": null,
+   "blocks": [
+    "<p>From <strong>back control</strong> or <strong>side control</strong>, wrap your legs around their torso. Lock your ankles and squeeze, restricting their breathing without a choke.</p>"
+   ]
+  },
+  {
+   "heading": "Control Mechanics",
+   "id": null,
+   "blocks": [
+    "<ul><li>Both legs across their midsection</li><li>Ankles locked tightly</li><li>Constant squeezing <strong>pressure</strong></li></ul>"
+   ]
+  },
+  {
+   "heading": "Submission Transitions",
+   "id": null,
+   "blocks": [
+    "<p>From body triangle, you can transition to arm triangle chokes or maintain dominance while attacking with upper body submissions.</p>"
+   ]
+  },
+  {
+   "heading": "Escape Defense",
+   "id": null,
+   "blocks": [
+    "<p>Prevent escapes by keeping your body low and maintaining <strong>ankle lock</strong> tightness.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Body Triangle Control?",
+   "a": "Most practitioners develop functional competency with Body Triangle Control within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Body Triangle Control effective for beginners?",
+   "a": "Yes. Body Triangle Control is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Body Triangle Control?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Body Triangle Control?",
+   "a": "BJJ is a linked system. Body Triangle Control flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "Why does my hip hurt when I try to apply the Body Triangle: Leg Control & Constriction from guard?",
+   "a": "Your hip might hurt because you are trying to force the lock by driving your heel towards your knee, which strains the hip flexor. Instead, focus on rotating your hips and tucking your shin across your opponent's back, allowing your heel to naturally find its place behind their knee without excessive force."
+  },
+  {
+   "q": "How can I make the Body Triangle: Leg Control & Constriction tighter when my opponent is much larger than me?",
+   "a": "To increase constriction against a larger opponent, actively squeeze your knees together, driving your top knee downwards and your bottom heel upwards, creating a vise-like grip. Simultaneously, use your arms to pull your opponent's upper body closer to your hips, minimizing the space they can create and increasing the pressure."
+  },
+  {
+   "q": "What is the best way to prevent my opponent from escaping the Body Triangle: Leg Control & Constriction by turning into me?",
+   "a": "To counter their turn, maintain a strong connection by driving your hip into their side and using your top leg's foot to hook their opposite hip, preventing them from creating hip-to-hip distance. Also, keep your chest tight to their body and use your free arm to control their head or shoulder, hindering their ability to generate rotational power."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me when I have the body triangle?",
+   "a": "To counter stacking, focus on keeping your hips low and actively pushing into your opponent's chest with your hips and shoulders. You can also use your free leg to push off their hips or shoulder to create space and maintain control."
+  },
+  {
+   "q": "What are the main submission options from a body triangle?",
+   "a": "The most common submissions from a body triangle are armbars and omoplatas, especially when attacking from the guard or side control. You can also transition to other submissions like kimuras or chokes if your opponent defends poorly."
+  },
+  {
+   "q": "When is the best time to implement a body triangle?",
+   "a": "The body triangle is most effective when you have established dominant positional control, such as from guard or side control, and want to limit your opponent's mobility and create opportunities for submissions. It's particularly useful for controlling larger or stronger opponents."
+  }
+ ],
+ "videos": [
+  "-2ei5smf_SA"
+ ],
+ "related": [
+  "arm-triangle",
+  "bjj-arm-triangle-details",
+  "bjj-body-triangle-guide",
+  "bjj-body-triangle-system",
+  "bjj-omoplata-to-triangle",
+  "bjj-triangle-finish-guide"
+ ],
+ "notes": {},
+ "source_sha1": "3901f3be4e6b73023acee633b42ee7514668254a"
+}

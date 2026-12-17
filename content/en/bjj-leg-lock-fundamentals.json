@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "slug": "bjj-leg-lock-fundamentals",
+ "lang": "en",
+ "title": "BJJ Leg Lock Fundamentals: Heel Hooks, Ankle Locks & Kneebars | BJJ App Wiki",
+ "description": "Learn BJJ leg lock fundamentals: inside heel hook, outside heel hook, straight ankle lock, kneebar entries and safe tapping.",
+ "noindex": false,
+ "h1": "🦵 BJJ Leg Lock Fundamentals",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Learn BJJ leg lock fundamentals: inside heel hook, outside heel hook, straight ankle lock, kneebar entries and safe tapping.</p>"
+   ]
+  },
+  {
+   "heading": "Leg Locks: The Lower Body Submission System",
+   "id": null,
+   "blocks": [
+    "<p>Leg locks have transformed modern BJJ and no-gi grappling. Understanding the hierarchy — from straight ankle lock to heel hooks — builds a complete lower body attacking game.</p>"
+   ]
+  },
+  {
+   "heading": "Leg Lock Hierarchy by Risk",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Submission</th><th>Target</th><th>Gi/No-Gi</th><th>Risk Level</th></tr><tr><td>Straight Ankle Lock</td><td>Achilles tendon</td><td>Both</td><td>Low</td></tr><tr><td>Kneebar</td><td>Knee ligaments</td><td>Both</td><td>Medium</td></tr><tr><td>Outside Heel Hook</td><td>Lateral knee</td><td>No-gi preferred</td><td>High</td></tr><tr><td>Inside Heel Hook</td><td>Medial knee + ACL</td><td>No-gi</td><td>Very High</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Ashi Garami: The Foundation",
+   "id": null,
+   "blocks": [
+    "<p>All leg lock attacks start from leg entanglements. The basic ashi garami (outside ashi) gives ankle lock access. Single leg X (inside ashi) enables heel hooks. 50/50 creates mutual heel hook opportunities.</p>"
+   ]
+  },
+  {
+   "heading": "Straight Ankle Lock Mechanics",
+   "id": null,
+   "blocks": [
+    "<ul><li>Blade of forearm against Achilles, not calf</li><li>Hip extension to generate power (not arm strength)</li><li>Leg scissors: squeeze to prevent heel hook counters</li></ul>",
+    "<p><strong>⚠️ Safety:</strong> Heel hooks create rotational force on the knee. Tap EARLY — ligament damage from heel hooks can require surgery. Train these at controlled intensity only.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Are leg locks allowed in BJJ competitions?",
+   "a": "It depends on the ruleset and belt level. IBJJF allows straight ankle locks at all levels, kneebars and toeholds at brown/black belt, and prohibits heel hooks in gi entirely. No-gi competitions generally allow more, with heel hooks at advanced levels."
+  },
+  {
+   "q": "How should I practice heel hooks safely?",
+   "a": "Start with positional drilling to understand the mechanics before adding any finish pressure. Train with a trusted partner, communicate clearly, and tap early. Never crank on heel hooks — the damage happens before pain is felt."
+  },
+  {
+   "q": "What is the best leg lock for beginners?",
+   "a": "The straight ankle lock from outside ashi garami is safest and most appropriate for beginners. It teaches hip mechanics, proper entanglement, and finishing technique without the high injury risk of heel hooks."
+  },
+  {
+   "q": "What are the most basic leg locks in BJJ?",
+   "a": "The most fundamental leg locks are the straight ankle lock and the toe hold. These are generally considered safer and easier to understand for beginners, focusing on controlling the opponent's limb and applying pressure correctly."
+  },
+  {
+   "q": "Are leg locks allowed in all BJJ competitions?",
+   "a": "No, leg lock rules vary significantly between different organizations and belt levels. For beginners and lower belts, many competitions prohibit heel hooks and other more dangerous leg locks to prioritize safety."
+  },
+  {
+   "q": "What is the primary goal when applying a basic leg lock?",
+   "a": "The main goal is to hyperextend or twist a joint beyond its natural range of motion, forcing your opponent to tap. Proper control of the opponent's leg and a controlled application of pressure are crucial to avoid injury to both parties."
+  }
+ ],
+ "videos": [
+  "Hlh2NRQ_EJQ"
+ ],
+ "related": [
+  "ankle-lock",
+  "best-bjj-leg-locks",
+  "bjj-advanced-leg-lock-systems",
+  "bjj-ankle-lock-guide",
+  "bjj-body-lock-guide",
+  "bjj-body-lock-pass-guide"
+ ],
+ "notes": {},
+ "source_sha1": "0173b0cbf74e8d31f3a9306df4bc9f3d8aee135d"
+}

@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-attacks-advanced-system",
+ "lang": "en",
+ "title": "Advanced BJJ Guard Attacks System | BJJ App Wiki",
+ "description": "Master the advanced guard attack system: chained submissions, setups, timing, and the offensive mindset for attacking from all guard positions.",
+ "noindex": false,
+ "h1": "Advanced BJJ Guard Attacks System",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master the advanced guard attack system: chained submissions, setups, timing, and the offensive mindset for attacking from all guard positions.</p>",
+    "<p>Advanced guard attacks go far beyond knowing individual submissions. They require understanding how attacks chain, how setups create openings, and how your opponent's defensive reactions create new opportunities.</p>"
+   ]
+  },
+  {
+   "heading": "The Attack Chain Concept",
+   "id": null,
+   "blocks": [
+    "<p>Every guard attack should be part of a chain. When your armbar is defended, what's next? This chain logic transforms isolated techniques into a flowing attack system.</p>",
+    "<p>Classic chain example from closed guard:</p>",
+    "<ol><li>Break posture → hip bump sweep attempt</li><li>Hip bump defended → kimura</li><li>Kimura defended → arm drag to back</li><li>Arm drag defended → triangle from the scramble</li></ol>"
+   ]
+  },
+  {
+   "heading": "Setups Create the Finish",
+   "id": null,
+   "blocks": [
+    "<p>The submission itself is rarely the technique — the setup is. Advanced players spend 80% of their attack time on setups and only 20% on execution.</p>",
+    "<p><strong>Setup principle:</strong> Make your opponent move to a specific position, then attack that position. Never attack directly — create the angle first.</p>"
+   ]
+  },
+  {
+   "heading": "Reading Defensive Patterns",
+   "id": null,
+   "blocks": [
+    "<p>Every training partner has defensive habits. Over time, learn to read:</p>",
+    "<ul><li>Do they posture up when you break their grip?</li><li>Do they turn away from arm attacks?</li><li>Do they stack against triangles?</li></ul>",
+    "<p>Each defensive response creates a new opening. Stacking against a triangle creates omoplata. Posturing creates sweep. Turning away creates back take.</p>"
+   ]
+  },
+  {
+   "heading": "The Reaction-Based Attack",
+   "id": null,
+   "blocks": [
+    "<p>Advanced guard players attack based on reactions, not on plans. Plant a \"probe\" (half-committed attack) and react to the defense. This is faster than trying to execute a planned sequence against a resisting opponent.</p>"
+   ]
+  },
+  {
+   "heading": "Multi-Limb Attacks",
+   "id": null,
+   "blocks": [
+    "<p>Threaten multiple limbs simultaneously to force defensive errors. A simultaneous armbar/triangle threat forces your opponent to choose which to defend — making one openable.</p>"
+   ]
+  },
+  {
+   "heading": "Guard Attack Sequencing by Position",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Closed guard:</strong> Hip bump → kimura → armbar → triangle → omoplata</li><li><strong>Half guard:</strong> Kimura → sweep → back take → leg attacks</li><li><strong>Spider guard:</strong> Triangle → armbar → collar drag → omoplata</li><li><strong>DLR/RDLR:</strong> Berimbolo → heel hook → sweep chains</li></ul>"
+   ]
+  },
+  {
+   "heading": "FAQ",
+   "id": null,
+   "blocks": []
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many attack chains should I know?",
+   "a": "Start with one complete chain from each major guard position (3–4 chains total). Master these before adding new positions."
+  },
+  {
+   "q": "Should I have a \"A-game\" submission?",
+   "a": "Yes — having one submission you're deeply invested in (triangle, armbar, heel hook) gives you a reliable finisher to build chains around."
+  },
+  {
+   "q": "How do I develop reaction-based attacking?",
+   "a": "Flow rolling with the intent of \"probe and react\" is the best training method. Don't plan — just plant an attack and follow the response."
+  },
+  {
+   "q": "What are the key principles of an advanced BJJ guard attack system?",
+   "a": "An advanced system focuses on seamless transitions between attacks, understanding opponent reactions, and utilizing subtle body mechanics to create openings. It emphasizes control, leverage, and timing over brute strength, allowing for multiple offensive options from a single guard position."
+  },
+  {
+   "q": "How do I transition effectively between advanced guard attacks?",
+   "a": "Mastering transitions requires a deep understanding of how one attack naturally flows into another based on the opponent's defense. Practice chaining submissions and sweeps, anticipating their responses, and using your hips and legs to shift your weight and angle without losing control."
+  },
+  {
+   "q": "What are common mistakes beginners make when trying advanced guard attacks?",
+   "a": "Beginners often force submissions without proper setup, neglect positional control, and fail to adapt when their initial attack is defended. They may also overcommit to one attack, leaving themselves vulnerable to counters, rather than maintaining a flexible and multi-faceted offensive approach."
+  }
+ ],
+ "videos": [
+  "86eSdQYSjxA"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "c3b4d1f6df20e6931358daa62dc0b537d65eaabf"
+}

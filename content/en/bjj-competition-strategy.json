@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "slug": "bjj-competition-strategy",
+ "lang": "en",
+ "title": "BJJ Competition Strategy: Points, Advantages & Game Plans | BJJ App Wiki",
+ "description": "Build a winning BJJ competition strategy: scoring system, game plan development, when to pull guard and managing leads.",
+ "noindex": false,
+ "h1": "🏆 Competition Strategy: Points, Game Plans & Winning",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Build a BJJ competition game plan: scoring, advantages, when to pull <strong>guard</strong> and how to protect a lead.</p>"
+   ]
+  },
+  {
+   "heading": "Understanding the IBJJF Scoring System",
+   "id": null,
+   "blocks": [
+    "<table><tr><th><strong>Position</strong></th><th>Points</th><th>Requirement</th></tr><tr><td><strong>Takedown</strong></td><td>2</td><td>3 seconds in top position</td></tr><tr><td>Guard <strong>Pass</strong></td><td>3</td><td>3 seconds in <strong>side control</strong> / north-south</td></tr><tr><td><strong>Mount</strong> / Back Mount</td><td>4</td><td>3 seconds, hooks in for back</td></tr><tr><td>Knee on Belly</td><td>2</td><td>3 seconds</td></tr><tr><td><strong>Sweep</strong></td><td>2</td><td>Top position maintained 3 seconds</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Building Your Game Plan",
+   "id": null,
+   "blocks": [
+    "<p>A competition game plan should answer three questions: How will I score first? How will I respond if down on points? What are my <strong>submission</strong> triggers? Keep it to 3-5 moves that work under <strong>pressure</strong>. Don't plan what you'll do — plan what you'll initiate.</p>"
+   ]
+  },
+  {
+   "heading": "Guard Pull vs. Takedown Decision",
+   "id": null,
+   "blocks": [
+    "<p>Pull guard if your ground game is significantly better. Compete for the takedown if you have a clear advantage. Never pull guard just to avoid takedowns — train the takedown <strong>defense</strong> instead. Guard pulling is a legitimate strategy at all levels, but plan your attacks from guard immediately on landing.</p>"
+   ]
+  },
+  {
+   "heading": "Protecting a Lead",
+   "id": null,
+   "blocks": [
+    "<p>When winning: keep moving, don't stall. Stalling leads to advantages for the opponent and can change the match outcome. The best way to protect a lead is to keep pursuing submissions — an opponent defending a sub can't <strong>attack</strong>.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Competition Strategy",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting <strong>Grip</strong> Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any <strong>technique</strong> begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is it better to pull guard or go for takedowns in competition?",
+   "a": "Depends on your skill set. Most recreational competitors pull guard. However, scoring first with a takedown gives you positional control and forces opponent to work from guard."
+  },
+  {
+   "q": "How do I prepare a game plan for my first competition?",
+   "a": "Focus on 2-3 techniques you've drilled hundreds of times. Know how to score from your best position. Have a backup plan if your A-game is shut down. Keep it simple."
+  },
+  {
+   "q": "What do advantages count for in BJJ competition?",
+   "a": "In IBJJF rules, advantages count as tiebreakers after points are equal. They don't equal a point but determine the winner if the score is tied after time."
+  },
+  {
+   "q": "How do I adapt my game plan if my opponent is much stronger than me?",
+   "a": "Focus on speed, leverage, and positioning rather than brute force. Utilize techniques that exploit their weight and momentum against them, like sweeps from guard or submissions that require precise timing. Don't get caught in a strength battle; aim to control the fight through technique and strategy."
+  },
+  {
+   "q": "What's the best way to secure points when I'm losing on the scorecards?",
+   "a": "Prioritize high-percentage scoring opportunities like takedowns, sweeps, or guard passes. If you're in a dominant position, focus on maintaining it and working towards a submission to potentially earn bonus points or a tap. Be aggressive but calculated, don't give up easy points in your desperation."
+  },
+  {
+   "q": "How do I avoid getting complacent when I'm ahead on points?",
+   "a": "Maintain your intensity and focus on executing your game plan. Don't relax or start playing defensively, as this can open you up to counter-attacks and point losses. Continue to pressure your opponent and look for opportunities to advance your position or secure a submission, even with a lead."
+  }
+ ],
+ "videos": [
+  "hkYICojhZws"
+ ],
+ "related": [
+  "bjj-competition-diet-guide",
+  "bjj-bracket-strategy-guide",
+  "bjj-tournament-bracket-strategy",
+  "bjj-tournament-strategy",
+  "bjj-guard-pull-system",
+  "bjj-points-strategy-guide",
+  "bjj-points-strategy",
+  "bjj-overtime-strategy-bjj",
+  "bjj-nogi-strategy"
+ ],
+ "notes": {},
+ "source_sha1": "34333a52eb53bb6c1d4b1261dd2f42840acf598b"
+}

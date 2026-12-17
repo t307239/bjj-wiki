@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "slug": "z-guard",
+ "lang": "en",
+ "title": "Z-Guard BJJ: White Belt Biomechanical Guide",
+ "description": "Learn the Z-Guard in BJJ. Precise biomechanical guide for white belts covering setup, risks, drills, and counters. Master your guard.",
+ "noindex": false,
+ "h1": "Z-Guard: A White Belt's Biomechanical Blueprint",
+ "category": [
+  "Guard"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Z-Guard is an open guard position where one leg is hooked inside the opponent's thigh, and the other is extended to create distance and control.</p>",
+    "<p>White belts often struggle with Z-Guard due to a lack of precise body mechanics, leading to ineffective grips and poor weight distribution.</p>",
+    "<p>The key insight is using your shin and knee as a powerful lever to control hip proximity and create off-balancing opportunities.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start from a seated guard or transition from open guard. Establish a collar grip with your right hand and a sleeve grip (e.g., opponent's left sleeve) with your left hand.</li><li>Hook your right shin across the opponent's left thigh, just above the knee joint, angling your shin vertically.</li><li>Place your right foot flat on the mat or hook your left foot over your right shin (high hook) for added control.</li><li>Extend your left leg, placing your left foot on the opponent's hip or bicep, creating a frame.</li><li>Maintain a strong posture by keeping your back straight and hips slightly elevated off the mat.</li><li>Your left knee should point towards the opponent's chest, creating a strong structural base.</li><li>Continuously adjust your hip angle, moving slightly to your right to increase the pressure on their hip and prevent them from squaring up.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Incorrectly extending your hooking leg: This can place excessive torque on your opponent's knee joint, leading to ACL or MCL tears for them, and potential strain on your own hamstring if not controlled.</li><li>Gripping too low on the opponent's leg: If you grip their ankle or lower shin, you lose leverage and create an opening for them to pass; the correct grip is high on the thigh.</li><li>Allowing the opponent to establish heavy pressure on your hips: This closes the distance and negates your frame, potentially leading to your guard being passed and your hip flexors being strained from overextension.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling (0%): Practice entering the Z-Guard position from a seated guard. Focus on the leg placement and hip angle for 10 reps per side.</li><li>Partner drilling, no resistance (25%): Partner lies on their back. Practice hooking the leg and extending the frame. Focus on grip accuracy and frame strength for 10 reps per side.</li><li>Partner drilling, light pressure (50%): Partner provides minimal pressure. Practice maintaining the Z-Guard structure and preventing them from flattening you out for 2 minutes.</li><li>Transition drilling (75%): Partner attempts to pass. Practice retaining the Z-Guard and transitioning to a sweep or submission attempt. Focus on reactive defense for 3 minutes.</li><li>Flow rolling (90%): Roll with a partner, focusing on using the Z-Guard as your primary guard. Emphasize maintaining structure and creating opportunities. 5-minute rounds.</li><li>Live rolling (100%): Full sparring, incorporating Z-Guard as part of your strategy. Focus on applying learned techniques and adapting to resistance for 5-minute rounds.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When an opponent attempts to pass your closed guard by stepping to the side.</li><li>When you are in an open guard and want to create distance and control of one leg.</li><li>When you are being pressured from a knee-cut pass and want to re-establish a strong frame.</li><li>PRIMARY COUNTERS:</li><li>Posturing Up and Stacking: The opponent can stack by driving their weight forward and down, attempting to crush your structure. To counter, immediately bring your free knee towards your chest and use your hooked leg to push their hip away, creating space to recover your guard or transition.</li><li>Leg Drag Pass: The opponent can attempt to pull your hooking leg across their body to initiate a leg drag. To counter, keep your hooking leg tight to their hip and use your free leg to push their opposite hip away, preventing the drag and potentially creating an angle for a sweep.</li><li>Inside Hook and Knee Slice: The opponent can try to get an inside hook on your hooking leg and drive their knee across your body. To counter, use your free leg to push their hip away and simultaneously pull your hooking leg back to create space, then re-establish your frame.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I try to set up Z-Guard?",
+   "a": "Your knee might hurt if you are forcing the hook too deep or at an incorrect angle. Ensure your shin is placed high on the opponent's thigh, just above the knee joint, and that your knee is pointing forward. Avoid twisting your knee laterally; the pressure should be distributed along the length of your shin and foot."
+  },
+  {
+   "q": "How do I use Z-Guard effectively against a much bigger and stronger opponent?",
+   "a": "Against a larger opponent, focus on maintaining a strong, upright posture and using your frame to create distance. Your extended leg's foot should be firmly on their hip or bicep, and your hooking leg needs to be tight to their thigh. Use <a href=\"../en/hip-escape.html\">Hip Escape</a>s to create angles and off-balance them before they can utilize their weight advantage."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "closed-guard",
+  "open-guard",
+  "half-guard",
+  "spider-guard",
+  "de-la-riva-guard",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "12e453407785e640bf8e9d026a3cbfc495dadb8b"
+}

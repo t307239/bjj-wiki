@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "slug": "bjj-mount-escapes-guide",
+ "lang": "en",
+ "title": "Mount Escapes Guide | BJJ App Wiki",
+ "description": "Complete BJJ mount escape guide: upa bridge-and-roll, elbow-knee escape, trap-and-roll, and early prevention against mount.",
+ "noindex": false,
+ "h1": "🔄 Mount Escapes Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 3,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Escaping mount is one of the most critical survival skills in BJJ. Master these techniques to avoid being submitted from the most dominant position.</p>"
+   ]
+  },
+  {
+   "heading": "Why Mount Is Dangerous",
+   "id": null,
+   "blocks": [
+    "<p>Mount gives your opponent maximum weight distribution, arm reach to your neck, and access to strikes in MMA. In sport BJJ, mount scores 4 points and enables armbar, triangle, ezekiel choke, and collar chokes. Defending early before they establish depth is the priority.</p>"
+   ]
+  },
+  {
+   "heading": "Upa (Bridge and Roll) Escape",
+   "id": null,
+   "blocks": [
+    "<p>The upa is the most fundamental mount escape: trap one arm and the same-side foot, bridge explosively (drive your hips upward), then roll to the trapped side. Critical: trap both the arm AND foot simultaneously before bridging, or the escape fails. Follow with guard retention.</p>"
+   ]
+  },
+  {
+   "heading": "Elbow-Knee Escape (Shrimping)",
+   "id": null,
+   "blocks": [
+    "<p>The elbow-knee escape: create space by framing against the hips, shrimp (hip escape) to the side, insert your knee between yourself and the opponent, and use the knee to push back into guard. This escape is more reliable against a technical opponent than the upa because it does not require trapping limbs.</p>"
+   ]
+  },
+  {
+   "heading": "Trap and Roll Variations",
+   "id": null,
+   "blocks": [
+    "<p>Variations of the upa for specific situations: when they post a hand, post the leg and hip escape before rolling; when they are high mount (near your head), use your elbows to push their knees toward you before bridging; against low mount, the standard upa works best.</p>"
+   ]
+  },
+  {
+   "heading": "Early Mount Prevention",
+   "id": null,
+   "blocks": [
+    "<p>The best escape is prevention — do not get mounted deeply. When they are transitioning to mount, frame with both elbows against their hip, keep your knees tight, hip escape continuously, and try to turn into them or take their back. Guard recovery is always easier than mounted defense.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the most reliable mount escape for beginners?",
+   "a": "The upa (bridge and roll) is the most reliable starting point because it requires minimal flexibility and relies on mechanical leverage. Learn it first, then add the elbow-knee escape for more advanced situations."
+  },
+  {
+   "q": "What do I do when they have high mount?",
+   "a": "In high mount, the upa is difficult because their center of gravity is over your head. Use your elbows to push their knees back toward your hips, create space, then execute the elbow-knee escape or bump them forward."
+  },
+  {
+   "q": "How do I stop the armbar from mount?",
+   "a": "Keep your elbows tight to your sides and do not reach up with your arms. Protect the neck first (collar bones in), then work the escape. If they grab an arm, immediately stack and frame before they can extend."
+  },
+  {
+   "q": "What is the most basic mount escape in BJJ?",
+   "a": "The most fundamental mount escape is the 'Shrimp' or 'Hip Escape'. This involves bridging your hips away from your opponent to create space and then shrimping your hips out to get to a safer position, often guard."
+  },
+  {
+   "q": "How do I prevent my opponent from getting a good mount?",
+   "a": "Focus on good defensive posture and hip control when on your back. Try to keep your knees tucked and your hips mobile to make it difficult for them to establish a stable mount."
+  },
+  {
+   "q": "What if my opponent has really tight mount control?",
+   "a": "When the mount is very tight, you'll need to focus on creating even a small amount of space. Use your forearms to create wedges between your body and theirs, and then explosively shrimp out when you feel that slight opening."
+  },
+  {
+   "q": "Why does my neck hurt when I try to do the Upa mount escape in Brazilian Jiu-Jitsu?",
+   "a": "Neck pain during the Upa escape often stems from not using your hips effectively. Instead of pushing your hips up and away from your opponent's weight, you might be relying on neck strength to bridge, which puts excessive strain on your cervical spine. Focus on driving your hips explosively upwards, creating space and leverage to roll your opponent over."
+  },
+  {
+   "q": "How can I successfully perform a basic elbow-knee mount escape when my training partner is much larger than me?",
+   "a": "Against a larger opponent, the key is to minimize their control by creating a tight frame with your forearms and shins. When you bring your knees to your chest, ensure your elbows are tucked close to your body to prevent them from being easily postured up, and drive your hips to the side to create an angle for your escape."
+  },
+  {
+   "q": "What is the most critical body mechanic to understand for a successful technical stand-up mount escape from the bottom?",
+   "a": "The most crucial mechanic for a technical stand-up mount escape is maintaining a strong base and preventing your opponent from flattening you out. As you shrimp your hips away, focus on keeping your elbows inside your knees and your head up, creating a stable platform to then drive your hips forward and initiate the stand-up motion."
+  }
+ ],
+ "videos": [
+  "EMEueexp9zU"
+ ],
+ "related": [
+  "bjj-submission-chain-guide",
+  "bjj-back-attacks-guide",
+  "bjj-guard-types-guide",
+  "bjj-passing-styles-guide",
+  "bjj-injury-prevention",
+  "back-mount",
+  "bjj-arm-triangle-from-mount",
+  "bjj-armbar-from-mount-details",
+  "bjj-armbar-from-mount-guide",
+  "bjj-back-to-mount-transition",
+  "bjj-cross-collar-from-mount"
+ ],
+ "notes": {},
+ "source_sha1": "333e1bee27cc927ea42f82580a778424e5837f73"
+}

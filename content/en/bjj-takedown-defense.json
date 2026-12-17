@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "slug": "bjj-takedown-defense",
+ "lang": "en",
+ "title": "BJJ Takedown Defense: Sprawl, Stuffing & Counter Guide | BJJ App Wiki",
+ "description": "Complete BJJ takedown defense guide: how to sprawl against shots, defend double/single legs, and use takedown defense to create offensive opportunities.",
+ "noindex": false,
+ "h1": "🚧 BJJ Takedown Defense Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Complete BJJ takedown defense guide: how to sprawl against shots, defend double/single legs, and use takedown defense to create offensive opportunities.</p>"
+   ]
+  },
+  {
+   "heading": "Why Takedown Defense Changes Your BJJ",
+   "id": null,
+   "blocks": [
+    "<p>In BJJ competition, the match often starts standing. If your takedown defense is poor, you spend your rounds recovering from bad positions rather than attacking. Good takedown defense doesn't just prevent going to the floor — it creates scrambles and offensive entries.</p>"
+   ]
+  },
+  {
+   "heading": "The Sprawl: Your Primary Takedown Defense",
+   "id": null,
+   "blocks": [
+    "<p>The sprawl is the foundational response to any double-leg or single-leg shot.</p>",
+    "<ol><li><strong>Recognize the shot early:</strong> Watch for the level change (they dip their hips/head).</li><li><strong>Shoot your hips back and down:</strong> Sprawl both legs back simultaneously — not one at a time.</li><li><strong>Drive your hips to the mat:</strong> Your hips go ON their back, not behind them.</li><li><strong>Crossface or whizzer:</strong> Use a crossface (forearm across their face) or whizzer (over-hook) to control their head.</li><li><strong>Transition:</strong> From sprawl, take the back, transition to front headlock, or disengage and stand.</li></ol>",
+    "<p><strong>💡 The timing key:</strong> A late sprawl is worse than no sprawl. The moment you see the level change, your hips move back — before they contact your legs.</p>"
+   ]
+  },
+  {
+   "heading": "Defending the Double Leg",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Their Position</th><th>Your Defense</th></tr><tr><td>Early shot, hasn't connected</td><td>Sprawl immediately — hips back and down</td></tr><tr><td>Connected, driving forward</td><td>Whizzer + redirect their drive to one side, take back</td></tr><tr><td>Lifted off the mat</td><td>Guillotine or arm-in guillotine as they lift</td></tr><tr><td>Has you against the wall</td><td>Pump arm free, overhook + back step, transition to back control</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Defending the Single Leg",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Scenario</th><th>Defense</th></tr><tr><td>They have your leg (outside)</td><td>Hop to outside, whizzer, push their head down, free leg</td></tr><tr><td>They have your leg (inside)</td><td>Reach for their far knee, trip them down (near-side trip)</td></tr><tr><td>They've driven into the corner</td><td>Hip out, whizzer, and spin behind as they drive</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Counter-Attacks from Takedown Defense",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>From sprawl → Front headlock:</strong> Control their neck and arm — snap down or dagger choke entry.</li><li><strong>From sprawl → Back take:</strong> When they fight up from under your sprawl, one hook in, seat belt, rotate to back.</li><li><strong>Guillotine on the shot:</strong> As they shoot, wrap their neck, pull guard or finish standing.</li><li><strong>Arm drag counter:</strong> When they post their hand to set up a shot, arm drag them past you and take their back.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What's the most important takedown defense skill?",
+   "a": "The sprawl. It's the foundational defense against the most common attacks (double leg, single leg). If you can sprawl correctly and consistently, you neutralize the majority of wrestling-based attacks. Drill the sprawl motion daily — it needs to be a reflex."
+  },
+  {
+   "q": "How do I improve my takedown defense reaction time?",
+   "a": "Drill reaction-based sprawl training: have a partner stand in shooting stance, they signal (or shoot without signal), and you sprawl. The goal is to move your hips before their hands touch your legs. Reaction time is trainable — 15 minutes of this daily makes a significant difference within weeks."
+  },
+  {
+   "q": "What if my opponent is a much better wrestler?",
+   "a": "Focus on grip fighting and collar ties to prevent them from establishing the underhook or body lock they need for a clean shot. At the same time, consider pulling guard if the takedown risk is high — in BJJ competition, guard pulling is legal and is sometimes the strategically smarter play."
+  },
+  {
+   "q": "What is the most fundamental takedown defense in BJJ?",
+   "a": "The most fundamental is the sprawl, which involves driving your hips back and down to break your opponent's grip and prevent them from getting a solid base. This is your primary tool to stop a shot."
+  },
+  {
+   "q": "How do I prevent my opponent from grabbing my legs?",
+   "a": "Maintain a good stance with your weight distributed and your knees slightly bent. When they shoot, react quickly by sprawling your hips back and framing with your arms to push their head away and create space."
+  },
+  {
+   "q": "What if my opponent gets a deep grip on my leg?",
+   "a": "If they have a deep grip, your immediate goal is to sprawl hard to break their connection and prevent them from advancing. Once sprawled, focus on controlling their head and posture to make it difficult for them to recover or transition."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-arm-drag-takedown",
+  "bjj-clinch-to-takedown",
+  "bjj-collar-tie-takedowns",
+  "bjj-double-leg-takedown-system",
+  "bjj-double-leg-takedown",
+  "bjj-high-crotch-takedown"
+ ],
+ "notes": {},
+ "source_sha1": "543c990c03b30e13a3dfde964361de41bfa922e3"
+}

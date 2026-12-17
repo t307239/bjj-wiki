@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "slug": "bjj-wrestling-ties-guide",
+ "lang": "en",
+ "title": "Wrestling Ties for BJJ: Collar Tie, Underhook, Overhook",
+ "description": "Wrestling tie-ups for BJJ — collar tie, underhook battle, overhook (whizzer), body lock, and how to use them to set up takedowns and guard pulls.",
+ "noindex": false,
+ "h1": "Wrestling Ties for BJJ: Collar Tie, Underhook, Overhook",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Wrestling tie-ups are the control positions used in the standing phase of BJJ. They determine who has the dominant position before a takedown or guard pull. Mastering tie-ups means controlling the standing game and choosing your preferred entry.</p>"
+   ]
+  },
+  {
+   "heading": "The Collar Tie",
+   "id": null,
+   "blocks": [
+    "<p>The collar tie is a hand on the back of their neck (the nape). It allows head control and creates setups for takedowns and arm drags.</p>",
+    "<ul><li>Cup the back of their neck with your palm</li><li>Elbow points down (not out)</li><li>Use it to create level changes in their posture</li><li>Sets up: arm drag, duck under, snap down, underhook</li></ul>",
+    "<p><strong>💡 Pro Tip:</strong> The collar tie must be active — constantly adjusting pressure, not static. Static collar ties are easy to remove. Active collar ties create constant setups.</p>"
+   ]
+  },
+  {
+   "heading": "The Underhook",
+   "id": null,
+   "blocks": [
+    "<p>The underhook is an arm under their arm on one side, getting your shoulder under their armpit. It's the most important position in wrestling tie-ups.</p>",
+    "<ul><li>Drive your shoulder into their armpit</li><li>Keep your elbow in tight to protect against their overhook</li><li>Use to set up: duck under, double leg, hip throw, back take</li><li>The fighter with the underhook controls the tie-up</li></ul>"
+   ]
+  },
+  {
+   "heading": "The Overhook (Whizzer)",
+   "id": null,
+   "blocks": [
+    "<p>The overhook goes over their arm. Used defensively to counter underhooks, and offensively as a throw entry.</p>",
+    "<ul><li>Used to counter their underhook (trap their arm)</li><li>Creates hip throw entries (koshi guruma)</li><li>Counter to duck under attempts</li></ul>"
+   ]
+  },
+  {
+   "heading": "The Body Lock",
+   "id": null,
+   "blocks": [
+    "<p>Both arms around their body (one underhook, one overhook). The most powerful tie-up — allows trips, lifts, and suplex-style takedowns.</p>"
+   ]
+  },
+  {
+   "heading": "Tie-Up Battles",
+   "id": null,
+   "blocks": [
+    "<p>The standing game is a constant battle for tie-up position. Fight for underhooks, break their collar tie, and use level changes to create openings.</p>"
+   ]
+  },
+  {
+   "heading": "Gi vs No-Gi Tie-Ups",
+   "id": null,
+   "blocks": [
+    "<p>In gi, collar and sleeve grips supplement the tie-ups. In no-gi, you rely purely on body contact (underhooks, collar ties, wrist control) without fabric grips.</p>",
+    "<p>See also: <a href=\"bjj-duck-under-guide.html\">Duck Under Guide</a>, <a href=\"bjj-arm-drag-system.html\">Arm Drag System</a>, <a href=\"bjj-russian-tie-guide.html\">Russian Tie Guide</a>, <a href=\"bjj-level-change-guide.html\">Level Change Guide</a></p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a collar tie in BJJ and why is it important?",
+   "a": "A collar tie is a fundamental control position where you grab your opponent's collar, usually with one or both hands. It's crucial for controlling distance, disrupting their posture, and setting up takedowns or sweeps."
+  },
+  {
+   "q": "How do underhooks and overhooks differ and when should I use them?",
+   "a": "An underhook is when your arm goes *under* your opponent's arm, while an overhook is when your arm goes *over* their arm. Underhooks are excellent for controlling their torso and creating angles for takedowns, while overhooks are great for preventing them from establishing their own grips and controlling their head."
+  },
+  {
+   "q": "Can I use these wrestling ties in my BJJ guard?",
+   "a": "Absolutely! While often associated with standing, these ties are invaluable from guard. You can use collar ties and underhooks to break down your opponent's posture, create space for sweeps, or set up submissions from your guard."
+  },
+  {
+   "q": "Why do my arms get tired so quickly when I try to maintain a collar tie and underhook in BJJ?",
+   "a": "Your arms tire quickly because you're likely relying too much on grip strength and bicep tension. Instead, use your shoulder and scapula to drive your elbow into your opponent's neck for the collar tie, and engage your lats and core to pull their arm across your body for the underhook, creating a stable frame with minimal arm fatigue."
+  },
+  {
+   "q": "How can I effectively use collar ties and overhooks to control a bigger opponent's posture in BJJ?",
+   "a": "To control a bigger opponent's posture, use the collar tie to break their head down by driving your forearm into their upper chest and pulling their head towards your shoulder. Simultaneously, use your overhook to drive your shoulder into their shoulder blade, preventing them from posturing up and creating an angle for sweeps."
+  },
+  {
+   "q": "What's the best way to transition between collar ties, underhooks, and overhooks without losing my base in BJJ?",
+   "a": "When transitioning, maintain a strong base by keeping your hips low and your weight distributed. For example, when moving from a collar tie to an underhook, use your collar tie arm to push their head away slightly, creating space to drive your shoulder under their armpit while simultaneously shifting your hips to maintain balance."
+  }
+ ],
+ "videos": [],
+ "related": [],
+ "notes": {},
+ "source_sha1": "5488ecbc09848ad6a57922a38b294edc766232d5"
+}

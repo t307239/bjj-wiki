@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "americana",
+ "lang": "en",
+ "title": "Americana BJJ: White Belt Biomechanics Guide",
+ "description": "Master the Americana joint lock with this biomechanically precise guide for BJJ white belts. Learn setup, execution, and common pitfalls to avoid injury.",
+ "noindex": false,
+ "h1": "Americana: A White Belt's Biomechanical Guide",
+ "category": [
+  "Joint Lock"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Americana is a shoulder lock applied from side-control or <a href=\"../en/mount.html\">Mount</a>, aiming to hyperextend the opponent's arm. It targets the glenohumeral joint and surrounding ligaments.</p>",
+    "<p>White belts often struggle by muscling the technique or failing to isolate the arm, leading to loss of position or injury. They tend to apply pressure without proper leverage.</p>",
+    "<p>The key mechanical insight is creating a stable base and using your body weight to control the opponent's shoulder while isolating the arm for a controlled extension.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Assume side-control, with your chest firmly connected to the opponent's torso and your weight distributed over their hips and shoulders. Your left knee should be driving into their right armpit, and your right knee should be tight to their hip.</li><li>Secure a \"figure-four\" grip on the opponent's arm: your left arm wraps around their upper arm, and your right hand grips your own left bicep. Your left forearm should be pressed against their triceps.</li><li>Maintain head pressure, keeping your head on the opponent's neck or shoulder, preventing them from bridging or turning in.</li><li>Your right leg should be extended, creating a base and preventing the opponent from creating space with their hips. Your left leg should be tucked, allowing you to maintain close contact.</li><li>Begin to lift your hips slightly, shifting your weight forward onto the opponent's chest and shoulder. This creates pressure and restricts their ability to move.</li><li>Slowly begin to extend your left arm, pulling your opponent's elbow towards their head while simultaneously pushing your hips forward. This motion isolates the shoulder joint.</li><li>Continue the controlled extension, applying pressure until the opponent taps or you reach the point of controlled hyperextension. Keep your back straight and your hips driving forward throughout the movement.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Incorrectly applying pressure by \"pulling hard\" with your arms can strain your own shoulder and elbow joints, and it allows the opponent to resist effectively. The correct movement involves hip extension and controlled arm extension, not brute force.</li><li>Failing to maintain a tight connection with your chest and hips allows the opponent to create space and escape the control, often resulting in them turning into you or posturing up, risking shoulder or knee injury for both parties. Always keep your base wide and your body heavy.</li><li>Gripping the opponent's wrist instead of their bicep during the figure-four setup can lead to wrist or elbow hyperextension if the opponent forcefully rotates their arm. Secure your grip on your own bicep to maintain control of their elbow.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the figure-four grip and hip lift motion with your own arm, focusing on the body mechanics without resistance. (20 reps)</li><li>Partner drill (no resistance): From side-control, have your partner lie flat. Practice securing the figure-four grip and executing the full Americana motion, stopping just before full extension. (10 reps per side)</li><li>Partner drill (light resistance): With a compliant partner, secure the Americana. Apply very light pressure and have them tap early. Focus on control, not speed. (5 reps per side)</li><li>Partner drill (25% resistance): Apply the Americana from side-control. Your partner offers minimal resistance, allowing you to feel the proper mechanics and weight distribution. (10 reps per side)</li><li>Partner drill (50% resistance): Increase resistance slightly. Your partner will try to minimally defend. Focus on maintaining your base and isolating the arm. (10 reps per side)</li><li>Live rolling (90% intensity): Attempt the Americana in a controlled sparring session. Focus on setting up the position and executing the technique with proper biomechanics, not on forcing a tap.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When you have established a dominant side-control position and have isolated one of the opponent's arms.</li><li>When the opponent tries to shrimp away from your side-control, exposing their arm.</li><li>When the opponent attempts to bridge or shrimp, and you can use their momentum to trap their arm.</li><li>PRIMARY COUNTERS:</li><li>Escape to guard: If the opponent is applying the Americana, the primary defense is to maintain a tight base with your hips and bridge into their pressure, creating space to shrimp your hips away and return to guard.</li><li>Arm trap and roll: If the opponent has secured the figure-four grip but hasn't fully committed, you can try to trap their attacking arm with your legs and bridge, then roll to your feet or into a better position.</li><li>Posture up and defend: If the opponent is applying the Americana from mount, try to quickly posture up by bringing your knees towards your chest and creating distance, then use your free arm to defend and clear their attacking arm.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my shoulder hurt when I try to do the Americana?",
+   "a": "This often happens when you're using too much arm strength and not enough hip drive. The Americana is a leverage-based technique. If you pull hard with your arms without properly controlling the opponent's shoulder with your hips and chest, you can hyperextend your own shoulder or elbow, or strain your rotator cuff. Focus on keeping your body tight and driving your hips forward to create the extension."
+  },
+  {
+   "q": "How do I do an Americana against a much bigger opponent?",
+   "a": "Against a larger opponent, brute strength will fail you. You need to be exceptionally precise with your mechanics. Focus on isolating their arm completely by pinning their elbow to the mat with your forearm and controlling their shoulder with your chest and hips. Use your body weight to create a stable platform and slowly, deliberately extend their arm, ensuring your hips are driving forward to generate the leverage."
+  },
+  {
+   "q": "When is the best time to go for an Americana in side control?",
+   "a": "The best time is when the opponent is trying to create space or escape. For instance, if they attempt to shrimp their hips away, their arm often becomes more exposed. Also, if they're pressing their weight into you, you can use that pressure to help pin their arm. Look for moments when their arm is relatively flat and they are focused on escaping your positional control, rather than actively defending the submission."
+  }
+ ],
+ "videos": [
+  "5M1wkbaOYUM"
+ ],
+ "related": [
+  "armbar",
+  "kimura",
+  "omoplata",
+  "wrist-lock",
+  "straight-armbar",
+  "side-control",
+  "mount"
+ ],
+ "notes": {},
+ "source_sha1": "e59b30d5f9b1fbb407b931bcef4cc90a9cb3c5cd"
+}

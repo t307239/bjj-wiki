@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-pass-entries",
+ "lang": "en",
+ "title": "Guard Pass Entry Systems | BJJ App Wiki",
+ "description": "BJJ guard pass entries — grip fighting for passing, breaking guard, headquarters position, and the systematic entries that set up every major passing sequence.",
+ "noindex": false,
+ "h1": "Guard Pass Entry Systems",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Guard pass entries are the transition from standing to a passing sequence. The posture break, grip fight for the pass, and initial penetration determine whether the pass is on before a single passing technique is attempted.</p>"
+   ]
+  },
+  {
+   "heading": "Posture in Closed Guard",
+   "id": null,
+   "blocks": [
+    "<p>The guard pass starts with breaking closed guard. Elbow in hip, posture up, and remove the leg lock. From broken closed guard: stand-up pass (leg push and torreando), knee cut entry, or knee slice entry. Never attempt techniques inside a locked closed guard — break it first.</p>"
+   ]
+  },
+  {
+   "heading": "Headquarters Position",
+   "id": null,
+   "blocks": [
+    "<p>The headquarters (HQ) position is the foundation of pressure passing. One knee up between the opponent's legs, one knee on the mat, grips on the hips. From HQ: knee cut left or right, leg drag, or combat base transition. HQ is the decision point for all pressure passing.</p>"
+   ]
+  },
+  {
+   "heading": "Grip Fights for Passing",
+   "id": null,
+   "blocks": [
+    "<p>The grip fight determines which pass is available. Remove the sleeve grip to threaten knee cut. Remove the collar grip to torreando. Break the de la Riva hook before it locks. Fighting for passing grips at the earliest stage prevents guard positions from being fully established.</p>"
+   ]
+  },
+  {
+   "heading": "Passing Posture and Pressure",
+   "id": null,
+   "blocks": [
+    "<p>Passing posture — heavy hips, forward lean, chest to chest pressure — is the difference between pass attempts and completed passes. Good passing posture neutralizes guard activity. Weak passing posture allows sweeps, submissions, and re-guard even on nearly-completed passes.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I break a strong closed guard?",
+   "a": "Posture up with elbow in the hip, then stand (one foot forward, one knee down). The leg push-and-step pass after standing is the highest-percentage closed guard break for sport BJJ."
+  },
+  {
+   "q": "What is the headquarters position?",
+   "a": "HQ is a stable base with one knee up between the guard player's legs and one knee on the mat. It allows the passer to choose knee cut direction and prevents most leg attacks."
+  },
+  {
+   "q": "How do I prevent the guard player from setting up hooks?",
+   "a": "Fight grips at the earliest stage. Remove their collar and sleeve grips before they create structure. The moment a hook is locked, it costs significantly more energy to remove it than to prevent it."
+  },
+  {
+   "q": "Why do I feel like I'm losing my balance when I try to enter for a guard pass, especially when my opponent is actively pushing back?",
+   "a": "You're likely overextending your weight forward without establishing a stable base. To fix this, keep your hips low and drive your weight *through* your opponent's center of gravity, using your shoulder and chest to create pressure, rather than just pushing with your arms."
+  },
+  {
+   "q": "How can I effectively enter a guard pass when my opponent has a strong butterfly guard and keeps lifting me off the ground?",
+   "a": "When facing a strong butterfly guard, focus on breaking their posture and controlling their hips before attempting the pass entry. Drive your chest into their sternum to flatten them out, and use your arms to clamp their knees to the mat, preventing the lift."
+  },
+  {
+   "q": "I struggle to get past my opponent's legs when they have a tight closed guard; what's the best way to enter for a pass in this situation?",
+   "a": "For closed guard, the most effective entry involves controlling their hips and breaking their posture to create space. Grip their hips, pull them forward to break their base, and then drive your shoulder into their hip socket to begin your pass attempt."
+  }
+ ],
+ "videos": [
+  "EmQ8Sloj1Oo"
+ ],
+ "related": [
+  "bjj-advanced-guard-passing",
+  "bjj-passing-concepts",
+  "bjj-passing-styles-guide",
+  "bjj-closed-guard-concepts",
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "a08e6553317269003578a76a25d304f3d2f280a1"
+}

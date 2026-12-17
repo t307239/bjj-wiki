@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "slug": "bjj-side-control-submissions",
+ "lang": "en",
+ "title": "Side Control Submissions — BJJ Wiki",
+ "description": "BJJ side control submissions — americana, kimura, armbar, north-south choke, can opener, and finishing details for each.",
+ "noindex": false,
+ "h1": "Side Control Submissions",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Side control provides unique submission opportunities not available from other positions. Mastering the finishing mechanics of each creates a complete top game.</p>"
+   ]
+  },
+  {
+   "heading": "Americana — Finishing Details",
+   "id": null,
+   "blocks": [
+    "<h3>Wrist Control</h3>",
+    "<p>Drive their wrist to the mat at 90 degrees from their body. The angle determines the submission — too parallel and it's just an arm pin, not a submission.</p>",
+    "<h3>Elbow Raise</h3>",
+    "<p>Simultaneously raise their elbow while keeping the wrist pinned. Think \"windshield wiper\" motion. Never lose wrist contact or the lock loses tension.</p>"
+   ]
+  },
+  {
+   "heading": "Kimura — Finishing Details",
+   "id": null,
+   "blocks": [
+    "<h3>Back Leverage</h3>",
+    "<p>Drive their hand toward their shoulder blade while stepping over their head. Prevent them from rolling by pressing your hip into their shoulder.</p>",
+    "<h3>Belly-Down Kimura</h3>",
+    "<p>When they roll to escape, follow into belly-down kimura. This creates a different angle that's even tighter and prevents common defenses.</p>"
+   ]
+  },
+  {
+   "heading": "North-South Choke",
+   "id": null,
+   "blocks": [
+    "<h3>Setup from Side Control</h3>",
+    "<p>From side control, slide around their head to north-south position. Under-hook their far arm, drop your near-side arm under their neck, then squeeze your shoulder into their carotid.</p>"
+   ]
+  },
+  {
+   "heading": "Can Opener",
+   "id": null,
+   "blocks": [
+    "<p>From kesa gatame or side control with head control: cup both hands behind their head, drive your knee under their neck. Legal in no-gi competition at higher belts. Primarily used as a setup to open their guard or force reactions.</p>",
+    "<p><strong>Pro Tip:</strong> For the americana and kimura, think about driving through the submission rather than pulling. Your body weight should supplement your arms — lower your hips as you apply the lock.</p>"
+   ]
+  },
+  {
+   "heading": "Submission-to-Submission Chains",
+   "id": null,
+   "blocks": [
+    "<ul><li>Americana → Kimura: straightened arm response</li><li>Kimura → Armbar: when they hide the hand</li><li>North-south choke → Far arm kimura: defensive arm becomes trap</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are the most common submissions from side control?",
+   "a": "The most common submissions from side control include the Kimura, Americana, and armbar. These techniques are fundamental and offer high percentage finishes."
+  },
+  {
+   "q": "How do I prevent my opponent from escaping side control when I'm setting up a submission?",
+   "a": "To prevent escapes, maintain tight control by keeping your weight distributed and hips low. Use your shoulder and chest to pressure their hips and prevent them from bridging or turning into you."
+  },
+  {
+   "q": "What if my opponent defends my armbar attempt from side control?",
+   "a": "If your opponent defends the armbar, don't force it and risk giving up position. Instead, transition to another submission like a kimura or transition to mount if they overcommit to defending the armbar."
+  },
+  {
+   "q": "Why do I feel pressure on my ribs and have trouble breathing when someone has me in side control and is trying to submit me?",
+   "a": "This is likely due to the opponent's shoulder and hip creating a fulcrum, driving their weight down and compressing your rib cage. To alleviate this, try to create space by bridging your hips and shrugging your shoulder to lift their weight slightly, then shrimp your hips away to regain a better breathing position."
+  },
+  {
+   "q": "How can I effectively finish an armbar from side control when my opponent is significantly larger than me and resisting by keeping their arm tight?",
+   "a": "To finish an armbar against a larger opponent, focus on hip pressure and hip alignment. As you transition to the armbar, drive your hips forward and slightly to the side of their head, ensuring your hips are perpendicular to their upper body, which amplifies the lever arm and makes it harder for them to resist."
+  },
+  {
+   "q": "When attempting a kimura from side control, why does my opponent's arm feel too strong to break free, and how can I apply more leverage?",
+   "a": "The opponent's strength is often due to them keeping their elbow tucked and their fist close to their body, creating a compact structure. To increase your leverage, control their wrist and thumb with your opposite hand, then drive your shoulder into their bicep while simultaneously pulling their wrist across your body and away from their head, breaking their posture and isolating the shoulder joint."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-butterfly-submissions",
+  "bjj-dlr-submissions-guide",
+  "bjj-injury-from-submissions",
+  "bjj-no-gi-submissions-guide",
+  "bjj-nogi-submissions",
+  "bjj-position-before-submission"
+ ],
+ "notes": {},
+ "source_sha1": "d65a324e850042a848cb00ca2033231884aa7c7e"
+}

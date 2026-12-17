@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "slug": "de-la-riva-guard",
+ "lang": "en",
+ "title": "De La Riva Guard: White Belt Biomechanical Guide",
+ "description": "Master the De La Riva Guard with this biomechanically precise guide for white belts. Learn grips, body mechanics, and common pitfalls.",
+ "noindex": false,
+ "h1": "De La Riva Guard: A White Belt's Biomechanical Guide",
+ "category": [
+  "Guard"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>De La Riva Guard is an open guard position initiated from the guard player's back, aiming to off-balance and attack the opponent's legs or sweep them.</p>",
+    "<p>White belts often struggle by creating a static frame or losing posture, allowing the opponent to establish a strong base and pass.</p>",
+    "<p>The key is dynamic hip movement and maintaining a constant angle to control distance and leverage, preventing the opponent from stabilizing their base.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From bottom guard, sit up with knees bent. Place your left foot on the opponent's right hip crease. This is your base foot.</li><li>Wrap your right foot around the outside of the opponent's right leg, hooking their ankle or shin with the arch of your foot. This is your De La Riva hook.</li><li>Establish a sleeve grip on the opponent's left arm with your right hand, and a collar grip (lapel or neck) on their left side with your left hand.</li><li>Maintain a slight forward lean, keeping your spine relatively straight. Your hips should be angled slightly away from the opponent.</li><li>Use your left foot on their hip to create a frame and control distance. Push gently to create space when needed.</li><li>Your right leg's hook on their ankle should be active, ready to pull or adjust.</li><li>Shift your weight subtly to your left hip, creating an off-balancing angle. Your base foot on the hip acts as a pivot point.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Extending your knee joint straight when hooking the opponent's leg can lead to knee hyperextension. The correct movement is to keep a slight bend in your hooking knee, using your ankle and foot to control their leg, not your full leg extension.</li><li>Reaching too far forward with your upper body to grab the collar can cause you to lose your base and fall forward, potentially injuring your neck or shoulders. Maintain your posture and use your hip on their hip to control distance and create angles before reaching.</li><li>Allowing the opponent to drive forward with full weight on your De La Riva hook can put immense pressure on your ankle and knee. Actively use your left foot on their hip to push them away and maintain a safe distance, or transition to another guard if they achieve heavy pressure.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo: Practice the foot placement and hooking motion on a training dummy or pillow. 20 reps per side.</li><li>Solo: Practice setting the grips on a training dummy, focusing on hip angle and posture. 20 reps.</li><li>Partner Drill (0% Resistance): Opponent lies on their back. Practice establishing the De La Riva guard and grips. 5 reps.</li><li>Partner Drill (25% Resistance): Opponent sits up and offers light resistance. Practice moving your hips and adjusting the hook. 5 reps.</li><li>Partner Drill (50% Resistance): Opponent attempts to stand or step around. Practice maintaining the guard and hip angle. 5 reps.</li><li>Live Rolling (75% Resistance): Focus on maintaining the De La Riva guard against a resisting opponent, prioritizing control over sweeps. 2-minute rounds.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When the opponent is trying to establish a strong base or pass your guard from standing.</li><li>When the opponent is postured up and you want to create an off-balancing opportunity.</li><li>When you feel the opponent's weight distribution is favorable for a sweep or leg attack.</li><li>PRIMARY COUNTERS:</li><li>Guard Pass (Torreando/Leg Drag): If the opponent steps their legs around your hook, immediately drive your right hip back to their hip and use your left leg to push their stepping leg away, transitioning to a closed or half guard.</li><li>Standing Base: If the opponent establishes a strong forward base, use your left foot on their hip to push them away, creating space to re-adjust your hook or transition to a different guard.</li><li>Grip Break: If the opponent breaks your collar grip, maintain your sleeve grip and use your De La Riva hook to control their leg, then use your left foot on their hip to create separation for a sweep or re-grip.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my ankle hurt when I do De La Riva Guard?",
+   "a": "Your ankle might hurt because you are locking out your hooking leg and allowing the opponent's weight to hyperextend your ankle joint. Instead, keep a slight bend in your knee and use the arch of your foot to hook their ankle or shin. Focus on controlling their leg with your foot and calf, not by rigidly extending your limb."
+  },
+  {
+   "q": "How do I De La Riva Guard against a bigger opponent?",
+   "a": "Against a bigger opponent, emphasize using your hip on their hip as your primary control point to manage distance and angles. Your De La Riva hook should be used to disrupt their balance, not to try and overpower them. Focus on creating off-balancing opportunities by pulling them forward and to the side, then attacking their legs or sweeping."
+  },
+  {
+   "q": "Can I use De La Riva Guard in No-Gi?",
+   "a": "Yes, De La Riva Guard can be very effective in No-Gi, but the grips change. Instead of sleeve and collar grips, focus on wrist or forearm grips on their arms and potentially a grip around their waist or upper thigh. You also need to be more aware of their ability to disengage their legs, so maintaining constant pressure and movement is key."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "closed-guard",
+  "open-guard",
+  "half-guard",
+  "spider-guard",
+  "berimbolo",
+  "leg-drag-pass"
+ ],
+ "notes": {},
+ "source_sha1": "5bdb8107ec8405123ca2bf5f905d98597476ae2b"
+}

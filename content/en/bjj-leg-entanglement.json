@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "slug": "bjj-leg-entanglement",
+ "lang": "en",
+ "title": "Leg Entanglement Systems | BJJ App Wiki",
+ "description": "BJJ leg entanglement guide — ashi garami, inside heel hook, outside heel hook, toe hold, and the positional hierarchy that determines safety and legality.",
+ "noindex": false,
+ "h1": "Leg Entanglement Systems",
+ "category": [],
+ "difficulty": {
+  "belt": "brown",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": "Ashi Garami Fundamentals",
+   "id": null,
+   "blocks": [
+    "<p>Ashi garami (single leg X) is the foundational leg entanglement. One leg threads between the opponent's legs (hip lock), one leg pushes the hip out (hip control). From ashi garami: straight ankle lock, heel hook (turn toward the inside heel direction), and kneebar. All leg lock entries pass through an ashi garami variant.</p>"
+   ]
+  },
+  {
+   "heading": "Inside vs. Outside Heel Hook",
+   "id": null,
+   "blocks": [
+    "<p>The inside heel hook (reaping the inside of the heel) attacks the ACL and MCL from the outside. It is the most dangerous and highest-value leg lock. The outside heel hook (regular heel hook from outside the leg) attacks the LCL. Both require ashi garami control. The inside heel hook is legal in brown/black belt IBJJF and most EBI/no-gi competitions.</p>"
+   ]
+  },
+  {
+   "heading": "Positional Hierarchy",
+   "id": null,
+   "blocks": [
+    "<p>Dominant leg entanglement positions, in order: inside ashi (reaping) &gt; regular ashi garami &gt; outside ashi &gt; 50/50 &gt; cross ashi. Inside ashi with the heel hook is the most dangerous. 50/50 creates a mutual attacking situation — first to finish wins.</p>"
+   ]
+  },
+  {
+   "heading": "Safety Rules for Training",
+   "id": null,
+   "blocks": []
+  },
+  {
+   "heading": "Common Mistakes in Leg Entanglement",
+   "id": null,
+   "blocks": []
+  },
+  {
+   "heading": "Rushing the Setup",
+   "id": null,
+   "blocks": [
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>"
+   ]
+  },
+  {
+   "heading": "Using Strength Over Technique",
+   "id": null,
+   "blocks": [
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>"
+   ]
+  },
+  {
+   "heading": "Skipping Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Ignoring Defensive Reactions",
+   "id": null,
+   "blocks": [
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Are heel hooks allowed in IBJJF?",
+   "a": "Heel hooks are illegal at all IBJJF gi divisions. In IBJJF no-gi, heel hooks are legal at brown and black belt only. Most independent no-gi competitions (EBI, ADCC) allow heel hooks at all levels."
+  },
+  {
+   "q": "How do I start learning leg locks safely?",
+   "a": "Start with straight ankle lock and toe hold — lower-risk techniques with more predictable injury mechanics. Learn the ashi garami position first, then add heel hooks with an experienced partner who communicates tension clearly."
+  },
+  {
+   "q": "What is the difference between ashi garami and 50/50?",
+   "a": "Ashi garami gives one person dominant inside position. 50/50 is a neutral entanglement where both people have the same inside position — making it a race to finish first. Inside ashi is preferable to 50/50 whenever possible."
+  },
+  {
+   "q": "When I try to initiate a leg entanglement from guard, my opponent keeps their legs too close, preventing me from getting the grips I need, what's the biomechanical reason and solution?",
+   "a": "Your opponent is likely maintaining their base and hip connection, creating a solid frame with their legs that prevents you from isolating a limb. To counter this, focus on using your hips to create space and angle your body *away* from their hips, simultaneously using your shin and foot to 'sweep' or 'push' their knee outward to create the necessary separation for your grip."
+  },
+  {
+   "q": "I'm finding it hard to finish leg entanglements like the heel hook because my opponent can always seem to turn their heel out of my grasp, what specific body mechanics can I use to prevent this?",
+   "a": "Your opponent is likely escaping by rotating their hip to relieve pressure on the knee joint, effectively 'unscrewing' their heel. To prevent this, ensure your shoulder is firmly pressed against their hip to control their rotation, and use your opposite arm to cup their heel *from the outside* of their ankle, preventing them from turning their foot inward."
+  },
+  {
+   "q": "When I'm in a leg entanglement position, I feel like my own leg is getting twisted and injured, especially when my opponent tries to escape. What biomechanical adjustments can I make to protect myself?",
+   "a": "You're likely allowing your own knee joint to become the pivot point for the pressure, making it vulnerable. Instead, focus on using your hips and core to absorb and redirect the force, and keep your attacking leg relatively straight while controlling the opponent's rotation with your own body's structure, rather than relying solely on the flexibility of your knee."
+  }
+ ],
+ "videos": [
+  "4XRZTHFDKAU"
+ ],
+ "related": [
+  "bjj-leg-lock-concepts",
+  "bjj-50-50-guard-guide",
+  "bjj-no-gi-concepts",
+  "bjj-submission-defense-guide",
+  "ankle-lock",
+  "bjj-straight-ankle-lock-finish",
+  "bjj-calf-slicer-guide",
+  "bjj-inside-heel-hook-guide",
+  "bjj-knee-injury-prevention",
+  "bjj-leg-entanglement-fundamentals",
+  "bjj-leg-entanglement-entries",
+  "bjj-single-leg-x",
+  "bjj-leg-pummeling-bjj",
+  "bjj-entanglement-recovery",
+  "best-bjj-leg-locks"
+ ],
+ "notes": {},
+ "source_sha1": "ce4e1ab19f0e8ff13ac9bb630774cb8559c7f9fe"
+}

@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "slug": "omoplata",
+ "lang": "en",
+ "title": "Omoplata BJJ: White Belt Biomechanics & Safety",
+ "description": "Master the Omoplata with this biomechanically precise guide for white belts. Learn setup, execution, common errors, and safe drilling progressions.",
+ "noindex": false,
+ "h1": "Omoplata: A White Belt's Biomechanical Guide",
+ "category": [
+  "Joint Lock"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Omoplata is a shoulder lock initiated from a grappling position where your opponent's arm is trapped between your legs. It aims to isolate the opponent's shoulder for a submission or to transition to other dominant positions. White belts often struggle by trying to force the submission rather than using proper leverage and body mechanics.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From closed guard, break opponent's posture by pulling their collar with your left hand and sleeve with your right hand.</li><li>As opponent posts their right hand on the mat for base, transition your hips to the right, creating a 45-degree angle relative to your opponent's torso.</li><li>Swing your right leg over your opponent's head, securing your shin across their upper back, just below the neck.</li><li>Your left leg hooks behind your opponent's right hip, preventing them from posturing up or escaping.</li><li>Grip your opponent's right wrist with your left hand, pulling it towards your chest to break their grip and control their arm.</li><li>Drive your hips forward and slightly to the left, creating a fulcrum with your right shin against their shoulder blade.</li><li>Arch your back and pull their wrist towards your opposite hip (your right hip), extending their shoulder joint.</li><li>Maintain a strong connection with your left leg around their hip to control their base and prevent them from turning into you.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attacking the Omoplata by extending your hips upwards while your opponent is still upright and facing you can hyperextend their elbow, risking a UCL (ulnar collateral ligament) tear.</li><li>The correct movement is to drive hips forward and pull the wrist, not to lift the opponent's body.</li><li>Attempting to secure the Omoplata by collapsing your own chest onto your opponent's shoulder can cause shoulder impingement or rotator cuff strain in yourself.</li><li>Maintain a strong frame with your arms and keep your chest up, using your hips to create the submission leverage.</li><li>Trying to force the lock by pushing your opponent's trapped arm away from your body can result in a biceps tendon tear for them.</li><li>The correct action is to pull their wrist towards your body to apply pressure to the shoulder joint.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the leg-over-head and hip-hook mechanics without a partner, focusing on hip angle and leg placement. (5 reps per side).</li><li>Partner drill (0% resistance): Execute the full Omoplata sequence with a compliant partner, focusing on grip acquisition and hip movement. (5 reps per side).</li><li>Partner drill (25% resistance): Partner offers slight resistance to posture control, allowing you to practice breaking their posture and initiating the sweep. (5 reps per side).</li><li>Partner drill (50% resistance): Partner actively tries to defend the entry and escape, allowing you to practice transitions and maintain control. (5 reps per side).</li><li>Partner drill (75% resistance): Live drilling of the Omoplata entry and submission attempt, with the partner defending realistically but safely. (3 reps per side).</li><li>Live rolling: Integrate the Omoplata as a submission option from closed guard, focusing on timing and identifying opportunities. (5 minutes rolling).</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is posturing up from your closed guard and extends their arm to defend or base.</li><li>When your opponent attempts a guard pass and leaves an arm exposed in a vulnerable position.</li><li>When you have successfully swept your opponent and they are attempting to regain guard or turtle.</li><li>PRIMARY COUNTERS:</li><li><strong>The Roll-Through:</strong> If the opponent stacks you, immediately release the arm grip, bring your knees to your chest, and roll towards your opponent's head to escape the pressure and regain guard.</li><li><strong>The Escape to Turtle:</strong> If the opponent escapes the leg over the head and starts to stand, release your grips, keep your leg hooked, and shrimp out to create space and attempt to get to your knees or their back.</li><li><strong>The \"Spider-Web\" Defense:</strong> If the opponent tries to spin out, use your free leg to hook their opposite hip and drive into them, preventing them from creating space and forcing them back into the submission or a compromised position.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my shoulder hurt when I try to do the Omoplata?",
+   "a": "Shoulder pain during the Omoplata typically occurs when you're not using your hips for leverage. Instead of driving your hips forward and pulling the opponent's wrist towards your body, you might be trying to force the lock by pushing their arm away or lifting their body. This misapplication of force puts direct strain on your own shoulder joint. Focus on hip extension and drawing the wrist towards your core to create the correct biomechanical pressure."
+  },
+  {
+   "q": "How can I Omoplata a much bigger and heavier opponent?",
+   "a": "Against a larger opponent, the key is to focus on breaking their posture and controlling their base effectively. Use your grips on their collar and sleeve to pull them forward, collapsing their structure. When you swing your leg over, ensure it's high on their back and your hook is deep behind their hip. Drive your hips forward aggressively to create the angle and leverage, rather than trying to overpower them physically. Control their trapped wrist tightly to prevent them from posturing up."
+  },
+  {
+   "q": "When is the best time to transition from Omoplata to another submission?",
+   "a": "The Omoplata offers excellent transition opportunities when your opponent defends by stacking you or trying to turn into you. If they stack, you can release the wrist grip, bring your knees to your chest, and roll through to a triangle choke or <a href=\"../en/armbar.html\">Armbar</a>. If they attempt to turn into you, you can maintain control of the shoulder and transition to an armbar by extending your legs and pulling their elbow towards your chest, or even attempt a kimura if they expose their other arm."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "armbar",
+  "kimura",
+  "americana",
+  "wrist-lock",
+  "straight-armbar",
+  "closed-guard",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "a8efef34cb125b876a57b2ea26e734703b441ee3"
+}

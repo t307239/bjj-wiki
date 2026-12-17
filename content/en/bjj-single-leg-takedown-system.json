@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "slug": "bjj-single-leg-takedown-system",
+ "lang": "en",
+ "title": "Single Leg Takedown System: Positions & Finishes",
+ "description": "Single leg takedown mechanics — entry setups, foot sweeps, knee reaps, and finishing techniques. Master the versatile single leg attack.",
+ "noindex": false,
+ "h1": "Single Leg Takedown System: Positions & Finishes",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The single leg takedown is more technical than the double leg but offers greater variety in attacking options and finishing positions. Masters of the single leg can attack from multiple angles and maintain control throughout.</p>"
+   ]
+  },
+  {
+   "heading": "Single Leg vs Double Leg",
+   "id": null,
+   "blocks": [
+    "<p>While the double leg is the most statistically successful, the single leg is more common in advanced competition because it allows for leg lock attacks, submission entries, and more creative positioning. Single leg attacks also preserve striking ability if self-defense context applies.</p>"
+   ]
+  },
+  {
+   "heading": "Single Leg Entry Points",
+   "id": null,
+   "blocks": [
+    "<h3>Foot Drag Entry</h3>",
+    "<p>Establish grip on the opponent's leg with same-side arm. Drag the leg backward while stepping around. Works best when opponent is moving toward you.</p>",
+    "<h3>Inside Trip Entry</h3>",
+    "<p>Break down the opponent's level with hook kick or collar drag. As they defend their level, attack the inside leg with knee reap mechanics.</p>",
+    "<h3>Ankle Pick Entry</h3>",
+    "<p>Low grip on the ankle with quick lifting motion. Minimal setup — fastest entry but requires timing and opponent positioning.</p>"
+   ]
+  },
+  {
+   "heading": "Finishing Positions",
+   "id": null,
+   "blocks": [
+    "<h3>Knee Reap Finish</h3>",
+    "<p>Control the trapped leg at the ankle while driving your knee across the back of their leg. The knee reap provides maximum control and transitions easily to leg lock attacks.</p>",
+    "<h3>Foot Sweep Finish</h3>",
+    "<p>While controlling one leg, sweep the standing leg with your leg. Classic finish that lands the opponent on their side.</p>",
+    "<h3>Takedown to Side Control</h3>",
+    "<p>Drive forward with the trapped leg, pulling the opponent's posture down and landing in side control.</p>",
+    "<p><strong>⚡ Pro Tip:</strong> Single leg attacks are superior to double legs for leg lock entries. If your goal is foot lock access, single leg positioning gives you natural hip position for heel hooks and ankle locks.</p>"
+   ]
+  },
+  {
+   "heading": "Common Single Leg Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Posting your hand on the ground during finish (loses control)</li><li>Letting the opponent circle out while you hold the leg</li><li>Poor level drop — relying on arm strength instead of leg mechanics</li><li>Releasing the ankle grip during the trip (opponent escapes)</li></ul>"
+   ]
+  },
+  {
+   "heading": "Frequently Asked Questions",
+   "id": null,
+   "blocks": [
+    "<p><strong>Is single leg better than double leg?</strong></p>",
+    "<p>Not better — different. Double leg is more reliable for basic BJJ. Single leg is more technical and provides more options at advanced levels.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I keep losing my balance and falling over when I try to execute a single leg takedown?",
+   "a": "You're likely failing to maintain a strong, stable base. Ensure your hips are low and directly behind your opponent's center of gravity, with your weight distributed evenly through your feet and driving forward, not just pulling."
+  },
+  {
+   "q": "How can I finish a single leg takedown effectively against a much larger and stronger opponent who is defending well?",
+   "a": "Focus on driving your shoulder into their hip and using your head as a wedge to break their posture and create an angle. Then, elevate their leg by driving your hips up and forward while maintaining head pressure, forcing them to lose their base."
+  },
+  {
+   "q": "What is the most common mistake beginners make when transitioning from the takedown to a controlling position, and how can I avoid it?",
+   "a": "Beginners often fail to secure the opponent's base after the takedown, allowing them to recover. Immediately after securing the leg, drive your hips into their thigh and use your free arm to establish a strong cross-face or head-and-arm control to prevent them from posturing up or returning to their feet."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-arm-drag-takedown",
+  "bjj-clinch-to-takedown",
+  "bjj-collar-tie-takedowns",
+  "bjj-double-leg-takedown-system",
+  "bjj-double-leg-takedown",
+  "bjj-high-crotch-takedown"
+ ],
+ "notes": {},
+ "source_sha1": "869effb91db6a4e4b6851a045ddad87329821802"
+}

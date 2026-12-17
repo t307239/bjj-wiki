@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-retention-guide",
+ "lang": "en",
+ "title": "BJJ Guard Retention Guide — Frames, Hip Movement & Recovery",
+ "description": "Learn BJJ guard retention — active framing, hip escape chains, inverting to recover, and defeating the most common passing attacks.",
+ "noindex": false,
+ "h1": "",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": "Guard Retention vs. Guard Recovery",
+   "id": null,
+   "blocks": [
+    "<p>Guard retention is proactive — preventing the pass before it completes. Guard recovery is reactive — re-guarding after the pass has partially succeeded. Developing guard retention reduces the need for escapes.</p>"
+   ]
+  },
+  {
+   "heading": "The Frame-and-Replace Cycle",
+   "id": null,
+   "blocks": [
+    "<p>Every guard retention action follows this cycle: create a frame to stop forward pressure → replace a hook or contact point → re-establish guard. This cycle runs continuously as the passer tries to clear each frame.</p>"
+   ]
+  },
+  {
+   "heading": "Active Frames",
+   "id": null,
+   "blocks": [
+    "<p>Frames are not static blocks — they must be repositioned with the passer's movement. Common frames: knee-in-the-hip (stops forward pressure), elbow-on-the-hip (stops side control), foot-on-the-hip (creates distance for guard recovery).</p>",
+    "<h3>Frame Priorities</h3>",
+    "<ul><li>Protect the cross-face first — losing the cross-face ends guard retention</li><li>Keep the near elbow inside at all times</li><li>Create frames before the pressure arrives — reactive framing is always late</li></ul>"
+   ]
+  },
+  {
+   "heading": "Hip Movement for Retention",
+   "id": null,
+   "blocks": [
+    "<p>Shrimping (hip escaping) is the motor of guard retention. When the passer moves to the side, shrimp in that direction to maintain alignment. The guard player must always face the passer's hips.</p>"
+   ]
+  },
+  {
+   "heading": "Inverting to Recover",
+   "id": null,
+   "blocks": [
+    "<p>When the passer completes a torreando or leg drag, rolling inverted (onto the head and shoulders) can replace a hook and recover De La Riva or X-guard. This advanced technique requires neck flexibility and practice.</p>",
+    "<p><strong>🥋 Pro Tip:</strong> Guard retention is a mobility drill. Do shrimp-to-guard and hip-escape circles daily. The hips must move automatically — you cannot think fast enough in live rolling.</p>"
+   ]
+  },
+  {
+   "heading": "Defeating Specific Passes",
+   "id": null,
+   "blocks": [
+    "<p>Against the torreando: frame the hips, never the knees. Against the knee slice: get the bottom knee and hip to the mat quickly, shoot the guard. Against the leg drag: push the dragged leg down and hip-escape to re-guard.</p>"
+   ]
+  },
+  {
+   "heading": "The Retention Mindset",
+   "id": null,
+   "blocks": [
+    "<p>Do not think of guard retention as defense. You are maintaining a position from which you will sweep or submit. Every frame is setting up an attack. Defending passively leads to eventual guard loss — attacking leads to reversals.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the most important skill for guard retention?",
+   "a": "Hip mobility — specifically the ability to shrimp and recompose quickly. Guard retention is 80% hip movement and 20% frame placement."
+  },
+  {
+   "q": "How do I stop the torreando pass?",
+   "a": "Frame the hips with your hands (not the knees). Keep your hips moving toward the passer and recover closed guard or lasso when they release the ankles."
+  },
+  {
+   "q": "When should I invert to retain guard?",
+   "a": "Invert when the pass is near completion and hip-escape is no longer possible. Inverting is a last resort that requires practice — drill it before using it in sparring."
+  },
+  {
+   "q": "Why do I keep getting my guard passed when I try to use frames and hip movement in BJJ Guard Retention — Frames, Hip Movement & Recovery?",
+   "a": "Your frames are likely too narrow or not anchored firmly enough to your opponent's hips and shoulders, allowing them to drive through. Ensure your elbows are tucked tight to your ribs and your hips are actively pushing away, creating a solid base that prevents their forward pressure from collapsing your guard."
+  },
+  {
+   "q": "How can I effectively use hip movement to recover my guard in BJJ Guard Retention — Frames, Hip Movement & Recovery when my opponent is heavy on top?",
+   "a": "To recover, you need to create space by bridging your hips explosively upward and to the side, simultaneously extending your legs to re-establish distance. Think of it as a 'shrimping' motion with maximum hip extension to push their weight off your centerline and create the opening to bring your legs back between you."
+  },
+  {
+   "q": "What is the correct biomechanical principle behind using frames to maintain distance in BJJ Guard Retention — Frames, Hip Movement & Recovery?",
+   "a": "Frames function as levers; your forearms and hands act as the lever arm, and your opponent's body is the fulcrum. By pressing with your elbows anchored to your hips and extending your arms, you create torque that pushes your opponent away, maintaining a safe distance and preventing them from establishing dominant control."
+  },
+  {
+   "q": "What are frames in BJJ guard retention?",
+   "a": "Frames are the points of contact you create with your opponent's body using your arms and legs. They act as barriers to prevent them from passing your guard and creating pressure."
+  },
+  {
+   "q": "How does hip movement help keep my guard?",
+   "a": "Your hips are your engine for guard retention. By shrimping, bridging, and hip escaping, you create space and angles to re-establish your guard when your opponent tries to flatten you out or pass."
+  },
+  {
+   "q": "What should I do if my opponent is already past my legs?",
+   "a": "If your opponent has bypassed your legs, focus on explosive hip movement to create space and bring your legs back into a defensive position. Use your frames to push them away as you recover your guard."
+  }
+ ],
+ "videos": [
+  "ce_0XT1BBQA"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "875224e4d5b4b7cc32f3b4655295c29512460b89"
+}

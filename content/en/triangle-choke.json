@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "triangle-choke",
+ "lang": "en",
+ "title": "Triangle Choke BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Triangle Choke from closed guard. This guide details precise biomechanics, injury prevention, and drills for white belts.",
+ "noindex": false,
+ "h1": "Triangle Choke: A White Belt's Biomechanical Guide",
+ "category": [
+  "Choke"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Triangle Choke is a submission applied from guard, aiming to constrict blood flow to the brain by trapping an opponent's arm and head within your legs.</p>",
+    "<p>White belts often struggle by forcing the choke with arm strength or neglecting proper leg positioning, leading to inefficiency and potential injury.</p>",
+    "<p>The key mechanical insight is using your hips to drive into the opponent's shoulder, creating a tight seal and maximizing compression through your hamstring against their carotid artery.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From closed guard, establish control by grabbing opponent's right wrist with your left hand and their left collar with your right hand. Maintain a strong posture.</li><li>Kick your right leg up and over the opponent's head, aiming to place your right foot across the back of your left knee. Your left leg remains across their chest.</li><li>Release the collar grip and immediately grab the shin of your right leg with your left hand. This locks your triangle structure.</li><li>Drive your hips forward and slightly to your left, lifting your opponent's right shoulder off the mat. Your right leg's hamstring should be pressing firmly into their carotid artery.</li><li>Adjust your left leg so your left foot is behind your right knee, creating a powerful \"figure four\" lock. Ensure your right knee is firmly against your own left shin.</li><li>Squeeze your knees together and simultaneously pull your opponent's head down with your right hand (which is now controlling their collar). Your left hand continues to grip your right shin.</li><li>Maintain hip pressure into their shoulder and keep your back flat on the mat to prevent them from posturing up or escaping.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to \"pull\" the opponent's head down with your arms while your legs are not properly positioned can strain your shoulders and neck ligaments due to excessive torque.</li><li>Forcing the choke by squeezing your knees too wide before locking the figure-four can hyperextend your knee joint, risking ACL or MCL tears.</li><li>Not driving your hips forward sufficiently can lead to an \"armbar\" situation where the opponent can escape or counter by stacking you, risking spinal compression.</li><li>Gripping your own shin too loosely allows the opponent to break your leg structure, potentially leading to knee or hip joint injuries from their escape attempts.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the leg entries and figure-four lock positioning without a partner. Focus on smooth transitions and hip movement. (50 reps per side)</li><li>Partner drilling (no resistance): With a willing partner, practice the full sequence from closed guard, focusing on precise grip changes and leg placement. (20 reps per side)</li><li>Partner drilling (light resistance): Your partner offers minimal resistance, allowing you to feel the pressure and make adjustments. Focus on securing the choke before squeezing. (15 reps per side)</li><li>Partner drilling (moderate resistance): Your partner actively tries to defend, forcing you to maintain structure and hip pressure. Focus on finishing the choke. (10 reps per side)</li><li>Live rolling (controlled): Implement the Triangle Choke in a controlled sparring session, aiming for the setup and finish. Focus on timing and recognizing opportunities. (5 minutes, 25% intensity)</li><li>Live rolling (full intensity): Apply the Triangle Choke in live rolling with full resistance, aiming for the submission. (5 minutes, 75% intensity)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is postured up in your closed guard, creating space to enter.</li><li>When your opponent is attempting to pass your guard and has their weight forward.</li><li>When you have secured a strong collar and sleeve grip, allowing you to break their posture.</li><li>PRIMARY COUNTERS:</li><li>\"Stack Pass\" Defense: If the opponent stacks you, immediately drive your hips into their chest and attempt to \"walk\" your legs up their back to create space or transition to a sweep.</li><li>\"Arm Release\" Defense: If the opponent pulls their arm out after you've locked the triangle, immediately transition to an armbar or switch to a sweep by shrimping out and bringing your legs to the other side.</li><li>\"Knee Slice\" Counter: If the opponent tries to drive their knee through your triangle to pass, use your free leg to push their knee away and maintain your hip pressure, or transition to a sweep by bicycling your legs.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my neck hurt when I try to do a Triangle Choke from closed guard?",
+   "a": "Neck pain usually indicates you are trying to force the choke with your arms and not using your legs and hips correctly. The Triangle Choke relies on compressing the carotid artery with your hamstring against your opponent's shoulder. If your legs aren't locked in a tight figure-four and your hips aren't driving forward, you'll instinctively try to pull their head down with your arms, straining your neck muscles and ligaments. Focus on securing the figure-four lock first, then drive your hips forward to create the proper anatomical compression."
+  },
+  {
+   "q": "How can I Triangle Choke a much bigger and stronger opponent from closed guard?",
+   "a": "Against a larger opponent, precision is para<a href=\"../en/mount.html\">Mount</a>. You cannot rely on brute strength. Focus on breaking their posture down meticulously using collar and sleeve grips. When you enter the triangle, ensure your leg placement is perfect, especially the figure-four lock. Drive your hips *hard* into their shoulder to create the necessary space and pressure. Often, a \"high triangle\" where your shin is across their face rather than their neck can be more effective against a larger opponent, as it restricts their head movement and makes it harder for them to stack you."
+  },
+  {
+   "q": "I keep losing my Triangle Choke because my opponent just stands up. What am I doing wrong?",
+   "a": "If your opponent is standing up, it means your triangle structure isn't tight enough, and you're not effectively controlling their posture. Specifically, your hips are likely not driving into their shoulder with enough force, and your figure-four leg lock isn't fully engaged. Ensure your left foot is securely behind your right knee, and your right shin is firmly against your left knee. Simultaneously, squeeze your knees together and drive your hips forward. If they still stand, you might need to \"walk\" your feet up their back to maintain control before attempting to drop back down for the choke."
+  }
+ ],
+ "videos": [
+  "AYnI9WrWpBM"
+ ],
+ "related": [
+  "rear-naked-choke",
+  "guillotine-choke",
+  "bow-and-arrow-choke",
+  "ezekiel-choke",
+  "darce-choke",
+  "closed-guard",
+  "armbar"
+ ],
+ "notes": {},
+ "source_sha1": "d87040a1d44265d1a9c36c463fc1ccda57f92332"
+}

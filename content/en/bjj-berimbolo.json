@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "slug": "bjj-berimbolo",
+ "lang": "en",
+ "title": "BJJ Berimbolo: How to Invert and Take the Back | BJJ App Wiki",
+ "description": "Learn the BJJ berimbolo: inversion mechanics, de la Riva grips and back take sequences.",
+ "noindex": false,
+ "h1": "🌀 BJJ Berimbolo Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Inversion mechanics, de la Riva grips and back take sequences for the berimbolo.</p>"
+   ]
+  },
+  {
+   "heading": "What is the Berimbolo?",
+   "id": null,
+   "blocks": [
+    "<p>The berimbolo is a back-taking technique developed and popularized by the Miyao brothers and Cobrinha. It involves inverting from de la Riva guard to get underneath your opponent and emerge with their back.</p>"
+   ]
+  },
+  {
+   "heading": "Berimbolo Step by Step",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish de la Riva guard with far ankle grip</li><li>Pull their foot across your centerline</li><li>Create space, then invert toward your inside shoulder</li><li>Roll under them as they rotate to defend</li><li>Come up on their back with hooks in</li></ol>",
+    "<p><strong>⚠️ Important:</strong> The berimbolo requires significant hip flexibility and comfort inverting. Practice slow inversions before trying at speed.</p>"
+   ]
+  },
+  {
+   "heading": "Berimbolo vs. Back Take Direct",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Approach</th><th>When to Use</th><th>Risk</th></tr><tr><td>Berimbolo</td><td>Opponent is base-heavy, doesn't move</td><td>Requires flexibility, vulnerable to leg locks</td></tr><tr><td>Direct Back Take</td><td>Opponent stands or steps away</td><td>Easier to counter if timed wrong</td></tr></table>",
+    "<p><strong>💡 Pro Tip:</strong> The berimbolo works best when your opponent is static. If they start moving away, transition to a direct back take or sweep instead.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Berimbolo",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Berimbolo",
+   "id": null,
+   "blocks": [
+    "<h3>Shadow Drill at Full Speed</h3>",
+    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
+    "<h3>Use a Skilled Partner</h3>",
+    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
+    "<h3>Isolate Weak Phases</h3>",
+    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
+    "<h3>Compete in Tournaments</h3>",
+    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What guard do you use for the berimbolo?",
+   "a": "The berimbolo typically starts from de la Riva guard. You use the de la Riva hook plus a far ankle grip to control the opponent's base before inverting."
+  },
+  {
+   "q": "How do I start inverting for the berimbolo?",
+   "a": "From de la Riva, pull your opponent's leg across your body with the ankle grip, then invert by rolling toward your inside shoulder. The momentum carries you under and behind them."
+  },
+  {
+   "q": "Is the berimbolo legal in all BJJ competitions?",
+   "a": "Yes, the berimbolo itself is legal. However, some competitions have restrictions on inverted positions in certain belt divisions — always check the specific ruleset."
+  },
+  {
+   "q": "How do I transition from the Berimbolo to a back take?",
+   "a": "The key is to maintain hip connection and use your legs to hook your opponent's hips. Once you have good control, you can often transition to a body triangle or secure hooks for a rear-naked choke."
+  },
+  {
+   "q": "What are the most common counters to the Berimbolo?",
+   "a": "Opponents often try to spin out, flatten you, or stack you. Learning to anticipate these reactions and adjust your grip and body position is crucial for success."
+  },
+  {
+   "q": "When is the Berimbolo a good option in a roll?",
+   "a": "The Berimbolo is most effective when your opponent is postured up or trying to pass your guard from a standing or semi-standing position. It's less effective against someone who is already low and heavy in your guard."
+  }
+ ],
+ "videos": [
+  "PAf2iCezKzY"
+ ],
+ "related": [
+  "bjj-berimbolo-system",
+  "bjj-inversion-system",
+  "bjj-berimbolo-guide",
+  "bjj-dlr-berimbolo-guide",
+  "bjj-inversion-mechanics-guide",
+  "berimbolo"
+ ],
+ "notes": {},
+ "source_sha1": "4f8d85af3dee566a90ce9ba4b6145a8a9522c487"
+}

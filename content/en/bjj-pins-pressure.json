@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "slug": "bjj-pins-pressure",
+ "lang": "en",
+ "title": "BJJ Pins and Pressure: Controlling from Dominant Positions | BJJ App Wiki",
+ "description": "Master BJJ pins and pressure passing: top control from mount, side control, and north-south with crushing positional technique.",
+ "noindex": false,
+ "h1": "⬇️ BJJ Pins and Pressure Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Control opponents from mount, side control, and north-south with crushing pressure technique.</p>"
+   ]
+  },
+  {
+   "heading": "The Philosophy of Pressure BJJ",
+   "id": null,
+   "blocks": [
+    "<p>Pressure BJJ is built on a simple principle: make your weight feel heavier than it is by positioning your center of gravity optimally and removing your opponent's frames and movement options. A 70kg practitioner with good pressure feels like 100kg.</p>"
+   ]
+  },
+  {
+   "heading": "Mount Pressure",
+   "id": null,
+   "blocks": [
+    "<h3>High Mount</h3>",
+    "<p>Knees tight to armpits, hips heavy on the sternum, hands posting forward. Keeps opponent's arms trapped and limits bridging ability. Entry: walk knees up from regular mount while maintaining pressure.</p>",
+    "<h3>S-Mount</h3>",
+    "<p>One knee across the body, one shin posted on the mat. Creates asymmetric pressure that limits movement and opens armbar and triangle setups.</p>"
+   ]
+  },
+  {
+   "heading": "Side Control Pressure",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Hip-to-hip:</strong> Drive your hip bone into theirs — most discomforting pressure point</li><li><strong>Cross-face:</strong> Forearm pressure across the jaw redirects head and limits movement</li><li><strong>Underhook weight:</strong> Drop shoulder weight through the underhook to pin the far side</li></ul>"
+   ]
+  },
+  {
+   "heading": "North-South Pressure",
+   "id": null,
+   "blocks": [
+    "<p>Chest-to-chest with hips low. The key is active leg positioning — don't just lie there. Use hip circles and weight shifts to prevent framing and maintain control while searching for kimura or choke.</p>",
+    "<p><strong>💡 Pressure principle:</strong> Pressure is not about squishing — it's about removing escape routes. Good pressure means every frame your opponent tries to build gets collapsed.</p>"
+   ]
+  },
+  {
+   "heading": "Transitioning Between Pins",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>From</th><th>To</th><th>Key Detail</th></tr><tr><td>Side control</td><td>Mount</td><td>Step over when opponent bridges away</td></tr><tr><td>Mount</td><td>Back</td><td>Follow when opponent turns</td></tr><tr><td>Side control</td><td>North-south</td><td>Walk hips when arm comes out</td></tr></table>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I get heavier pressure in BJJ?",
+   "a": "Drop your hips, not just your chest. Most beginners only apply upper body weight. Dropping your hips into the gap between you and the opponent and removing frames are the keys to feeling much heavier than you are."
+  },
+  {
+   "q": "What is the difference between pressure and muscling in BJJ?",
+   "a": "Pressure uses gravity and position — it is sustainable and technical. Muscling uses strength and effort — it burns energy quickly. Pressure should feel effortless to you while being very difficult for your opponent."
+  },
+  {
+   "q": "How do I stop opponents from escaping my side control?",
+   "a": "Constant low-level movement and weight adjustment is key. Static top control is easy to escape. Active pressure that shifts with every opponent movement — like a fluid weight that pours into every gap — is what truly traps opponents."
+  },
+  {
+   "q": "What is the main goal of BJJ pins and pressure?",
+   "a": "The primary goal of BJJ pins and pressure is to control your opponent's body, limiting their movement and preventing them from escaping or attacking. This control allows you to set up submissions or maintain a dominant position."
+  },
+  {
+   "q": "How can I increase my pressure in a pin?",
+   "a": "To increase pressure, focus on distributing your weight effectively onto your opponent's center of mass. This often involves driving your hips down, using your chest and shoulders to apply weight, and maintaining a tight, connected base."
+  },
+  {
+   "q": "What are some common mistakes beginners make with pins?",
+   "a": "Beginners often make the mistake of relying too much on brute strength instead of proper technique and weight distribution. They might also leave gaps in their control, allowing their opponent to create space and escape."
+  }
+ ],
+ "videos": [
+  "_1CrMowmTwc"
+ ],
+ "related": [
+  "bjj-pressure-pressure-game-guide",
+  "bjj-pressure-vs-movement",
+  "bjj-submission-pressure-guide",
+  "bjj-butterfly-vs-pressure",
+  "bjj-guard-vs-pressure",
+  "pressure-pass",
+  "bjj-pressure-testing-guide",
+  "bjj-pressure-passing-guide"
+ ],
+ "notes": {},
+ "source_sha1": "2278c0b7ea0f5010d6aa9302f90dde4b29df7677"
+}

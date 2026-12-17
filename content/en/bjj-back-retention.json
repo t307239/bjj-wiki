@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "slug": "bjj-back-retention",
+ "lang": "en",
+ "title": "Back Retention Concepts | BJJ App Wiki",
+ "description": "BJJ back retention principles — seatbelt grip, hook management, shoulder alignment, and positional concepts that prevent back escapes and finish from the back.",
+ "noindex": false,
+ "h1": "Back Retention Concepts",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Taking the back is worth nothing if you can't keep it. Back retention is about the seatbelt grip, hook management, body triangle as an alternative, and the alignment adjustments that shut down every back escape attempt.</p>"
+   ]
+  },
+  {
+   "heading": "Seatbelt Grip Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>The seatbelt (over-under grip on the torso) is the foundation of back control. Top arm under the chin for choke access, bottom arm over the hip for control. The seatbelt prevents the opponent from getting the required shoulder-to-mat to complete the escape. Never lose the seatbelt — it is more important than hooks.</p>"
+   ]
+  },
+  {
+   "heading": "Hook Management",
+   "id": null,
+   "blocks": [
+    "<p>Two hooks (inside the thighs) in combination with the seatbelt create the most secure back position. Hook management: keep heels inside the thighs, not outside. When the opponent tries to stack, adjust to body triangle. When one hook is removed, hip out and re-insert.</p>"
+   ]
+  },
+  {
+   "heading": "Shoulder Alignment",
+   "id": null,
+   "blocks": [
+    "<p>The key to back retention is staying behind the shoulder line. When the opponent turns into you, re-align to stay at their back. The moment you drift to their side, they are on their way to escaping. Perpetual re-alignment to the back is the highest-value back retention skill.</p>"
+   ]
+  },
+  {
+   "heading": "Body Triangle Alternative",
+   "id": null,
+   "blocks": [
+    "<p>The body triangle (figure-four around the torso) is an alternative to double hooks that is harder to escape and doesn't require hook management. Disadvantage: limited hip mobility for choke finishing. Advantage: near-impossible to escape without specific knowledge.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I prevent the opponent from escaping back control?",
+   "a": "Keep the seatbelt tight and stay behind the shoulder line. Most back escapes succeed because the seatbelt loosened or the top player drifted to the side. Constant re-alignment is the key."
+  },
+  {
+   "q": "When should I use body triangle vs. double hooks?",
+   "a": "Body triangle when the opponent is difficult to control or their hooks keep coming out. Double hooks when you need hip mobility to work for the rear naked choke. Both are valid — have both options."
+  },
+  {
+   "q": "How do I finish from the back if my choke attempts fail?",
+   "a": "Set up the armbar from back control — the arm isolation from seatbelt creates the shoulder lock threat that forces the opponent to expose the neck. Kimura from back control is also highly effective."
+  },
+  {
+   "q": "Why do I feel like I'm losing my grip on my opponent's back when they try to escape my back control in BJJ?",
+   "a": "You're likely losing your grip because your hooks aren't deep enough into your opponent's hips, allowing them to create space and shrimp away. To maintain control, ensure your heels are digging into the crease of their hips, and your knees are actively squeezing inwards, creating a tight, 'seatbelt' like grip around their waist."
+  },
+  {
+   "q": "How can I prevent my opponent from turning into me when I have the back mount in Brazilian Jiu-Jitsu?",
+   "a": "To prevent them from turning in, keep your hips low and tight to their body, preventing them from creating space to rotate. Simultaneously, use your choking arm (if applicable) to frame against their neck or shoulder, and your other arm to control their arm or wrist, making it biomechanically difficult for them to generate the torque needed to turn."
+  },
+  {
+   "q": "What is the most common mistake white belts make that leads to losing back control, and how can I avoid it?",
+   "a": "The most common mistake is neglecting to maintain hip connection and pressure. When your opponent tries to escape, you often lean back or away, creating space. Instead, focus on driving your hips forward and down into their lower back, keeping your chest connected to their upper back, which makes it incredibly difficult for them to generate leverage for an escape."
+  }
+ ],
+ "videos": [
+  "a4bfyjwgr0Y"
+ ],
+ "related": [
+  "bjj-back-control-concepts",
+  "bjj-back-attacks-guide",
+  "bjj-turtle-attacks",
+  "bjj-submission-defense-guide",
+  "back-control",
+  "back-take",
+  "backtake",
+  "bjj-arm-drag-to-back",
+  "bjj-arm-trap-from-back",
+  "bjj-armbar-from-back"
+ ],
+ "notes": {},
+ "source_sha1": "07de10bd57a89d909de6e519c5cf496478378e69"
+}

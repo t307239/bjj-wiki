@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "x-guard",
+ "lang": "en",
+ "title": "X-Guard BJJ: White Belt Biomechanical Guide",
+ "description": "Master X-Guard basics for white belts. Learn precise grips, weight shifts, and injury prevention for this powerful BJJ guard.",
+ "noindex": false,
+ "h1": "X-Guard: A White Belt's Biomechanical Guide",
+ "category": [
+  "Guard"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>X-Guard is an offensive open guard position initiated from a seated or supine stance, aiming to attack the opponent's legs or sweep them.</p>",
+    "<p>White belts often struggle with X-Guard due to a lack of understanding of pressure and hip control, leading to them being easily passed.</p>",
+    "<p>The key insight is using your hips to create leverage and control the opponent's base, while your legs act as precise levers. semantic_links: closed-guard, open-guard, half-guard</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From a supine position, establish two-on-one grip on the opponent's lead leg's shin and ankle, pulling it towards your chest.</li><li>Place your right leg's foot on the opponent's left hip, creating a frame. Your knee should point slightly inward.</li><li>Simultaneously, hook your left leg's shin across the opponent's right thigh, just above the knee. This is your primary X-hook.</li><li>Lift your hips off the mat, driving your right foot into their hip to create space and elevate their base.</li><li>Shift your weight back slightly, keeping your spine neutral, to pull their weight onto your hooked leg.</li><li>Use your right foot on their hip to push and angle their body away from your hooked leg, disrupting their balance.</li><li>Initiate the sweep by extending your right leg forcefully and pulling their leg forward with your grips, simultaneously lifting with your hips.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Incorrectly extending your hooking leg: This can hyperextend the opponent's knee, risking ACL or MCL tears for them, and can lead to your hooking leg being trapped or your knee being injured.</li><li>Trying to 'pull' the opponent over without hip elevation: This puts immense strain on your lower back and shoulders, risking lumbar disc herniation or rotator cuff tears, instead of using your hips to drive them.</li><li>Allowing the opponent to establish side control pressure: If they flatten you out, they can stack you, risking spinal compression injuries; maintain active hip movement and frames instead.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice transitioning from supine to X-Guard entry with perfect hip elevation and hook placement. (50 reps per side)</li><li>Partner drill (no resistance): Opponent stands passively. Practice entering X-Guard and executing a single hip bump sweep. (25 reps per side)</li><li>Partner drill (light resistance): Opponent offers minimal resistance to the sweep, allowing you to feel the timing. (25 reps per side)</li><li>Partner drill (medium resistance): Opponent attempts to posture up or step out. Focus on maintaining your X-hook and hip control. (50 reps per side)</li><li>Partner drill (high resistance): Opponent actively tries to pass your guard. Focus on re-establishing X-Guard entry and sweep attempts. (50 reps per side)</li><li>Live rolling (controlled): Implement X-Guard during rolling, focusing on understanding entry and sweep opportunities without forcing. (5 minutes)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When the opponent is postured up and has a leg forward, creating an opening for your hook.</li><li>When the opponent attempts a knee-slice pass, allowing you to trap a leg.</li><li>When you are defending a guard pass and manage to secure a leg in an opportune position.</li><li>PRIMARY COUNTERS:</li><li>Opponent steps back to break the hook: Immediately switch your hip angle and try to re-hook or transition to another guard. Focus on keeping your hips mobile.</li><li>Opponent posts on your hip frame: Drive harder with your foot on their hip and try to underhook their far arm to create a strong angle for a sweep. Use your body to create space.</li><li>Opponent flattens you out: Use your free leg to push their hips away and shrimp your hips back, re-establishing your guard or transitioning to a safer position like half-guard.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my lower back hurt when I try to get into X-Guard?",
+   "a": "Your lower back pain likely stems from trying to 'pull' the opponent over with your back instead of using your hips. Ensure you are actively lifting your hips off the mat and driving your foot into their hip to create the necessary leverage. Think of your hips as the primary engine for the sweep, not your arms."
+  },
+  {
+   "q": "How can I use X-Guard effectively against a much larger and heavier opponent?",
+   "a": "Against a larger opponent, precision and timing are para<a href=\"../en/mount.html\">Mount</a>. Focus on using your X-hook to control their base and your foot on their hip to create angles. Instead of trying to lift them, aim to disrupt their balance and off-balance them by driving your hips into their leg. Secure grips on their ankle and shin firmly to prevent them from posturing up."
+  },
+  {
+   "q": "When should I commit to a sweep from X-Guard, and when should I transition?",
+   "a": "Commit to a sweep when you have a strong X-hook, your hips are elevated, and you've successfully disrupted their base with your foot on their hip. You'll feel their weight shift onto your hooked leg. If their base is too strong, they posture up effectively, or you lose your hook, it's better to transition to a different guard (like De La Riva or Spider) or secure a better control position rather than forcing a weak sweep that could lead to a pass."
+  }
+ ],
+ "videos": [
+  "HG4_4IgSXpg"
+ ],
+ "related": [
+  "closed-guard",
+  "open-guard",
+  "half-guard",
+  "spider-guard",
+  "de-la-riva-guard"
+ ],
+ "notes": {},
+ "source_sha1": "82adaa85cdbb93641c5559051a8aff0f5add9702"
+}

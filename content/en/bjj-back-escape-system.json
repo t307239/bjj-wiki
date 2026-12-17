@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "slug": "bjj-back-escape-system",
+ "lang": "en",
+ "title": "BJJ Back Escape System: Surviving and Escaping Back Control",
+ "description": "Learn systematic approaches to escaping back control in BJJ, including the roll-over escape, the hip-down method, and protecting against chokes.",
+ "noindex": false,
+ "h1": "BJJ Back Escape System: Surviving and Escaping Back Control",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>🌐 <a href=\"/ja/bjj-back-escape-system.html\">日本語</a> | <a href=\"/pt/bjj-back-escape-system.html\">Português</a></p>",
+    "<p>Learn systematic approaches to escaping back control in BJJ, including the roll-over escape, the hip-down method, and protecting against chokes.</p>"
+   ]
+  },
+  {
+   "heading": "Understanding Back Control",
+   "id": null,
+   "blocks": [
+    "<p>Back control is widely considered the most dominant position in Brazilian Jiu-Jitsu. Your opponent has hooks in, a seatbelt grip, and can attack your neck from multiple angles. Escaping requires understanding what makes back control dangerous, then systematically dismantling those threats.</p>"
+   ]
+  },
+  {
+   "heading": "The Priority Framework",
+   "id": null,
+   "blocks": [
+    "<p>Before attempting any escape, establish your priority order: <strong>1. Protect your neck</strong>, 2. Remove the hooks, 3. Work to get to your side. Most people fail at back escapes because they try to escape before properly protecting their neck. Chin tucked, hands guarding your collar, elbows defending against arm-under attacks—these are non-negotiable.</p>"
+   ]
+  },
+  {
+   "heading": "The Roll-Over Escape",
+   "id": null,
+   "blocks": [
+    "<p>The roll-over or bridge escape works when your opponent has you flat. Bridge explosively to your weak side (the side where their top arm is over your shoulder), creating space as you roll. Timing is critical—you need to initiate before they can react and re-hook. The moment you bridge and create space, your hip must drop and your legs must work to begin the re-guard.</p>"
+   ]
+  },
+  {
+   "heading": "The Sit-Up Escape",
+   "id": null,
+   "blocks": [
+    "<p>When your opponent flattens you and prevents bridging, use the sit-up escape. Post on your elbow, drive your weight to your hip, and work to face your opponent. The key is managing their hands—if they have a collar grip, use your chin and shoulder to prevent them from sliding it deep. Once you're on your side facing them, work to create guard.</p>"
+   ]
+  },
+  {
+   "heading": "Protecting Against the Rear Naked Choke",
+   "id": null,
+   "blocks": [
+    "<p>The rear naked choke is the primary threat. Defense begins with a two-handed chin-tuck: both hands grip your collar or create a frame against the choking arm. Fight the choking arm by <strong>stacking your elbow on their elbow</strong> and walking their arm down your chest. Simultaneously work your hip escape to create positional relief.</p>"
+   ]
+  },
+  {
+   "heading": "Advanced: The Granby Roll Counter",
+   "id": null,
+   "blocks": [
+    "<p>If your opponent flattens you completely and you cannot bridge, consider the Granby roll. Invert by rolling over your shoulder toward the side their legs are on, turning your hips and working to come out the back. This requires flexibility and precise timing but can be highly effective when other escapes are stalled.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I feel like I can't breathe when someone has my back in BJJ and how do I stop it?",
+   "a": "When your opponent secures back control, they often establish a seatbelt grip, which restricts your diaphragm's expansion by applying pressure across your rib cage. To counter this, focus on driving your hips into the mat to create space, then use your shoulder to create a wedge between your neck and their chest, limiting their ability to tighten the choke."
+  },
+  {
+   "q": "How can I effectively escape a rear-naked choke if I'm smaller than my opponent in BJJ?",
+   "a": "Against a larger opponent, prioritize protecting your airway by tucking your chin to your chest and creating a barrier with your shoulder. Immediately turn your hips towards the side they are choking from, using your legs to create a frame and push their hips away, then try to roll to your knees and shrimp out."
+  },
+  {
+   "q": "What is the most important body movement to prevent my opponent from getting hooks in when they have my back in BJJ?",
+   "a": "The most crucial movement is to actively drive your hips into the mat and create a strong base, preventing them from easily sinking their hooks. Simultaneously, use your shoulders to create a tight seal against their hips, making it difficult for their legs to penetrate and establish control."
+  },
+  {
+   "q": "What's the most important thing to remember when someone has my back?",
+   "a": "Your primary goal is to prevent them from securing their hooks and to create space. Always be thinking about turning towards the side they are trying to control you from."
+  },
+  {
+   "q": "How do I stop them from getting the choke when they have back control?",
+   "a": "Protect your neck by tucking your chin and creating a barrier with your forearm. Try to get your elbow between their choking arm and your neck as much as possible."
+  },
+  {
+   "q": "When is the best time to try and escape the back mount?",
+   "a": "The best time to escape is when their control is not fully established, or when they make a mistake. Look for opportunities to create space and turn into them before they can lock in a submission."
+  }
+ ],
+ "videos": [
+  "u9N6Bb155n0"
+ ],
+ "related": [
+  "bjj-back-escape-counter-guide",
+  "bjj-back-escape-guide",
+  "bjj-back-escape-roll-guide",
+  "bjj-back-escape-seat-belt-guide",
+  "bjj-back-escape-to-turtle",
+  "bjj-back-escapes-guide"
+ ],
+ "notes": {},
+ "source_sha1": "753d5ea1b3dd0bce33a2c8d2232e5237c1c7370b"
+}

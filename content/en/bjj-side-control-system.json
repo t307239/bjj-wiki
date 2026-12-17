@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "slug": "bjj-side-control-system",
+ "lang": "en",
+ "title": "Side Control System — BJJ Wiki",
+ "description": "Complete BJJ side control system — establishing control, weight distribution, transitions, submissions, and passing to mount.",
+ "noindex": false,
+ "h1": "BJJ Side Control System",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Side control is one of the most versatile top positions in BJJ. A complete side control system allows you to attack with submissions, transition to mount or back, or simply maintain dominant control.</p>"
+   ]
+  },
+  {
+   "heading": "Establishing Side Control",
+   "id": null,
+   "blocks": [
+    "<h3>Weight Distribution</h3>",
+    "<p>Place your chest across theirs, near-side hip on the mat. Drive your near-side shoulder into their chin to prevent bridging. Hips low and heavy.</p>",
+    "<h3>Arm Positions</h3>",
+    "<p>Near arm: underhook under their far arm or around their head. Far arm: crossface — arm across their face with your shoulder pressing. Both frames working together create crushing pressure.</p>"
+   ]
+  },
+  {
+   "heading": "Side Control Variations",
+   "id": null,
+   "blocks": [
+    "<h3>Standard Side Control</h3>",
+    "<p>Classic position: perpendicular to opponent, one arm around head, one underhook. Best for applying pressure and setting up mount.</p>",
+    "<h3>Kesa Gatame (Scarf Hold)</h3>",
+    "<p>Sit beside your opponent, trapping their arm. Extremely tight control with high collar choke threat. Also great for headlock attacks.</p>",
+    "<h3>Reverse Kesa Gatame</h3>",
+    "<p>Face their legs in scarf hold. Creates different attack angles — kimura, armbar, and leg attack threats from top.</p>"
+   ]
+  },
+  {
+   "heading": "Transitions from Side Control",
+   "id": null,
+   "blocks": [
+    "<ul><li>Side control → Mount: knee slide across their belly</li><li>Side control → Back: when they roll, follow and insert hooks</li><li>Side control → North-South: slide around head to north-south choke position</li><li>Side control → Knee on belly: posture up and place knee on stomach</li></ul>",
+    "<p><strong>Pro Tip:</strong> Side control pressure comes from hip placement, not just arm grips. Keep your hips low, body perpendicular, and constantly threaten transitions to keep your opponent defensive.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Hips too high — allows easy escape</li><li>Arms not working together</li><li>Forgetting to post far leg for base</li><li>Staying static instead of threatening transitions</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Side Control System?",
+   "a": "Most practitioners develop functional competency with Side Control System within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Side Control System effective for beginners?",
+   "a": "Yes. Side Control System is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Side Control System?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Side Control System?",
+   "a": "BJJ is a linked system. Side Control System flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How do I prevent my opponent from escaping side control by bridging?",
+   "a": "To counter a bridge, focus on maintaining hip pressure and keeping your weight distributed forward. A strong cross-face and controlling their hips with your legs will make it much harder for them to generate upward momentum."
+  },
+  {
+   "q": "What's the best way to maintain side control against a strong opponent?",
+   "a": "Concentrate on controlling their hips and head. Use your chest to pin their upper body and your legs to frame against their hips, preventing them from creating space to shrimp out or turn in."
+  },
+  {
+   "q": "How do I transition to other dominant positions from side control?",
+   "a": "Once you've established solid side control, look for opportunities to attack. Common transitions include moving to mount, taking the back, or setting up submissions like the americana or kimura by manipulating their arm and body positioning."
+  },
+  {
+   "q": "Why does my opponent keep escaping my side control by turning into me and creating space?",
+   "a": "When your opponent turns into you, they are likely creating space by driving their hips forward. To counter this, you need to maintain chest-to-chest pressure and use your shoulder to block their hip from turning by driving it into their hip bone, preventing them from generating forward momentum."
+  },
+  {
+   "q": "How can I stop my opponent from bridging and bucking me off when I'm in side control?",
+   "a": "To prevent a bridge, you must keep your weight distributed low and forward, with your hips firmly planted on the mat behind your opponent's hips, acting as an anchor. Simultaneously, use your top leg to hook their far leg or hip, creating a strong base that resists their upward bucking motion."
+  },
+  {
+   "q": "What's the best way to transition to a submission from side control without giving up the position?",
+   "a": "To transition effectively, maintain constant pressure and connection as you move. For example, when attacking an armbar, use your hips to drive forward and inward, keeping your chest glued to their chest as you slide your leg over their head, ensuring their hips remain pinned and you don't lose the control you've established."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-angles-control",
+  "bjj-arm-control-bjj",
+  "bjj-armpit-control-bjj",
+  "bjj-breath-control-bjj",
+  "bjj-chest-to-chest-control",
+  "bjj-collar-and-elbow-control"
+ ],
+ "notes": {},
+ "source_sha1": "761782e9cdeb9b44a9fa92cd95e64bed6e86ef7f"
+}

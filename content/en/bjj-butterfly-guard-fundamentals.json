@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-butterfly-guard-fundamentals",
+ "lang": "en",
+ "title": "BJJ Butterfly Guard: Hooks, Sweeps and Back Takes | BJJ App Wiki",
+ "description": "Master BJJ butterfly guard: hook placement, body lock, elevator sweep, seatbelt and back take entries.",
+ "noindex": false,
+ "h1": "🦋 BJJ Butterfly Guard",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ butterfly guard: hook placement, body lock, elevator <strong>sweep</strong>, seatbelt and back take entries.</p>",
+    "<p>Butterfly guard is a seated guard using inside hooks on both legs. It is one of the most effective <strong>no-gi</strong> guards and transitions naturally to body lock sweeps, back takes and single leg attacks.</p>"
+   ]
+  },
+  {
+   "heading": "Butterfly Guard Setup",
+   "id": null,
+   "blocks": [
+    "<ul><li>Sit up close to the opponent — don't lay back.</li><li>Insert both hooks inside the opponent's legs.</li><li>Fight for the underhook — this is the key <strong>grip</strong> for sweeps and back takes.</li><li>Keep a tight collar tie or head control to prevent them from posturing up.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Butterfly Guard Attacks",
+   "id": null,
+   "blocks": [
+    "<table><tr><th><strong>Attack</strong></th><th>Type</th><th>Key Setup</th></tr><tr><td>Elevator sweep</td><td>Sweep</td><td>Underhook + fall to side</td></tr><tr><td>Body lock sweep</td><td>Sweep</td><td>Two-on-one hook + body lock</td></tr><tr><td>Back take</td><td>Transition</td><td>Underhook + push to sit</td></tr><tr><td>Arm drag</td><td>Transition</td><td>Two-on-one to back exposure</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Passing Butterfly Guard",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Pass</strong> butterfly by removing one hook at a time — not both simultaneously.</li><li>Stack and smash: drive forward, flatten the hooks out.</li><li>Sit through: step over one hook, smash the other to <strong>half guard</strong>.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Butterfly Guard Fundamentals",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip <strong>Position</strong></h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is butterfly guard in BJJ?",
+   "a": "Butterfly guard is a seated guard where both feet are placed inside the opponent's legs as hooks. The hooks create a lifting platform for sweeps and control for back takes."
+  },
+  {
+   "q": "Is butterfly guard better in gi or no-gi?",
+   "a": "Butterfly guard is highly effective in both, but it is especially popular in no-gi because it doesn't rely on grips — it uses body positioning and inside hooks."
+  },
+  {
+   "q": "What is the butterfly sweep?",
+   "a": "The butterfly sweep (elevator sweep) uses one hook to lift the opponent's leg while falling to the same side and using an underhook to roll them over."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my butterfly guard?",
+   "a": "Maintaining strong hip connection and using your hooks to control your opponent's base are crucial. Actively framing with your arms and shins to create space and prevent them from flattening you out will also be key."
+  },
+  {
+   "q": "What are the most common sweeps from butterfly guard?",
+   "a": "The most fundamental sweeps include the butterfly sweep (lifting and rolling), the leg drag sweep (pulling their leg across), and the single leg X sweep (transitioning to a different guard). Each requires specific timing and body mechanics."
+  },
+  {
+   "q": "How do I generate power for sweeps from butterfly guard?",
+   "a": "Power comes from using your hips to create leverage and explosively driving into your opponent. Think about driving your hips up and forward, using your legs to hook and elevate, and coordinating your upper body to assist in the motion."
+  }
+ ],
+ "videos": [
+  "0gasSqLPhHU"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "2ae7f650f91f100466243e5c0659a7b21022ecca"
+}

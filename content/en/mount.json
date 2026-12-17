@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "slug": "mount",
+ "lang": "en",
+ "title": "Mount BJJ: White Belt Biomechanical Guide",
+ "description": "Master the BJJ Mount position with this precise, biomechanically accurate guide for white belts. Learn grips, weight distribution, and avoid injury.",
+ "noindex": false,
+ "h1": "Mount: A White Belt's Biomechanical Guide",
+ "category": [
+  "Position"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Mount is a dominant top position where you are on top of your opponent, straddling their torso. It allows for high-percentage attacks and control, maximizing offensive pressure. Success hinges on maintaining a stable base and controlling the opponent's hips and shoulders.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From a guard pass (e.g., knee-slice-pass), establish a strong chest-to-chest connection with the opponent on their back.</li><li>Sit your hips down, bringing your knees towards the mat on either side of their torso, aiming for a hip angle of approximately 90 degrees relative to their body.</li><li>Secure a \"grapevine\" by placing your shins across the outside of their thighs, with your feet flexed and toes pointed away from your body.</li><li>Maintain a wide base, with your knees spread wider than your opponent's hips to prevent them from bridging effectively.</li><li>Place your weight forward onto your chest and shoulders, driving your hips down towards the mat.</li><li>Secure \"high hooks\" by digging your feet into the mat behind their hips, allowing you to pull them forward and control their base.</li><li>Keep your elbows tucked in close to your body to prevent arm-based submissions and maintain upper body tightness.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Spreading knees too wide: This can overextend the knee joint ligaments (MCL/LCL), leading to tears. The correct movement is to keep knees slightly wider than the opponent's hips, not excessively wide.</li><li>Letting hips fall back: This relieves pressure and allows the opponent to escape by bridging or turning. The correct movement is to actively drive hips forward and down.</li><li>Allowing opponent to frame with forearms inside your knees: This creates space for them to shrimp or bridge. The correct movement is to keep shins across their thighs (grapevine) and maintain tight knee control.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice sitting into mount from a stable top position, focusing on hip angle and grapevine (50 reps).</li><li>Partner drill (no resistance): Practice transitioning to mount and holding for 10 seconds, focusing on base and weight distribution (20 reps).</li><li>Partner drill (25% resistance): Opponent lightly resists movement into mount. Focus on maintaining position and base (20 reps).</li><li>Partner drill (50% resistance): Opponent actively tries to prevent mount or escape once mounted. Focus on hip control and weight transfer (20 reps).</li><li>Partner drill (75% resistance): Opponent attempts to escape and counter from mount. Focus on maintaining control and transitioning to submissions (15 reps).</li><li>Live rolling (90-100% resistance): Attempt to achieve and maintain mount during sparring. Focus on applying learned mechanics (5 minutes).</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>After successfully passing the opponent's guard and landing in side control or knee-on-belly.</li><li>When the opponent attempts to shrimp or make space from a dominant top position.</li><li>When the opponent exposes their back or hips during a scramble or sweep attempt.</li><li>PRIMARY COUNTERS:</li><li>Opponent bridges (hip escape): If the opponent bridges, immediately drive your hips down and forward, widening your base and driving knees into their hips. Maintain your high hooks.</li><li>Opponent turns into you (underhook attempt): If they turn, transition your weight to their chest, maintain a tight grapevine, and either secure a body triangle or transition to a submission like an armbar or collar choke.</li><li>Opponent creates frames (forearms inside knees): If they frame, immediately drive your shins across their thighs (grapevine) and use your feet to push their hips away while driving your chest down.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my opponent always escape mount by bridging?",
+   "a": "Your opponent is likely bridging because you are not driving your hips down and forward with enough pressure. Ensure your shins are across the outside of their thighs (grapevine) and your weight is distributed onto your chest and shoulders, not just your knees. Actively pull their hips towards you with your feet to counter their bridge."
+  },
+  {
+   "q": "How do I maintain mount against a much larger opponent?",
+   "a": "Against a larger opponent, focus on maintaining a tight base and controlling their hips. Use your shins across their thighs (grapevine) to prevent them from shrimping or bridging effectively. Drive your chest into their sternum and keep your elbows tucked in. Prioritize maintaining the position over immediate submissions."
+  }
+ ],
+ "videos": [
+  "_1CrMowmTwc"
+ ],
+ "related": [
+  "back-mount",
+  "side-control",
+  "north-south",
+  "knee-on-belly",
+  "s-mount",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "377a8eed869d74be8d4825ad9b4f1cb0ce0dad79"
+}

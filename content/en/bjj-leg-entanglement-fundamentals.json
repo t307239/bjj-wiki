@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "bjj-leg-entanglement-fundamentals",
+ "lang": "en",
+ "title": "BJJ Leg Entanglement Fundamentals | BJJ App Wiki",
+ "description": "Learn BJJ leg entanglements: ashi garami, outside heel hook position, saddle, and the systematic approach to lower body submissions.",
+ "noindex": false,
+ "h1": "🦵 BJJ Leg Entanglement Fundamentals",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Learn BJJ leg entanglements: ashi garami, outside heel hook position, saddle, and the systematic approach to lower body submissions.</p>"
+   ]
+  },
+  {
+   "heading": "What Are Leg Entanglements?",
+   "id": null,
+   "blocks": [
+    "<p>Leg entanglements are positional frameworks that control an opponent's lower body to attack with heel hooks, ankle locks, kneebars, and toe holds. Modern leg lock systems revolve around controlling leg position before attacking.</p>"
+   ]
+  },
+  {
+   "heading": "Core Leg Entanglement Positions",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Position</th><th>Also Called</th><th>Primary Attack</th></tr><tr><td>Single Leg X (SLX)</td><td>Ashi Garami</td><td>Inside heel hook</td></tr><tr><td>Outside Heel Hook Position</td><td>Outside Ashi</td><td>Outside heel hook (dangerous)</td></tr><tr><td>50/50</td><td>Leg Reap</td><td>Heel hooks, ankle locks</td></tr><tr><td>Saddle</td><td>Honey Hole, Inside Sankaku</td><td>Inside heel hook, kneebar</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Leg Lock Safety Hierarchy",
+   "id": null,
+   "blocks": [
+    "<p><strong>⚠️ Safety:</strong> Heel hooks, especially outside heel hooks, can damage the knee instantly with minimal warning. In training, release immediately when caught. Higher belt levels required for heel hook drilling at most gyms.</p>"
+   ]
+  },
+  {
+   "heading": "Escaping Leg Entanglements",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Don't spin into heel hooks:</strong> Always heel-toward-them, toes-away to exit safely.</li><li><strong>Knee shield defense:</strong> Use your free leg to frame against their hip.</li><li><strong>Elevation escape:</strong> Drive your hips up and over to invert the position.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Are leg locks allowed for beginners?",
+   "a": "Straight ankle locks are typically allowed at white belt. Heel hooks are usually restricted to blue belt and above, with outside heel hooks often limited to brown/black belt in gi competitions."
+  },
+  {
+   "q": "What is the heel hook position?",
+   "a": "The heel hook position (ashi garami) controls the opponent's hip rotation while the heel of their foot is cupped. Torque is applied by rotating their heel, stressing the knee."
+  },
+  {
+   "q": "How do I safely escape a leg entanglement?",
+   "a": "Follow the 'heel to them, toes away' rule when escaping. Never spin the knee toward your attacker as this engages the heel hook."
+  },
+  {
+   "q": "What are the most basic leg entanglements in BJJ?",
+   "a": "The most fundamental leg entanglements include the single leg X-guard and the basic butterfly guard. These positions allow you to control your opponent's legs and set up sweeps or submissions."
+  },
+  {
+   "q": "How do I avoid getting my legs swept when I'm in a leg entanglement?",
+   "a": "Maintaining good posture and base is crucial. Keep your hips heavy and your knees tucked, and always be aware of your opponent's hip and leg movements to react defensively."
+  },
+  {
+   "q": "What are the common submissions from leg entanglements?",
+   "a": "The most common submissions from leg entanglements are the ankle lock (straight ankle lock) and the kneebar. It's important to learn the proper mechanics and safety protocols for these submissions."
+  }
+ ],
+ "videos": [
+  "GdWt3-E3XuQ"
+ ],
+ "related": [
+  "bjj-fundamentals-guide",
+  "bjj-gi-grip-fundamentals",
+  "bjj-no-gi-fundamentals-advanced",
+  "bjj-no-gi-fundamentals",
+  "bjj-pressure-fundamentals",
+  "bjj-top-game-fundamentals"
+ ],
+ "notes": {},
+ "source_sha1": "1c3363f0da127ffa57dcf062fa88efba08c6b290"
+}

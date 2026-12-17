@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "slug": "bjj-back-control-system",
+ "lang": "en",
+ "title": "BJJ Back Control System: Hooks, Submissions & Escapes | BJJ App Wiki",
+ "description": "Master BJJ back control: body triangle, hooks, rear naked choke, bow and arrow choke and defending back takes.",
+ "noindex": false,
+ "h1": "🎯 Back Control System: Hooks, Finishes & Escapes",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ back control: body triangle, hooks, rear naked choke and defending back takes.</p>"
+   ]
+  },
+  {
+   "heading": "Why Back Control is the Best Position",
+   "id": null,
+   "blocks": [
+    "<p>Back control gives the attacking player full offensive potential with zero defensive obligation — the opponent can't see your attacks or create offensive opportunities of their own. It's the highest-scoring position (4 points) and most submissions are available.</p>"
+   ]
+  },
+  {
+   "heading": "Back Control Fundamentals",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Element</th><th>Key Points</th></tr><tr><td>Hooks</td><td>Inside hooks (seatbelt + foot hooks) OR body triangle. Don't cross feet.</td></tr><tr><td>Seatbelt Grip</td><td>Top arm under chin, bottom arm under armpit. Grip opposite wrist.</td></tr><tr><td>Hip Connection</td><td>Stay glued to their back. No space = no escape.</td></tr><tr><td>Angle</td><td>Take slight angle off center to expose neck for RNC finish.</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Submissions from Back Control",
+   "id": null,
+   "blocks": [
+    "<p>Rear Naked Choke (RNC): standard finish — hand under chin, hand behind head, squeeze. Bow and Arrow Choke (gi): grip collar high, bottom leg on hip, extend. Rear triangle: hooks trap arm and neck. Straight arm lock: lever arm over thigh.</p>"
+   ]
+  },
+  {
+   "heading": "Back Escapes for the Defender",
+   "id": null,
+   "blocks": [
+    "<p>When taken: don't panic. Fight the seatbelt (two-on-one on top arm). Work to a hip escape, get your back to the mat. Protect your neck first — grip their forearm if choke is established. Work to half guard or guard, never let them flatten you belly-down.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are hooks in BJJ back control?",
+   "a": "Hooks are your feet inserted inside the opponent's thighs when you have their back. They prevent the opponent from escaping to the side. They should be active and creating inward pressure, not passive."
+  },
+  {
+   "q": "Body triangle vs. hooks: which is better?",
+   "a": "Body triangle (locking legs around the torso) is harder to escape but prevents some submission setups. Standard hooks are more versatile. Use body triangle against opponents who escape hooks frequently."
+  },
+  {
+   "q": "How do I take the back from guard?",
+   "a": "Most common entries: arm drag, leg lasso sweep continuation, mounted triangle roll, turtle position spin. The arm drag from butterfly guard is the most fundamental entry to learn first."
+  },
+  {
+   "q": "How do I prevent my opponent from turning into me when I have back control?",
+   "a": "Maintain tight hip pressure and keep your weight on their hips, not their back. Use your chest to push their head away and your legs to frame their hips, forcing them to face away from you."
+  },
+  {
+   "q": "What's the most common mistake people make when trying to escape the back?",
+   "a": "The most common mistake is trying to escape by simply arching their back or pushing away. Instead, focus on establishing a solid base, creating space, and turning towards your opponent's legs to initiate the escape."
+  },
+  {
+   "q": "How can I improve my hooks to maintain better control and set up submissions?",
+   "a": "Ensure your hooks are deep, with your heels digging into their inner thighs, and your knees are wide. This allows you to control their hips and create leverage for sweeps, transitions, and submissions like chokes."
+  }
+ ],
+ "videos": [
+  "kqVTCkBr1ro"
+ ],
+ "related": [
+  "back-control",
+  "back-take",
+  "backtake",
+  "bjj-arm-drag-to-back",
+  "bjj-arm-trap-from-back",
+  "bjj-armbar-from-back",
+  "bjj-back-escape-guide",
+  "bjj-back-control-hooks"
+ ],
+ "notes": {},
+ "source_sha1": "f3eb1170de3d274b757d1f6cec82f8cc9bf45b3c"
+}

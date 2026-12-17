@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "scissor-sweep",
+ "lang": "en",
+ "title": "Scissor Sweep BJJ: White Belt Biomechanics Guide",
+ "description": "Master the Scissor Sweep in BJJ with this biomechanically precise guide for white belts. Learn grips, execution, and common mistakes.",
+ "noindex": false,
+ "h1": "Scissor Sweep: A White Belt's Biomechanical Guide",
+ "category": [
+  "Sweep"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Scissor Sweep originates from <a href=\"../en/closed-guard.html\">Closed Guard</a> and aims to reverse the position, placing you on top.</p>",
+    "<p>White belts often struggle by trying to muscle the sweep instead of using leverage and timing.</p>",
+    "<p>The key is to create a lever with your legs and hips to unbalance your opponent and drive your hips forward.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish closed guard: Both hooks are in, shins crossed behind opponent's back. Maintain a tight connection.</li><li>Grip opponent's far collar with your right hand and their same-side sleeve (right sleeve) with your left hand.</li><li>Shift your hips slightly to your right, creating a small angle. This positions your body to generate rotational force.</li><li>Pull the collar grip towards your chest and the sleeve grip towards your left hip, creating a pulling angle.</li><li>As you pull, extend your right leg upwards and across your opponent's body, aiming the knee towards their shoulder.</li><li>Simultaneously, drive your left leg down and across their hips, creating the 'scissor' action.</li><li>As your legs scissor, uncoil your hips and drive them forward and up, lifting your opponent's base.</li><li>Explode your hips forward and upward, completing the sweep by moving to mount or side control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Incorrectly extending both legs simultaneously: This can hyperextend the knees, risking ACL/PCL tears, especially if the opponent is much heavier. The correct movement involves a sequential extension and retraction, with one leg initiating the lift.</li><li>Gripping too loosely on the collar and sleeve: This leads to a loss of control and allows the opponent to posture up, risking shoulder impingement from their uncontrolled movement. Always maintain a firm, deep grip.</li><li>Trying to lift the opponent with arm strength alone: This strains the shoulders and elbows, risking rotator cuff tears or bicep tendonitis. The power should come from hip extension and leg drive, not just pulling.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill (0%): Practice the leg and hip movements without a partner, focusing on the scissor action and hip extension. (10 reps each side).</li><li>Partner drill with no resistance (25%): With a compliant partner, practice the grips, hip shift, and leg motion. Focus on creating the scissor and hip drive. (5 reps each side).</li><li>Partner drill with light resistance (50%): Partner offers minimal resistance, allowing you to feel the sweep mechanics and execute the hip drive. (5 reps each side).</li><li>Partner drill with increasing resistance (75%): Partner begins to resist slightly, forcing you to adjust your timing and power. (5 reps each side).</li><li>Controlled rolling (90%): Attempt the sweep during rolling, focusing on applying the learned mechanics. Your partner can defend but not actively counter aggressively. (3-5 attempts).</li><li>Live rolling (100%): Attempt the sweep in a full roll, applying the technique with full intention. (Focus on 2-3 attempts per roll).</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is postured up, creating space you can exploit.</li><li>When your opponent's weight is forward, making them easier to unbalance.</li><li>When you have good control of their upper body, limiting their ability to base out.</li><li>PRIMARY COUNTERS:</li><li>Hip Escape and Base Out: If the sweep is initiated, the opponent can hip escape to their side and quickly bring their base back to the mat, preventing the sweep.</li><li>Posture Up and Grip Break: The opponent can break grips by swatting hands away and straightening their arms to regain posture, negating the sweep's leverage.</li><li>Knee Shield / Frame: If the opponent's leg comes across their body, they can use their knee as a shield or create a frame with their arm to prevent the scissor action.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my back hurt when I try to scissor sweep?",
+   "a": "Back pain often stems from trying to lift your opponent with your back muscles rather than your hips and legs. When you extend your legs, ensure your hips are driving forward and upward. This uses the powerful glute and hamstring muscles. Avoid rounding your lower back; keep it relatively neutral and engage your core."
+  },
+  {
+   "q": "How can I scissor sweep a much bigger opponent?",
+   "a": "Against a larger opponent, leverage is para<a href=\"../en/mount.html\">Mount</a>. Focus on creating a strong angle by shifting your hips significantly to one side. Use their momentum against them by pulling their collar and sleeve in opposite directions to break their balance. The key is a sharp, well-timed hip drive, not brute force."
+  },
+  {
+   "q": "When should I try the scissor sweep versus other sweeps from closed guard?",
+   "a": "The scissor sweep is most effective when your opponent is postured up and you can create a significant angle. If they are very tight and controlling your hips, a flower sweep or <a href=\"../en/hip-bump-sweep.html\">Hip Bump Sweep</a> might be more appropriate initially. The scissor sweep excels when you have an opening to break their posture and create a lever."
+  }
+ ],
+ "videos": [
+  "UBf7uF5x8GQ"
+ ],
+ "related": [
+  "flower-sweep",
+  "hip-bump-sweep",
+  "pendulum-sweep",
+  "tripod-sweep",
+  "elevator-sweep",
+  "closed-guard"
+ ],
+ "notes": {},
+ "source_sha1": "41835706161ac63f35c32b7328ce1953648d4aef"
+}

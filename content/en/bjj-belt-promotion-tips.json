@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "slug": "bjj-belt-promotion-tips",
+ "lang": "en",
+ "title": "BJJ Belt Promotion Tips | BJJ App Wiki",
+ "description": "Get promoted faster in BJJ — what instructors evaluate, the three pillars of promotion, training frequency, and mindset shifts to accelerate belt advancement.",
+ "noindex": false,
+ "h1": "BJJ Belt Promotion Tips",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>BJJ belt promotions are not given on a schedule — they are earned through demonstrated skill, consistency, and character. Understanding what instructors actually evaluate reveals the path to faster, more meaningful advancement.</p>"
+   ]
+  },
+  {
+   "heading": "What Instructors Evaluate",
+   "id": null,
+   "blocks": [
+    "<p>Belt promotions are based on three factors: technical ability (do you consistently execute techniques against resisting partners?), knowledge (do you understand the positions, transitions, and why techniques work?), and character (are you a positive training partner, do you help others, do you show up consistently?). Technical ability is necessary but not sufficient on its own.</p>"
+   ]
+  },
+  {
+   "heading": "Training Frequency and Quality",
+   "id": null,
+   "blocks": [
+    "<p>The strongest correlation with promotion speed is consistent training frequency. Three to four training sessions per week produces significantly faster development than one to two. However, quality of sessions matters — actively drilling, asking questions, and analyzing sparring accelerates development beyond simply attending class.</p>"
+   ]
+  },
+  {
+   "heading": "Drilling vs. Rolling",
+   "id": null,
+   "blocks": [
+    "<p>Students who drill consistently develop faster than students who only spar. Drilling builds the muscle memory that makes techniques automatic under pressure. The optimal training session includes both structured drilling and sparring — drilling installs techniques, sparring reveals what needs more drilling.</p>"
+   ]
+  },
+  {
+   "heading": "Mindset Shifts That Accelerate Promotion",
+   "id": null,
+   "blocks": [
+    "<p>Stop thinking about when you will be promoted and start thinking about what you don't understand yet. Identify the weakest part of your game in each session, then drill that specifically. Seek out higher belts as sparring partners rather than lower belts. Each session should feel like a research experiment, not just exercise.</p>",
+    "<h3>Common Mistakes in Belt Promotion Tips</h3>",
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
+    "<h3>Using Strength Over Technique</h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Should I ask my instructor about my belt promotion?",
+   "a": "Asking directly is usually counterproductive. Instead, ask your instructor what areas you should focus on to improve. This demonstrates the right mindset and gives you actionable feedback. The promotion follows the preparation."
+  },
+  {
+   "q": "Do competition results affect belt promotion?",
+   "a": "Competition is one data point, not the primary one. Competing shows the instructor your technique under pressure and demonstrates commitment. However, many excellent BJJ practitioners never compete and still receive timely promotions based on technical skill and character."
+  },
+  {
+   "q": "When I'm trying to execute a sweep as a white belt, why do my hips feel stuck and I can't generate enough power to lift my opponent?",
+   "a": "Your hips are likely not properly aligned with your opponent's center of gravity. To generate sweep power, you need to drive your hips *up* and *through* their base, creating a fulcrum with your shoulder or elbow, not just pushing with your legs."
+  },
+  {
+   "q": "How can I prevent my opponent from passing my guard when I'm a white belt and they're much stronger and heavier?",
+   "a": "Focus on maintaining tight hip control and using your legs to create frames. Instead of pushing directly with your arms, use your shins and knees to create space and angles, keeping your hips mobile to shrimp away and re-establish your guard."
+  },
+  {
+   "q": "Why do I struggle to finish armbars as a white belt, and my opponent always seems to escape before I can get the tap?",
+   "a": "You're probably not isolating the arm correctly and are allowing them to maintain connection to their body. To secure an armbar, you must break their grip on their own gi or body, then drive your hips *up* and *forward* while keeping their elbow locked between your thighs and your chest tight to their shoulder."
+  },
+  {
+   "q": "How long does it take to get each BJJ belt?",
+   "a": "Typical timelines: white to blue (1–2 years), blue to purple (2–3 years), purple to brown (2–3 years), brown to black (1–2 years). Total: 8–15 years for black belt. These vary significantly by training frequency and gym standards."
+  }
+ ],
+ "videos": [
+  "_RW39gSJd3Y"
+ ],
+ "related": [
+  "bjj-belt-promotion-guide",
+  "bjj-black-belt-guide",
+  "bjj-black-belt-mindset",
+  "bjj-blue-belt-game",
+  "bjj-blue-belt-guide",
+  "bjj-belt-promotion-criteria",
+  "white-belt-bjj-guide",
+  "purple-belt-bjj-guide",
+  "blue-belt-bjj-guide",
+  "bjj-training-tips"
+ ],
+ "notes": {
+  "faq_answers_from_jsonld": 1
+ },
+ "source_sha1": "07644acdac087418ddc8105b9ee0d792935ef82f"
+}

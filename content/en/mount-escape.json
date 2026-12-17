@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "slug": "mount-escape",
+ "lang": "en",
+ "title": "BJJ Mount Escape: Upa, Elbow-Knee & Trap-and-Roll Techniques | BJJ App Wiki",
+ "description": "Master BJJ mount escapes. Step-by-step upa bridge-and-roll, elbow-knee shrimp, and trap-and-roll. Escape full mount, high mount, and technical mount reliably.",
+ "noindex": false,
+ "h1": "Mount Escape",
+ "category": [
+  "Defense"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": "Why Mount Is Dangerous",
+   "id": null,
+   "blocks": []
+  },
+  {
+   "heading": "Escape 1: Upa (Bridge and Roll)",
+   "id": null,
+   "blocks": []
+  },
+  {
+   "heading": "Escape 2: Elbow-Knee (Shrimp)",
+   "id": null,
+   "blocks": []
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": []
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my neck hurt so much when I try to hip escape from mount?",
+   "a": "Your neck likely hurts because you are pushing your head into the mat to create space, which strains your cervical spine. Instead, focus on driving your hips laterally by creating a strong base with your feet and then arching your back to lift your hips, not your head."
+  },
+  {
+   "q": "How can I effectively escape mount when my opponent is much larger and heavier than me?",
+   "a": "Against a larger opponent, you need to exploit their weight distribution. Focus on creating a tight frame with your arms to prevent them from sinking their weight, then shrimp your hips out to their armpit side, creating a significant angle and severing their connection to your center."
+  },
+  {
+   "q": "What's the best way to get my opponent off me when they are in side mount and I can't seem to bridge effectively?",
+   "a": "If your bridge is ineffective from side mount, try focusing on a 'technical stand-up' variation. Bring your knees to your chest to create a shield, then simultaneously drive your hips up and pivot on your feet to get back to your knees, creating a powerful upward and backward motion."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-elbow-escape-guide",
+  "bjj-mount-escape-elbow-knee",
+  "bjj-mount-escape-bridge-guide",
+  "bjj-mount-escape-elbow-guide",
+  "bjj-mount-escape-timing-guide",
+  "bjj-mount-escape-to-guard",
+  "bjj-mount-escape-system",
+  "bjj-mount-escape-drills"
+ ],
+ "notes": {},
+ "source_sha1": "16685fd94405dc63e802f75827d86fecf4320862"
+}

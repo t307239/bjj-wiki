@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "slug": "flower-sweep",
+ "lang": "en",
+ "title": "Flower Sweep BJJ: White Belt Biomechanics Guide",
+ "description": "Master the Flower Sweep in BJJ with this biomechanically precise guide for white belts. Learn grips, execution, and common mistakes to avoid injury.",
+ "noindex": false,
+ "h1": "Flower Sweep: A White Belt's Biomechanical Guide",
+ "category": [
+  "Sweep"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Flower Sweep is a <a href=\"../en/closed-guard.html\">Closed Guard</a> sweep designed to unbalance your opponent and transition to a dominant position. It is initiated from closed guard by controlling your opponent's arms.</p>",
+    "<p>White belts often struggle by trying to muscle the sweep instead of using leverage and timing. This leads to wasted energy and missed opportunities.</p>",
+    "<p>The key mechanical insight is to create an off-balance by extending one leg while simultaneously pulling the opponent's upper body towards you, using your hips as a fulcrum.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish a strong closed guard with your shins crossed tightly across your opponent's hips. Maintain a neutral spine.</li><li>Secure a right collar grip with your left hand and a right sleeve grip with your right hand. Your grips should be firm and controlled.</li><li>Peel your opponent's right arm across their body, ensuring your left hand maintains the collar grip, pulling their head towards your left shoulder.</li><li>With your right hand, secure a grip on your opponent's right pant leg, just above the knee. This grip provides control and leverage.</li><li>Initiate the sweep by extending your right leg sharply, pushing your opponent's right hip away from you. Simultaneously, pull their head and upper body towards your left shoulder with your collar grip.</li><li>As your opponent begins to fall, pivot your hips to the right, angling your body away from their falling side. Your hips should lift off the mat.</li><li>Drive your left knee towards the mat as you continue to pull their upper body, guiding their fall. Your right leg remains extended, maintaining the push.</li><li>Transition immediately to mount by bringing your left leg over their hip and establishing a strong base, with your knees close to their torso.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Lunging forward with your hips and neck: This can hyperextend your lumbar spine, risking disc injury or muscle strain. Instead, maintain a neutral spine and focus on hip extension.</li><li>Gripping too loosely on the pants: This allows your opponent to easily pull their leg free, negating the sweep and potentially leading to a guard pass. Always maintain a firm grip on the pant cuff or thigh.</li><li>Not extending the leg fully: A weak leg extension fails to create sufficient distance and leverage, making the sweep ineffective and leaving you vulnerable to pressure. Extend your leg with full force, creating a solid base.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the leg extension and hip pivot motion without a partner. Focus on the feeling of your hips lifting. (50 reps)</li><li>Partner drill (no resistance): With a willing partner, practice the entire sequence of grips, pulls, and extensions. Partner remains passive. (10 rounds, 30 seconds each)</li><li>Partner drill (light resistance): Partner offers minimal resistance, allowing you to feel the timing of the extension and pull. Focus on creating the off-balance. (10 rounds, 45 seconds each)</li><li>Partner drill (medium resistance): Partner actively tries to resist the sweep by posturing up or framing. Focus on adjusting your angles and grip strength. (10 rounds, 1 minute each)</li><li>Live rolling (controlled): Attempt the Flower Sweep during controlled sparring. Focus on successful execution rather than winning the round. (5 rounds, 2 minutes each)</li><li>Live rolling (full intensity): Integrate the Flower Sweep into your regular sparring sessions, looking for opportunities naturally. (Ongoing)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent has their weight forward, leaning into your closed guard.</li><li>When your opponent attempts to stack you or drive their hips into yours.</li><li>When you have established solid collar and sleeve grips and can control their posture.</li><li>PRIMARY COUNTERS:</li><li>Hip Escape to Guard Pass: If the sweep is initiated, immediately hip escape to your right, bringing your left knee to the mat and attempting to pass to side control.</li><li>Posture Up and Grip Fight: As they extend their leg, immediately posture up, widening your base and driving your hips down to prevent the off-balance. Fight for grips to regain control.</li><li>Knee Shield/Guard Recovery: If the sweep fails, immediately bring your knees up to create a knee shield and re-establish your guard, preventing them from passing.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I try to do the Flower Sweep?",
+   "a": "Knee pain during the Flower Sweep often occurs when you try to use your knee as the primary pushing mechanism against your opponent's hip. Instead, the force should come from extending your entire leg from the hip and using your foot to push their hip away. Ensure your leg extension is a full, straight push, not a bending of the knee itself."
+  },
+  {
+   "q": "How can I Flower Sweep a much bigger and heavier opponent?",
+   "a": "Against a larger opponent, focus intensely on creating a significant off-balance. Ensure your collar and sleeve grips are extremely tight, pulling their upper body down and to the side. The leg extension needs to be explosive to create space. Critically, your hip pivot must be sharp and powerful, lifting your hips off the mat to leverage their weight against them."
+  },
+  {
+   "q": "When is the best time to attempt a Flower Sweep from closed guard?",
+   "a": "The optimal time to attempt the Flower Sweep is when your opponent is leaning forward, with their weight distributed on their feet and their base relatively narrow. This makes them more susceptible to the off-balancing action. Avoid attempting it when they are postured up with a wide, stable base, as they will be much harder to move."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "scissor-sweep",
+  "hip-bump-sweep",
+  "pendulum-sweep",
+  "tripod-sweep",
+  "elevator-sweep",
+  "closed-guard"
+ ],
+ "notes": {},
+ "source_sha1": "52073fcdc4bbfa90c9bf53118dfbb86989bdd229"
+}

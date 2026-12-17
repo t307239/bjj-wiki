@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "slug": "bjj-purple-belt-curriculum",
+ "lang": "en",
+ "title": "Purple Belt Curriculum",
+ "description": "Purple belt curriculum emphasizing advanced positions and submissions",
+ "noindex": false,
+ "h1": "Purple Belt Curriculum",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers purple belt curriculum. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master purple belt curriculum through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Purple Belt Curriculum?",
+   "a": "Most practitioners develop functional competency with Purple Belt Curriculum within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Purple Belt Curriculum effective for beginners?",
+   "a": "Yes. Purple Belt Curriculum is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Purple Belt Curriculum?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Purple Belt Curriculum?",
+   "a": "BJJ is a linked system. Purple Belt Curriculum flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What are the fundamental concepts a purple belt should understand for this curriculum?",
+   "a": "At the purple belt level, students should have a solid grasp of fundamental positions and transitions. They are expected to understand the strategic implications of control, submission chains, and defensive postures, moving beyond just memorizing techniques."
+  },
+  {
+   "q": "How does the purple belt curriculum differ from blue belt techniques?",
+   "a": "The purple belt curriculum builds upon blue belt foundations by introducing more complex entries, variations, and counters. It emphasizes a deeper understanding of leverage, timing, and the ability to adapt techniques to different body types and situations."
+  },
+  {
+   "q": "What common mistakes do purple belts make when learning new techniques?",
+   "a": "A common mistake is trying to force techniques without proper setup or understanding of the opponent's reactions. Purple belts can also over-rely on strength instead of technique, or fail to integrate new movements into their existing game, leading to disjointed sequences."
+  },
+  {
+   "q": "I'm struggling to maintain a stable base when I'm trying to pass the guard during the Purple Belt Curriculum, and my opponent keeps sweeping me. What am I doing wrong biomechanically?",
+   "a": "Your base is likely too narrow, making you unstable. To fix this, widen your stance and keep your hips low, creating a larger surface area for contact with the mat. Ensure your weight is distributed evenly over your feet and knees, and actively press your hips down to the mat to anchor yourself."
+  },
+  {
+   "q": "When I'm in side control and trying to set up a submission from the Purple Belt Curriculum, I feel like my opponent can always bridge and escape. How can I use my body mechanics to prevent this?",
+   "a": "You're likely not creating enough downward pressure with your hips and chest. Drive your hip into their sternum and keep your chest glued to their chest, using your body weight to pin them. Also, ensure your knee closest to their head is tucked in tight to their armpit, preventing them from bridging effectively."
+  },
+  {
+   "q": "I'm having trouble generating power for submissions like the Americana from the mount position in the Purple Belt Curriculum, and it feels like my opponent just shrugs it off. What are the key biomechanical movements I'm missing?",
+   "a": "You're probably not using your entire body to generate the submission. Instead of just using your arms, drive your hips forward and down into your opponent, creating a fulcrum. Simultaneously, use your shoulder and upper back to apply consistent pressure, making the Americana a full-body movement, not just an arm lock."
+  }
+ ],
+ "videos": [
+  "eJ6J9Ch--AI"
+ ],
+ "related": [
+  "bjj-belt-promotion-guide",
+  "bjj-belt-promotion-tips",
+  "bjj-black-belt-guide",
+  "bjj-black-belt-mindset",
+  "bjj-blue-belt-game",
+  "purple-belt-bjj-guide",
+  "bjj-purple-belt-guide",
+  "bjj-white-belt-curriculum",
+  "bjj-purple-belt-requirements",
+  "bjj-purple-belt-refinement",
+  "bjj-blue-belt-curriculum"
+ ],
+ "notes": {},
+ "source_sha1": "c14765e23dd1b8e3f7e2a7d87f13bd37f92a8f88"
+}

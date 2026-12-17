@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "slug": "bjj-bracket-reading",
+ "lang": "en",
+ "title": "BJJ Bracket Reading — Scouting, Path Planning & Pacing",
+ "description": "How to read a BJJ tournament bracket — scouting opponents, planning your path to gold, pacing across multiple matches, and managing energy.",
+ "noindex": false,
+ "h1": "",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": "Why Bracket Reading Matters",
+   "id": null,
+   "blocks": [
+    "<p>Experienced competitors read their bracket before the tournament starts. Knowing who you might face — their game, their tendencies, their belt level — allows you to make strategic decisions about effort allocation, game plan selection, and pacing.</p>"
+   ]
+  },
+  {
+   "heading": "Scouting Opponents",
+   "id": null,
+   "blocks": [
+    "<p>For any competitor you might face: look for competition footage on YouTube or Instagram. Identify their primary guard, favorite submissions, and whether they are a points player or a submission hunter. Adjust your game plan accordingly.</p>",
+    "<h3>Scouting Checklist</h3>",
+    "<ul><li>What is their primary guard or top game?</li><li>What are their 2-3 highest-percentage submissions?</li><li>Are they aggressive early or patient and strategic?</li><li>Do they prefer gi or no-gi? (May indicate technical style)</li><li>What are their obvious weaknesses or gaps?</li></ul>"
+   ]
+  },
+  {
+   "heading": "Pacing Across Multiple Matches",
+   "id": null,
+   "blocks": [
+    "<p>A tournament with 4-5 matches requires energy management. In early rounds against lower seeds: win efficiently, minimize scrambles, avoid unnecessary energy expenditure. Save your A-game and maximum intensity for the semifinals and final.</p>"
+   ]
+  },
+  {
+   "heading": "Understanding the Path",
+   "id": null,
+   "blocks": [
+    "<p>Identify the most dangerous opponent in your bracket early. Plan to peak at the match against them. If they are in the other side of the bracket, pace through your side conservatively. If they are in your semi, plan for an early exit vs. a longer path.</p>",
+    "<p><strong>🥋 Pro Tip:</strong> At local tournaments, most competitors will not have footage available. Read body language in warm-up — how someone moves, their preferred gripping, and whether they are nervous reveals their tendencies before the match starts.</p>"
+   ]
+  },
+  {
+   "heading": "Managing Energy Between Matches",
+   "id": null,
+   "blocks": [
+    "<p>Between matches: replenish carbohydrates and fluids immediately, keep the muscles warm with light movement, and avoid sitting in cold bleachers. Mental recovery is equally important — breathe, reset, and stop analyzing the last match until after the tournament.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I scout an opponent I have never seen?",
+   "a": "Check YouTube and Instagram for tournament footage. Even one match reveals their primary guard, favorite submissions, and competitive style. If no footage exists, warm-up observation is the best available scout."
+  },
+  {
+   "q": "How do I pace myself across multiple matches in one day?",
+   "a": "In early matches: win efficiently without unnecessary scrambles. Reserve your maximum intensity for semis and finals. Replenish carbs and fluids between matches and keep muscles warm."
+  },
+  {
+   "q": "Should I change my game plan based on the opponent?",
+   "a": "Yes — at minimum, adjust for their primary guard and top game. Against aggressive players, play more defensively early. Against conservative players, push the pace and disrupt their rhythm."
+  },
+  {
+   "q": "As a complete beginner in BJJ, how can I use 'BJJ Bracket Reading — Scouting & Path Planning' to understand my opponent's likely next move when they are in my guard?",
+   "a": "When your opponent is in your guard, focus on their hip and shoulder alignment; if their hips are squared to yours, they are likely looking to pass. If one shoulder is significantly lower than the other, they are probably attempting a specific side control entry, allowing you to anticipate and adjust your body to counter."
+  },
+  {
+   "q": "I'm a white belt and struggle with 'BJJ Bracket Reading — Scouting & Path Planning' when I'm trying to escape side control; how can I predict what my opponent will do next to help me plan my escape?",
+   "a": "Observe your opponent's weight distribution; if they are leaning heavily on your chest with their hips low, they are likely trying to flatten you out for a submission or to prevent your shrimp. If their hips are higher and they are looking to establish an underhook on your far arm, they are probably planning to transition to mount or a more dominant control position."
+  },
+  {
+   "q": "When learning 'BJJ Bracket Reading — Scouting & Path Planning' as a new student, how can I anticipate my opponent's submission attempts from the top position if I'm on my back?",
+   "a": "Pay attention to your opponent's head and grip placement; if their head is tucked and they are reaching for your arm, they are likely setting up an armbar or kimura. If they are controlling your head and one arm, and their hips are driving forward, they are probably aiming for a triangle choke or a guillotine."
+  },
+  {
+   "q": "How does bracket reading apply to my own BJJ game?",
+   "a": "Bracket reading isn't just about understanding your opponent's potential path; it's also about recognizing your own strengths and weaknesses within the tournament structure. By understanding where you might face certain styles or tough grapplers, you can proactively plan your training and mental preparation."
+  },
+  {
+   "q": "What are the biggest mistakes people make when scouting opponents in a bracket?",
+   "a": "A common mistake is focusing too much on one or two high-profile opponents and neglecting potential threats from earlier rounds. Another error is over-analyzing and getting bogged down in details, rather than identifying key tendencies and strategic vulnerabilities."
+  },
+  {
+   "q": "How can I effectively scout opponents if I don't have access to their match footage?",
+   "a": "If direct footage is unavailable, rely on information from training partners, coaches, and even online discussions about common grapplers in your division. Pay attention to their known strengths and weaknesses, their preferred positions, and any signature techniques they are known for."
+  }
+ ],
+ "videos": [
+  "Jekd1ruohpw"
+ ],
+ "related": [
+  "bjj-bracket-strategy-guide",
+  "bjj-reading-opponents",
+  "bjj-reading-opponent-bjj",
+  "bjj-tournament-bracket-guide",
+  "bjj-tournament-bracket-strategy"
+ ],
+ "notes": {},
+ "source_sha1": "7f21b8e898b96e65269df30c33ccfb49636b4daa"
+}

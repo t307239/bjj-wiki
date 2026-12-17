@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "slug": "bjj-waiter-sweep-guide",
+ "lang": "en",
+ "title": "Waiter Sweep Guide | BJJ App Wiki",
+ "description": "The BJJ waiter sweep: setup from single-leg X and ashi garami, mechanics, counter-attacks, and competition applications at all levels.",
+ "noindex": false,
+ "h1": "🍽️ Waiter Sweep Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The waiter sweep is a powerful leg-based sweep from the bottom position that converts defensive leg entanglement into an explosive top position transition.</p>"
+   ]
+  },
+  {
+   "heading": "What Is the Waiter Sweep?",
+   "id": null,
+   "blocks": [
+    "<p>The waiter sweep is executed from an inside leg entanglement (ashi garami or single-leg X) where you post your free leg behind you and use hip extension to sweep the opponent over you to the side. The name comes from the motion of lifting the opponent up \"like a waiter carrying a tray.\"</p>"
+   ]
+  },
+  {
+   "heading": "Setup from Single-Leg X",
+   "id": null,
+   "blocks": [
+    "<p>From single-leg X guard: extend your bottom leg (the X hook) to off-balance the opponent, post your free leg behind you on the mat for base, grab their far ankle with both hands, and explosively extend your hips while pulling the ankle — sweeping them to the side as you come up.</p>"
+   ]
+  },
+  {
+   "heading": "Setup from Ashi Garami",
+   "id": null,
+   "blocks": [
+    "<p>From ashi garami: when the opponent tries to step over your inside leg to escape, post your outside foot, trap their far leg with your hands, and execute the same hip extension sweep. The opponent lands in leg lock danger on the other side.</p>"
+   ]
+  },
+  {
+   "heading": "Waiter Sweep Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>Critical points: drive your heel into the hip crease (not the knee) as the lever point, keep your outside knee on the mat as a base, pull the far ankle in and up with both hands, and explode through with your hips. Timing is everything — the sweep works best during their weight shift.</p>"
+   ]
+  },
+  {
+   "heading": "Counter-Attacks and Combinations",
+   "id": null,
+   "blocks": [
+    "<p>If the opponent defends the sweep by sitting back: maintain leg control and transition to ashi garami or heel hook attack. If they try to step over: enter the truck position or crab ride. The waiter sweep is most effective as part of a leg lock chain.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is the waiter sweep useful against larger opponents?",
+   "a": "Yes — the waiter sweep relies on leg leverage rather than upper body strength, making it an excellent equalizer against heavier opponents. Proper hip extension mechanics overcome size and weight disadvantages."
+  },
+  {
+   "q": "What is the difference between a waiter sweep and a standard X-guard sweep?",
+   "a": "Standard X-guard sweeps typically involve lifting the opponent up vertically. The waiter sweep is more lateral — you sweep them to the side while coming up, which creates a different angle and different top position (often ending in a leg lock setup rather than full top control)."
+  },
+  {
+   "q": "Is the waiter sweep legal at all belt levels?",
+   "a": "The sweep itself is legal everywhere. If you finish in a leg entanglement position, heel hook legality depends on your division and belt level. The sweep to top position is universally legal."
+  },
+  {
+   "q": "How do I set up the waiter sweep if my opponent is defending well?",
+   "a": "Focus on controlling their hips and posture before attempting the sweep. A good grip on their leg and a strong base are crucial for initiating the movement effectively."
+  },
+  {
+   "q": "What's the most common mistake beginners make with the waiter sweep?",
+   "a": "Often, beginners try to lift their opponent too early or without proper hip control. This leads to a loss of balance and makes the sweep ineffective."
+  },
+  {
+   "q": "Can I use the waiter sweep from other positions besides closed guard?",
+   "a": "While most commonly taught from closed guard, variations of the waiter sweep can be adapted from open guard positions with adjustments to grip fighting and hip positioning."
+  },
+  {
+   "q": "Why do I keep losing my balance and falling over when I try to set up the 🍽️ Waiter Sweep Guide from guard?",
+   "a": "You're likely not anchoring your hips and base effectively. Ensure your hips are heavy and connected to your opponent's by driving your knee into their hip socket while simultaneously using your opposite foot to hook their leg, creating a stable tripod."
+  },
+  {
+   "q": "How can I generate enough power to actually sweep my opponent with the 🍽️ Waiter Sweep Guide when they are much heavier than me?",
+   "a": "Power comes from hip extension and leverage, not brute strength. As you initiate the sweep, explosively drive your hooking leg upwards and forward while simultaneously shrimping your hips to create a powerful lever that lifts and displaces their weight."
+  },
+  {
+   "q": "My arm gets stuck and I can't finish the 🍽️ Waiter Sweep Guide; what am I doing wrong?",
+   "a": "You're probably not maintaining proper shoulder pressure and arm control. Keep your elbow tight to your body and your forearm across their chest, preventing them from posturing up or creating space, which allows you to drive your hips through and complete the sweep."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-guard-types-guide",
+  "bjj-half-guard-guide",
+  "bjj-leg-entanglement",
+  "bjj-no-gi-concepts",
+  "bjj-submission-chain-guide",
+  "balloon-sweep",
+  "bjj-balloon-sweep-bjj",
+  "bjj-butterfly-sweep-guide",
+  "bjj-butterfly-sweep-mechanics",
+  "bjj-deep-half-sweep-system",
+  "bjj-dlr-sweeps-guide"
+ ],
+ "notes": {},
+ "source_sha1": "c881e187d25f3895b3b0da8abbb225d19594e7f6"
+}

@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-mount-attacks",
+ "lang": "en",
+ "title": "BJJ Mount Attacks: Submissions and Transitions from Mount Position | BJJ App Wiki",
+ "description": "Master BJJ mount attacks: cross collar choke, arm triangle, Ezekiel choke, and armbar setups from full and high mount.",
+ "noindex": false,
+ "h1": "👑 BJJ Mount Attacks Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Finish from mount with cross collar, arm triangle, Ezekiel, and armbar — top position mastery.</p>"
+   ]
+  },
+  {
+   "heading": "Mount: The Highest Scoring and Most Threatening Position",
+   "id": null,
+   "blocks": [
+    "<p>Mount scores 4 points in IBJJF and gives you direct access to the neck and both arms. The challenge is maintaining mount while attacking — this requires understanding weight distribution, pressure, and timing. The goal is to make them choose between escaping mount and defending submissions — an impossible task if you do it right.</p>"
+   ]
+  },
+  {
+   "heading": "Cross Collar Choke from Mount",
+   "id": null,
+   "blocks": [
+    "<ol><li>Deep cross-collar grip with first four fingers inside (palm up)</li><li>Second hand goes across for second collar grip</li><li>Bring elbows together — the choke mechanism is elbow compression, not arm pulling</li><li>Hip down, weight forward to maintain mount and increase pressure</li></ol>"
+   ]
+  },
+  {
+   "heading": "Arm Triangle from Mount (Head and Arm Choke)",
+   "id": null,
+   "blocks": [
+    "<p>Trap opponent's near arm by pushing it across their own throat. Post hand on mat, drive your head to their trapped-arm side, lock figure-4 and walk knees to one side until chest is flat. Then extend to finish.</p>"
+   ]
+  },
+  {
+   "heading": "Ezekiel Choke from Mount",
+   "id": null,
+   "blocks": [
+    "<p>One hand grips opposite sleeve at wrist. Opposite forearm goes under neck. Squeeze the choke by pulling the sleeve hand and driving the forearm. Works in gi only; excellent when opponent tucks chin to defend collar chokes.</p>"
+   ]
+  },
+  {
+   "heading": "Armbar from Mount",
+   "id": null,
+   "blocks": [
+    "<p>Transition to S-mount first (one knee across body). Control opposite wrist, step foot over head, fall back and pinch knees. Works best when opponent pushes on your hips to escape — the pushing arm gets isolated.</p>",
+    "<p><strong>💡 Mount attack principle:</strong> The threat creates the submission. If they lift their arm to push you off, that is the armbar arm. If they reach for your collar to defend, that is the collar choke setup. React to their defense, not to a fixed plan.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I stop people from escaping my mount?",
+   "a": "React to their escape attempt rather than just sitting heavy. When they bridge, go to S-mount or high mount (walk knees up). When they shrimp, follow with your knee. The key is constant active adjustment — not passive pressure."
+  },
+  {
+   "q": "What is the best submission from mount?",
+   "a": "Cross collar choke is the highest percentage in gi. In no-gi, the arm triangle (head and arm) is extremely reliable because it requires no grips — only positioning. Learn cross collar in gi and arm triangle for no-gi."
+  },
+  {
+   "q": "How do I get to mount from side control?",
+   "a": "Two methods: knee-through when opponent misses a hip escape (step knee over leg, drive to mount), or gift wrap mount (control opponent's far arm in gift wrap position, step over to mount). The knee-through is the fundamental method — learn this first."
+  },
+  {
+   "q": "What are the most common submissions from mount in BJJ?",
+   "a": "The most common submissions from mount are the Americana, the armbar, and the Ezekiel choke. These attacks exploit the positional advantage and control that mount provides over an opponent."
+  },
+  {
+   "q": "How do I prevent my opponent from escaping mount?",
+   "a": "To prevent escapes, maintain heavy hips, control your opponent's arms and head, and be ready to adjust your weight distribution. Common escapes include the elbow escape (shrimp) and the technical stand-up, so anticipate these and react accordingly."
+  },
+  {
+   "q": "When is the best time to transition to a submission from mount?",
+   "a": "The best time to transition is when your opponent is reacting defensively to your control, creating an opening. Look for moments when they are trying to push you off or defend a specific limb, as this often exposes another opportunity."
+  }
+ ],
+ "videos": [
+  "dgkI1z6y2s8"
+ ],
+ "related": [
+  "back-mount",
+  "bjj-arm-triangle-from-mount",
+  "bjj-armbar-from-mount-details",
+  "bjj-armbar-from-mount-guide",
+  "bjj-back-to-mount-transition",
+  "bjj-cross-collar-from-mount"
+ ],
+ "notes": {},
+ "source_sha1": "122944cc363c72c4c51617bd2ad935691e867585"
+}

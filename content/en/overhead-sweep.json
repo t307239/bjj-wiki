@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "slug": "overhead-sweep",
+ "lang": "en",
+ "title": "Overhead Sweep BJJ: White Belt Guide | BJJ Wiki",
+ "description": "Master the Overhead Sweep in BJJ. This biomechanically precise guide for white belts covers setup, execution, warnings, and drills.",
+ "noindex": false,
+ "h1": "Overhead Sweep: A White Belt's Biomechanical Guide",
+ "category": [
+  "Sweep"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This sweep originates from <a href=\"../en/closed-guard.html\">Closed Guard</a> and aims to reverse the positional hierarchy, placing you on top. White belts often fail by muscling the sweep or losing posture, leading to counter-attacks. The key is to use your hips and leg extension to create leverage, not brute force.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Establish strong grips: Left hand on opponent's right collar, right hand on opponent's right sleeve, pulling them close.</li><li>Hip angle should be slightly to your left, creating a slight diagonal line with your opponent.</li><li>Weight distribution is primarily on your hips, maintaining a tight connection.</li><li>Secure your legs: Hook your right leg behind opponent's left knee and your left leg over their left hip.</li><li>Ensure your left shin is perpendicular to their torso, creating a frame.</li><li>Your pelvis should be slightly elevated off the mat.</li><li>Initiate the sweep: Simultaneously, extend your right leg powerfully, pushing their left knee away from your body.</li><li>Simultaneously, pull their collar and sleeve towards your left shoulder, breaking their posture.</li><li>Your hips drive upwards and to your left, initiating the rotation.</li><li>Rotate your body: As their weight shifts, drive your hips forward and to your left, rotating your torso.</li><li>Maintain control of the collar and sleeve grip to guide their fall.</li><li>Your left leg acts as a pivot point, allowing for a smooth rotation.</li><li>Posture and transition: As they fall, immediately bring your right leg to the mat on their left side.</li><li>Your left leg follows, and you drive your hips forward to establish side control.</li><li>Maintain a tight base with your knees wide and hips low.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to lift the opponent solely with your arms and shoulders: This can lead to shoulder impingement or rotator cuff tears due to excessive strain.</li><li>The correct movement involves driving your hips upwards and using leg extension.</li><li>Extending legs outwards instead of upwards and away: This can strain your hamstring or groin muscles, and also fails to generate sweep momentum.</li><li>Your legs should drive upwards and slightly to the side to create leverage.</li><li>Allowing the opponent to stack you by not maintaining hip elevation: This can compress your spine or cause neck injuries.</li><li>Keep your hips elevated and actively push their knees away.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling of leg hook and hip elevation: Practice the leg placement and hip lift motion without a partner (50 reps).</li><li>Resistance: 0%.</li><li>Partner drilling of grip fighting and posture control: Focus on establishing collar and sleeve grips and pulling the opponent close (10 rounds per side).</li><li>Resistance: 25%.</li><li>Controlled sweep execution: Partner maintains a neutral posture, allowing you to execute the sweep mechanics (10 reps per side).</li><li>Resistance: 50%.</li><li>Adding slight resistance: Partner offers mild resistance to your grips and sweep attempt (10 reps per side).</li><li>Resistance: 75%.</li><li>Dynamic sweep execution with active defense: Partner actively tries to prevent the sweep, but allows the sweep to be completed if executed well (5 rounds per side).</li><li>Resistance: 90%.</li><li>Live rolling with focus on sweep attempts: Integrate the sweep into live rolling scenarios, aiming to use it when opportunities arise (3 rounds). Resistance: 100%.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>Opponent has established closed guard and is postured up slightly.</li><li>Opponent is attempting to pass your guard and is leaning forward.</li><li>You have established strong collar and sleeve control, pulling them into your guard.</li><li>PRIMARY COUNTERS:</li><li>Stack Pass Defense: If the opponent attempts to stack you, immediately drive your hips into them and try to create space by pushing their knees away with your feet. This also helps reset your guard.</li><li>Hip Escape and Guard Recovery: If they manage to break your grips and posture up, perform a hip escape to create distance and re-establish your guard, ideally closed guard again.</li><li>Posture Control and Base Adjustment: If they are too low, you cannot generate enough leverage. If they are too high, they can stack you. Maintain a balanced frame by adjusting your leg position and hip height.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my back hurt when I try the Overhead Sweep from closed guard?",
+   "a": "Your back likely hurts because you are trying to generate the sweep power from your lumbar spine instead of your hips and legs. This puts excessive flexion and extension stress on your lower back. Focus on driving your hips upwards and extending your legs to create the lifting motion, keeping your core engaged and your spine in a neutral position."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "scissor-sweep",
+  "flower-sweep",
+  "hip-bump-sweep",
+  "pendulum-sweep",
+  "tripod-sweep",
+  "closed-guard"
+ ],
+ "notes": {},
+ "source_sha1": "2c981755f1cc2979797d71da8664299643831afd"
+}

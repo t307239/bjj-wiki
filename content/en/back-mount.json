@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "slug": "back-mount",
+ "lang": "en",
+ "title": "Back Mount BJJ: White Belt Biomechanics Guide",
+ "description": "Master Back Mount in BJJ with this biomechanically precise guide for white belts. Learn grips, weight distribution, and injury prevention.",
+ "noindex": false,
+ "h1": "Back Mount: A White Belt's Biomechanical Guide",
+ "category": [
+  "Position"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Back <a href=\"../en/mount.html\">Mount</a> is a dominant positional advantage in Brazilian Jiu-Jitsu, offering superior control and access to submission opportunities.</p>",
+    "<p>White belts often struggle with Back Mount due to a lack of understanding of weight distribution and maintaining connection, leading to easy escapes.</p>",
+    "<p>The key mechanical insight is to maintain a \"seatbelt\" grip and consistently \"climb\" your hips to stay on top of your opponent's center of gravity.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Secure the 'Seatbelt' Grip: With your opponent on their stomach, place your left arm over their right shoulder, and your right arm under their left shoulder. Your left hand grips your right bicep, and your right hand grips your left bicep.</li><li>Establish 'Hooks': Insert your feet inside your opponent's thighs, hooking them with your ankles. Your knees should be bent at approximately 90 degrees, with your heels close to your glutes.</li><li>Maintain Hip Connection: Keep your hips pressed into your opponent's lower back, ensuring no space develops between your pelvis and their body.</li><li>Weight Distribution: Your weight should be distributed over your opponent's hips and lower back, preventing them from bridging or turning.</li><li>'Climbing' the Back: With your seatbelt grip, use your arms to pull your opponent's upper body towards you while simultaneously hiking your hips up their back. This elevates their center of gravity and makes them unstable.</li><li>Adjust Hooks: As you climb, ensure your hooks remain inside their thighs. If they try to flatten out, adjust your hips and re-establish the hook position.</li><li>Maintain Upper Body Control: Keep your chest connected to your opponent's upper back, preventing them from creating space to turn or escape.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Overextending your neck to reach for grips: This can strain your cervical spine ligaments and potentially lead to a pinch nerve, causing sharp pain and numbness down your arm. The correct action is to maintain a neutral neck and use your hips to close distance.</li><li>Allowing your opponent to flatten out your hips: If your hips become disconnected from their lower back, they can create space to turn. This disconnect can hyperextend your lumbar spine, leading to lower back pain. Keep your hips glued to their back.</li><li>Gripping too loosely on the seatbelt: A loose grip allows your opponent to peel your arms away, compromising your control. This can lead to your hands or wrists being forced into awkward, potentially injurious positions. Maintain a firm, active grip on your own biceps.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo Hip Elevation and Seatbelt Grip Practice: Focus on achieving the seatbelt grip and practicing the hip elevation motion without a partner. (50 reps, 0% resistance)</li><li>Partner Drills - Static Seatbelt and Hooks: Partner lies on stomach. You secure seatbelt and hooks, focusing on maintaining connection and slight hip pressure. (10 reps per side, 10% resistance)</li><li>Partner Drills - Climbing the Back: Partner lies on stomach. You secure seatbelt and hooks, then practice the 'climbing' motion to get your hips higher. (10 reps, 25% resistance)</li><li>Partner Drills - Maintaining Back Mount: Start in Back Mount, partner attempts to escape. You focus on maintaining hooks and seatbelt. (30 second rounds, 50% resistance)</li><li>Controlled Live Rolling - Establishing Back Mount: Start from a neutral position or a specific guard pass scenario, working to establish Back Mount against a resisting opponent. (5 minute rounds, 75% resistance)</li><li>Live Rolling - Maintaining and Attacking from Back Mount: Full live rolling, focusing on securing and maintaining Back Mount, and transitioning to submissions. (5 minute rounds, 90% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>After a successful guard pass where the opponent is on their stomach.</li><li>During a scramble where you gain a positional advantage from behind.</li><li>When the opponent attempts a sweep or takedown and you can reverse the position.</li><li>PRIMARY COUNTERS:</li><li>Elbow-Knee Escape (Shrimping): If the opponent has hooks in, bring your knee towards their hip and shrimp your hips away, creating space to turn your body and face them. This disengages their hooks and allows you to establish guard.</li><li>Bridging and Turning: From a loose Back Mount, a strong bridge combined with a turn towards your trapped arm can create enough space to roll onto your side and escape the position. This requires good timing and explosive power.</li><li>Hand Fighting and Grip Breaking: Actively fight the seatbelt grip by prying at the opponent's arms or hands gripping your biceps. Breaking this grip significantly reduces their control and makes it easier to escape.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my neck hurt when I try to get to Back Mount?",
+   "a": "Your neck pain likely stems from overextending your head and neck to reach for the seatbelt grip. Instead of craning your neck, use your hips to close the distance and your arms to pull your opponent's upper body into your grip. Maintain a neutral spine and let your body mechanics do the work."
+  },
+  {
+   "q": "How can I maintain Back Mount against a much larger opponent?",
+   "a": "Against a larger opponent, your hip connection and constant upward 'climbing' motion are crucial. Focus on keeping your hips glued to their lower back to prevent them from using their weight to flatten you. Use your legs to actively 'climb' their back, always staying on top of their center of gravity."
+  },
+  {
+   "q": "When is the best time to transition from Back Mount to a submission?",
+   "a": "The optimal time to transition to a submission from Back Mount is when you have established a solid seatbelt grip, your hooks are secure, and you have achieved a high 'climb' on your opponent's back. This means you have significant control and they are unable to effectively defend. Look for opportunities when they are trying to escape or are momentarily off-balance."
+  }
+ ],
+ "videos": [
+  "9AzPWS7rsE0"
+ ],
+ "related": [
+  "mount",
+  "side-control",
+  "north-south",
+  "knee-on-belly",
+  "s-mount",
+  "rear-naked-choke",
+  "body-triangle",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "3cbf013e188024e277f1102d679c974c40f8f2e4"
+}

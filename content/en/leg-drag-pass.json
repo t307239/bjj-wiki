@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "slug": "leg-drag-pass",
+ "lang": "en",
+ "title": "Leg Drag Pass BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Leg Drag Pass in BJJ. This guide explains the biomechanics, common white belt errors, and drill progressions for beginners.",
+ "noindex": false,
+ "h1": "Leg Drag Pass: A White Belt's Biomechanical Guide",
+ "category": [
+  "Passing"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Leg Drag Pass is a fundamental guard passing technique that starts from a <a href=\"../en/closed-guard.html\">Closed Guard</a> or half guard position. It aims to isolate one of your opponent's legs and drag it across their body to break their guard and establish side control. White belts often fail because they rely on brute strength instead of understanding leverage and weight distribution.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start with a strong cross-collar grip (right hand on opponent's left collar) and a sleeve grip (left hand on opponent's right sleeve).</li><li>Post your right knee on the mat beside your opponent's hip, creating a base with your left foot planted firmly.</li><li>Use your collar grip to pull your opponent's head slightly towards you, collapsing their posture.</li><li>With your sleeve grip, drive your opponent's right arm across their body, towards their left side.</li><li>Simultaneously, step your left foot forward, placing your left knee outside your opponent's right hip.</li><li>Rotate your hips to face your opponent, driving your chest into their torso as you slide your right knee forward.</li><li>Continue to drag the opponent's right leg across their body while maintaining chest-to-chest pressure, aiming to flatten them out.</li><li>Secure side control by clearing the trapped leg and establishing a strong chest-to-chest or shoulder-to-shoulder connection.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to 'muscle' the leg over without breaking posture: This can strain your lower back ligaments (lumbar spine) as you hyperextend. Instead, use your collar grip to pull their head down and their sleeve grip to guide the leg.</li><li>Letting your hips square up too early before the leg is controlled: This exposes your knees to potential hyperextension if your opponent attempts a sweep. Keep your hips angled towards your opponent's hips until the leg is secured.</li><li>Not establishing a strong base with your post leg: This leads to a loss of balance and can result in your knee buckling inward, risking ACL (Anterior Cruciate Ligament) injury. Plant your post leg firmly and keep your knee aligned with your hip.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the hip rotation and knee slide motion without a partner. Focus on the weight transfer and body positioning. (100 reps)</li><li>Partner drill (no resistance): Have a partner lie on their back. Practice the grips, posture break, and leg drag motion. Focus on smooth transitions. (20 reps per side)</li><li>Partner drill (light resistance): Partner attempts to resist slightly by keeping their guard closed. Focus on breaking posture and isolating the leg. (50% resistance, 5 reps per side)</li><li>Partner drill (active defense): Partner actively tries to recover guard or shrimp away. Focus on maintaining control of the leg and advancing. (75% resistance, 5 reps per side)</li><li>Flow drill: Move through the Leg Drag Pass and transition to side control, then allow the partner to recover guard and reset. (90% resistance, 5 rounds)</li><li>Live rolling: Integrate the Leg Drag Pass into sparring sessions, aiming to use it strategically. (100% resistance, 5 minutes)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent is in your closed guard and attempts to create space by pushing your hips away.</li><li>When your opponent is in your half guard and their knee is on the same side as your hips.</li><li>When your opponent attempts to stand up or shrimp away from your guard, creating an opening.</li><li>PRIMARY COUNTERS:</li><li><strong>Guard Recovery (Shrimping):</strong> If the opponent attempts to drag your leg, immediately shrimp your hips away to create space and re-establish your guard. This involves pushing off the mat with your foot and moving your hips to your side.</li><li><strong>Knee Shield:</strong> If the opponent is about to establish control of your leg, bring your opposite knee up to create a shield between your hips and their chest. This prevents them from driving forward and collapsing your posture.</li><li><strong>Standing Up (Technical Stand-up):</strong> If you feel the opponent is about to secure the leg drag, execute a technical stand-up by posturing up, bringing your free leg forward, and stepping away to create distance.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I try to do the Leg Drag Pass?",
+   "a": "Knee pain often occurs when your knee is not properly aligned or when you're forcing the movement without breaking your opponent's posture. Ensure your post leg's knee is directly under your hip, and your driving knee moves forward in line with your hips, not twisting inward. Always use your grips to control your opponent's upper body first."
+  },
+  {
+   "q": "How can I Leg Drag Pass against a much bigger opponent?",
+   "a": "Against a larger opponent, focus on leverage and timing over strength. Use your collar grip to pull their head down, breaking their posture significantly. Once their posture is broken, their mass becomes less of an advantage. Then, use your sleeve grip to drive their arm across their body, creating the opening to drag the leg."
+  },
+  {
+   "q": "When is the best time to attempt a Leg Drag Pass from half guard?",
+   "a": "The optimal time to attempt a Leg Drag Pass from <a href=\"../en/half-guard.html\">Half Guard</a> is when your opponent's weight is forward, and they are trying to pass your leg. Look for moments when their shoulder is over your hip. This is when their base is compromised, and you have the best leverage to control their leg and drag it across."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "guard-pass",
+  "torreando-pass",
+  "knee-slice-pass",
+  "headquarters-pass",
+  "stack-pass",
+  "half-guard",
+  "pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "4b16e287ec5511c960178630ba2c283f8b8cd857"
+}

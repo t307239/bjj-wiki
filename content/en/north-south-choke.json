@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "north-south-choke",
+ "lang": "en",
+ "title": "North-South Choke BJJ: White Belt Guide",
+ "description": "Master the North-South Choke with this biomechanically precise guide for white belts. Learn setup, execution, and common pitfalls to avoid injury.",
+ "noindex": false,
+ "h1": "North-South Choke: A White Belt's Biomechanical Guide",
+ "category": [
+  "Choke"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The <a href=\"../en/north-south.html\">North-South</a> Choke is a powerful submission achieved from the north-south position, aiming to restrict blood flow to the brain. White belts often struggle with controlling the opponent's hips and securing the correct angle for leverage. The key insight is to use your shoulder and chest to compress their carotid artery while simultaneously denying them space to turn into you.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Starting from the north-south position, secure a standard cross-collar grip with your right hand (palm facing away from you) on their left lapel. Your left hand grips the same lapel, palm facing your own body.</li><li>Position your chest directly over your opponent's sternum, creating a heavy base.</li><li>Drive your left shoulder into their left shoulder, preventing them from turning.</li><li>Align your hips so they are perpendicular to your opponent's body, driving your hips forward towards their head.</li><li>Squeeze your elbows together, pulling your hands towards your chest to cinch the choke.</li><li>Extend your hips forward and arch your back slightly, increasing the pressure on the carotid artery.</li><li>Maintain head control by tucking your chin and pressing your forehead into their head.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Incorrectly driving your weight down onto the opponent's neck: This can cause direct pressure on the trachea, leading to a painful throat strike and potential laryngeal injury. Always aim for the carotid arteries on the sides of the neck.</li><li>Allowing the opponent to turn into you: If you don't secure the shoulder-to-shoulder pressure, they can bridge or shrimp, potentially hyperextending your neck or shoulder. Maintain strong shoulder-to-shoulder control and keep your base wide.</li><li>Gripping too loosely or with fingers only: This provides insufficient pressure and can lead to your grip slipping. Use a deep, firm grip with your thumb wrapped around the lapel and your knuckles driving into the artery.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling (0%): Practice the grip sequence and body positioning without an opponent. Focus on achieving the correct angles and weight distribution. (10 reps)</li><li>Partner drilling with no resistance (25%): With a compliant partner, execute the choke, focusing on the precise grip placement and hip drive. (10 reps)</li><li>Partner drilling with light resistance (50%): Your partner offers minimal resistance, allowing you to feel the pressure and make adjustments. (10 reps)</li><li>Partner drilling with moderate resistance (75%): Your partner actively tries to defend, forcing you to maintain your control and refine your technique. (5 reps)</li><li>Live rolling, focusing on the setup (90%): In rolling, actively seek the north-south position and attempt to set up the choke, even if you don't finish. (2 minute rounds)</li><li>Live rolling, aiming for the submission (100%): In live rolling, commit to finishing the North-South Choke when the opportunity arises, applying all learned mechanics. (3 minute rounds)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When you have successfully passed to the north-south position after a guard pass.</li><li>When your opponent turtles defensively from a scramble or transition.</li><li>When you are in side control and can transition to north-south by walking your hips forward.</li><li>PRIMARY COUNTERS:</li><li>Hip Escape and Turn In: If the attacker's shoulder pressure is weak, the defender can aggressively hip escape towards the attacker's head and turn their body to face them, breaking the choke grip. The attacker must counter by driving hips forward and maintaining shoulder-to-shoulder pressure.</li><li>Shrimp and Reguard: The defender can shrimp their hips away and attempt to bring their knees inside the attacker's thighs, creating space to get back to a guard position. The attacker should prevent this by keeping their chest heavy and hips forward.</li><li>Bridge and Roll: A powerful counter involves the defender bridging their hips upwards and attempting to roll the attacker over, disrupting their base and choke attempt. The attacker needs a solid base and to avoid getting swept.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my wrist hurt when I try to apply the North-South Choke?",
+   "a": "Wrist pain often stems from an improper grip or excessive wrist flexion. Ensure your grip is deep on the lapel with your thumb wrapped, and your forearm is relatively straight, not bent at a sharp angle. Focus on driving your shoulder and chest into the opponent's neck for compression, rather than solely relying on wrist strength."
+  },
+  {
+   "q": "How can I effectively apply the North-South Choke against a much larger and stronger opponent?",
+   "a": "Against a larger opponent, leverage and precise angles are critical. Focus on driving your hips *forward* towards their head to create a strong base and compress their carotid arteries, rather than trying to muscle them. Ensure your shoulder is firmly planted on their shoulder to prevent them from turning into you and negating your pressure."
+  },
+  {
+   "q": "When is the best time to transition from side control to attempt a North-South Choke?",
+   "a": "The ideal time is immediately after establishing <a href=\"../en/side-control.html\">Side Control</a> and before your opponent can effectively establish their defensive frame. As you walk your hips forward to transition to north-south, actively drive your shoulder into their neck and secure your collar grips. Hesitation allows them to escape or counter."
+  }
+ ],
+ "videos": [
+  "fyqluZ0CAXI"
+ ],
+ "related": [
+  "rear-naked-choke",
+  "triangle-choke",
+  "guillotine-choke",
+  "bow-and-arrow-choke",
+  "ezekiel-choke",
+  "north-south",
+  "lapel-choke",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "359085fdf7cbcedabff8d881e39a0acf6e07e521"
+}

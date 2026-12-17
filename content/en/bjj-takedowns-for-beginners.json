@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "slug": "bjj-takedowns-for-beginners",
+ "lang": "en",
+ "title": "BJJ Takedowns for Beginners — 5 Essential Takedowns to Learn First",
+ "description": "Best BJJ takedowns for beginners. Learn double leg, single leg, hip throw, and more with step-by-step instructions for starting your stand-up game.",
+ "noindex": false,
+ "h1": "BJJ Takedowns for Beginners: Your First 5 to Master",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 3,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Most BJJ practitioners neglect takedowns — which means learning even a handful will give you a huge advantage in competition. Here are the 5 most accessible takedowns for BJJ practitioners with step-by-step breakdowns.</p>"
+   ]
+  },
+  {
+   "heading": "1. Double Leg Takedown",
+   "id": null,
+   "blocks": [
+    "<p>Why learn it: The most universal takedown in all of grappling. Setup: level change (bend knees, drop hips), drive into opponent with both arms around their legs, head on the outside, drive through. Key detail: keep your back flat (not hunched). After: control to side control or mount. See: <a href=\"double-leg-takedown.html\">Double Leg Guide</a></p>"
+   ]
+  },
+  {
+   "heading": "2. Single Leg Takedown",
+   "id": null,
+   "blocks": [
+    "<p>Why learn it: Easier entry than double leg, works against many defenses. Setup: shoot for one leg (lead leg), elevate leg while driving forward and turning corner. Variations: run the pipe, trip, high crotch lift. Key detail: keep level on entry, don't grab too low. See: <a href=\"single-leg-takedown.html\">Single Leg Guide</a></p>"
+   ]
+  },
+  {
+   "heading": "3. Hip Throw (O-goshi)",
+   "id": null,
+   "blocks": [
+    "<p>Why learn it: Excellent from a wrestling clinch, very high percentage for gi BJJ. Setup: establish underhook and far shoulder control, step in front of opponent, load their weight on your hip, rotate and throw. Key detail: get your hip truly in front — partial entries fail. See: <a href=\"hip-throw.html\">Hip Throw Guide</a></p>"
+   ]
+  },
+  {
+   "heading": "4. Collar Drag",
+   "id": null,
+   "blocks": [
+    "<p>Why learn it: Works against aggressive opponents, requires minimal athleticism. Setup: grip collar with one hand, pull sharply across your body, turn and take the back or enter top position. Key detail: the drag is explosive — it stops working if you slow it down. Great entry into back takes.</p>"
+   ]
+  },
+  {
+   "heading": "5. Snap Down",
+   "id": null,
+   "blocks": [
+    "<p>Why learn it: No penetration step needed — great for BJJ beginners uncomfortable with shots. Setup: two-on-one or neck grip, sharp pull downward while circling to create a level change, follow to back or turtle position. Key detail: combine the snap with footwork — don't just pull straight down.</p>",
+    "<p>🏆 Master These Techniques — Code BJJWIKI = 20% off</p>"
+   ]
+  },
+  {
+   "heading": "❓ FAQ",
+   "id": null,
+   "blocks": [
+    "<p>Do I need to learn takedowns for BJJ?</p>",
+    "<p>While many recreational BJJ practitioners skip takedowns, they're invaluable for competition and self-defense. Even knowing 2–3 high-percentage takedowns is enough to start scoring and controlling where fights begin.</p>",
+    "<p>What is the easiest takedown to learn in BJJ?</p>",
+    "<p>The double leg takedown and snap down are generally the most accessible for beginners because they don't require significant wrestling background. The collar drag is also very effective with minimal technique.</p>",
+    "<p>How do I practice takedowns safely?</p>",
+    "<p>Start slow with a cooperative partner from a clinch. Practice entries (level changes) without the completion until the movement is natural. Use crash mats or wrestle on soft ground. Progress to live drilling only after both partners understand the fall.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When I try to do a double leg takedown, my partner always seems to just step back and I can't get them down, what am I doing wrong with my BJJ Takedowns for Beginners: Your First 5 to Master?",
+   "a": "You're likely not closing the distance effectively before initiating the shot. Focus on driving forward with your hips and chest, maintaining a low center of gravity, and ensuring your head is up and to the side of your opponent's center of mass as you penetrate."
+  },
+  {
+   "q": "My arm gets really tired and sore after trying the single leg takedown, how can I improve my BJJ Takedowns for Beginners: Your First 5 to Master without hurting myself?",
+   "a": "The soreness is probably from gripping too tightly and not using your legs and core to drive. Once you secure the single leg, drive forward with your legs and hips, keeping your grip firm but relaxed, allowing your body's momentum to do the work."
+  },
+  {
+   "q": "How can I use the hip bump sweep effectively as one of my BJJ Takedowns for Beginners: Your First 5 to Master when my opponent is much heavier than me?",
+   "a": "Against a heavier opponent, leverage is key. From your guard, create a strong angle by shifting your hips to one side, then explosively bump your hips upwards and towards their side, using your arms to push their shoulder and create the imbalance for the sweep."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "double-leg-takedown",
+  "single-leg-takedown",
+  "hip-throw",
+  "bjj-competition-guide",
+  "bjj-arm-drag-takedown",
+  "bjj-clinch-to-takedown",
+  "bjj-collar-tie-takedowns",
+  "bjj-double-leg-takedown-system",
+  "bjj-double-leg-takedown",
+  "bjj-high-crotch-takedown"
+ ],
+ "notes": {},
+ "source_sha1": "c1401901798e37516c0bd40e3202c4e46b955b65"
+}

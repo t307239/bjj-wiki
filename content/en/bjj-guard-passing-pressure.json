@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "slug": "bjj-guard-passing-pressure",
+ "lang": "en",
+ "title": "BJJ Guard Passing with Pressure: Smash Pass and Knee Cut | BJJ App Wiki",
+ "description": "Master pressure guard passing in BJJ: smash pass, knee cut, and weight-based techniques.",
+ "noindex": false,
+ "h1": "⬇️ BJJ Pressure Guard Passing Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Smash pass, knee cut and weight-based pressure passing techniques.</p>"
+   ]
+  },
+  {
+   "heading": "Why Pressure Passing Works",
+   "id": null,
+   "blocks": [
+    "<p>Pressure passing neutralizes flexible, active guards by removing the space guard players need. By smothering and controlling, you make the guard uncomfortable rather than trying to go around it.</p>"
+   ]
+  },
+  {
+   "heading": "The Knee Cut Pass",
+   "id": null,
+   "blocks": [
+    "<ol><li>Break the guard open (push the knee down)</li><li>Step your lead foot outside their hip</li><li>Drive your lead knee across their thigh toward the mat</li><li>Control their far sleeve and block the far hip</li><li>Pressure down and through to complete the pass</li></ol>"
+   ]
+  },
+  {
+   "heading": "The Smash Pass",
+   "id": null,
+   "blocks": [
+    "<ol><li>Grab both legs (or stack both legs to one side)</li><li>Drive their legs to one side, pin with your chest</li><li>Walk around their head to side control</li></ol>",
+    "<p><strong>💡 Pro Tip:</strong> The most common mistake in pressure passing is rushing. Take your time to establish chest pressure FIRST, then walk to side control. Rushing creates space for the guard to recover.</p>"
+   ]
+  },
+  {
+   "heading": "Pressure Passing vs Speed Passing",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Style</th><th>Best For</th><th>Weakness</th></tr><tr><td>Pressure</td><td>Larger or stronger athletes</td><td>Slower, can be swept if off-balance</td></tr><tr><td>Speed</td><td>Faster or more agile athletes</td><td>Requires more cardio, can be intercepted</td></tr></table>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the smash pass?",
+   "a": "The smash pass (also called the leg drag or stacking pass) involves controlling both of your opponent's legs, driving them to one side, and passing over their hips with heavy chest pressure."
+  },
+  {
+   "q": "What is the knee cut pass?",
+   "a": "The knee cut (also called knee slice) involves cutting your lead knee across your opponent's thigh while controlling their sleeve and far hip. It bypasses their guard by going between their legs."
+  },
+  {
+   "q": "What is the difference between pressure passing and speed passing?",
+   "a": "Pressure passing uses body weight and smothering to remove space and disable the guard. Speed passing uses movement and misdirection to go around the guard quickly. Most advanced players combine both."
+  },
+  {
+   "q": "What is the main goal of pressure guard passing?",
+   "a": "The primary objective of pressure guard passing is to systematically dismantle the opponent's guard by applying constant, heavy pressure. This pressure makes it difficult for them to create space or initiate sweeps, allowing you to advance your position."
+  },
+  {
+   "q": "How do I maintain pressure without getting my hips swept?",
+   "a": "Maintaining pressure involves keeping your hips low and driving forward, often using your chest and shoulders to pin their legs. Actively controlling their ankles or knees and keeping your base solid are crucial to prevent counter-attacks and sweeps."
+  },
+  {
+   "q": "What are common mistakes people make when trying pressure passing?",
+   "a": "A common mistake is trying to force passes too quickly without breaking down the guard first, leading to a loss of control and pressure. Another error is not committing to the forward drive, allowing the opponent to re-establish guard or create space."
+  }
+ ],
+ "videos": [
+  "0nzFxAl88F8"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "625db15c3b53f90da9b8668142875a0d7bca976e"
+}

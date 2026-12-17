@@ -1,0 +1,121 @@
+{
+ "schema": 1,
+ "slug": "bjj-post-competition-analysis",
+ "lang": "en",
+ "title": "BJJ Post-Competition Analysis | Film Review & Improvement",
+ "description": "How to analyze BJJ competition footage: identifying technical errors, timing issues, positional weaknesses, and game plan adjustments.",
+ "noindex": false,
+ "h1": "BJJ Post-Competition Analysis",
+ "category": [],
+ "difficulty": {
+  "belt": "black",
+  "stars": 4,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers BJJ Post-Competition Analysis with detailed analysis and practical application for BJJ practitioners of all levels.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<p>How to analyze BJJ competition footage: identifying technical errors, timing issues, positional weaknesses, and game plan adjustments.</p>"
+   ]
+  },
+  {
+   "heading": "Technical Breakdown",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the mechanics and principles behind this topic requires consistent mat time and focused study. Break down each component systematically and drill the fundamental movements before attempting in live <strong>sparring</strong>.</p>"
+   ]
+  },
+  {
+   "heading": "Practical Application",
+   "id": null,
+   "blocks": [
+    "<p>Apply these concepts in controlled <strong>drilling</strong> scenarios first, then introduce resistance gradually. Use positional sparring to <strong>pressure</strong>-test specific aspects before integrating into your full game.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips",
+   "id": null,
+   "blocks": [
+    "<p>Incorporate this material into your weekly training plan. Set specific goals for each session and track your progress over 4-6 week blocks to measure genuine improvement.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Post Competition Analysis",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
+    "<h3>Using Strength Over <strong>Technique</strong></h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Post Competition Analysis?",
+   "a": "Most practitioners develop functional competency with Post Competition Analysis within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Post Competition Analysis effective for beginners?",
+   "a": "Yes. Post Competition Analysis is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Post Competition Analysis?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Post Competition Analysis?",
+   "a": "BJJ is a linked system. Post Competition Analysis flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How do I objectively analyze my BJJ matches after a competition?",
+   "a": "Record your matches and watch them back without emotion. Focus on identifying recurring patterns in your offense and defense, noting what worked and what didn't. Look for specific transitions, submission attempts, and escapes that were successful or unsuccessful."
+  },
+  {
+   "q": "What are the key areas to focus on during post-competition BJJ analysis?",
+   "a": "Analyze your decision-making under pressure, your positional control (or lack thereof), your submission defense and offense, and your transitions. Also, pay attention to your energy management and mental state throughout the match."
+  },
+  {
+   "q": "How can I use my BJJ competition analysis to improve for the next tournament?",
+   "a": "Use the identified weaknesses to create specific training goals. For example, if you consistently get passed guard, drill <a href=\"../en/guard-pass.html\">Guard Pass</a>ing defense extensively. If your submission attempts are often defended, work on setting up and finishing those submissions more effectively."
+  },
+  {
+   "q": "After a BJJ competition, I feel like I can't remember what went wrong in my matches, how can I effectively analyze my performance to improve?",
+   "a": "Record your matches using a camera angled to capture your body positioning and your opponent's movements. Review the footage focusing on moments of positional loss or submission attempts, paying attention to your hip and shoulder alignment to identify defensive gaps or offensive inefficiencies."
+  },
+  {
+   "q": "When I'm in a bad position during a BJJ competition, like being stuck in side control, how do I analyze why I ended up there to prevent it next time?",
+   "a": "Examine the transition that led to side control by looking at your base and the pressure your opponent applied. Specifically, analyze how your hips were lowered or your base was compromised, allowing their weight to effectively pin your torso."
+  },
+  {
+   "q": "During BJJ competition, I often feel my grip fighting is weak and I get my grips broken easily, how can I analyze this to get better grips?",
+   "a": "Review footage of your grip fighting by observing the angle of your forearm and wrist against your opponent's. Focus on maintaining a strong, active wrist by keeping it slightly extended and using your shoulder and core to generate pulling or pushing force, rather than just finger strength."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-adcc-rules-complete",
+  "adcc-rules",
+  "bjj-competition-anxiety-guide",
+  "bjj-belt-system",
+  "bjj-bottom-game-mastery",
+  "bjj-post-match-analysis",
+  "bjj-video-analysis-guide",
+  "bjj-post-training-nutrition"
+ ],
+ "notes": {},
+ "source_sha1": "b89c5e5764f48415602ba4ebc5b4842fe5e6eedc"
+}

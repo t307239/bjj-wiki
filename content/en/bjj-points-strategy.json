@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "slug": "bjj-points-strategy",
+ "lang": "en",
+ "title": "BJJ Points Strategy — Scoring, Stalling & Time Management",
+ "description": "How to win on points in BJJ competition — IBJJF scoring system, position advancement strategy, time management, and avoiding penalties.",
+ "noindex": false,
+ "h1": "",
+ "category": [],
+ "difficulty": null,
+ "sections": [
+  {
+   "heading": "Understanding the IBJJF Scoring System",
+   "id": null,
+   "blocks": [
+    "<p>BJJ competition scoring rewards position advancement. Takedown: 2 points. Sweep: 2 points. Knee on belly: 2 points. Mount: 4 points. Back control: 4 points. Guard passing: 3 points. Advantages (near-pass, near-submission) can decide tied matches.</p>"
+   ]
+  },
+  {
+   "heading": "The 3-Point Strategy",
+   "id": null,
+   "blocks": [
+    "<p>In a points-focused game plan, secure an early 3-4 point lead and then play conservatively. From side control (3 points for the pass), you only need mount or back control to extend the lead. Managing a lead is a legitimate competition strategy.</p>",
+    "<h3>Early Scoring</h3>",
+    "<ul><li>Pull guard to your strongest guard instead of risking a takedown</li><li>Immediately attempt a sweep for 2 points upon guard pull</li><li>Pass to side control (3 points) as the primary scoring goal</li><li>Advance to mount (4 points) when the opportunity arises</li></ul>"
+   ]
+  },
+  {
+   "heading": "Advantages",
+   "id": null,
+   "blocks": [
+    "<p>Advantages are awarded for near-passes, near-submissions, near-sweeps, and dominant positional attempts. In a tied match, advantages decide the winner. Constantly attacking — even without finishing — builds advantages while pressuring the opponent.</p>"
+   ]
+  },
+  {
+   "heading": "Time Management",
+   "id": null,
+   "blocks": [
+    "<p>When leading with 2 minutes remaining: control the position, avoid risky transitions, continue attacking but stay safe. When down with 2 minutes remaining: take risks — attempt sweeps and passes aggressively, go for submissions even if exposed.</p>",
+    "<p><strong>🥋 Pro Tip:</strong> Stalling penalties (amonestación) are given when a player shows no intention of advancing. Stay in motion even when holding a lead — small frame adjustments, grip changes, and submission threats count as activity.</p>"
+   ]
+  },
+  {
+   "heading": "Penalty Avoidance",
+   "id": null,
+   "blocks": [
+    "<p>Penalties cost you 1 advantage each and can change match outcomes. Common penalty scenarios: stepping out of bounds to avoid a takedown, not attempting to improve position, and fleeing submissions by running to the boundary.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many points is a guard pass worth in IBJJF?",
+   "a": "A guard pass is worth 3 points. Mount and back control are worth 4 points each. Sweeps and takedowns are worth 2 points each."
+  },
+  {
+   "q": "What is an advantage in BJJ competition?",
+   "a": "An advantage is awarded for near-scoring actions — almost completing a sweep, pass, or submission. In tied matches, advantages determine the winner."
+  },
+  {
+   "q": "How do I avoid a stalling penalty?",
+   "a": "Stay in continuous motion — attempt grips, change frames, threaten submissions. Referees penalize lack of intent to progress, not lack of success."
+  },
+  {
+   "q": "How do I prioritize scoring points vs. submitting in a match?",
+   "a": "In IBJJF rules, submission is always the ultimate goal, but points create a lead that forces your opponent to defend and potentially open up submission opportunities. Prioritize establishing dominant positions that also score points, like guard passes or mount, to control the pace and pressure."
+  },
+  {
+   "q": "What's the best way to manage the clock when I'm ahead on points?",
+   "a": "When you have a point advantage, focus on maintaining dominant positions and controlling your opponent's movement. Avoid risky scrambles that could lead to you losing position or giving up points. Conserve energy by working efficiently from your dominant spots."
+  },
+  {
+   "q": "When should I focus on getting a sweep versus a guard pass?",
+   "a": "The choice depends on your current position and your opponent's guard. If you're stuck in their guard, a sweep is often the more direct route to scoring and establishing a dominant position. If you've already passed their legs, focus on maintaining that pass and working towards mount or side control."
+  },
+  {
+   "q": "As a new white belt, I'm confused about how to actually score points in a BJJ match according to IBJJF rules, and when to focus on points versus submission?",
+   "a": "Points are awarded for establishing dominant positions: a sweep is 2 points for reversing your opponent from guard to top, a pass is 2 points for moving past their legs to side control or mount, and mount or back control are 4 points. Focus on points when the clock is winding down and a submission isn't immediately available, as securing a dominant position can prevent your opponent from scoring and give you a lead."
+  },
+  {
+   "q": "I'm having trouble understanding how to manage the clock effectively in BJJ matches, especially when I'm stuck in a bad position and don't want to give up points or get submitted?",
+   "a": "Time management is crucial; if you're in a disadvantageous position, your primary goal is to create space by pushing their hips away with your legs or arms, and then to shrimp your hips out to regain guard or escape to a neutral position. This movement buys you time and prevents them from solidifying their control, which would lead to points or a submission."
+  },
+  {
+   "q": "How can I use the IBJJF point system to my advantage when I'm feeling tired or my opponent is much bigger and stronger than me in a BJJ Points Strategy — IBJJF Scoring & Time Management scenario?",
+   "a": "When fatigued or facing a larger opponent, prioritize positions that require less explosive energy and leverage. For example, securing a strong guard and focusing on sweeps by using hip movement to off-balance them, or transitioning to a dominant position like side control and maintaining pressure by keeping your weight low and your hips connected to their body, can be more effective than attempting high-energy submissions."
+  }
+ ],
+ "videos": [
+  "hkYICojhZws"
+ ],
+ "related": [
+  "bjj-absolute-division-bjj",
+  "bjj-absolute-division-strategy",
+  "bjj-adcc-rules-strategy",
+  "bjj-setup-principles-bjj",
+  "bjj-coaching-principles",
+  "bjj-points-strategy-guide",
+  "bjj-points-scoring-strategy",
+  "bjj-tournament-strategy",
+  "bjj-competition-strategy",
+  "bjj-winning-on-points",
+  "bjj-tournament-bracket-strategy"
+ ],
+ "notes": {},
+ "source_sha1": "5465249047ec638aa02e4a22a80d47db26e93a4c"
+}

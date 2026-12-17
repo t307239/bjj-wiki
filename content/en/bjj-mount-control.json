@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "slug": "bjj-mount-control",
+ "lang": "en",
+ "title": "BJJ Mount Control: How to Hold, Improve & Finish | BJJ App Wiki",
+ "description": "Master BJJ mount control: how to maintain high mount, prevent escapes, and finish with armbar, triangle, and chokes.",
+ "noindex": false,
+ "h1": "👑 BJJ Mount Control Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master BJJ mount control: how to maintain high mount, prevent escapes, and finish with armbar, triangle, and chokes.</p>"
+   ]
+  },
+  {
+   "heading": "Why Mount Is the Most Dominant Top Position",
+   "id": null,
+   "blocks": [
+    "<p>Mount gives you maximum control over your opponent's movement, access to their head for chokes, and both arms for submissions. In competition, mount scores 4 points — the same as back control. In self-defense, mount is the definitive ending position.</p>"
+   ]
+  },
+  {
+   "heading": "Mount Levels",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Level</th><th>Position</th><th>Submissions Available</th></tr><tr><td>Low Mount</td><td>Hips at their waist, feet hooked under thighs</td><td>Cross choke, arm bar entry</td></tr><tr><td>High Mount</td><td>Knees in their armpits</td><td>Armbar, americana, gift wrap, RNC</td></tr><tr><td>Technical Mount</td><td>One knee up, used for back takes</td><td>Arm triangle, back take</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Maintaining Mount: The 3 Keys",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Heavy hips:</strong> Drive your weight down through your hips. Don't sit back — sit INTO them.</li><li><strong>Posting hands:</strong> Keep hands forward and ready to post whenever they bridge.</li><li><strong>Anticipate the upa:</strong> The moment you feel them load the bridge (foot comes flat), post your hand on the side they're bridging toward and let them bridge into your post.</li></ol>",
+    "<p><strong>💡 The S-mount upgrade:</strong> S-mount (one leg extended, one knee up) isolates one arm and sets up the fastest armbar and arm triangle entries in BJJ.</p>"
+   ]
+  },
+  {
+   "heading": "Submissions from Mount",
+   "id": null,
+   "blocks": [
+    "<h3>Armbar from High Mount</h3>",
+    "<ol><li>Isolate one arm by posting on their shoulder.</li><li>Bring your knee up into their armpit (S-mount).</li><li>Swing your leg over their head, maintaining wrist control.</li><li>Pinch knees, fall back, extend hips.</li></ol>",
+    "<h3>Cross Collar Choke (Gi)</h3>",
+    "<ol><li>High mount. First hand: deep thumb-in grip on far collar.</li><li>Second hand: second knuckle deep on near collar.</li><li>Elbows drive to floor, head stays up.</li></ol>",
+    "<h3>Gift Wrap → RNC</h3>",
+    "<ol><li>Control one arm behind their head (gift wrap).</li><li>Use this leverage to take technical mount.</li><li>Rotate to back, take RNC.</li></ol>"
+   ]
+  },
+  {
+   "heading": "Transitions from Mount",
+   "id": null,
+   "blocks": [
+    "<ul><li>Mount → Back (when they turn in): take one hook, reach over for the seat belt</li><li>Mount → Arm triangle (when they frame with both arms): overhook, lock triangle, squeeze</li><li>Mount → S-mount (for armbar): knee slides into armpit</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I stop people from escaping my mount?",
+   "a": "The most common mount escape is the upa (bridge). Anticipate it by keeping your weight centered and having a post ready. The second most common is the elbow-knee escape — counter by keeping your knees tight to their torso and not sitting too far back."
+  },
+  {
+   "q": "What's the difference between mount and technical mount?",
+   "a": "Regular mount has both knees on the mat beside their torso. Technical mount has one knee up (forming a triangle shape) — it's used primarily as a transition to the back or to set up arm triangle chokes."
+  },
+  {
+   "q": "Is high mount better than low mount?",
+   "a": "High mount (knees near armpits) gives more submission options, especially the armbar and arm triangle. Low mount is more stable and harder to escape but has fewer direct finishing options. Ideally, work toward high mount when you can do so safely."
+  },
+  {
+   "q": "How do I maintain my base in mount to prevent my opponent from escaping?",
+   "a": "Keep your hips heavy and close to your opponent's hips. Maintain pressure with your chest and use your knees to control their hips and legs, always staying tight."
+  },
+  {
+   "q": "What are the most common mistakes beginners make in mount?",
+   "a": "Common mistakes include being too high, allowing the opponent to bridge, or not controlling their hips. Another mistake is not actively attacking, which gives the opponent time to recover."
+  },
+  {
+   "q": "How can I transition to submissions from mount?",
+   "a": "Once you have solid control, look for opportunities to attack. Common submissions from mount include the armbar, Americana, and triangle choke (though the latter is more advanced)."
+  }
+ ],
+ "videos": [
+  "MWEDw7XbfwE"
+ ],
+ "related": [
+  "back-mount",
+  "bjj-arm-triangle-from-mount",
+  "bjj-armbar-from-mount-details",
+  "bjj-armbar-from-mount-guide",
+  "bjj-back-to-mount-transition",
+  "bjj-cross-collar-from-mount"
+ ],
+ "notes": {},
+ "source_sha1": "5ec3e49450c04d04863140be7ac4b57395a4047f"
+}

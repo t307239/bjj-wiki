@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-breaking-leg-defense",
+ "lang": "en",
+ "title": "Breaking Leg Lock Defense",
+ "description": "Techniques to break opponent's leg lock defense and maintain control",
+ "noindex": false,
+ "h1": "Breaking Leg Lock Defense",
+ "category": [],
+ "difficulty": {
+  "belt": null,
+  "stars": 3,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers breaking leg lock defense. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master breaking leg lock defense through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Breaking Leg Defense?",
+   "a": "Most practitioners develop functional competency with Breaking Leg Defense within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Breaking Leg Defense effective for beginners?",
+   "a": "Yes. Breaking Leg Defense is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Breaking Leg Defense?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Breaking Leg Defense?",
+   "a": "BJJ is a linked system. Breaking Leg Defense flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "When someone tries to defend my leg lock by stacking their weight on top of me, how can I still finish the submission?",
+   "a": "To counter stacking, you need to maintain hip pressure and use your shoulder to drive into their hips, creating a fulcrum. This allows you to pivot your hips and extend your legs, isolating their ankle and applying torque."
+  },
+  {
+   "q": "My training partner keeps turning into me to escape my heel hook, what's the proper way to prevent this and secure the submission?",
+   "a": "To prevent them from turning in, maintain a tight \"figure four\" grip with your arms and use your legs to \"hug\" their leg, preventing rotation. Simultaneously, use your hips to drive forward, creating the necessary extension to finish the heel hook."
+  },
+  {
+   "q": "When I'm applying a kneebar, my opponent tries to straighten their leg to relieve pressure, how do I stop them from doing that?",
+   "a": "To prevent them from straightening their leg, ensure your hips are locked in position by driving them forward, and maintain control of their foot with your armpit. Then, use your legs to create a \"figure four\" around their thigh, preventing any forward movement of their limb."
+  },
+  {
+   "q": "How do I counter an opponent trying to break my leg lock defense?",
+   "a": "The key is to anticipate their counter and react quickly. Often, this involves shifting your weight, creating frames with your limbs, or transitioning to a different submission to relieve pressure."
+  },
+  {
+   "q": "What's the most common mistake people make when defending against leg lock counters?",
+   "a": "A common mistake is panicking and giving up position or structure. Instead, focus on maintaining a strong base and looking for opportunities to escape or counter-attack."
+  },
+  {
+   "q": "When should I consider giving up a leg lock to defend against a counter?",
+   "a": "You should consider giving up the submission if your opponent has achieved a dominant position or is about to inflict serious injury. Sometimes, resetting to a neutral or advantageous position is the smarter strategic choice."
+  }
+ ],
+ "videos": [
+  "Xb4-phb4BhE"
+ ],
+ "related": [
+  "back-defense",
+  "bjj-arm-defense-guide",
+  "bjj-armbar-defense-guide",
+  "bjj-ashi-garami-defense",
+  "bjj-back-take-defense",
+  "bjj-defense-combinations"
+ ],
+ "notes": {},
+ "source_sha1": "84694e1691e37ccc0deda23b38e8faab29195cf9"
+}

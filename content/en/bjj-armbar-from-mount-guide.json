@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-armbar-from-mount-guide",
+ "lang": "en",
+ "title": "Armbar From Mount Guide | BJJ App Wiki",
+ "description": "Execute powerful armbars from mount position using proper hip positioning and arm isolation.",
+ "noindex": false,
+ "h1": "Armbar From Mount Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Execute powerful armbars from mount position using proper hip positioning and arm isolation. This comprehensive guide covers fundamental and advanced techniques used by elite competitors worldwide.</p>"
+   ]
+  },
+  {
+   "heading": "Core Principles",
+   "id": null,
+   "blocks": [
+    "<p>Understanding the foundational principles is essential for developing proficiency in this technique:</p>",
+    "<ul><li>Proper body positioning and weight distribution</li><li><strong>Grip</strong> control and hand placement sequencing</li><li>Hip movement and momentum generation</li><li>Timing and rhythm development</li><li><strong>Pressure</strong> management and control principles</li></ul>"
+   ]
+  },
+  {
+   "heading": "Technical Setup",
+   "id": null,
+   "blocks": [
+    "<p>Master the setup phase with attention to detail and precise positioning:</p>",
+    "<ul><li>Entry positioning and grip establishment</li><li>Control point development and sequencing</li><li>Pressure application and weight distribution</li><li>Transition mechanics and flow systems</li><li>Defense and counter-positioning strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Advanced Applications",
+   "id": null,
+   "blocks": [
+    "<p>Develop higher-level proficiency through advanced applications and combinations:</p>",
+    "<ul><li>Competition-proven combinations and sequences</li><li>Pressure-based control systems</li><li>Advanced grip variations and modifications</li><li><strong>No-gi</strong> adaptations and transitions</li><li>High-level timing and sensitivity development</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training and Drilling",
+   "id": null,
+   "blocks": [
+    "<p>Build proficiency through structured training and deliberate <strong>drilling</strong>:</p>",
+    "<ul><li>Solo drilling progressions and exercises</li><li>Partner drilling systems and setups</li><li>Positional <strong>sparring</strong> protocols</li><li>Flow <strong>rolling</strong> and free sparring integration</li><li>Competition preparation strategies</li></ul>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes and Corrections",
+   "id": null,
+   "blocks": [
+    "<p>Avoid typical errors that limit effectiveness and create vulnerabilities:</p>",
+    "<ul><li>Improper body positioning and alignment</li><li>Inadequate grip control and hand placement</li><li>Incorrect weight distribution and pressure</li><li>Poor timing and rhythm development</li><li>Defensive vulnerabilities and counter-positioning</li></ul>",
+    "<p>Consistent practice of these techniques develops the muscle memory and sensitivity needed for reliable performance under pressure.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 'Core Principles' involve in this context?",
+   "a": "The core principles phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Technical Setup' involve in this context?",
+   "a": "The technical setup phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Advanced Applications' involve in this context?",
+   "a": "The advanced applications phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "What does 'Training and Drilling' involve in this context?",
+   "a": "The training and drilling phase focuses on developing precise technique, building muscle memory through repetition, and understanding the underlying mechanics that make this approach effective in live rolling."
+  },
+  {
+   "q": "I'm having trouble keeping my opponent's arm isolated when I try the armbar from mount, what am I doing wrong?",
+   "a": "Ensure your hips are heavy and pressed into their chest, creating a strong base to prevent them from bridging. Crucially, use your opposite arm to actively control their far shoulder by cupping it, preventing them from turning their body into the submission."
+  },
+  {
+   "q": "When I go for the armbar from mount, my opponent always seems to be able to pull their arm out by turning their elbow. How can I prevent this?",
+   "a": "As you swing your leg over, your knee should drive *down* on their shoulder blade, not just their head. This action pinches their shoulder joint and restricts the rotation needed to escape the elbow-out position."
+  },
+  {
+   "q": "I feel like I'm not getting enough leverage on the armbar from mount, and my opponent can just muscle out. What body mechanics should I focus on?",
+   "a": "Instead of just lifting your hips, focus on bridging *upwards* while simultaneously pulling their wrist towards your opposite hip. This creates a fulcrum with your hips and leverages the strength of your core and back, rather than relying solely on leg strength."
+  },
+  {
+   "q": "How do I prevent my opponent from stacking me during an armbar from mount?",
+   "a": "To prevent stacking, maintain tight hip pressure and keep your hips low. You can also try to walk your hips to the side, creating an angle that makes it harder for them to drive their weight down."
+  },
+  {
+   "q": "What if my opponent tries to roll out of the armbar from mount?",
+   "a": "If they try to roll, control their hips and head to prevent them from completing the roll. You might need to adjust your body position to follow their movement and maintain control of the arm."
+  },
+  {
+   "q": "When is the best time to transition to an armbar from mount?",
+   "a": "The best time is when your opponent is actively trying to escape or is posturing up, creating an opening. Look for opportunities when they expose their arm or try to push your hips away."
+  }
+ ],
+ "videos": [
+  "iUap4TaYVQc"
+ ],
+ "related": [
+  "back-mount",
+  "bjj-arm-triangle-from-mount",
+  "bjj-armbar-from-mount-details",
+  "bjj-back-to-mount-transition",
+  "bjj-cross-collar-from-mount",
+  "bjj-ezekiel-from-mount"
+ ],
+ "notes": {},
+ "source_sha1": "5ab7da71ea86c69125a3b1b2395f918de18ec3a5"
+}

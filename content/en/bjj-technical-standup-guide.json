@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "bjj-technical-standup-guide",
+ "lang": "en",
+ "title": "Technical Standup: BJJ Guide to Standing Up Safely",
+ "description": "Technical standup for BJJ — the mechanics of standing safely from the ground, preventing guard pulls, and applications in self-defense.",
+ "noindex": false,
+ "h1": "Technical Standup: BJJ Guide to Standing Up Safely",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 3,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The technical standup is one of the most important yet overlooked fundamentals in BJJ. It's the safe method of rising from the ground without exposing yourself to takedowns, guard pulls, or leg attacks. Every BJJ practitioner needs this skill.</p>"
+   ]
+  },
+  {
+   "heading": "Why the Technical Standup Matters",
+   "id": null,
+   "blocks": [
+    "<p>Getting up from the ground carelessly leaves you vulnerable. The technical standup creates a safe base at every stage, keeping your hips low and back protected throughout the movement.</p>"
+   ]
+  },
+  {
+   "heading": "Technical Standup Steps",
+   "id": null,
+   "blocks": [
+    "<ol><li>Start sitting on the ground or in base</li><li>Post one hand behind you and one foot flat on the ground</li><li>Raise your hips off the ground, creating a tripod base</li><li>Swing your back leg under and forward to create a standing step</li><li>Rise to a posted leg stance while keeping your other hand as a frame</li><li>Step forward into wrestling stance</li></ol>",
+    "<p><strong>💡 Pro Tip:</strong> Keep your hand posted until you are fully upright and balanced. Removing it too early creates a balance gap that opponents can exploit.</p>"
+   ]
+  },
+  {
+   "heading": "Technical Standup from Seated Guard",
+   "id": null,
+   "blocks": [
+    "<p>From seated guard, use the technical standup to elevate to standing while maintaining your guard frame. This creates the option to either stand-and-pass or maintain the guard.</p>"
+   ]
+  },
+  {
+   "heading": "Against Guard Pulls",
+   "id": null,
+   "blocks": [
+    "<p>When someone attempts to pull your guard, your ability to step back quickly (using the technical standup mechanics) allows you to deny their grips and keep the fight standing.</p>"
+   ]
+  },
+  {
+   "heading": "Self-Defense Application",
+   "id": null,
+   "blocks": [
+    "<p>In a self-defense scenario, the technical standup is essential for safely rising from the ground after a takedown or trip. It keeps your back protected and hands free.</p>",
+    "<p>See also: <a href=\"bjj-guard-pull-system.html\">Guard Pull System</a>, <a href=\"bjj-combat-base-guide.html\">Combat Base Guide</a>, <a href=\"bjj-self-defense.html\">BJJ Self Defense</a>, <a href=\"bjj-takedowns-for-beginners.html\">Takedowns for Beginners</a></p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the most common mistake beginners make during a technical standup?",
+   "a": "The most common mistake is not keeping your hips low and instead trying to stand straight up. This leaves you vulnerable to sweeps and submissions. Focus on driving your hips forward and down before initiating the standup."
+  },
+  {
+   "q": "How do I protect myself from my opponent trying to grab my legs during a technical standup?",
+   "a": "Keep your free leg tucked in and close to your body, acting as a shield. As you drive your hips forward, your shin and foot will help block your opponent's access to your legs. Maintain a strong base with your supporting leg."
+  },
+  {
+   "q": "When should I use the technical standup instead of just standing up normally?",
+   "a": "You should use the technical standup anytime you are on your back or side and need to get back to your feet safely, especially when your opponent is close. It's a fundamental escape that minimizes your exposure to attacks and allows you to regain a dominant position."
+  },
+  {
+   "q": "Why does my neck feel strained when I try to do the Technical Standup in BJJ?",
+   "a": "Neck strain often occurs when you push off the mat with your hands too far forward, forcing your head to drop and your neck to hyperextend. To fix this, keep your hands closer to your hips, allowing you to drive your hips up and over your base, keeping your neck in a neutral, aligned position."
+  },
+  {
+   "q": "How can I keep my balance and avoid falling back down when doing a Technical Standup against a bigger opponent in BJJ?",
+   "a": "To maintain balance against a larger opponent, focus on driving your hips up and forward, creating a strong base with your foot planted firmly. Simultaneously, keep your opponent's weight distributed over your hips rather than your shoulders by maintaining a strong posture and not allowing them to easily push you backward."
+  },
+  {
+   "q": "What is the correct way to place my foot during the Technical Standup to generate power and avoid getting swept when I'm on my back in BJJ?",
+   "a": "Place your foot for the Technical Standup directly underneath your hips, creating a solid pillar of support. This allows you to explosively drive your hips upwards and forward, generating the necessary power to stand while keeping your base stable and resisting sweeps."
+  }
+ ],
+ "videos": [],
+ "related": [],
+ "notes": {},
+ "source_sha1": "794797e785e99418b5927ac67f05c5a0baff0e10"
+}

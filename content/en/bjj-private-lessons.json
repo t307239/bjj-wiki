@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "slug": "bjj-private-lessons",
+ "lang": "en",
+ "title": "How to Maximize BJJ Private Lessons | BJJ App Wiki",
+ "description": "Get the most out of BJJ private lessons: how to prepare, what to ask, how to structure your session, and how to integrate what you learn into your game.",
+ "noindex": false,
+ "h1": "🎓 Maximize Your BJJ Private Lessons",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 4,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Get the most out of BJJ private lessons: how to prepare, what to ask, how to structure your session, and how to integrate what you learn into your game.</p>"
+   ]
+  },
+  {
+   "heading": "Why Private Lessons Accelerate Progress",
+   "id": null,
+   "blocks": [
+    "<p>In a group class, an instructor must pace to the average student. In a private lesson, 100% of the attention is on your specific gaps, habits, and goals. A well-structured 60-minute private can address problems that might take months to diagnose in regular training.</p>"
+   ]
+  },
+  {
+   "heading": "Before the Lesson: Prepare",
+   "id": null,
+   "blocks": [
+    "<p><strong>💡 The single biggest mistake:</strong> Showing up without a specific question. \"I just want to get better\" gives the instructor nothing to work with — and you'll likely review things you already know.</p>",
+    "<ol><li><strong>Identify your #1 problem:</strong> What gets you in trouble most consistently? Where do your rounds break down?</li><li><strong>Record yourself:</strong> If possible, record a sparring session before the private. Watch it. Find the moment things go wrong.</li><li><strong>Write down 2–3 specific questions:</strong> E.g., \"I always lose the back when they turn into me — what am I missing?\"</li><li><strong>Tell the instructor your goals upfront:</strong> Competition prep? Self-defense? Specific technique? They need context.</li></ol>"
+   ]
+  },
+  {
+   "heading": "During the Lesson",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Take notes or video:</strong> Ask permission to record the session. You will not remember 80% of verbal details 24 hours later.</li><li><strong>Ask \"why\" not just \"what\":</strong> Understanding the principle (not just the technique) lets you apply it in new situations.</li><li><strong>Ask to repeat:</strong> If you don't get something after the second demo, say so. Don't nod and hope it clicks later.</li><li><strong>Drill the key points at the end:</strong> Ask the instructor to drill the 1–2 most important points so they're in muscle memory.</li></ul>"
+   ]
+  },
+  {
+   "heading": "After the Lesson: Integrate",
+   "id": null,
+   "blocks": [
+    "<p>The lesson is worthless if you don't integrate it into training. Most students return to old habits within a week because they never bridge the private to their regular rolls.</p>",
+    "<ul><li>Review your notes within 24 hours while memory is fresh.</li><li>Create a \"positional goal\" for your next 5 training sessions: prioritize the new technique in every round.</li><li>Do solo drilling of the key movements before each class for 2 weeks.</li><li>Ask training partners to give you the specific position so you can work it live.</li></ul>"
+   ]
+  },
+  {
+   "heading": "How Often Should You Take Privates?",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>White belt:</strong> Once every 4–8 weeks to address foundational gaps.</li><li><strong>Blue/Purple:</strong> Monthly or before competitions — to sharpen specific aspects of your game.</li><li><strong>Brown/Black:</strong> As needed when hitting a specific plateau or refining high-level details.</li></ul>",
+    "<p><strong>💡 Budget tip:</strong> One private every 2 months with a black belt is more valuable than the same money spent on extra class sessions, if you prepare properly.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long should a BJJ private lesson be?",
+   "a": "60 minutes is the standard and optimal length for most students. 90 minutes is possible but fatigue reduces retention in the final third. 30-minute sessions can work for very specific drilling goals."
+  },
+  {
+   "q": "Should I take privates with my regular instructor or someone else?",
+   "a": "Your regular instructor already knows your game and can target your specific weaknesses. Taking occasional privates with a specialist (e.g., a leg lock expert) for specific skills is also valuable."
+  },
+  {
+   "q": "How do I find a good private lesson instructor?",
+   "a": "Start with your own coaches. For specialized instruction, look at competition results — an instructor with competition pedigree in your target area (e.g., no-gi leg locks) will give more specific insight than a generalist."
+  },
+  {
+   "q": "How often should I take private BJJ lessons?",
+   "a": "The ideal frequency depends on your goals and budget. For rapid improvement, weekly or bi-weekly sessions are highly beneficial. Even monthly privates can offer targeted guidance and accelerate your learning curve."
+  },
+  {
+   "q": "What should I focus on during a BJJ private lesson?",
+   "a": "Come prepared with specific questions or techniques you want to improve. Discuss your recent training challenges with your instructor beforehand so they can tailor the session to your needs."
+  },
+  {
+   "q": "Can I get better at BJJ without private lessons?",
+   "a": "Absolutely! Consistent attendance at group classes, dedicated mat time, and studying resources are crucial. However, private lessons offer personalized feedback and accelerate progress by addressing your unique challenges directly."
+  }
+ ],
+ "videos": [
+  "-nNa6CRVC2Y"
+ ],
+ "related": [
+  "bjj-principle-based-bjj",
+  "bjj-proactive-bjj",
+  "bjj-pressure-vs-movement",
+  "bjj-probing-attacks-bjj",
+  "bjj-pressure-top-game",
+  "bjj-problem-solving-bjj"
+ ],
+ "notes": {},
+ "source_sha1": "64e21ecfc87aec0260182a728e8c7eb10edd5b99"
+}

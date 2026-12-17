@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "slug": "bjj-solo-drilling-guide",
+ "lang": "en",
+ "title": "Solo Drilling Guide | BJJ App Wiki",
+ "description": "Solo drilling methods: shadow BJJ, movement patterns, solo technique development.",
+ "noindex": false,
+ "h1": "Solo Drilling Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers all aspects of solo drilling guide in Brazilian Jiu-Jitsu.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Understanding fundamentals and advanced principles</li><li>Practical applications in training and competition</li><li>Progressive development and skill building</li><li>Integration with other BJJ systems</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Recommendations",
+   "id": null,
+   "blocks": [
+    "<p>Consistent practice of these techniques will develop your skills and improve your overall BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Further Reading",
+   "id": null,
+   "blocks": [
+    "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Solo Drilling Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
+    "<h3>Using Strength Over <strong>Technique</strong></h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
+    "<h3>Skipping Drilling</h3>",
+    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Solo Drilling Guide?",
+   "a": "Most practitioners develop functional competency with Solo Drilling Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Solo Drilling Guide effective for beginners?",
+   "a": "Yes. Solo Drilling Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Solo Drilling Guide?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Solo Drilling Guide?",
+   "a": "BJJ is a linked system. Solo Drilling Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What is solo drilling in BJJ?",
+   "a": "Solo drilling involves practicing BJJ techniques without a partner. It focuses on developing muscle memory, coordination, and understanding the mechanics of movements through repetition."
+  },
+  {
+   "q": "How often should I solo drill?",
+   "a": "Consistency is key. Aim to incorporate solo drilling into your routine regularly, even for short periods, to reinforce what you learn in class and build foundational skills."
+  },
+  {
+   "q": "What are the benefits of solo drilling for beginners?",
+   "a": "For beginners, solo drilling helps build a strong understanding of fundamental movements like shrimping, bridging, and forward/backward rolls. It allows you to focus on proper body mechanics without the pressure of a resisting opponent."
+  },
+  {
+   "q": "When I practice my BJJ solo drilling for guard retention, why do my hips feel like they're not moving correctly and I can't seem to shrimp effectively?",
+   "a": "This often happens when your hips are too flat on the mat, preventing proper rotation. Focus on actively driving your heels towards your glutes and then pushing off the mat with your feet, creating a 'scooping' motion with your hips to generate power and space."
+  },
+  {
+   "q": "I'm trying to solo drill my mount escapes, but I feel stuck and can't generate enough lift to bridge effectively. What am I doing wrong biomechanically?",
+   "a": "You're likely not engaging your posterior chain correctly. To generate a powerful bridge, drive through your heels into the mat, simultaneously squeezing your glutes and bracing your core to create a rigid lever with your hips and legs."
+  },
+  {
+   "q": "When I solo drill my armbar defense from guard, I feel like my arms are just flailing and not creating any real structure. How can I make my defensive movements more solid?",
+   "a": "The key is to create a strong frame with your forearms and elbows, keeping them tight to your midline. Instead of just pushing, actively use your biceps and triceps to 'hug' your opponent's arm, using your shoulder and hip rotation to drive your opponent away."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-drilling-guide",
+  "bjj-drilling-methodology",
+  "bjj-drilling-partner-guide",
+  "bjj-drilling-routines-bjj",
+  "bjj-drilling-vs-rolling",
+  "bjj-partner-drilling-guide"
+ ],
+ "notes": {},
+ "source_sha1": "1a06016e9a200f68957352566f1576138bf1aaa9"
+}

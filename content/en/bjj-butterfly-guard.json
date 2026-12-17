@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "bjj-butterfly-guard",
+ "lang": "en",
+ "title": "BJJ Butterfly Guard: Sweeps, Hooks & Submissions | BJJ App Wiki",
+ "description": "Complete butterfly guard guide for BJJ: arm drag, double underhook sweep, back take and butterfly hook entries. Best for no-gi grapplers.",
+ "noindex": false,
+ "h1": "🦋 Butterfly Guard: Complete System",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Master butterfly guard sweeps, hooks, arm drags and back takes for BJJ and no-gi.</p>"
+   ]
+  },
+  {
+   "heading": "What is Butterfly Guard?",
+   "id": null,
+   "blocks": [
+    "<p>Butterfly guard uses both feet hooked inside the opponent's thighs ('butterfly hooks') while you sit upright in front of them. It's a dynamic guard that excels for sweeping, back takes, and arm drags — especially in no-gi.</p>"
+   ]
+  },
+  {
+   "heading": "Core Butterfly Guard Techniques",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Technique</th><th>Key Entry</th><th>Finish</th></tr><tr><td>Butterfly Sweep</td><td>Underhook + hook lift</td><td>Roll opponent over the hook</td></tr><tr><td>Arm Drag</td><td>Two-on-one, pull elbow</td><td>Take the back</td></tr><tr><td>Double Underhook Sweep</td><td>Both underhooks, posture forward</td><td>Lift and roll to mount</td></tr><tr><td>X-Guard Entry</td><td>Slide under, extend both hooks</td><td>Sweep or leg attack</td></tr><tr><td>Inside Heel Hook (no-gi)</td><td>Butterfly hook → knee reap</td><td>Heel hook finish</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Butterfly Guard in Gi vs No-Gi",
+   "id": null,
+   "blocks": [
+    "<p>Butterfly guard adapts well to both. In gi, you can use sleeve/collar grips to break posture before sweeping. In no-gi, arm drags and front headlock entries are more common. Many elite no-gi grapplers use butterfly as their primary guard.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<p>Don't lay flat — butterfly guard requires a seated, upright posture. Keep your hooks active and changing levels. Grips must connect before attempting sweeps or you'll be passed.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is butterfly guard good for beginners?",
+   "a": "Yes — it's relatively simple, teaches good hip movement, and is applicable in both gi and no-gi. The basic sweep is one of the first guards beginners should learn."
+  },
+  {
+   "q": "What's the best submission from butterfly guard?",
+   "a": "The arm drag to back take leads to the rear naked choke. Direct submissions from butterfly are less common — it's primarily a sweeping and back-take guard."
+  },
+  {
+   "q": "How do I stop someone from passing butterfly guard?",
+   "a": "Constantly adjust your hooks, use the arm drag when they lower their head, and transition to other guards (half guard, single leg X) when pressure gets heavy."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my butterfly guard?",
+   "a": "Maintaining good hip control and constant pressure is key. Use your hooks to control their base and create frames with your forearms to keep them off balance and prevent them from settling into a stable passing position."
+  },
+  {
+   "q": "What are the most common sweeps from butterfly guard?",
+   "a": "The most fundamental sweeps include the 'butterfly sweep' (using your legs to lift and invert them) and the 'sickle sweep' (using one leg to sweep their supporting leg out from under them). Mastering these provides a solid foundation for more advanced variations."
+  },
+  {
+   "q": "How do I transition to other guards from butterfly guard?",
+   "a": "Butterfly guard is excellent for setting up transitions. You can often use the momentum from a sweep attempt or a control point to shift into open guard, half guard, or even a leg entanglement position once you've destabilized your opponent."
+  }
+ ],
+ "videos": [
+  "auf6wEJN8Cg"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "787614fa41f239728fe0b63f7cc25614a0d68e7f"
+}

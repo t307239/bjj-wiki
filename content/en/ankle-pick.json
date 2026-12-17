@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "slug": "ankle-pick",
+ "lang": "en",
+ "title": "Ankle Pick BJJ: White Belt Biomechanical Guide",
+ "description": "Master the Ankle Pick takedown in BJJ. This guide details biomechanics, common errors, drills, and counters for white belts.",
+ "noindex": false,
+ "h1": "Ankle Pick: A White Belt's Biomechanical Guide",
+ "category": [
+  "Takedown"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The Ankle Pick is a takedown initiated from a standing position, aiming to secure a <a href=\"../en/single-leg-takedown.html\">Single Leg</a> and bring your opponent to the mat. White belts often rush this technique, neglecting the crucial setup and weight transfer, leading to inefficiency and potential injury. The key mechanical insight is using your opponent's forward momentum against them while establishing a solid base and controlling their hip.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Stance:</strong> Assume a staggered stance, left foot forward, right foot back, approximately shoulder-width apart.</li><li><strong>Grip:</strong> Secure a collar grip with your left hand and a sleeve grip (right sleeve) with your right hand.</li><li><strong>Initial Pull:</strong> Pull the opponent's right arm forward and slightly to their right, encouraging them to step forward with their left foot.</li><li><strong>Level Change:</strong> As the opponent commits their weight to their left foot, drop your level by bending your knees and sinking your hips below theirs.</li><li><strong>Ankle Grip:</strong> Simultaneously, reach your right hand across your body to grip the opponent's right ankle from the inside, palm facing up, fingers wrapped around the shin.</li><li><strong>Hip Drive:</strong> Drive your left hip forward and slightly left, creating a wedge against the opponent's inner thigh and hip.</li><li><strong>Weight Transfer &amp; Sweep:</strong> Continue driving your hip forward while simultaneously pulling their ankle upwards and slightly backward, initiating a sweep motion that unbalances them to their left side.</li><li><strong>Finish:</strong> As they fall, maintain control of the ankle and follow them to the mat, securing a dominant position like side-control.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>Incorrect Knee Drive:</strong> Driving your right knee directly towards the opponent's right knee can cause a hyperextension injury to your own knee or a ligament tear (ACL/MCL).</li><li><strong>Correct:</strong> Bend both knees deeply, maintaining a neutral spine, and drive your hips forward and slightly left.</li><li><strong>Jerking the Ankle:</strong> Yanking the ankle upward without a proper hip drive can strain your lower back or shoulder, and the opponent can easily pull their leg free.</li><li><strong>Correct:</strong> Use your hip to drive forward and sweep the leg, creating a controlled unbalancing motion.</li><li><strong>Over-reaching for the Ankle:</strong> Stretching your body too far to grab the ankle exposes your base and can lead to you falling forward or losing balance.</li><li><strong>Correct:</strong> Maintain a strong base and use your hip to close the distance before securing the ankle grip.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo Footwork &amp; Level Change:</strong> Practice the staggered stance, level change, and hip drive motion without a partner. 20 reps.</li><li><strong>Shadow Ankle Pick:</strong> Perform the entire technique motion against an imaginary opponent, focusing on grip, level change, hip drive, and ankle reach. 15 reps.</li><li><strong>Partner Resistance (0%):</strong> With a willing partner, practice the grips and initial pull. Partner offers no resistance. 10 reps.</li><li><strong>Partner Resistance (25%):</strong> Partner takes one step forward as you execute the takedown, offering minimal resistance. Focus on timing and hip drive. 20 reps.</li><li><strong>Partner Resistance (50%):</strong> Partner offers moderate resistance, attempting to sprawl or pull their leg away. Focus on securing the ankle and driving through. 30 reps.</li><li><strong>Controlled Sparring (75%):</strong> In a controlled rolling scenario, attempt the Ankle Pick when the opportunity arises, with your partner defending realistically. 5 attempts.</li><li><strong>Live Rolling (90-100%):</strong> Attempt the Ankle Pick during live rolling. Focus on recognizing the setup and executing with proper biomechanics. 5-10 attempts per roll.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li><strong>WHEN TO ATTEMPT:</strong></li><li>When your opponent is posturing up from your guard or half guard and takes a step forward.</li><li>When initiating a clinch and your opponent pushes into you with forward momentum.</li><li>During stand-up exchanges when your opponent attempts a forward-moving strike or step.</li><li><strong>PRIMARY COUNTERS:</strong></li><li><strong>Sprawl:</strong> As the opponent drops for the ankle pick, immediately flatten your hips to the mat, extending your legs backward to prevent them from securing the ankle and driving.</li><li><strong>Pull Guard/Leg Escape:</strong> If the ankle grip is loose, quickly pull your leg back and use your free leg to hook their hip or head and initiate a guard recovery or sweep.</li><li><strong>Whizzer (Overhook):</strong> If the opponent secures the ankle but their upper body is still upright, establish an overhook on their far arm and use it to control their posture and prevent them from driving through.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my lower back hurt when I try to Ankle Pick?",
+   "a": "This pain often stems from an over-reliance on your back muscles to pull the opponent's leg. Instead, focus on dropping your hips low and driving them forward like a wedge. This uses the power of your legs and hips, not your back, to generate the force needed for the sweep."
+  },
+  {
+   "q": "How can I Ankle Pick against a much bigger and stronger opponent?",
+   "a": "Against a larger opponent, timing and commitment are crucial. You must wait for them to offer forward momentum, such as stepping into you. Once they step, initiate your level change and hip drive *simultaneously*. Your goal is to get your hip *underneath* their center of gravity and drive them off balance before they can use their size to resist."
+  },
+  {
+   "q": "When is the best time to attempt an Ankle Pick in a grappling match?",
+   "a": "The ideal time is when your opponent is moving forward, creating their own momentum. This could be when they are stepping in to attack, posturing up from your guard, or even when they are trying to advance position. Avoid attempting it when they are static or moving backward, as you will be working against their natural direction of force."
+  }
+ ],
+ "videos": [
+  "i_oK1AqUAGw"
+ ],
+ "related": [
+  "double-leg-takedown",
+  "single-leg-takedown",
+  "osoto-gari",
+  "harai-goshi",
+  "ippon-seoi-nage",
+  "guard-pass"
+ ],
+ "notes": {},
+ "source_sha1": "e7ccb24941c20e664890301dfd9709313756781f"
+}

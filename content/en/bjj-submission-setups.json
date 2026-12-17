@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "slug": "bjj-submission-setups",
+ "lang": "en",
+ "title": "Submission Setup Concepts | BJJ App Wiki",
+ "description": "BJJ submission setup principles — isolation, angle, posture breaking, and the chain submission concepts that create finishing sequences from any position.",
+ "noindex": false,
+ "h1": "Submission Setup Concepts",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Submissions don't come from single moves — they come from chains. This guide explains the universal setup principles behind every submission category: isolation, angle creation, posture breaking, and the reaction-based follow-up.</p>"
+   ]
+  },
+  {
+   "heading": "The Isolation Principle",
+   "id": null,
+   "blocks": [
+    "<p>Every submission requires isolation of a limb or the neck. Arm isolation (removing the arm from body contact), hip bump for triangle entry, and underhook removal for choke access all apply the same principle. Submissions fail when isolation fails. Practice isolation drills before submission drills.</p>"
+   ]
+  },
+  {
+   "heading": "Angle Creation",
+   "id": null,
+   "blocks": [
+    "<p>Submissions require perpendicular or specific angle relationships between attacker and defender. The armbar requires a 90-degree angle to the arm. The triangle requires a specific hip-to-shoulder relationship. Drilling angle movement before the submission technique builds the positional awareness that makes submissions flow.</p>"
+   ]
+  },
+  {
+   "heading": "Breaking Posture for Submissions",
+   "id": null,
+   "blocks": [
+    "<p>Posture breaking creates the openings for submissions. Breaking posture from guard (collar pull, head pull) removes the defensive space. Breaking posture from mount (cross-collar grip) exposes the neck. Every submission category has a specific posture-breaking entry.</p>"
+   ]
+  },
+  {
+   "heading": "Chained Submissions",
+   "id": null,
+   "blocks": [
+    "<p>The best submission setups are chains: armbar → triangle → omoplata from guard. Kimura → guillotine → single leg from top half guard. The defender's reaction to one threat creates the opening for the next. Drilling chains is more valuable than drilling single submissions.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do my submissions get defended in sparring?",
+   "a": "Usually because isolation failed or angle was wrong before the technique began. The submission was attempted without completing the setup. Drill the setup in isolation before drilling the finish."
+  },
+  {
+   "q": "How do I become more dangerous with submissions?",
+   "a": "Develop chains, not individual techniques. When you finish with an armbar 70% of the time, learn what the 30% do to defend it — that reaction becomes your triangle or kimura entry."
+  },
+  {
+   "q": "Is submission hunting bad for BJJ development?",
+   "a": "Not if done intelligently. Submission hunting that ignores position creates bad habits. Submission hunting from established positions (mount, back, guard) accelerates finishing ability without sacrificing positional development."
+  },
+  {
+   "q": "When I try to set up a submission like an armbar from guard, why does my opponent always seem to escape by pushing my hips away?",
+   "a": "Your opponent is likely escaping because you're not effectively controlling their base and posture. To prevent this, ensure your hips are actively pushing into their hips, creating a strong wedge that limits their ability to shrimp or create space, and keep your knees tight to their back to prevent them from posturing up."
+  },
+  {
+   "q": "How can I successfully set up submissions like a triangle choke when my training partner is much bigger and stronger than me?",
+   "a": "Against a larger opponent, focus on using leverage and controlling their weight distribution. When setting up the triangle, ensure you've broken their posture by pulling their head down and forward, and then use your legs to create a tight, isolating barrier around their neck and one arm, preventing them from easily standing or posturing."
+  },
+  {
+   "q": "I keep getting my submissions countered when I try to set them up from side control, what am I doing wrong biomechanically?",
+   "a": "Your submissions are likely being countered because you're not maintaining proper weight distribution and control of their limbs. When setting up a submission from side control, ensure your chest is heavy on their chest, your hips are low and driving forward, and you're using your arms to control their limbs, preventing them from bridging or creating the space needed to defend."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "bjj-submission-chain-guide",
+  "bjj-submissions-from-guard",
+  "bjj-back-attacks-guide",
+  "bjj-mount-attacks",
+  "bjj-butterfly-submissions",
+  "bjj-dlr-submissions-guide",
+  "bjj-injury-from-submissions",
+  "bjj-no-gi-submissions-guide",
+  "bjj-nogi-submissions",
+  "bjj-position-before-submission"
+ ],
+ "notes": {},
+ "source_sha1": "2885ecc91e9c46d992749a6f5ad49e6992ed9405"
+}

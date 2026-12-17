@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "slug": "bjj-hip-bump-sweep-guide",
+ "lang": "en",
+ "title": "Hip Bump Sweep Guide | BJJ App Wiki",
+ "description": "The BJJ hip bump sweep: setup from closed guard, timing against posturing opponents, follow-up attacks, and combining with kimura and guillotine.",
+ "noindex": false,
+ "h1": "🦻 Hip Bump Sweep Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The hip bump sweep is one of the most fundamental and effective sweeps from closed guard — a quick, explosive movement that converts a defensive closed guard into top position.</p>"
+   ]
+  },
+  {
+   "heading": "What Is the Hip Bump Sweep?",
+   "id": null,
+   "blocks": [
+    "<p>The hip bump sweep is executed from closed guard by sitting up, posting a hand behind you, bumping your hips into the opponent to break their base, and rolling them over. It exploits the moment when they try to post or posture up — creating a pendulum motion that carries their weight.</p>"
+   ]
+  },
+  {
+   "heading": "Entry and Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>Key mechanics: open your guard when they posture, place one hand on the mat behind and to the side, use the other hand on their shoulder or tricep, explode your hips up into their chest while pulling them forward, and swing your leg to carry the momentum of the sweep. The hip bump is a reaction technique — time it when they push back.</p>"
+   ]
+  },
+  {
+   "heading": "Timing the Hip Bump",
+   "id": null,
+   "blocks": [
+    "<p>The hip bump works best when the opponent is actively posturing upward. Their upward force combined with your forward drive creates a pendulum that is almost impossible to resist. If they lean forward (into you), the hip bump does not work — switch to a different attack like the triangle.</p>"
+   ]
+  },
+  {
+   "heading": "Follow-Up Attacks",
+   "id": null,
+   "blocks": [
+    "<p>If the hip bump sweep is defended: they will grab your arm or base out — immediately transition to kimura (grab their wrist, figure-four their arm, attack the shoulder), guillotine (if they dive their head), or triangle (if they post both arms). These three attacks form a classic combo from closed guard.</p>"
+   ]
+  },
+  {
+   "heading": "Hip Bump Sweep Combinations",
+   "id": null,
+   "blocks": [
+    "<p>The hip bump-kimura combination is one of the most reliable attacking systems in BJJ: attempt hip bump sweep → they post their arm → lock kimura → if they defend kimura, back to hip bump → if they roll to defend, follow to top. This loop applies constant pressure and forces mistakes.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What belt level is the hip bump sweep taught at?",
+   "a": "The hip bump sweep is a white and blue belt fundamental. It is one of the first sweeps taught because the mechanics are simple, the timing is intuitive, and it builds the habit of attacking rather than just holding closed guard."
+  },
+  {
+   "q": "Why doesn't my hip bump sweep work against bigger opponents?",
+   "a": "Two common issues: (1) You are initiating from closed guard without opening first — you need to sit up to get elevation, (2) Wrong timing — if they are leaning into you, the hip bump fails. Wait for them to posture, then explode. Grip positioning also matters greatly."
+  },
+  {
+   "q": "Can the hip bump sweep be used in no-gi?",
+   "a": "Yes, the hip bump is highly effective in no-gi. Without gi grips, rely on underhook and collar tie control instead. The hip bump-guillotine combination is particularly effective in no-gi because the guillotine threat from guard is very real without gi friction."
+  },
+  {
+   "q": "I'm struggling to generate power for the 🦻 Hip Bump Sweep, it feels like I'm just pushing with my arms, what am I doing wrong?",
+   "a": "To generate power for the 🦻 Hip Bump Sweep, you must initiate the movement from your hips and core, not your arms. Drive your hips upwards and towards your opponent's chest by extending your legs and arching your back, creating a fulcrum with your shoulder against their hip."
+  },
+  {
+   "q": "How can I effectively use the 🦻 Hip Bump Sweep against a much bigger and heavier opponent who seems to just flatten me out?",
+   "a": "Against a larger opponent for the 🦻 Hip Bump Sweep, focus on creating space by bridging your hips high and driving them into their sternum, using your legs to push off the mat. Simultaneously, use your shoulder as a strong pivot point against their hip, and actively pull their arm across your body to disrupt their base and off-balance them."
+  },
+  {
+   "q": "My opponent keeps stuffing my 🦻 Hip Bump Sweep attempt by staying too tight and not giving me any room, what's the key to breaking their posture for this sweep?",
+   "a": "To break their posture for the 🦻 Hip Bump Sweep, focus on creating a strong connection with your chest to their chest and using your forearm to control their near-side arm, pulling it across your body. This connection allows you to use your hips to drive upwards and create the necessary angle and space to execute the sweep effectively."
+  },
+  {
+   "q": "What is the main goal of the hip bump sweep?",
+   "a": "The primary goal of the hip bump sweep is to use your hips to create an angle and unbalance your opponent, allowing you to generate momentum and sweep them to a dominant position."
+  },
+  {
+   "q": "How do I generate enough power for the hip bump sweep?",
+   "a": "Power comes from driving your hips upwards and outwards, combined with a strong push from your feet on the mat. Think of it like a powerful bridge or a strong thrust from your core."
+  },
+  {
+   "q": "What if my opponent bases out or counters my hip bump?",
+   "a": "If your opponent bases out, you might need to adjust your angle or add a slight twist to your hip bump. Sometimes, a failed hip bump can transition into other sweeps or submissions if you maintain good control."
+  }
+ ],
+ "videos": [
+  "86eSdQYSjxA"
+ ],
+ "related": [
+  "bjj-submission-chain-guide",
+  "bjj-back-attacks-guide",
+  "bjj-guard-types-guide",
+  "bjj-passing-styles-guide",
+  "bjj-injury-prevention",
+  "balloon-sweep",
+  "bjj-balloon-sweep-bjj",
+  "bjj-butterfly-sweep-guide",
+  "bjj-butterfly-sweep-mechanics",
+  "bjj-deep-half-sweep-system",
+  "bjj-dlr-sweeps-guide"
+ ],
+ "notes": {},
+ "source_sha1": "2b8191a360cde73ad7f66efbb04e9f74fa914125"
+}

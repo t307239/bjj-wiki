@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "bjj-upa-escape-guide",
+ "lang": "en",
+ "title": "Upa (Bridge and Roll): BJJ Mount Escape",
+ "description": "Upa mount escape — bridge and roll mechanics, trapping their arm, timing against weight shifts, and chaining with elbow escape.",
+ "noindex": false,
+ "h1": "Upa (Bridge and Roll): BJJ Mount Escape",
+ "category": [],
+ "difficulty": {
+  "belt": "white",
+  "stars": 2,
+  "label": "Beginner"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The upa (bridge and roll) is the most explosive mount escape in BJJ. By trapping one of their limbs and bridging your hips explosively, you create a momentum roll that removes them from mount and puts you on top.</p>"
+   ]
+  },
+  {
+   "heading": "Upa Mechanics",
+   "id": null,
+   "blocks": [
+    "<p>The upa works by creating a connected lever: trapping their arm and foot on the same side, then bridging explosively to roll them over that trapped side.</p>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Upa",
+   "id": null,
+   "blocks": [
+    "<ol><li>Trap their arm (same side as you'll roll toward) — grab their wrist and pull it to your chest</li><li>Trap their foot with your ankle (hook your ankle around their ankle)</li><li>Lift your hips explosively and bridge toward the trapped arm side</li><li>Their trapped arm prevents them from posting to stop the roll</li><li>Complete the roll to end in their guard</li></ol>",
+    "<p><strong>💡 Pro Tip:</strong> The upa is a speed move — commit fully. A weak bridge is the most common failure. Drive your hips as high as possible and throw your body into the roll.</p>"
+   ]
+  },
+  {
+   "heading": "Arm Trap Details",
+   "id": null,
+   "blocks": [
+    "<p>The arm trap is critical. Pull their arm tight to your chest with both hands. If they can post that arm, the roll fails. Keep it glued to your body.</p>"
+   ]
+  },
+  {
+   "heading": "Foot Trap Details",
+   "id": null,
+   "blocks": [
+    "<p>The foot trap prevents them from stepping to base. Hook your ankle around their ankle, creating a connection. Without the foot trap, they step and stabilize.</p>"
+   ]
+  },
+  {
+   "heading": "Against High Mount",
+   "id": null,
+   "blocks": [
+    "<p>With high mount, the upa is more difficult because they are heavier on your chest. Use a bump to shift their weight back before executing the bridge.</p>"
+   ]
+  },
+  {
+   "heading": "Upa vs Elbow Escape",
+   "id": null,
+   "blocks": [
+    "<p>Use the upa when they load weight forward or when you can trap the arm. Use the elbow escape when they sit back in base. The two escapes complement each other perfectly.</p>",
+    "<p>See also: <a href=\"bjj-elbow-escape-guide.html\">Elbow Escape Guide</a>, <a href=\"bjj-mount-escape-system.html\">Mount Escape System</a>, <a href=\"bjj-mount-escapes-guide.html\">Mount Escapes</a></p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Upa Escape Guide?",
+   "a": "Most practitioners develop functional competency with Upa Escape Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Upa Escape Guide effective for beginners?",
+   "a": "Yes. Upa Escape Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Upa Escape Guide?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Upa Escape Guide?",
+   "a": "BJJ is a linked system. Upa Escape Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "What is the main goal of the Upa escape in BJJ?",
+   "a": "The primary goal of the Upa is to create space and off-balance your opponent from the mount position, allowing you to either escape to guard or reverse their position."
+  },
+  {
+   "q": "When is the Upa most effective?",
+   "a": "The Upa is most effective when your opponent is postured up slightly and you can get your hips underneath them. It's less effective if they are completely flattened out or have very tight control."
+  },
+  {
+   "q": "What are common mistakes when performing the Upa?",
+   "a": "Common mistakes include not bridging hard enough, not rolling to the correct side, or failing to bring your legs back to guard quickly enough after the roll."
+  },
+  {
+   "q": "When I try to Upa (Bridge and Roll) from mount, my opponent just stays on top of me, what am I doing wrong biomechanically?",
+   "a": "You're likely not creating enough leverage. Ensure your hips are driving upwards and forwards, simultaneously tucking your chin to your chest to protect your neck and create a fulcrum. Your shoulders should be pressing into the mat to generate the initial upward force."
+  },
+  {
+   "q": "How can I effectively Upa (Bridge and Roll) from mount if my opponent is significantly larger and heavier than me?",
+   "a": "Against a larger opponent, focus on timing and precision. Initiate the Upa as they are shifting their weight forward or attempting to secure a deeper control, using your legs to create a strong base and driving your hips explosively upwards. The key is to catch them slightly off-balance, making their weight less of a factor."
+  },
+  {
+   "q": "Why does my back hurt when I attempt the Upa (Bridge and Roll) from mount, and how can I avoid this?",
+   "a": "Back pain often occurs from hyperextension or improper spinal alignment during the bridge. To avoid this, maintain a neutral spine by engaging your core and tucking your chin, driving your hips up from the posterior chain (glutes and hamstrings) rather than just arching your lower back. Think of it as a powerful hip thrust."
+  }
+ ],
+ "videos": [
+  "RiIBK-moBdE"
+ ],
+ "related": [],
+ "notes": {},
+ "source_sha1": "459520e176eeb5df60377c504f82e27d1940d3e8"
+}

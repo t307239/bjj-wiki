@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "knee-on-belly",
+ "lang": "en",
+ "title": "Knee on Belly BJJ: White Belt Biomechanical Guide",
+ "description": "Master Knee on Belly in BJJ. A biomechanically precise guide for white belts, covering execution, injury prevention, drills, and counters.",
+ "noindex": false,
+ "h1": "Knee on Belly: A White Belt's Biomechanical Blueprint",
+ "category": [
+  "Position"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Knee on Belly is a dominant positional advantage achieved from <a href=\"../en/side-control.html\">Side Control</a>, aiming to pin the opponent's torso with your knee.</p>",
+    "<p>White belts often struggle by placing too much weight on the knee or losing base, leading to ineffective pressure and submission opportunities.</p>",
+    "<p>The core principle is creating a stable tripod with your supporting foot, knee, and hand, while driving your hips forward for maximum control.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From side control, establish a strong cross-collar grip with your right hand and a sleeve grip with your left hand.</li><li>Shift your weight onto your left foot, lifting your hips slightly off the mat.</li><li>Drive your right knee forward, aiming to place it directly onto the opponent's sternum or upper abdomen.</li><li>Simultaneously, bring your left hand to the mat, shoulder-width apart from your right knee, forming a wide base.</li><li>Your right shin should be perpendicular to the opponent's torso, and your left foot should be flat on the mat, toes pointed slightly forward.</li><li>Drive your hips down and forward, compressing the opponent's chest and diaphragm with your knee.</li><li>Maintain pressure by keeping your supporting left foot and left hand firmly planted, creating a stable tripod.</li><li>Keep your head up and look at the opponent's hip to maintain balance and awareness.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Placing the knee directly on the opponent's hip bone and applying downward pressure: This can cause direct impact trauma to the hip joint and surrounding ligaments, potentially leading to contusions or sprains. The correct alternative is to place the knee on the sternum or upper abdomen, distributing weight across the torso.</li><li>Resting the entire body weight on the knee without a stable base: This can lead to hyperextension of the knee joint or direct pressure on the patella, risking cartilage damage or ligament strain. The correct alternative is to maintain a tripod base with the supporting foot and hand, driving hips forward.</li><li>Forcing the knee into the opponent's groin area: This is a dangerous and potentially injurious move that can cause severe pain and internal damage. The correct alternative is to keep the knee placement on the sternum or upper abdomen.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drilling: Practice the weight shift and knee placement motion without a partner. Focus on smooth transitions and maintaining a stable base. (50 reps)</li><li>Static partner drilling (0% resistance): Partner lies flat. Practice achieving Knee on Belly and holding for 10 seconds. (20 reps)</li><li>Static partner drilling (25% resistance): Partner gently resists. Focus on maintaining pressure and base as they try to bridge. (20 reps)</li><li>Dynamic partner drilling (50% resistance): Partner offers mild resistance. Practice transitioning into Knee on Belly from side control and holding for 15 seconds. (15 reps)</li><li>Dynamic partner drilling (75% resistance): Partner actively tries to escape. Focus on maintaining control and adjusting pressure. (15 reps)</li><li>Live rolling (90% resistance): Integrate Knee on Belly into rolling. Aim to achieve and maintain the position for at least 20 seconds. (5 rounds)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When the opponent is flat on their back from side control and you have good hip control.</li><li>When the opponent attempts to bridge or shrimp out of side control, and you can transition to Knee on Belly to flatten them.</li><li>When you have established a dominant side control position with strong grips and wish to apply forward pressure.</li><li>PRIMARY COUNTERS:</li><li>Hip Escape (Shrimping): As the knee comes to the belly, the opponent explosively shrimps their hips away, creating space to bring their knee inside and establish guard. This requires timing and explosive hip movement.</li><li>Bridge and Roll: The opponent bridges upwards, lifting their hips and shoulders, then rolls to their side to escape the pressure. This is often initiated as the knee is placed, catching the attacker off balance.</li><li>Re-guarding with the Knee: If the opponent tries to bring their knee inside, you can use your supporting foot to push their knee away and maintain your base, transitioning to a more dominant position like mount or continuing to apply pressure.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my knee hurt when I do Knee on Belly?",
+   "a": "Your knee likely hurts because you are placing excessive direct pressure on the kneecap or the opponent's hip bone. The correct biomechanical approach is to distribute your weight across your supporting foot, hand, and the opponent's torso. Ensure your knee is on the sternum or upper abdomen, and your hips are driven forward, not directly down onto the knee itself."
+  },
+  {
+   "q": "How do I maintain Knee on Belly against a much larger opponent?",
+   "a": "Against a larger opponent, focus on hip pressure and creating a tight base rather than raw strength. Drive your hips forward and down, using your core to maintain contact. Your supporting foot and hand must be wide and firmly planted to prevent them from using their weight to flatten you. Use your grips to control their posture and prevent them from creating space."
+  },
+  {
+   "q": "When is the best time to transition from Side Control to Knee on Belly?",
+   "a": "The optimal time to transition is when the opponent is relatively flat on their back and their hips are not actively bridging or shrimping. If they are actively trying to escape, their movement can create an opening for you to transition. Look for moments of slight stillness or when their posture is compromised, allowing you to step your knee onto their torso."
+  }
+ ],
+ "videos": [
+  "lHkceQiUUcI"
+ ],
+ "related": [
+  "mount",
+  "back-mount",
+  "side-control",
+  "north-south",
+  "s-mount",
+  "guard-pass",
+  "pressure-pass"
+ ],
+ "notes": {},
+ "source_sha1": "7524622ce307c4578697aa23cf2db05e52935304"
+}

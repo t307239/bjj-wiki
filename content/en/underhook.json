@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "underhook",
+ "lang": "en",
+ "title": "BJJ Underhook: White Belt Biomechanics Guide",
+ "description": "Master the BJJ Underhook with precise biomechanical instructions for white belts. Learn grips, weight transfer, and injury prevention for this crucial position.",
+ "noindex": false,
+ "h1": "The BJJ Underhook: A White Belt's Biomechanical Blueprint",
+ "category": [
+  "Position"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>The underhook is a fundamental positional control, typically established from guard or during transitions. It allows you to disrupt your opponent's base and create offensive opportunities.</p>",
+    "<p>White belts often fail by using excessive, uncoordinated force rather than precise leverage. This leads to wasted energy and predictable movements, making them vulnerable.</p>",
+    "<p>The key insight is to use your shoulder and hip to create a strong, stable frame, driving the opponent's weight onto their own base, not yours.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>From closed guard, secure a standard collar grip with your right hand and a sleeve grip with your left hand on the opponent's left arm.</li><li>Lower your hips slightly, ensuring your pelvis is directly beneath the opponent's hips, creating a stable base.</li><li>Drive your right shoulder into the opponent's left shoulder joint, creating a wedge.</li><li>Simultaneously, extend your left arm, placing your forearm flat against the opponent's upper chest, just below the collarbone.</li><li>Rotate your torso slightly to your right, turning your hips into the opponent's left side.</li><li>Shift your weight forward and slightly to your left, creating a diagonal line of pressure through your shoulder and forearm.</li><li>Maintain a strong frame with your left arm, preventing the opponent from posturing up or creating space.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Attempting to \"muscle\" the underhook by arching your back and pulling with your arms: This places extreme, uncontrolled stress on the lumbar spine ligaments, risking strains or disc herniation. Instead, drive with your shoulder and hips, maintaining a neutral spine.</li><li>Overextending your elbow on the framing arm while the opponent is postured: This can lead to hyperextension injuries of the elbow joint, potentially damaging the ulnar collateral ligament. Instead, maintain a slight bend in your elbow and use your shoulder for the primary frame.</li><li>Rotating your hips too aggressively without proper base, leading to a loss of connection: This can cause your hips to become exposed, risking sweeps or positional disadvantages. Instead, ensure your hips are always connected and driving into the opponent's base before rotating.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li><strong>Solo drilling:</strong> Practice the hip and shoulder drive motion without a partner for 20 repetitions per side.</li><li><strong>Partner drilling (no resistance):</strong> With a partner lying down, practice establishing the underhook, focusing on exact grip placement and body angles for 10 repetitions per side.</li><li><strong>Partner drilling (light resistance):</strong> Have your partner offer minimal resistance as you secure the underhook, focusing on maintaining the frame for 15 repetitions per side.</li><li><strong>Transition drilling:</strong> Practice entering the underhook from a closed guard break scenario, focusing on the timing of the hip and shoulder drive for 10 repetitions per side.</li><li><strong>Positional sparring (light):</strong> Implement the underhook during positional sparring from guard, aiming to secure it 5 times per round.</li><li><strong>Live rolling:</strong> Attempt to utilize the underhook during live rolling, focusing on maintaining the position and transitioning to offensive attacks for 1-2 rounds.</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When your opponent attempts a guard pass and their weight is forward, creating an opening on their side.</li><li>When you are in closed guard and want to create space for sweeps like the hip bump or scissor sweep.</li><li>During transitions, such as when escaping side control or moving from turtle position.</li><li>PRIMARY COUNTERS:</li><li><strong>Opposite Side Underhook:</strong> If your opponent secures an underhook on your other side, immediately establish your own underhook on that side to neutralize their pressure and regain balance.</li><li><strong>Slipping the Head:</strong> If your opponent drives hard with their shoulder, quickly slip your head to the outside and use your arms to create frames, preventing them from collapsing your posture.</li><li><strong>Creating Space with Hip Escape:</strong> If your opponent is heavily pressuring with an underhook, perform a hip escape to the opposite side of their underhook, creating space to re-establish your base or transition to a different guard.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my shoulder blade hurt when I try to get an underhook from guard?",
+   "a": "This pain often occurs when you're trying to force the underhook with just your arm strength, leading to excessive internal rotation and scapular strain. Instead, focus on driving your shoulder into their upper back and using your hip to create leverage, keeping your shoulder blade in a stable, neutral position."
+  },
+  {
+   "q": "How do I get an underhook against a much bigger opponent when they are in my guard?",
+   "a": "Against a larger opponent, brute force won't work. Prioritize using your legs to control their hips and create angles. As they try to pass, wait for them to lean forward, then use a sharp hip thrust and drive your shoulder into their upper torso, simultaneously framing with your forearm to secure the underhook."
+  },
+  {
+   "q": "Should I always try to get a deep underhook immediately?",
+   "a": "Not always. A shallow underhook is often sufficient to disrupt your opponent's balance and create opportunities for sweeps or transitions. Focus on securing the underhook with proper body mechanics first, and then work to deepen it if the situation allows, rather than rushing and exposing yourself."
+  }
+ ],
+ "videos": [],
+ "related": [
+  "mount",
+  "back-mount",
+  "side-control",
+  "north-south",
+  "knee-on-belly",
+  "closed-guard",
+  "guard-pass",
+  "hip-bump-sweep"
+ ],
+ "notes": {},
+ "source_sha1": "babefe999525f8dd276652987ba120fdff2ad21e"
+}

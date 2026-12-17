@@ -1,0 +1,133 @@
+{
+ "schema": 1,
+ "slug": "bjj-points-scoring-strategy",
+ "lang": "en",
+ "title": "Points Scoring Strategy | BJJ App Wiki",
+ "description": "BJJ points strategy: scoring positions, advantages, stalling rules, and advantages.",
+ "noindex": false,
+ "h1": "Points Scoring Strategy",
+ "category": [],
+ "difficulty": {
+  "belt": "blue",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers all aspects of points scoring strategy in Brazilian Jiu-Jitsu.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Understanding fundamentals and advanced principles</li><li>Practical applications in training and competition</li><li>Progressive development and skill building</li><li>Integration with other BJJ systems</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Recommendations",
+   "id": null,
+   "blocks": [
+    "<p>Consistent practice of these techniques will develop your skills and improve your overall BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Further Reading",
+   "id": null,
+   "blocks": [
+    "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Points Scoring Strategy",
+   "id": null,
+   "blocks": [
+    "<h3>Rushing the Setup</h3>",
+    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
+    "<h3>Using Strength Over <strong>Technique</strong></h3>",
+    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
+    "<h3>Skipping <strong>Drilling</strong></h3>",
+    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
+    "<h3>Ignoring Defensive Reactions</h3>",
+    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
+   ]
+  },
+  {
+   "heading": "Training Tips for Points Scoring Strategy",
+   "id": null,
+   "blocks": [
+    "<h3>Shadow Drill at Full Speed</h3>",
+    "<p>Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>",
+    "<h3>Use a Skilled Partner</h3>",
+    "<p>Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>",
+    "<h3>Isolate Weak Phases</h3>",
+    "<p>Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>",
+    "<h3>Compete in Tournaments</h3>",
+    "<p>Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Points Scoring Strategy?",
+   "a": "Most practitioners develop functional competency with Points Scoring Strategy within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Points Scoring Strategy effective for beginners?",
+   "a": "Yes. Points Scoring Strategy is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Points Scoring Strategy?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Points Scoring Strategy?",
+   "a": "BJJ is a linked system. Points Scoring Strategy flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "How do I maximize my points without getting submitted?",
+   "a": "Focus on securing dominant positions and transitioning smoothly. Prioritize control over flashy submissions if you're ahead on points. Always be aware of your opponent's escape and counter-attack opportunities."
+  },
+  {
+   "q": "What's the best way to score points when I'm losing?",
+   "a": "Be aggressive and look for high-percentage sweeps or takedowns. Don't be afraid to take calculated risks, but ensure you have a follow-up plan. Sometimes a quick submission attempt can force your opponent into a defensive posture, opening up scoring opportunities."
+  },
+  {
+   "q": "How important is positional control versus active submission attempts for points?",
+   "a": "Both are crucial and often intertwined. Positional control earns points and dictates the pace, while active submission attempts can lead to immediate points or force your opponent to defend, creating openings for positional advancement or sweeps. The strategy depends on the match situation and your opponent's strengths."
+  },
+  {
+   "q": "As a complete beginner, how can I effectively score points from guard by focusing on the opponent's leg and hip movement?",
+   "a": "To score points from guard, focus on establishing a strong hip connection by driving your hips into your opponent's hips, creating an unstable base. Use your legs to control their knee line and then use your top leg to hook behind their far knee while simultaneously pulling their hip towards you with your arm to initiate a sweep."
+  },
+  {
+   "q": "When I'm trying to pass the guard and get side control, why do I keep getting swept, and how can I use my opponent's body weight against them to score?",
+   "a": "When passing guard, maintain a low center of gravity by keeping your chest pressed into your opponent's chest and your hips low to the mat, preventing them from using your weight to generate leverage for a sweep. To score, instead of fighting their hips directly, use your shoulder to drive into their hip socket while simultaneously posting your foot on their hip to create space and break their base for the pass."
+  },
+  {
+   "q": "I'm struggling to maintain control during a mount position and often lose it, how can I use the opponent's upper body to secure points and prevent them from escaping?",
+   "a": "To maintain mount and score, drive your knees deep into your opponent's armpits, creating a tight base and preventing them from bridging. Use your chest to apply downward pressure on their sternum, and keep your hips low and heavy, making it difficult for them to create any upward momentum for an escape."
+  }
+ ],
+ "videos": [
+  "hkYICojhZws"
+ ],
+ "related": [
+  "bjj-absolute-division-bjj",
+  "bjj-absolute-division-strategy",
+  "bjj-adcc-rules-strategy",
+  "bjj-setup-principles-bjj",
+  "bjj-coaching-principles",
+  "bjj-points-strategy-guide",
+  "bjj-points-strategy",
+  "bjj-points-scoring-guide",
+  "bjj-tournament-strategy",
+  "bjj-competition-strategy",
+  "bjj-winning-on-points"
+ ],
+ "notes": {},
+ "source_sha1": "82ab7a46e91b1fe3033b54d65f9b616fe98a1c50"
+}

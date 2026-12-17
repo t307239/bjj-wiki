@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "bjj-rubber-guard",
+ "lang": "en",
+ "title": "BJJ Rubber Guard: Complete Guide to the Gogoplata System | BJJ App Wiki",
+ "description": "Learn BJJ rubber guard: missions, new york, gogoplata and Eddie Bravo system basics.",
+ "noindex": false,
+ "h1": "🪢 BJJ Rubber Guard Guide",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Advanced"
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Missions, New York, Gogoplata and the Eddie Bravo system explained.</p>"
+   ]
+  },
+  {
+   "heading": "What is the Rubber Guard?",
+   "id": null,
+   "blocks": [
+    "<p>The rubber guard is an advanced guard system developed by Eddie Bravo. It requires significant hip flexibility but rewards practitioners with powerful submission chains and back-take opportunities.</p>"
+   ]
+  },
+  {
+   "heading": "Rubber Guard Positions",
+   "id": null,
+   "blocks": [
+    "<table><tr><th>Position</th><th>Description</th><th>Next Move</th></tr><tr><td>Mission Control</td><td>Leg hooked behind neck, arm controlled</td><td>Transition to New York</td></tr><tr><td>New York</td><td>Leg behind neck, double wrist control</td><td>Omoplata or chill dog</td></tr><tr><td>Chill Dog</td><td>Leg behind neck, underhook control</td><td>Gogoplata setup</td></tr><tr><td>Gogoplata</td><td>Shin across throat submission</td><td>Finish or sweep</td></tr></table>"
+   ]
+  },
+  {
+   "heading": "Flexibility Requirements",
+   "id": null,
+   "blocks": [
+    "<ul><li>Hip flexor mobility for leg-over-shoulder position</li><li>Hamstring flexibility to hold the position under pressure</li><li>Core strength to maintain the curl throughout</li></ul>",
+    "<p><strong>💡 Pro Tip:</strong> Practice holding mission control with a partner before attempting the full chain. Flexibility comes before technique here.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes in Rubber Guard",
+   "id": null,
+   "blocks": [
+    "<h3>Losing Hip Position</h3>",
+    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
+    "<h3>Neglecting Grip Fighting</h3>",
+    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
+    "<h3>Telegraphing Attacks</h3>",
+    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
+    "<h3>Ignoring Posture Breaking</h3>",
+    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What flexibility do I need for rubber guard?",
+   "a": "Good hip flexor mobility and hamstring flexibility are essential. Most practitioners need 3-6 months of consistent stretching before rubber guard becomes comfortable."
+  },
+  {
+   "q": "What is \"Mission Control\" in rubber guard?",
+   "a": "Mission Control is the first position in the rubber guard system — you control one of your opponent's arms while your leg is hooked behind their neck, limiting their posture options."
+  },
+  {
+   "q": "Is rubber guard effective in competition?",
+   "a": "Yes, particularly in no-gi and submission-only formats. It's less common in gi BJJ but still effective when you have the flexibility to maintain it."
+  },
+  {
+   "q": "What is the main goal of Rubber Guard?",
+   "a": "The primary goal of Rubber Guard is to control your opponent's posture and prevent them from posturing up, creating opportunities for submissions like triangles and omoplatas. It's a control-oriented system that aims to dominate from the guard."
+  },
+  {
+   "q": "How do I prevent my opponent from passing my guard when in Rubber Guard?",
+   "a": "Rubber Guard excels at preventing passes by trapping limbs and controlling distance. Focus on maintaining tight grips, using your legs to off-balance and create frames, and being ready to transition to sweeps or submissions if they commit to a pass."
+  },
+  {
+   "q": "What are the common submissions from Rubber Guard?",
+   "a": "The most common submissions from Rubber Guard include the triangle choke, omoplata, and armbar. These submissions are often set up by the control and positional advantage gained through the Rubber Guard system."
+  }
+ ],
+ "videos": [
+  "Fc6XSyk79uU"
+ ],
+ "related": [
+  "50-50-guard",
+  "best-bjj-ear-guards",
+  "best-bjj-guards",
+  "best-bjj-mouthguard",
+  "best-bjj-rash-guard",
+  "bjj-50-50-guard-guide"
+ ],
+ "notes": {},
+ "source_sha1": "1ed661144f8d61e935ba510d900219f6495371da"
+}

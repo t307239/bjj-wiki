@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "deep-half-guard",
+ "lang": "en",
+ "title": "Deep Half Guard BJJ: White Belt Biomechanics",
+ "description": "Master Deep Half Guard with this biomechanically precise guide for white belts. Learn grips, execution, and common pitfalls to avoid injury.",
+ "noindex": false,
+ "h1": "Deep Half Guard: A White Belt's Biomechanical Guide",
+ "category": [
+  "Guard"
+ ],
+ "difficulty": {
+  "belt": "white",
+  "stars": null,
+  "label": null
+ },
+ "sections": [
+  {
+   "heading": null,
+   "id": null,
+   "blocks": [
+    "<p>Deep <a href=\"../en/half-guard.html\">Half Guard</a> starts from being controlled in side control or mount, aiming to invert and control the opponent's leg. White belts often struggle by overextending or failing to create a strong base, leading to escapes or submission. The key insight is to use your body like a wedge, driving your hip into their thigh to create space and leverage.</p>"
+   ]
+  },
+  {
+   "heading": "Grips & Mechanics",
+   "id": null,
+   "blocks": [
+    "<ol><li>Grip opponent's far ankle with your near hand (e.g., left hand grips opponent's right ankle).</li><li>Secure opponent's pant leg just above the knee with your far hand (e.g., right hand grips opponent's right pant leg).</li><li>Drive your near hip (left hip) into the opponent's thigh, creating a strong wedge. Your pelvis should be angled slightly towards the opponent's head.</li><li>Tuck your chin to your chest, creating a strong neck base and preventing them from posturing up.</li><li>Begin to slide your bottom leg (left leg) up the opponent's body, aiming to get your knee inside their thigh line.</li><li>Simultaneously, use your grips to pull their ankle towards you while pushing their knee away with your hips.</li><li>This creates an off-balancing effect, preparing you for sweeps or transitions. Maintain a tight connection with your hip on their thigh.</li><li>Rotate your hips to face the opponent more directly, driving your shoulder into their hip crease. This is the 'deep' position.</li></ol>"
+   ]
+  },
+  {
+   "heading": "⚠️ White Belt Warnings",
+   "id": null,
+   "blocks": [
+    "<ul><li>Extending your legs straight out to 'push' the opponent: This hyperextends your knee joint, risking ACL or meniscus tears. Instead, keep your knees bent and use your hips to drive.</li><li>Arching your back excessively to create space: This can strain your lumbar spine and make you vulnerable to stack passes. Instead, use your hip drive and shoulder pressure to create the wedge.</li><li>Releasing your ankle grip prematurely: This allows the opponent to easily step out or maintain control. Instead, maintain a strong grip until your leg is securely inside their thigh.</li></ul>"
+   ]
+  },
+  {
+   "heading": "Drill Progressions",
+   "id": null,
+   "blocks": [
+    "<ol><li>Solo drill: Practice the hip drive and ankle grip motion 20 times per side. (0% resistance)</li><li>Partner drill (no resistance): From a controlled side-by-side position, practice establishing the deep half guard grips and hip wedge. 10 repetitions per side. (0% resistance)</li><li>Partner drill (light resistance): Partner remains static. Focus on the hip drive and leg insertion. 10 repetitions per side. (25% resistance)</li><li>Partner drill (light resistance): Partner offers slight resistance to your leg insertion. Focus on maintaining the hip wedge. 10 repetitions per side. (50% resistance)</li><li>Transition drill: From deep half guard, attempt a sweep (e.g., elevator sweep) and then transition to a dominant position. Partner offers light resistance. 5 repetitions per side. (75% resistance)</li><li>Live rolling: Implement deep half guard during sparring, focusing on establishing the position and attempting sweeps. 3 rounds. (100% resistance)</li></ol>"
+   ]
+  },
+  {
+   "heading": "When to Use & Counters",
+   "id": null,
+   "blocks": [
+    "<ul><li>WHEN TO ATTEMPT:</li><li>When the opponent settles into a heavy side control, crushing your hips.</li><li>When the opponent attempts a knee-slice pass and their knee is close to your body.</li><li>When you feel your opponent's weight is distributed forward, creating an opportunity to invert.</li><li>PRIMARY COUNTERS:</li><li>Opponent drives their knee into your hip: Create a strong frame with your forearm between their knee and your hip, then attempt to shrimp out and re-establish guard.</li><li>Opponent attempts a stack pass: Drive your hips forward and use your shoulder to push into their hip crease, preventing them from collapsing your base.</li><li>Opponent steps their leg over your head: Immediately transition to a leg entanglement like a 50/50 guard or attempt to regain full guard by shrimping and bringing your knees to your chest.</li></ul>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does my hip hurt when I try to get into Deep Half Guard?",
+   "a": "Your hip might be hurting because you're not properly wedging your pelvis into the opponent's thigh. Instead of just pushing, actively drive your hip bone into their upper thigh with a slight upward angle. This creates a stable fulcrum and distributes the pressure more biomechanically, reducing direct strain on your hip joint."
+  },
+  {
+   "q": "How do I use Deep Half Guard against a much bigger opponent?",
+   "a": "Against a larger opponent, focus on your hip and ankle connection. Use your smaller frame to get 'under' their weight by driving your hip into their thigh and securing a tight ankle grip. Your goal is to use their own weight against them, making them feel off-balanced rather than trying to overpower them directly. Focus on creating that wedge and pulling their ankle towards your hip."
+  },
+  {
+   "q": "When is the best time to transition from Deep Half Guard to a sweep or submission?",
+   "a": "The optimal time is when you feel the opponent's weight shift forward as they try to maintain balance or pass. This is when your hip wedge is most effective. As they lean in, use your ankle grip to pull them forward and your hip drive to push their base out from under them, creating the angle for a sweep. If they defend poorly, look for opportunities to isolate a leg for a <a href=\"../en/heel-hook.html\">Heel Hook</a>."
+  }
+ ],
+ "videos": [
+  "idxIDIxS99Q"
+ ],
+ "related": [
+  "closed-guard",
+  "open-guard",
+  "half-guard",
+  "spider-guard",
+  "de-la-riva-guard",
+  "guard-pass",
+  "ankle-lock"
+ ],
+ "notes": {},
+ "source_sha1": "7fccaeeace490ce7fea209ef5e62ea8261e3f635"
+}

@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "bjj-hip-control-leg-locks",
+ "lang": "en",
+ "title": "Hip Control for Leg Locks",
+ "description": "Hip control mechanics essential for leg lock success and safety",
+ "noindex": false,
+ "h1": "Hip Control for Leg Locks",
+ "category": [],
+ "difficulty": {
+  "belt": "purple",
+  "stars": 3,
+  "label": "Intermediate"
+ },
+ "sections": [
+  {
+   "heading": "Overview",
+   "id": null,
+   "blocks": [
+    "<p>This comprehensive guide covers hip control for leg locks. Learn the mechanics, common mistakes, and advanced variations to improve your BJJ game.</p>"
+   ]
+  },
+  {
+   "heading": "Key Concepts",
+   "id": null,
+   "blocks": [
+    "<ul><li>Fundamental positioning and control</li><li>Grip variations and pressure points</li><li>Transition strategies</li><li>Defense and counter-techniques</li></ul>"
+   ]
+  },
+  {
+   "heading": "Step-by-Step Guide",
+   "id": null,
+   "blocks": [
+    "<h3>Setup</h3>",
+    "<p>Establish proper positioning and grip.</p>",
+    "<h3>Execution</h3>",
+    "<p>Apply pressure and control systematically.</p>",
+    "<h3>Finishing</h3>",
+    "<p>Complete the technique with proper finishing mechanics.</p>",
+    "<p><strong>Pro Tip:</strong> Practice slowly and deliberately to build muscle memory before increasing intensity.</p>"
+   ]
+  },
+  {
+   "heading": "Common Mistakes",
+   "id": null,
+   "blocks": [
+    "<ul><li>Insufficient grip control</li><li>Poor positioning before execution</li><li>Rushing the technique without proper setup</li><li>Neglecting defensive variations</li></ul>"
+   ]
+  },
+  {
+   "heading": "Training Progression",
+   "id": null,
+   "blocks": [
+    "<p>Start with slow, controlled practice against compliant partners. Progress to medium-intensity rolling before adding full-intensity pressure. Film your techniques and compare with instructional videos.</p>"
+   ]
+  },
+  {
+   "heading": "Conclusion",
+   "id": null,
+   "blocks": [
+    "<p>Master hip control for leg locks through consistent practice and attention to detail. Start from the fundamentals and progressively add complexity as your skill develops.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does it take to learn Hip Control Leg Locks?",
+   "a": "Most practitioners develop functional competency with Hip Control Leg Locks within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
+  },
+  {
+   "q": "Is Hip Control Leg Locks effective for beginners?",
+   "a": "Yes. Hip Control Leg Locks is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
+  },
+  {
+   "q": "How often should I drill Hip Control Leg Locks?",
+   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
+  },
+  {
+   "q": "What positions connect to Hip Control Leg Locks?",
+   "a": "BJJ is a linked system. Hip Control Leg Locks flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
+  },
+  {
+   "q": "When I'm trying to control my opponent's hips to set up a leg lock, why do they keep escaping by shrimping away?",
+   "a": "Your opponent escapes by shrimping because your hip control is not anchored. Ensure your hips are heavy and connected to their hips by driving your weight into their pelvis, preventing them from creating space to shrimp out. Think of your hips as a vise, locking their hips in place by maintaining constant downward pressure."
+  },
+  {
+   "q": "How can I effectively use my hips to control my opponent's hips when they are much bigger than me to set up leg locks?",
+   "a": "Against a larger opponent, focus on leverage and structure rather than brute force. Drive your hips *underneath* their center of gravity, creating a fulcrum point that allows you to dictate their movement, even if they are heavier. Utilize your shoulder and chest to pin their hips to the mat, making it difficult for their larger frame to generate the necessary leverage to escape."
+  },
+  {
+   "q": "Why do my knees feel like they're getting twisted when I try to apply hip control for leg locks, and how do I stop it?",
+   "a": "Your knees are likely getting twisted because you are not maintaining proper hip alignment and are instead allowing your own hips to rotate independently. To prevent this, keep your hips stacked directly over your opponent's hips, ensuring your own pelvis remains square and stable. This unified hip structure prevents torque from transferring to your knees and allows you to safely apply pressure for the leg lock."
+  },
+  {
+   "q": "How do I prevent my opponent from escaping my leg lock by turning into me?",
+   "a": "Maintaining tight hip control is crucial. Drive your hip into their hip or thigh, creating a strong wedge that limits their ability to rotate and face you. This connection also helps you maintain leverage and prevent them from creating space."
+  },
+  {
+   "q": "What's the difference between hip control for leg locks and hip control in guard?",
+   "a": "In leg locks, hip control is primarily about limiting your opponent's mobility and preventing escapes by establishing a strong connection to their hips. In guard, hip control is often used to maintain position, off-balance, and create submission opportunities, with a slightly different emphasis on pressure and leverage."
+  },
+  {
+   "q": "When attacking a heel hook, how does hip control help me secure the submission?",
+   "a": "When attacking a heel hook, your hip control allows you to keep their hips stationary, preventing them from turning out of the lock. This control enables you to isolate their heel and apply the necessary torque for a successful submission by maintaining a strong base and preventing them from relieving pressure."
+  }
+ ],
+ "videos": [
+  "JJDdnvJ2a-s"
+ ],
+ "related": [
+  "ankle-lock",
+  "best-bjj-leg-locks",
+  "bjj-advanced-leg-lock-systems",
+  "bjj-ankle-lock-guide",
+  "bjj-body-lock-guide",
+  "bjj-body-lock-pass-guide"
+ ],
+ "notes": {},
+ "source_sha1": "2898545b04af66fc07fda9f5dcc6c43280fd3d36"
+}
