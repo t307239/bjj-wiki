@@ -67,13 +67,14 @@ P_CLOSERS = {"address", "article", "aside", "blockquote", "details", "div", "dl"
              "h4", "h5", "h6", "header", "hr", "main", "menu", "nav", "ol", "p", "pre",
              "section", "table", "ul"}
 
+# Why: 12/17 にニュースのページをやめてトップへ転送にしたので、メニューから外した
 MENU = {
     "en": [("index.html", "Home"), ("techniques-az.html", "A-Z Index"),
-           ("skill-tree.html", "Skill Tree"), ("news.html", "News"), ("athletes.html", "Athletes")],
+           ("skill-tree.html", "Skill Tree"), ("athletes.html", "Athletes")],
     "ja": [("index.html", "ホーム"), ("techniques-az.html", "技一覧"),
-           ("skill-tree.html", "スキルツリー"), ("news.html", "ニュース"), ("athletes.html", "選手")],
+           ("skill-tree.html", "スキルツリー"), ("athletes.html", "選手")],
     "pt": [("index.html", "Início"), ("techniques-az.html", "Índice A-Z"),
-           ("skill-tree.html", "Árvore de Habilidades"), ("news.html", "Notícias"), ("athletes.html", "Atletas")],
+           ("skill-tree.html", "Árvore de Habilidades"), ("athletes.html", "Atletas")],
 }
 MENU_ARIA = {"en": "Site menu", "ja": "サイトメニュー", "pt": "Menu do site"}
 

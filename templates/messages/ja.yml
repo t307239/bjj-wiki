@@ -14,7 +14,6 @@ nav:
       - { href: "index.html", label: "ホーム" }
       - { href: "techniques-az.html", label: "技一覧" }
       - { href: "skill-tree.html", label: "スキルツリー" }
-      - { href: "news.html", label: "ニュース" }
       - { href: "athletes.html", label: "選手" }
 
 belt_guide_box:

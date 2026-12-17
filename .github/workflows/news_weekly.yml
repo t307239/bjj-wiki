@@ -6,10 +6,13 @@ name: News Page Weekly Update
 # featured_techniques pool window. Provides Google a freshness signal even
 # if no manual content updates happen.
 
+# 12/17: ニュースのページをやめてトップへ転送にしたため、毎週の自動更新を止めた。
+# Why: 中身は5月で止まり、日付だけ書き換えて新しく見せていた。
+# ファイルは残す（戻すときは schedule を元に戻し、data/redirects.csv の news 行を外す）。
 on:
-  schedule:
-    # Mondays 00:00 UTC = 09:00 JST
-    - cron: '0 0 * * 1'
+  # schedule:
+  #   # Mondays 00:00 UTC = 09:00 JST
+  #   - cron: '0 0 * * 1'
   workflow_dispatch:
 
 permissions:
