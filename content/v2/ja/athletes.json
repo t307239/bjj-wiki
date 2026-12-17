@@ -1,0 +1,144 @@
+{
+ "kind": "people",
+ "title": "柔術の選手25人：主な実績と得意技",
+ "description": "よく知られた柔術の選手とコーチ25人を短く紹介します。出身、主な実績、得意な技をまとめました。",
+ "h1": "柔術の選手",
+ "lede": "よく知られた柔術の選手とコーチ25人を短く紹介します。出身、主な実績、得意な技をまとめました。実績は2026年12月に公開の大会結果で確かめています。",
+ "sections": [
+  {
+   "role": "people",
+   "items": [
+    {
+     "id": "andre-galvao",
+     "name": "アンドレ・ガルバオン",
+     "line": "ブラジル。2011年のADCCで無差別級と88kg級を優勝。アトス柔術の共同創設者。得意技はパスガード。"
+    },
+    {
+     "id": "bernardo-faria",
+     "name": "ベルナルド・ファリア",
+     "line": "ブラジル。IBJJF世界選手権の黒帯で複数回優勝。BJJ Fanatics の共同創設者。得意技は[ハーフガード](half-guard)、[ディープハーフ](deep-half-guard)。"
+    },
+    {
+     "id": "bia-mesquita",
+     "name": "ビア・メスキータ",
+     "line": "ブラジル。2017年のADCC女子60kg級で優勝。IBJJF世界選手権の黒帯で複数回優勝。得意技は[クローズドガード](closed-guard)、パスガード。"
+    },
+    {
+     "id": "buchecha",
+     "name": "マーカス・\"ブシェシャ\"・アルメイダ",
+     "line": "ブラジル。2013年のADCC +99kg級で優勝。IBJJF世界選手権の無差別級で複数回優勝。得意技は[ダブルレッグ](double-leg-takedown)、[トーホールド](toe-hold)。"
+    },
+    {
+     "id": "caio-terra",
+     "name": "カイオ・テハ",
+     "line": "ブラジル。IBJJF世界選手権の黒帯で道着ありとノーギの両方を優勝。カイオ・テハ・アソシエーションの創設者。得意技は[オープンガード](open-guard)。"
+    },
+    {
+     "id": "claudio-calasans",
+     "name": "クラウディオ・カラザンス",
+     "line": "ブラジル。2015年のADCC無差別級で優勝。得意技は[50/50ガード](50-50-guard)、[腕十字](armbar)、[ギロチン](guillotine-choke)。"
+    },
+    {
+     "id": "craig-jones",
+     "name": "クレイグ・ジョーンズ",
+     "line": "オーストラリア。2019年と2022年のADCCで準優勝。B-Team の共同創設者。得意技は[ヒールフック](heel-hook)、足関節。"
+    },
+    {
+     "id": "ffion-davies",
+     "name": "フィオン・デイヴィース",
+     "line": "イギリス。2022年のADCC女子60kg級で優勝。IBJJF世界選手権の黒帯でも優勝。得意技は[腕十字](armbar)、[バックテイク](backtake)。"
+    },
+    {
+     "id": "garry-tonon",
+     "name": "ギャリー・トノン",
+     "line": "アメリカ。EBIで複数回優勝。2019年のADCCで3位。得意技は[ヒールフック](heel-hook)、足関節。"
+    },
+    {
+     "id": "gianni-grippo",
+     "name": "ジアニ・グリッポ",
+     "line": "アメリカ。IBJJFノーギ世界選手権の黒帯で優勝。黒帯はマルセロ・ガルシアから。得意技は[ベリンボロ](berimbolo)、レッグドラッグ。"
+    },
+    {
+     "id": "gordon-ryan",
+     "name": "ゴードン・ライアン",
+     "line": "アメリカ。2019年のADCC無差別級で優勝。階級別でも2017年、2019年、2022年に優勝。得意技は足関節、[バックテイク](backtake)。"
+    },
+    {
+     "id": "john-danaher",
+     "name": "ジョン・ダナハー",
+     "line": "ニュージーランド。体系立てた教え方で知られるコーチ。ゴードン・ライアン、ギャリー・トノン、クレイグ・ジョーンズを指導した。得意技は足関節、バックからの攻め。"
+    },
+    {
+     "id": "keenan-cornelius",
+     "name": "キーナン・コーネリアス",
+     "line": "アメリカ。2017年のADCC 88kg級で準優勝。レギオン柔術の創設者。得意技は[ワームガード](worm-guard)、[スパイダーガード](spider-guard)。"
+    },
+    {
+     "id": "lachlan-giles",
+     "name": "ラクラン・ジャイルズ",
+     "line": "オーストラリア。2019年のADCC無差別級で3位。得意技は[ヒールフック](heel-hook)、足関節。"
+    },
+    {
+     "id": "leandro-lo",
+     "name": "レアンドロ・ロ",
+     "line": "ブラジル（2022年に死去）。IBJJF世界選手権の黒帯で、5つの階級にわたり複数回優勝。得意技は[スパイダーガード](spider-guard)、[トレアドールパス](torreando-pass)。"
+    },
+    {
+     "id": "mackenzie-dern",
+     "name": "マッケンジー・ダーン",
+     "line": "アメリカ。2015年にADCCとIBJJF世界選手権の黒帯で優勝。得意技は[トーホールド](toe-hold)、[腕十字](armbar)。"
+    },
+    {
+     "id": "marcelo-garcia",
+     "name": "マルセロ・ガルシア",
+     "line": "ブラジル。ADCCで4回優勝。得意技は[Xガード](x-guard)、[アームドラッグ](arm-drag)、[ギロチン](guillotine-choke)。"
+    },
+    {
+     "id": "mikey-musumeci",
+     "name": "マイキー・ムスメシ",
+     "line": "アメリカ。IBJJF世界選手権（道着あり）の黒帯で複数回優勝。得意技は[ベリンボロ](berimbolo)、クラブライド。"
+    },
+    {
+     "id": "nicky-ryan",
+     "name": "ニッキー・ライアン",
+     "line": "アメリカ。16歳で2017年のADCC世界大会に出場。B-Team の共同創設者。得意技は足関節、[ヒールフック](heel-hook)。"
+    },
+    {
+     "id": "rafael-lovato-jr",
+     "name": "ハファエル・ロバト・ジュニア",
+     "line": "アメリカ。2007年のIBJJF世界選手権の黒帯で優勝。元 Bellator MMA ミドル級王者。得意技は[腕十字](armbar)、[キムラ](kimura)。"
+    },
+    {
+     "id": "rafael-mendes",
+     "name": "ハファエル・メンデス",
+     "line": "ブラジル。IBJJF世界選手権の黒帯で6回優勝。アート・オブ・ジウジツの共同創設者。得意技は[ベリンボロ](berimbolo)、レッグドラッグ。"
+    },
+    {
+     "id": "romulo-barral",
+     "name": "ホムロ・バハル",
+     "line": "ブラジル。2013年のADCC 88kg級で優勝。IBJJF世界選手権の黒帯で複数回優勝。得意技は[スパイダーガード](spider-guard)、[三角絞め](triangle-choke)。"
+    },
+    {
+     "id": "cobrinha",
+     "name": "ルーベンス・\"コブリーニャ\"・シャルレス",
+     "line": "ブラジル。ADCC 66kg級で2013年、2015年、2017年に優勝。得意技は[デラヒーバガード](de-la-riva-guard)、[バックテイク](backtake)。"
+    },
+    {
+     "id": "saulo-ribeiro",
+     "name": "サウロ・ヒベイロ",
+     "line": "ブラジル。ADCC 88kg級で2000年と2003年に優勝。得意技は[マウント](mount)。"
+    },
+    {
+     "id": "xande-ribeiro",
+     "name": "シャンジ・ヒベイロ",
+     "line": "ブラジル。ADCC 99kg級で2007年と2009年に優勝。IBJJF世界選手権の黒帯で複数回優勝。得意技はパスガード、[ガードリテンション](guard-retention)。"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "adcc-rules",
+  "ibjjf-rules",
+  "bjj-competition-guide"
+ ]
+}

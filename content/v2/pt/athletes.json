@@ -1,0 +1,144 @@
+{
+ "kind": "people",
+ "title": "Atletas de BJJ: 25 campeões e técnicos",
+ "description": "Perfis curtos de 25 atletas e técnicos de BJJ conhecidos: de onde são, seus principais títulos e as técnicas pelas quais são conhecidos.",
+ "h1": "Atletas de BJJ",
+ "lede": "Perfis curtos de 25 atletas e técnicos de BJJ conhecidos: de onde são, seus principais títulos e as técnicas pelas quais são conhecidos. Os títulos foram conferidos em resultados públicos em dezembro de 2026.",
+ "sections": [
+  {
+   "role": "people",
+   "items": [
+    {
+     "id": "andre-galvao",
+     "name": "André Galvão",
+     "line": "Brasil. Campeão do ADCC no absoluto e até 88 kg em 2011, e cofundador da Atos Jiu-Jitsu. Conhecido por passagem de guarda."
+    },
+    {
+     "id": "bernardo-faria",
+     "name": "Bernardo Faria",
+     "line": "Brasil. Campeão mundial IBJJF faixa-preta várias vezes e cofundador da BJJ Fanatics. Conhecido por [meia-guarda](half-guard) e [meia-guarda profunda](deep-half-guard)."
+    },
+    {
+     "id": "bia-mesquita",
+     "name": "Bia Mesquita",
+     "line": "Brasil. Campeã do ADCC feminino até 60 kg em 2017 e campeã mundial IBJJF faixa-preta várias vezes. Conhecida por [guarda fechada](closed-guard) e passagem de guarda."
+    },
+    {
+     "id": "buchecha",
+     "name": "Marcus \"Buchecha\" Almeida",
+     "line": "Brasil. Campeão do ADCC acima de 99 kg em 2013 e campeão mundial IBJJF no absoluto várias vezes. Conhecido por [double leg](double-leg-takedown) e [chave de dedos](toe-hold)."
+    },
+    {
+     "id": "caio-terra",
+     "name": "Caio Terra",
+     "line": "Brasil. Campeão mundial IBJJF faixa-preta com e sem kimono, e fundador da Caio Terra Association. Conhecido por [guarda aberta](open-guard)."
+    },
+    {
+     "id": "claudio-calasans",
+     "name": "Cláudio Calasans",
+     "line": "Brasil. Campeão do ADCC no absoluto em 2015. Conhecido por [guarda 50/50](50-50-guard), [chave de braço](armbar) e [guilhotina](guillotine-choke)."
+    },
+    {
+     "id": "craig-jones",
+     "name": "Craig Jones",
+     "line": "Austrália. Medalha de prata no ADCC em 2019 e 2022, e cofundador da B-Team. Conhecido por [heel hook](heel-hook) e chaves de perna."
+    },
+    {
+     "id": "ffion-davies",
+     "name": "Ffion Davies",
+     "line": "Reino Unido. Campeã do ADCC feminino até 60 kg em 2022 e campeã mundial IBJJF faixa-preta. Conhecida por [chave de braço](armbar) e [pegada de costas](backtake)."
+    },
+    {
+     "id": "garry-tonon",
+     "name": "Garry Tonon",
+     "line": "Estados Unidos. Campeão do EBI várias vezes e medalha de bronze no ADCC em 2019. Conhecido por [heel hook](heel-hook) e chaves de perna."
+    },
+    {
+     "id": "gianni-grippo",
+     "name": "Gianni Grippo",
+     "line": "Estados Unidos. Campeão mundial IBJJF sem kimono faixa-preta, graduado por Marcelo Garcia. Conhecido por [berimbolo](berimbolo) e leg drag."
+    },
+    {
+     "id": "gordon-ryan",
+     "name": "Gordon Ryan",
+     "line": "Estados Unidos. Campeão do ADCC no absoluto em 2019, e campeão de categoria em 2017, 2019 e 2022. Conhecido por chaves de perna e [pegada de costas](backtake)."
+    },
+    {
+     "id": "john-danaher",
+     "name": "John Danaher",
+     "line": "Nova Zelândia. Técnico conhecido pelo ensino sistemático. Treinou Gordon Ryan, Garry Tonon e Craig Jones. Conhecido por chaves de perna e ataques pelas costas."
+    },
+    {
+     "id": "keenan-cornelius",
+     "name": "Keenan Cornelius",
+     "line": "Estados Unidos. Medalha de prata no ADCC até 88 kg em 2017 e fundador da Legion Jiu-Jitsu. Conhecido por [worm guard](worm-guard) e [guarda aranha](spider-guard)."
+    },
+    {
+     "id": "lachlan-giles",
+     "name": "Lachlan Giles",
+     "line": "Austrália. Medalha de bronze no absoluto do ADCC em 2019. Conhecido por [heel hook](heel-hook) e chaves de perna."
+    },
+    {
+     "id": "leandro-lo",
+     "name": "Leandro Lo",
+     "line": "Brasil, falecido em 2022. Campeão mundial IBJJF faixa-preta várias vezes, em cinco categorias de peso. Conhecido por [guarda aranha](spider-guard) e [passagem toureando](torreando-pass)."
+    },
+    {
+     "id": "mackenzie-dern",
+     "name": "Mackenzie Dern",
+     "line": "Estados Unidos. Campeã do ADCC e campeã mundial IBJJF faixa-preta em 2015. Conhecida por [chave de dedos](toe-hold) e [chave de braço](armbar)."
+    },
+    {
+     "id": "marcelo-garcia",
+     "name": "Marcelo Garcia",
+     "line": "Brasil. Campeão do ADCC quatro vezes. Conhecido por [guarda X](x-guard), [arm drag](arm-drag) e [guilhotina](guillotine-choke)."
+    },
+    {
+     "id": "mikey-musumeci",
+     "name": "Mikey Musumeci",
+     "line": "Estados Unidos. Campeão mundial IBJJF faixa-preta com kimono várias vezes. Conhecido por [berimbolo](berimbolo) e crab ride."
+    },
+    {
+     "id": "nicky-ryan",
+     "name": "Nicky Ryan",
+     "line": "Estados Unidos. Lutou no Mundial do ADCC de 2017 aos 16 anos, e cofundador da B-Team. Conhecido por chaves de perna e [heel hook](heel-hook)."
+    },
+    {
+     "id": "rafael-lovato-jr",
+     "name": "Rafael Lovato Jr.",
+     "line": "Estados Unidos. Campeão mundial IBJJF faixa-preta em 2007 e ex-campeão peso-médio do Bellator MMA. Conhecido por [chave de braço](armbar) e [kimura](kimura)."
+    },
+    {
+     "id": "rafael-mendes",
+     "name": "Rafael Mendes",
+     "line": "Brasil. Seis vezes campeão mundial IBJJF faixa-preta e cofundador da Art of Jiu Jitsu. Conhecido por [berimbolo](berimbolo) e leg drag."
+    },
+    {
+     "id": "romulo-barral",
+     "name": "Rômulo Barral",
+     "line": "Brasil. Campeão do ADCC até 88 kg em 2013 e campeão mundial IBJJF faixa-preta várias vezes. Conhecido por [guarda aranha](spider-guard) e [triângulo](triangle-choke)."
+    },
+    {
+     "id": "cobrinha",
+     "name": "Rubens \"Cobrinha\" Charles",
+     "line": "Brasil. Campeão do ADCC até 66 kg em 2013, 2015 e 2017. Conhecido por [guarda De La Riva](de-la-riva-guard) e [pegada de costas](backtake)."
+    },
+    {
+     "id": "saulo-ribeiro",
+     "name": "Saulo Ribeiro",
+     "line": "Brasil. Campeão do ADCC até 88 kg em 2000 e 2003. Conhecido por [montada](mount)."
+    },
+    {
+     "id": "xande-ribeiro",
+     "name": "Xande Ribeiro",
+     "line": "Brasil. Campeão do ADCC até 99 kg em 2007 e 2009, e campeão mundial IBJJF faixa-preta várias vezes. Conhecido por passagem de guarda e [retenção de guarda](guard-retention)."
+    }
+   ]
+  }
+ ],
+ "related": [
+  "adcc-rules",
+  "ibjjf-rules",
+  "bjj-competition-guide"
+ ]
+}
