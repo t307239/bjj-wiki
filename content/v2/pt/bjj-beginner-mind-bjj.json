@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Mente de iniciante no Jiu-Jitsu: aberto e curioso",
+  "description": "Mente de iniciante é treinar como se você ainda tivesse tudo para aprender. Como ficar aberto e curioso ajuda você a evoluir em qualquer faixa.",
+  "h1": "Mente de iniciante no Jiu-Jitsu",
+  "lede": "Mente de iniciante é treinar como se você ainda tivesse tudo para aprender. A ideia vem do zen, onde se chama shoshin. No Jiu-Jitsu, significa observar com atenção, fazer perguntas e deixar o ego de lado, seja na primeira aula ou na centésima.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Observe cada técnica como se nunca a tivesse visto, mesmo uma que você acha que já sabe.",
+        "Foque num detalhe pequeno de cada vez, como uma pegada ou a posição do quadril.",
+        "Faça perguntas e esteja pronto para aprender com qualquer um, inclusive faixas mais baixas.",
+        "Encare as batidas e os erros como informação, não como um julgamento sobre você.",
+        "Aceite parecer desajeitado enquanto tenta algo novo."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Na aula, escolha um detalhe da técnica e faça dele o objetivo do dia. No drill, vá devagar e confira esse ponto em cada repetição antes de pensar no resto.",
+        "No rola, tente o que aprendeu, mesmo que não dê certo no começo. Rolar com parceiros mais novos ou menores é uma boa hora para testar ideias, porque o ritmo é mais calmo. Depois da aula, anote uma coisa que aprendeu e uma pergunta para a próxima vez.",
+        "Quando se sentir travado ou sobrecarregado, volte aos [fundamentos](bjj-fundamentals-guide). Passos pequenos e constantes se somam ao longo dos meses."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Achar que já sabe uma técnica só porque já a viu antes.",
+        "Rolar só para ganhar e nunca tentar nada novo.",
+        "Desanimar com as batidas em vez de perguntar o que poderia ter feito diferente."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Sou faixa branca e me sinto sobrecarregado. Por onde começo?",
+      "a": "Escolha uma ou duas coisas para aprender de cada vez, como manter a guarda e escapar de posições ruins. Aceite que você não vai saber tudo logo. O que conta é o pequeno progresso de cada semana."
+    }
+  ],
+  "related": [
+    "bjj-beginners-guide",
+    "bjj-fundamentals-guide",
+    "bjj-training-tips",
+    "bjj-black-belt-mindset"
+  ]
+}

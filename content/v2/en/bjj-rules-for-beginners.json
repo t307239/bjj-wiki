@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Rules for Beginners: Your First Competition",
+  "description": "You do not need to know every rule to enter your first jiu-jitsu competition. How a match is won, what is not allowed and how to stay safe.",
+  "h1": "BJJ Competition Rules for Beginners",
+  "lede": "You do not need to know every rule to enter your first jiu-jitsu competition. You need to know how a match is won, which moves are not allowed for you, and how to stay safe. Many events use the [IBJJF rules](ibjjf-rules) or rules based on them.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "A submission ends the match at once. When you are caught, tap early and clearly, with your hand or by saying so.",
+        "Without a submission, points decide: takedown 2, sweep 2, knee on belly 2, guard pass 3, mount 4, back control 4. Each position must be held for 3 seconds.",
+        "An [advantage](bjj-advantage-system) is given for a near-score, such as a sweep, pass or submission that almost works. Advantages break a tie on points, before penalties.",
+        "Slams are illegal for everyone. Leg locks and some cranks are restricted by belt and age, so check the current rulebook.",
+        "Each event can have its own rules. Read them before you register."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Before the event, read the rules for your division in the current official rulebook, and ask your coach what is legal at your belt. If you compete in the gi, check the gi rules too. A gi that fails the check can stop you from competing.",
+        "During the match, listen to the referee. Stop when you are told to stop, and keep working to improve your position. Long stretches of doing nothing can draw stalling penalties.",
+        "Treat your first event as a step in learning. Go in with a simple plan, such as one sweep or one pass you know well, and focus on steady, safe play rather than the scoreboard."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Waiting too long to tap. Adrenaline makes it easy to miss how much a joint is being bent. Tap early.",
+        "Using a move from training that is not allowed in your division. It can get you disqualified.",
+        "Letting go as soon as you reach a position. Hold it for 3 seconds, and keep working until the referee stops you."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long are BJJ matches?",
+      "a": "It depends on the belt and age division. Check the event's rules or the current official rulebook for your division."
+    },
+    {
+      "q": "Can white belts use leg locks?",
+      "a": "Many leg locks are not allowed at white belt. The rules differ by belt, age and event, so check the current rulebook and ask your coach."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "bjj-advantage-system",
+    "bjj-competition-guide",
+    "bjj-beginners-guide"
+  ]
+}

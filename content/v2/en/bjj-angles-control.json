@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Angles and Control in BJJ: Why Square Is Weak",
+  "description": "An angle means you face your partner while they cannot face you. How to use angles from guard and on top to off-balance, control and attack.",
+  "h1": "Angles and Control in BJJ",
+  "lede": "An angle means you face your partner while they cannot face you. When you are square to each other, strength decides a lot. When you move off to an angle, your whole body works against a small part of theirs.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Move your hips, not only your shoulders. The angle comes from where your hips point.",
+        "From guard, most attacks start by turning your hips out to one side. The [armbar](armbar), [triangle choke](triangle-choke) and [scissor sweep](scissor-sweep) all need it.",
+        "On top, being across their body is stronger than being lined up with it. In [side control](side-control), your chest across theirs stops them from turning in.",
+        "Off-balance them toward the side where they have no hand or foot to post. That is where an angle pays off.",
+        "Keep a grip or body contact while you move. An angle without connection just gives them space."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "In [closed guard](closed-guard), control one arm, put a foot on the mat and use it to swing your hips out to that side. Your body is now at an angle to theirs, and their arm and neck are in line with your legs. If they posture up, the same hip movement sets up a sweep.",
+        "When passing, avoid walking straight into their legs. Step to one side, as in the [knee slice pass](knee-slice-pass) or [torreando pass](torreando-pass), so their legs point away from you. Once you pass, turn your chest across them and drop your hips to hold the position.",
+        "To practise, start rounds in one position with one goal, such as getting an angle from guard before attacking. Go slowly at first and notice how much less strength each attack needs once your hips are turned."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Attacking while still square. The partner can face you and push out with both arms.",
+        "Lifting your hips high and narrowing your base on top. You become easy to sweep while you move.",
+        "Turning only the upper body. Your hips stay in front of them and the angle is lost."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I get an angle against a bigger partner?",
+      "a": "Use a frame or a grip to hold them in place and move yourself instead of moving them. A small step of your hips is often enough to stop facing them square."
+    }
+  ],
+  "related": [
+    "bjj-pressure-fundamentals",
+    "closed-guard",
+    "side-control",
+    "guard-pass"
+  ]
+}

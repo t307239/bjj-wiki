@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Peruvian Necktie: Front Headlock Choke Step by Step",
+  "description": "The Peruvian necktie is a front headlock choke: you trap the head and one arm, sit to the side and drape your legs over their back.",
+  "h1": "Peruvian Necktie",
+  "lede": "The Peruvian necktie is a front headlock choke: you trap the head and one arm, sit to the side and drape your legs over their back. The legs push their upper body down while your arms squeeze, so it also strains the neck and spine. Check your ruleset, go slowly and tap early.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "It usually starts from the [front headlock](front-headlock), often after you [sprawl](sprawl) on a takedown or when they are in [turtle](turtle-position). The grip is the same arm-in grip as the [anaconda choke](anaconda-choke): your arm goes under their neck and up under one of their arms, and your hands lock together."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "From the front headlock, slide your arm under their neck and up under one of their arms, then lock your hands.",
+        "Squeeze the grip tight and keep their head pulled to your chest.",
+        "Sit down to your side next to their head, keeping the grip.",
+        "Swing one leg over their upper back near the shoulders, then bring the other leg over their back as well.",
+        "Push down with your legs while you squeeze your elbows together. Apply it slowly, because the neck can be hurt quickly, and give your partner time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sitting down before the grip is tight. The head slips out as you move.",
+        "Leaving your legs off their back. Without the legs pushing down, it is only a weak headlock.",
+        "Cranking hard and fast. The pressure on the neck builds quickly and can injure your partner."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they pull the trapped arm out, keep the head and switch to the [guillotine choke](guillotine-choke). If they post a hand and keep their head up, go back to the front headlock and try the [D'Arce choke](darce-choke) from the same head-and-arm control."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Peruvian necktie legal in competition?",
+      "a": "It depends on the ruleset. Because it also puts pressure on the neck and spine, some rulesets restrict it, especially at lower belts. Check the rules of your event."
+    },
+    {
+      "q": "How is it different from the anaconda choke?",
+      "a": "Both trap the head and one arm from the front headlock. The anaconda finishes with a roll; the Peruvian necktie finishes by sitting to the side and pressing your legs on their back."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "anaconda-choke",
+    "darce-choke",
+    "guillotine-choke"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "IBJJF Rules: How Matches Are Scored and Won",
+  "description": "The IBJJF rules are one of the most widely used rulesets in jiu-jitsu competition. How points, advantages, penalties and banned moves work.",
+  "h1": "IBJJF Rules",
+  "lede": "The IBJJF rules are one of the most widely used rulesets in jiu-jitsu competition. A match is won by submission, or else by points, then advantages, then penalties. This page covers the basics. Before you compete, read the current official IBJJF rulebook.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "A submission wins the match at any time, whatever the score.",
+        "Points: takedown 2, sweep 2, knee on belly 2, guard pass 3, mount 4, back control 4.",
+        "A position must be held for 3 seconds to score.",
+        "If points are tied, more advantages wins. If those are tied too, fewer penalties wins, and after that the referee decides.",
+        "Slams are illegal for everyone. Leg locks and some cranks are restricted by belt and age."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Points reward control. You score when you reach a better position and keep it stable for 3 seconds, such as passing the guard to side control or taking the back with your hooks in. An [advantage](bjj-advantage-system) is given for a near-score: a sweep, pass or submission attempt that almost works.",
+        "Penalties are given for things like stalling, leaving the mat to escape or ignoring the referee. They add up, and repeated penalties or a serious foul can end in disqualification. Slamming your opponent or using a move that is banned in your division are serious fouls.",
+        "What is legal depends on your belt, your age and whether you compete in the gi or no-gi. Many leg locks, such as heel hooks, and some cranks are restricted, and the rules for kids and lower belts are stricter. Match length, weight classes and gi checks are also set in the rulebook, and details change over time, so read the current version for your division."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Thinking you scored the moment you got there. Without 3 seconds of stable control, there are no points.",
+        "Learning the rules from old videos or from friends. Check the current official rulebook instead.",
+        "Stalling once you are ahead. Penalties for passive play can cost you the match."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are heel hooks legal in IBJJF?",
+      "a": "They are banned in most divisions. Whether they are allowed depends on belt, age and gi or no-gi, so check the current rulebook for your division."
+    },
+    {
+      "q": "Are IBJJF and ADCC rules the same?",
+      "a": "No. ADCC is a separate ruleset, used for no-gi. It puts a strong focus on submissions and penalizes pulling guard and passive play. Read [its rules](adcc-rules) separately."
+    }
+  ],
+  "related": [
+    "bjj-ibjjf-scoring-guide",
+    "bjj-advantage-system",
+    "adcc-rules",
+    "bjj-competition-guide"
+  ]
+}

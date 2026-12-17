@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Respiração no Jiu-Jitsu: calma e mais fôlego",
+  "description": "O jeito como você respira no tatame muda quanto tempo você aguenta e a clareza com que pensa. Hábitos simples para o rola, as posições ruins e a luta.",
+  "h1": "Controle da respiração no Jiu-Jitsu",
+  "lede": "O jeito como você respira no tatame muda quanto tempo você aguenta e a clareza com que pensa. A maioria prende a respiração quando faz força ou fica presa sob pressão. Respirar com calma é uma habilidade, e dá para treinar como qualquer técnica.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Respire fundo na barriga, não no alto do peito. A barriga deve se mexer mais que os ombros.",
+        "Não prenda a respiração quando fizer força. Solte o ar ao fazer a ponte, enquadrar ou explodir.",
+        "Sob pressão, solte o ar devagar primeiro. Uma expiração longa ajuda a acalmar e a pensar.",
+        "Nas partes calmas do rola, respire pelo nariz quando der. Isso mantém o ritmo estável.",
+        "Antes da luta, algumas respirações lentas, com a expiração mais longa que a inspiração, ajudam a controlar o nervosismo."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Comece fora do tatame. Deite de costas com a mão na barriga e respire de modo que a mão suba e desça. Depois experimente a respiração quadrada: inspire, segure, expire e segure, cada fase com a mesma contagem lenta. Alguns minutos por dia bastam.",
+        "No rola, escolha um momento para treinar, como estar por baixo da [montada](mount) ou do [cem quilos](side-control). Antes de tentar escapar, solte o ar devagar e use os [enquadramentos](frame) para abrir espaço para o peito. Solte o ar de novo ao se mexer.",
+        "Dose o esforço também. Explosões curtas com respiração tranquila entre elas rendem mais do que ir no máximo o round inteiro."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Prender a respiração a cada esforço forte e ficar sem gás cedo.",
+        "Respirar rápido e curto numa posição ruim, o que aumenta o pânico.",
+        "Só pensar na respiração no dia do campeonato em vez de treinar isso nas aulas."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Por que eu canso tão rápido no rola?",
+      "a": "Muitas vezes não é só condicionamento. Prender a respiração, apertar demais as pegadas e ir sempre na velocidade máxima gastam energia rápido. Respirar com calma e dosar o ritmo ajudam, e o condicionamento melhora com o treino regular."
+    }
+  ],
+  "related": [
+    "bjj-competition-mindset",
+    "bjj-conditioning-workout",
+    "frame",
+    "bjj-warm-up-routine"
+  ]
+}

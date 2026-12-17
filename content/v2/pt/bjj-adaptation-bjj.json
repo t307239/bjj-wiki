@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Como adaptar seu jiu-jitsu a cada parceiro",
+  "description": "Cada parceiro se move de um jeito, então um jogo que funciona em um pode travar no próximo. Como se ajustar a tamanho, velocidade, estilo e academia.",
+  "h1": "Como adaptar seu jogo a cada parceiro",
+  "lede": "Cada parceiro se move de um jeito, então um jogo que funciona em um pode travar no próximo. Adaptar-se é perceber o que ele faz e mudar o plano, e não forçar o mesmo golpe com mais força. É uma habilidade que se treina como qualquer técnica.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Observe antes de se comprometer. O primeiro minuto do rola mostra como ele pega, onde coloca o peso e qual é a velocidade dele.",
+        "Contra parceiros maiores e mais fortes, use enquadramentos, ângulos e timing. Não tente ganhar no empurra-empurra.",
+        "Contra parceiros menores e mais rápidos, diminua o ritmo, fique colado e tire o espaço antes que ele embaralhe a posição.",
+        "Tenha uma segunda opção para cada golpe favorito. Quando o primeiro ataque é bloqueado, a defesa costuma abrir o próximo.",
+        "Numa academia nova, comece com calma até conhecer o ambiente. Ritmo e costumes de treino mudam de lugar para lugar."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Quando uma técnica falhar, faça uma pergunta simples: ele defendeu ou a minha preparação foi ruim. Se ele defendeu, veja para que lado ele se moveu e ataque esse lado, por exemplo saindo de uma tentativa de [kimura](kimura) para uma [raspagem de quadril](hip-bump-sweep) quando ele puxa o braço de volta. Se a preparação foi ruim, volte e treine devagar.",
+        "Use treinos de posição para praticar contra corpos diferentes. Comece numa posição, como a [meia-guarda](half-guard), e troque de parceiro com frequência. Você logo percebe quais detalhes funcionam em todo mundo e quais só funcionam em alguns.",
+        "Depois da aula, anote um parceiro que deu trabalho e o que ele fez. No próximo treino, teste uma pequena mudança contra esse problema, em vez de um jogo inteiro novo."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Usar mais força quando o golpe para de funcionar. Isso cansa e não ensina nada.",
+        "Mudar tudo de uma vez. Ajuste um detalhe, teste e só então ajuste o próximo.",
+        "Rolar só com parceiros que combinam com o seu jogo. Procure justamente quem te causa problemas."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como lidar com um parceiro muito mais forte?",
+      "a": "Mantenha os cotovelos junto ao corpo, monte enquadramentos e mova o quadril para mudar o ângulo, em vez de empurrar de volta. Espere ele comprometer o peso e use esse momento para raspar ou escapar."
+    },
+    {
+      "q": "E se minha técnica favorita nunca funciona em uma pessoa?",
+      "a": "Veja como ela defende. A defesa costuma deixar outra abertura, então prepare um ataque seguinte para essa reação."
+    }
+  ],
+  "related": [
+    "bjj-drilling-vs-rolling",
+    "bjj-flow-state-training",
+    "bjj-training-tips",
+    "bjj-open-mat"
+  ]
+}

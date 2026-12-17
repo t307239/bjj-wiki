@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Beginner's Mind in BJJ: Stay Open, Curious and Humble",
+  "description": "Beginner's mind means training as if you still have everything to learn. How staying open and curious helps you improve, at any belt.",
+  "h1": "Beginner's Mind in BJJ",
+  "lede": "Beginner's mind means training as if you still have everything to learn. The idea comes from Zen, where it is called shoshin. In BJJ it means you watch closely, ask questions and let go of ego, whether it is your first class or your hundredth.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Watch each technique as if you have never seen it, even one you think you know.",
+        "Focus on one small detail at a time, like one grip or where your hips go.",
+        "Ask questions, and be ready to learn from anyone, lower belts included.",
+        "Treat taps and mistakes as information, not as a judgment of you.",
+        "Be willing to look bad while you try something new."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "In class, pick one detail from the technique and make it your goal for the day. When you drill, go slowly and check that one point on every rep before you think about the rest.",
+        "In rolls, try what you learned even if it fails at first. Rolling with newer or smaller partners is a good time to test new ideas, because the pace is calmer. After class, write down one thing you learned and one question for next time.",
+        "When you feel stuck or overwhelmed, go back to the [fundamentals](bjj-fundamentals-guide). Small, steady steps add up over months."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Assuming you already know a technique because you have seen it before.",
+        "Rolling only to win, so you never try anything new.",
+        "Getting discouraged by taps instead of asking what you could do differently."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "I'm a white belt and feel overwhelmed. Where do I start?",
+      "a": "Pick one or two things to learn at a time, such as keeping your guard and escaping bad positions. Accept that you will not know everything soon. Small progress each week is what counts."
+    }
+  ],
+  "related": [
+    "bjj-beginners-guide",
+    "bjj-fundamentals-guide",
+    "bjj-training-tips",
+    "bjj-black-belt-mindset"
+  ]
+}

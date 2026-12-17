@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Advantages: What They Are and How They Break Ties",
+  "description": "In IBJJF competition, an advantage is given for a near-score: a sweep, pass or submission attempt that almost works. How advantages break ties.",
+  "h1": "The Advantage System in BJJ",
+  "lede": "In IBJJF competition, an advantage is given for a near-score: a sweep, pass or submission attempt that almost works. Advantages are not points. They decide the match only when points are tied, and they count before penalties.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "An advantage is given when you nearly score, or when a submission attempt puts your opponent in real danger.",
+        "Advantages are counted apart from points. They matter only when the points are tied.",
+        "The order for a tie is points, then advantages, then penalties, then the referee's decision.",
+        "The referee judges whether the attempt was a real threat. A quick, easily defended attempt usually earns nothing.",
+        "Not every ruleset uses advantages, so check the rules of your event."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Advantages reward real attacks. A sweep that nearly puts you on top, a pass that gets past the legs before your opponent recovers, or a choke or joint lock they only just escape can each earn one. The referee decides, so the threat has to be clear.",
+        "In a close match, keep attacking. Commit to your sweeps and submission attempts instead of half-trying them, because a near-finish can be the only difference on the scoreboard. Keep good control while you attack, so a failed attempt does not give up a sweep or your position.",
+        "If you are ahead only on advantages late in a match, do not stop working. Points always count before advantages, and stalling can draw penalties. For the full scoring rules, see [IBJJF rules](ibjjf-rules) and the current official rulebook."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Playing only for advantages. One completed sweep is worth more than any number of advantages.",
+        "Half-hearted attacks that the referee does not see as a threat.",
+        "Assuming every event uses advantages. Some rulesets and submission-only events decide ties in other ways."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can you win a match on advantages?",
+      "a": "Yes. If the points are tied, the competitor with more advantages wins."
+    },
+    {
+      "q": "Do advantages turn into points?",
+      "a": "No. They are a separate count, used only to break a tie on points."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "bjj-ibjjf-scoring-guide",
+    "bjj-rules-for-beginners",
+    "bjj-competition-guide"
+  ]
+}

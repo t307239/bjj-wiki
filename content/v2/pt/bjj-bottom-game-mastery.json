@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Jogo por baixo no jiu-jitsu: enquadrar, repor e atacar",
+  "description": "Seu jogo por baixo é tudo o que você faz quando o parceiro está por cima. Como enquadrar, repor a guarda e transformar defesa em raspagem e finalização.",
+  "h1": "Como construir seu jogo por baixo",
+  "lede": "Seu jogo por baixo é tudo o que você faz quando o parceiro está por cima. Inclui escapar de posições ruins, manter a guarda e atacar a partir dela. Um bom jogo por baixo faz com que você não fique preso quando acaba embaixo.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Nem toda posição por baixo é igual. Com as costas pegas ou sob a [montada](mount) é o mais urgente; depois vem o [cem-quilos](side-control); dentro da sua guarda você já pode atacar.",
+        "Primeiro enquadre, depois se mova. Antebraços e joelhos seguram o peso dele para o quadril ter espaço para sair.",
+        "Volte para a guarda antes de tentar vencer. Raspagem de uma posição quebrada raramente funciona.",
+        "Defenda e ameace ao mesmo tempo. Quando ele precisa se preocupar com a raspagem, não consegue colocar todo o peso na passagem.",
+        "Mantenha os cotovelos fechados e não fique chapado. De lado você se move; de costas no chão você é fácil de segurar."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Quando estiver preso, comece pelo que proteger: o pescoço e os braços. Depois monte um [enquadramento](frame), abra um pequeno espaço com a [fuga de quadril](hip-escape) e coloque um joelho ou um pé de volta na frente dele. Na montada, a [saída cotovelo-joelho](elbow-knee-escape) segue a mesma ordem.",
+        "Quando voltar para a [guarda fechada](closed-guard) ou a [meia-guarda](half-guard), quebre a postura dele com as pegadas e não deixe ele descansar. Logo depois de repor a guarda é um bom momento para atacar, porque ele ainda está ajustando a base.",
+        "Escolha algumas raspagens e finalizações que se conectam. Uma dupla comum é a [raspagem de tesoura](scissor-sweep) com a [chave de braço](armbar), ou o [triângulo](triangle-choke) quando ele tira um braço. Treine cada sequência até ficar automática e depois teste em treinos de posição."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empurrar com os braços esticados. Braço esticado cansa rápido e é fácil de atacar.",
+        "Só sobreviver. Se você não ameaça nada, quem está por cima trabalha com calma.",
+        "Se mover antes de ter enquadramentos. Você cria espaço para ele, não para você."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O iniciante deve começar pela guarda fechada?",
+      "a": "A guarda fechada é um ponto de partida comum porque dá muito controle. Aprenda a mantê-la e a repô-la antes de depender de guardas mais abertas."
+    },
+    {
+      "q": "Como manter a guarda contra muita pressão?",
+      "a": "Fique de lado, mantenha um joelho ou um pé entre vocês e continue mexendo o quadril. Se ele te deixar chapado, volte aos enquadramentos e reponha a guarda passo a passo."
+    }
+  ],
+  "related": [
+    "guard-retention",
+    "frame",
+    "hip-escape",
+    "closed-guard"
+  ]
+}

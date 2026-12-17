@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Flow rolling e estado de flow no treino de jiu-jitsu",
+  "description": "Flow é a sensação de se mover sem forçar, totalmente concentrado no rola. Como funciona o flow rolling, como combinar com o parceiro e o que evitar.",
+  "h1": "Flow rolling e como treinar o flow",
+  "lede": "Flow é a sensação de se mover sem forçar, totalmente concentrado no rola. O flow rolling é um jeito leve e cooperativo de treinar que facilita chegar nesse estado. Os dois se movem, dão e recebem posições e mantêm o ritmo calmo.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Mantenha a resistência baixa. Os dois deixam as técnicas começarem e reagem como um adversário de verdade, mas sem brigar forte.",
+        "Continue se movendo. Quando a posição travar, mude em vez de segurar.",
+        "Mostre as finalizações, não aperte. Encoste na posição e siga em frente.",
+        "Respire devagar e solte um pouco as pegadas. A tensão deixa o movimento duro e cansa.",
+        "Escolha um foco, como as transições da meia-guarda, para a cabeça ter algo simples para seguir."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Combine as regras antes de começar: o ritmo, se as finalizações serão mostradas ou puladas e quando parar. De três a cinco minutos é suficiente. Um bom aquecimento, como o [granby roll](granby-roll) e a [fuga de quadril](hip-escape), ajuda a começar solto.",
+        "Durante o rola, siga o movimento do parceiro em vez de planejar muito à frente. Se ele apoiar a mão, procure a raspagem ou o braço. Se ele passar, reponha a guarda e continue. O objetivo é ir de uma ideia para a próxima.",
+        "Depois, tire um minuto para anotar uma transição que saiu fluida e uma que travou. Treine a que travou na próxima aula e depois leve de volta para o flow rolling."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Transformar o flow em rola forte. Se um acelera, o outro precisa brigar e o flow acaba.",
+        "Segurar posições para ganhar. O flow rolling é para se mover, não para pontuar.",
+        "Se julgar durante o rola. Deixe a análise para depois."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual é a diferença entre flow rolling e drill?",
+      "a": "O drill repete uma técnica do mesmo jeito muitas vezes. O flow rolling liga várias técnicas em ordem livre, com pouca resistência e os dois reagindo."
+    },
+    {
+      "q": "Com quem devo fazer flow rolling?",
+      "a": "Com um parceiro de confiança que mantenha o ritmo leve. Parceiros experientes costumam ser bons nisso porque controlam a velocidade."
+    }
+  ],
+  "related": [
+    "bjj-drilling-vs-rolling",
+    "bjj-adaptation-bjj",
+    "bjj-breath-control-bjj",
+    "bjj-warm-up-routine"
+  ]
+}

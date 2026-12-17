@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Regras de jiu-jitsu para iniciantes: seu primeiro campeonato",
+  "description": "Você não precisa saber todas as regras para lutar seu primeiro campeonato de jiu-jitsu. Como se vence, o que é proibido e como lutar com segurança.",
+  "h1": "Regras de competição de jiu-jitsu para iniciantes",
+  "lede": "Você não precisa saber todas as regras para lutar seu primeiro campeonato de jiu-jitsu. Precisa saber como se vence a luta, quais golpes não são permitidos para você e como lutar com segurança. Muitos eventos usam as [regras da IBJJF](ibjjf-rules) ou regras baseadas nelas.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "A finalização encerra a luta na hora. Quando for pego, bata cedo e com clareza, com a mão ou falando.",
+        "Sem finalização, os pontos decidem: queda 2, raspagem 2, joelho na barriga 2, passagem de guarda 3, montada 4, pegada das costas 4. Cada posição precisa ser mantida por 3 segundos.",
+        "A [vantagem](bjj-advantage-system) é dada quando você quase pontua, como numa raspagem, passagem ou finalização que quase entra. Ela desempata os pontos, antes das punições.",
+        "Bater o adversário no chão (slam) é proibido para todos. Chaves de perna e algumas torções têm restrições por faixa e idade, então confira o livro de regras atual.",
+        "Cada evento pode ter regras próprias. Leia antes de se inscrever."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Antes do evento, leia as regras da sua categoria na versão atual do livro de regras oficial e pergunte ao seu professor o que é permitido na sua faixa. Se for lutar de kimono, confira também as regras do kimono. Um kimono reprovado na checagem pode te impedir de lutar.",
+        "Durante a luta, escute o árbitro. Pare quando mandarem parar e continue trabalhando para melhorar a posição. Ficar muito tempo sem fazer nada pode gerar punição por falta de combatividade.",
+        "Encare o primeiro campeonato como uma etapa de aprendizado. Entre com um plano simples, como uma raspagem ou uma passagem que você conhece bem, e foque num jogo seguro e constante, mais do que no placar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Demorar para bater. A adrenalina faz você não perceber o quanto a articulação está sendo forçada. Bata cedo.",
+        "Usar um golpe do treino que é proibido na sua categoria. Isso pode dar desclassificação.",
+        "Soltar assim que chega na posição. Segure por 3 segundos e continue trabalhando até o árbitro parar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quanto tempo dura uma luta de jiu-jitsu?",
+      "a": "Depende da faixa e da idade. Confira as regras do evento ou a versão atual do livro de regras oficial para a sua categoria."
+    },
+    {
+      "q": "Faixa branca pode usar chave de perna?",
+      "a": "Muitas chaves de perna não são permitidas na faixa branca. As regras mudam conforme a faixa, a idade e o evento, então confira o livro de regras atual e pergunte ao seu professor."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "bjj-advantage-system",
+    "bjj-competition-guide",
+    "bjj-beginners-guide"
+  ]
+}

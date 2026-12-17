@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Electric Chair in BJJ: Lockdown Submission and Sweep",
+  "description": "The electric chair is a hip stretch from the lockdown in half guard: you keep one of their legs trapped and lift the other leg up and away.",
+  "h1": "Electric Chair",
+  "lede": "The electric chair is a hip stretch from the lockdown in half guard: you keep one of their legs trapped and lift the other leg up and away. It strains the hip and knee, so check your ruleset, lift slowly and tap early.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Start in bottom [half guard](half-guard) with the [lockdown](lockdown) on their trapped leg: your legs wrap around it in a figure-four. Their other leg is free and posted on the mat.",
+        "Turn onto your side and slide your hips out so your body is close to a right angle to theirs. This angle is what makes the stretch work."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Keep the lockdown tight on their trapped leg.",
+        "Turn onto your side and move your hips out until you face their legs.",
+        "Reach your arm under their free leg and hook behind the knee.",
+        "Come up onto your elbow and lift that leg up and out, while the lockdown stretches the trapped leg the other way.",
+        "Lift slowly. The stretch on the hip and inner thigh comes on fast, so give your partner time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "A loose lockdown. If the trapped leg slides free, there is nothing to stretch against.",
+        "Pulling the free leg straight up instead of up and out. The stretch is much weaker.",
+        "Staying flat on your back. Without turning to your side, you have no angle."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they lean forward and base to stop the stretch, keep lifting the free leg and come up to sweep them over the trapped leg. This is the electric chair sweep. If they roll away to escape, follow them and take the back with a [back take](backtake)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the electric chair legal in competition?",
+      "a": "Rules on moves that stretch or twist the hip and knee differ between rulesets and belt levels. Check the rules of your event before you use it."
+    },
+    {
+      "q": "Is it a sweep or a submission?",
+      "a": "Both. The same motion that stretches the hips can lift them over, so if they defend the stretch, you can finish with the sweep."
+    }
+  ],
+  "related": [
+    "lockdown",
+    "half-guard",
+    "deep-half-guard",
+    "backtake"
+  ]
+}

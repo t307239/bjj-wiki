@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "BJJ Black Belt Mindset: How Experienced Grapplers Think",
+  "description": "A black belt mindset is less about knowing many moves and more about how you train and think. Habits from experienced grapplers you can use at any belt.",
+  "h1": "BJJ Black Belt Mindset",
+  "lede": "A black belt mindset is less about knowing many moves and more about how you train and think. Experienced grapplers stay curious, stay calm in bad spots and keep working on the basics. You can start building these habits at any belt.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Depth over breadth. A few techniques you know very well beat many you half know.",
+        "Comfort in bad positions. Time spent on the bottom teaches you that most positions have an answer.",
+        "Problem solving over winning. Each roll is a chance to test an idea and see what happens.",
+        "Taps are feedback. Being caught shows you what to fix next.",
+        "Teaching and helping others is part of the path, and it deepens your own understanding."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Go into each roll with one intention, such as keeping your guard or finishing from one position. Afterwards, ask what worked, what did not and why. This turns rounds into study instead of just effort.",
+        "Spend some rounds starting in positions you dislike, like [side control](side-control) or [back mount](back-mount) on the bottom. Stay calm, protect yourself and work your escapes. Over time the panic fades and you start to see options.",
+        "Keep revisiting the [fundamentals](bjj-fundamentals-guide). Help newer students when you can, train with people of all levels and look after your body so you can keep going for many years."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Thinking the belt means the learning is finished. Many black belts say it felt like a new start.",
+        "Avoiding rounds with better partners or bad positions to protect your ego.",
+        "Using strength to force a result instead of looking for the technical answer."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long does it take to get a black belt?",
+      "a": "Usually many years of steady training. It depends on your instructor, how often you train and how you learn, so it is better to focus on daily progress than on a date."
+    }
+  ],
+  "related": [
+    "bjj-black-belt-guide",
+    "bjj-belt-system",
+    "bjj-beginner-mind-bjj",
+    "bjj-drilling-vs-rolling"
+  ]
+}

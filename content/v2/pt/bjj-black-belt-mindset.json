@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Mentalidade de faixa preta no Jiu-Jitsu",
+  "description": "A mentalidade de faixa preta tem menos a ver com saber muitas técnicas e mais com o jeito de treinar e pensar. Hábitos que servem para qualquer faixa.",
+  "h1": "Mentalidade de faixa preta",
+  "lede": "A mentalidade de faixa preta tem menos a ver com saber muitas técnicas e mais com o jeito de treinar e pensar. Lutadores experientes continuam curiosos, ficam calmos nas posições ruins e seguem trabalhando o básico. Você pode começar a criar esses hábitos em qualquer faixa.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Profundidade antes de variedade. Poucas técnicas que você conhece muito bem valem mais que muitas que você conhece pela metade.",
+        "Conforto nas posições ruins. O tempo por baixo ensina que quase toda posição tem resposta.",
+        "Resolver problemas antes de vencer. Cada rola é uma chance de testar uma ideia e ver o que acontece.",
+        "Bater é aprendizado. Ser finalizado mostra o que corrigir em seguida.",
+        "Ensinar e ajudar os outros faz parte do caminho e aprofunda o seu próprio entendimento."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Entre em cada rola com uma intenção, como manter a guarda ou finalizar a partir de uma posição. Depois, pergunte o que funcionou, o que não funcionou e por quê. Assim o treino vira estudo, e não só esforço.",
+        "Faça alguns rolas começando em posições de que você não gosta, como por baixo do [cem quilos](side-control) ou com alguém nas suas [costas](back-mount). Fique calmo, proteja-se e trabalhe as saídas. Com o tempo o pânico diminui e você começa a ver opções.",
+        "Volte sempre aos [fundamentos](bjj-fundamentals-guide). Ajude os alunos mais novos quando puder, treine com gente de todos os níveis e cuide do corpo para continuar por muitos anos."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Achar que a faixa significa que o aprendizado acabou. Muitos faixas-pretas dizem que pareceu um novo começo.",
+        "Evitar rolas com parceiros melhores ou posições ruins para proteger o ego.",
+        "Usar força para impor um resultado em vez de procurar a resposta técnica."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quanto tempo leva para chegar à faixa preta?",
+      "a": "Normalmente muitos anos de treino constante. Depende do professor, da frequência e do seu jeito de aprender, então é melhor focar no progresso de cada treino do que numa data."
+    }
+  ],
+  "related": [
+    "bjj-black-belt-guide",
+    "bjj-belt-system",
+    "bjj-beginner-mind-bjj",
+    "bjj-drilling-vs-rolling"
+  ]
+}
