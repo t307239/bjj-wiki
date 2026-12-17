@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Straight Ankle Lock in BJJ: Step-by-Step Guide",
+  "description": "The straight ankle lock traps the foot under your arm and levers your forearm into the Achilles. How to set it up and finish it, step by step.",
+  "h1": "Straight Ankle Lock",
+  "lede": "The straight ankle lock traps the foot under your arm and levers your forearm into the Achilles, bending the foot and straining the ankle. It is the first leg lock most people learn.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "It comes from ashi garami, where their leg is trapped between yours and one of your feet pushes on their hip to keep them away. Common entries are from [x-guard](x-guard), from single leg X, or when a passer stands in your open guard."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Trap their leg between your legs, with one foot on their hip and your knees pinched together.",
+        "Put their foot in your armpit on the same side and hold it tight to your ribs.",
+        "Slide the thin edge of your forearm under their Achilles, just above the heel, and lock your grip with your other hand.",
+        "Push their hip away with your foot and arch your back slowly. Go slowly in training so your partner has time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Forearm too low on the heel. The pressure goes nowhere; keep it high on the Achilles.",
+        "Letting their knee slide toward your hips. They can sit up and pull the foot out.",
+        "Lying flat with loose legs. Pin their hip with your foot before you arch."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they point the toes or turn the foot to escape, switch to a [toe hold](toe-hold) or, where the rules allow it, a [heel hook](heel-hook). If they sit up into you, keep the leg and come up on top."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can white belts use the straight ankle lock?",
+      "a": "From January 1, 2027, IBJJF rules no longer allow the straight foot lock for white belts in adult and master divisions, or for 16 and 17 year olds at any belt. Blue belts and above in adult and master divisions can still use it."
+    },
+    {
+      "q": "Where should the forearm go in the ankle lock?",
+      "a": "Under the Achilles tendon, just above the heel, with the thin edge of your forearm pressing up into it."
+    }
+  ],
+  "related": [
+    "heel-hook",
+    "toe-hold",
+    "x-guard",
+    "bjj-leg-entanglement-fundamentals"
+  ]
+}

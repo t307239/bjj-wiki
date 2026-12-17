@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Heel hook por fora: passo a passo no Jiu-Jitsu",
+  "description": "O heel hook por fora ataca o calcanhar pelo lado de fora da perna, com o pé do adversário preso do mesmo lado do seu corpo.",
+  "h1": "Heel hook por fora (outside heel hook)",
+  "lede": "O heel hook por fora ataca o calcanhar pelo lado de fora da perna, com o pé do adversário preso do mesmo lado do seu corpo. Normalmente é finalizado do ashi garami por fora, uma posição de pernas parecida com a da chave de pé reta.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "No ashi garami por fora, a perna dele fica entre as suas e uma das suas pernas cruza por fora na frente do quadril dele. Você chega lá da single leg X, da [guarda X](x-guard) ou quando o passador pisa fundo na sua guarda aberta.",
+        "A montagem é a mesma da [chave de pé reta](ankle-lock), por isso os dois ataques costumam ser treinados juntos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Prenda a perna dele entre as suas, com a perna de fora cruzando o quadril dele, e aperte os joelhos.",
+        "Prenda os dedos do pé dele na axila do mesmo lado e segure o pé firme contra as costelas.",
+        "Encaixe o calcanhar dele na dobra do cotovelo.",
+        "Junte as mãos perto do peito e mantenha o calcanhar colado ao corpo.",
+        "Gire o tronco devagar, como um bloco só. O joelho pode se machucar antes de o parceiro sentir dor, então vá devagar e solte no primeiro tapinha."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Deixar o joelho dele passar do seu quadril. Com o joelho livre, ele gira junto com a torção e escapa.",
+        "Segurar o pé em vez do calcanhar. O calcanhar escapa do cotovelo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se o calcanhar escapar, mantenha a perna e vá para a chave de pé reta ou um [toe hold](toe-hold). Se ele girar e soltar o joelho, refaça o entrelaçamento ou passe para o saddle e ataque o [heel hook por dentro](inside-heel-hook)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O heel hook por fora é permitido na IBJJF?",
+      "a": "A IBJJF permite o heel hook, por dentro ou por fora, nas divisões sem kimono adultas de faixa marrom e preta. Ele não é permitido nas divisões com kimono."
+    },
+    {
+      "q": "Qual é a diferença para o heel hook por dentro?",
+      "a": "No heel hook por fora você fica do lado de fora da perna dele e o pé dele fica do mesmo lado do seu corpo. No heel hook por dentro você ataca por dentro das pernas dele e o pé cruza o seu corpo."
+    }
+  ],
+  "related": [
+    "heel-hook",
+    "inside-heel-hook",
+    "ankle-lock",
+    "x-guard"
+  ]
+}

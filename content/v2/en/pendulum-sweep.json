@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Pendulum Sweep from Closed Guard: BJJ Step-by-Step",
+  "description": "The pendulum sweep is a closed guard sweep where you swing one leg up high like a pendulum to roll your opponent over a trapped arm.",
+  "h1": "Pendulum Sweep",
+  "lede": "The pendulum sweep is a closed guard sweep where you swing one leg up high like a pendulum to roll your opponent over an arm you have trapped. Many gyms call the same sweep the flower sweep.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use it from [closed guard](closed-guard) when their posture is broken, or when you attack the [armbar](armbar) and they defend by leaning their weight into you."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Grip one of their sleeves or wrists and keep that arm tight to you so they cannot post it.",
+        "Reach your other arm deep under their opposite leg, holding behind the knee or the pants.",
+        "Open your guard and move your hips a little out to an angle, toward the leg you hold.",
+        "Swing the leg on that same side up high and across their back while your other leg chops at their knee on the trapped-arm side.",
+        "Use the swing and lift the leg you hold, so they roll over the trapped arm. Come up on top in [mount](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Swinging the leg low. The higher and longer the swing, the easier the roll.",
+        "Holding the leg too shallow. A deep grip behind the knee lets you lift.",
+        "Letting go of the sleeve. They post that hand and stop the sweep."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they post with their free leg, keep the arm and switch to the armbar: you are already at an angle with their arm trapped. If you lose the angle, close your guard, break their posture again and repeat."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the pendulum sweep the same as the flower sweep?",
+      "a": "Yes. Most gyms use the two names for the same closed guard sweep. The [flower sweep](flower-sweep) page walks through it in slightly different words."
+    },
+    {
+      "q": "Why can't I lift my partner with the pendulum sweep?",
+      "a": "Usually the angle is missing or the leg swing is low. Turn your hips out more and swing your leg higher; the momentum does most of the lifting."
+    }
+  ],
+  "related": [
+    "flower-sweep",
+    "closed-guard",
+    "armbar",
+    "hip-bump-sweep"
+  ],
+  "video": "E3zq1vTOwt4"
+}

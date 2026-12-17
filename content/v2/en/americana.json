@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Americana from Side Control: BJJ Step-by-Step Guide",
+  "description": "The Americana is a shoulder lock where you pin the opponent's bent arm to the mat. How to finish it from side control, step by step.",
+  "h1": "Americana",
+  "lede": "The Americana is a shoulder lock where you pin the opponent's bent arm to the mat and slide their hand toward their hips while lifting the elbow. It is one of the first submissions most people learn from side control and mount.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "From [side control](side-control), keep your chest heavy on theirs. When they push your face or neck with the far arm, or leave it bent beside their head, that arm is the target."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Pin their far wrist to the mat with the hand closer to their head, their elbow bent about 90 degrees and the palm facing up.",
+        "Thread your other hand under their upper arm, near the elbow, and grab your own wrist to make a figure-four.",
+        "Keep your chest heavy on them and their wrist on the mat the whole time.",
+        "Slide their hand along the mat toward their hips, like a paintbrush, while lifting their elbow slightly.",
+        "Go slowly in training; the shoulder gives little warning before it is hurt."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Letting the wrist come off the mat. They can straighten the arm and pull it out.",
+        "Lifting your chest to use your arms. Your weight drifts off them, and they can bridge or turn into you."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they straighten the arm to escape, keep the wrist and switch to a [straight armbar](straight-armbar). If they turn toward you and the arm ends up bent behind their back, the [kimura](kimura) is on the same arm."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Americana the same as the keylock?",
+      "a": "Yes. Americana and keylock are two names for the same lock. In judo it is a form of ude-garami."
+    },
+    {
+      "q": "Can you do the Americana from mount?",
+      "a": "Yes. From [mount](mount) the grips and the paintbrush motion are the same. Keep your hips heavy so they cannot bridge you off while you work."
+    }
+  ],
+  "related": [
+    "kimura",
+    "side-control",
+    "mount",
+    "straight-armbar"
+  ]
+}

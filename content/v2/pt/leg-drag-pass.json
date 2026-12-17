@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Leg drag: passagem arrastando a perna, passo a passo",
+  "description": "O leg drag puxa uma perna do adversário por cima do corpo dele, para que o quadril vire de lado. Como passar para os 100 quilos ou pegar as costas.",
+  "h1": "Leg drag (passagem arrastando a perna)",
+  "lede": "O leg drag puxa uma perna do adversário por cima do corpo dele, para que o quadril vire de lado e as duas pernas fiquem do mesmo lado. Dali você prende o quadril e passa para os 100 quilos, ou pega as costas se ele virar.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use contra a guarda aberta quando uma perna dele estiver esticada ou um pé estiver no seu quadril. Segure a calça ou o tornozelo dessa perna e mantenha a postura para ele não puxar você."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Segure a perna pelo tornozelo ou pela calça perto do tornozelo, com a outra mão no joelho.",
+        "Puxe essa perna por cima do corpo dele para o outro lado, para que o quadril vire de lado.",
+        "Entre e prenda a perna contra o seu quadril e a coxa, mantendo os joelhos dele virados para longe de você.",
+        "Coloque o peito sobre ele e segure a gola do lado de longe ou faça o underhook no braço de longe.",
+        "Mantenha o quadril dele virado, contorne e estabilize nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Puxar a perna sem entrar. O quadril dele volta e ele fica de frente de novo.",
+        "Deixar o quadril alto e longe. O espaço no quadril deixa ele repor a guarda.",
+        "Soltar a perna antes de o peito e o quadril prenderem ele."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele virar de volta para você, vá para o outro lado com a [toreando](torreando-pass). Se ele continuar virando até ficar de joelhos, acompanhe e pegue as costas com os ganchos. Se ele repuser a meia-guarda, troque para o [knee slice](knee-slice-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O leg drag funciona no sem kimono?",
+      "a": "Sim. Segure o tornozelo ou atrás do joelho em vez da calça. A ideia de virar o quadril dele de lado é a mesma."
+    },
+    {
+      "q": "Por que o leg drag leva tanto às costas?",
+      "a": "O quadril dele já está virado para longe de você. Se ele continuar girando para escapar, as costas ficam de frente para você e você coloca os ganchos."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "torreando-pass",
+    "knee-slice-pass",
+    "back-mount"
+  ],
+  "video": "wH9uD68Stxg"
+}

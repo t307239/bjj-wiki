@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Americana dos 100 quilos: passo a passo no Jiu-Jitsu",
+  "description": "A americana é uma chave de ombro em que você prende no chão o braço dobrado do adversário. Como finalizar dos 100 quilos, passo a passo.",
+  "h1": "Americana",
+  "lede": "A americana é uma chave de ombro em que você prende no chão o braço dobrado do adversário e desliza a mão dele em direção ao quadril enquanto levanta o cotovelo. É uma das primeiras finalizações que a maioria aprende nos 100 quilos e na montada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Nos [100 quilos](side-control), mantenha o peito pesado sobre o dele. Quando ele empurrar seu rosto ou pescoço com o braço do lado de longe, ou deixar esse braço dobrado ao lado da cabeça, esse é o braço a atacar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Prenda o punho do lado de longe no chão com a mão mais perto da cabeça dele, com o cotovelo dele dobrado em uns 90 graus e a palma para cima.",
+        "Passe a outra mão por baixo do braço dele, perto do cotovelo, e pegue o seu próprio punho para fazer a figura de quatro.",
+        "Mantenha o peito pesado sobre ele e o punho dele no chão o tempo todo.",
+        "Deslize a mão dele pelo chão em direção ao quadril, como um pincel, enquanto levanta um pouco o cotovelo dele.",
+        "No treino, vá devagar; o ombro avisa pouco antes de se machucar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Deixar o punho sair do chão. Ele estica o braço e tira.",
+        "Levantar o peito para usar a força dos braços. Seu peso sai de cima dele, e ele faz ponte ou vira para você."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele esticar o braço para escapar, mantenha o punho e troque para o [armlock reto](straight-armbar). Se ele virar para você e o braço ficar dobrado para trás, a [kimura](kimura) está no mesmo braço."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A americana é a mesma coisa que a keylock?",
+      "a": "Sim. Americana e keylock são dois nomes para a mesma chave. No judô ela é uma forma de ude-garami."
+    },
+    {
+      "q": "Dá para fazer a americana da montada?",
+      "a": "Sim. Da [montada](mount) as pegadas e o movimento de pincel são os mesmos. Deixe o quadril pesado para ele não tirar você com a ponte."
+    }
+  ],
+  "related": [
+    "kimura",
+    "side-control",
+    "mount",
+    "straight-armbar"
+  ]
+}

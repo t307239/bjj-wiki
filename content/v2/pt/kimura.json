@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Kimura da guarda fechada: passo a passo no Jiu-Jitsu",
+  "description": "A kimura é uma chave de ombro em que você segura o punho do adversário com uma pegada em figura de quatro e gira o braço dele para as costas.",
+  "h1": "Kimura",
+  "lede": "A kimura é uma chave de ombro em que você segura o punho do adversário com uma pegada em figura de quatro e gira o braço dele para as costas. Funciona da guarda, dos 100 quilos e do norte-sul; esta página mostra a versão da guarda fechada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Na [guarda fechada](closed-guard), a kimura costuma aparecer quando o adversário apoia a mão no chão ao lado do seu quadril. Quebre a postura dele primeiro e, quando ele empurrar para subir, sente em direção a esse braço."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Pegue o punho que ele apoiou com a sua mão do mesmo lado.",
+        "Abra a guarda, sente, passe o outro braço por cima do ombro dele e pegue o seu próprio punho para fechar a figura de quatro.",
+        "Caia para trás em ângulo e passe a perna do lado do braço preso por cima das costas dele, para ele não recuperar a postura nem rolar para frente.",
+        "Mantenha o cotovelo dele dobrado em uns 90 graus e gire a mão dele para cima e para as costas, em direção à cabeça.",
+        "No treino, gire devagar para o parceiro ter tempo de bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Deixar o braço dele esticar. Com o cotovelo aberto, a pressão no ombro some.",
+        "Ficar de frente, reto embaixo dele. Sem o ângulo e sem a perna nas costas, ele recupera a postura ou rola para sair.",
+        "Torcer rápido. O ombro pode se machucar antes de o parceiro ter tempo de bater."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele segurar a própria faixa ou o kimono para defender, mantenha a figura de quatro. O braço dele continua controlado, então use para a [raspagem de quadril](hip-bump-sweep) ou para ir para as costas. Se ele esticar o braço para tirar, troque para o [armlock](armbar)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Por que se chama kimura?",
+      "a": "O nome vem do judoca Masahiko Kimura, que usou essa chave para vencer Hélio Gracie em 1951. No judô ela é uma forma de ude-garami."
+    },
+    {
+      "q": "Qual a diferença entre a kimura e a americana?",
+      "a": "As duas usam a figura de quatro com o braço dobrado. A kimura gira a mão para as costas; a [americana](americana) gira o braço no sentido contrário, com o antebraço apontando para a cabeça dele."
+    }
+  ],
+  "related": [
+    "americana",
+    "armbar",
+    "closed-guard",
+    "omoplata"
+  ]
+}

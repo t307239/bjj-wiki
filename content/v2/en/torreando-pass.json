@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Torreando Pass (Toreando): Step by Step BJJ Guide",
+  "description": "The torreando, or bullfighter pass, controls both of your opponent's legs and moves them to one side while you run around the other. Step by step.",
+  "h1": "Torreando Pass",
+  "lede": "The torreando, or bullfighter pass, controls both of your opponent's legs and moves them to one side while you run around the other. It is a fast pass against open guard.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Stand in front of their [open guard](open-guard). Grip both pant legs near the knees and use the grips to clear their feet off your hips. In no-gi, grip the knees or ankles instead."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Hold both pant legs near the knees and keep your arms straight so their feet cannot reach you.",
+        "Push their knees together and drive them down toward the mat on one side.",
+        "Step quickly around the other side, past their feet, while you keep their legs pinned.",
+        "Drop your chest or your knee onto their hips before they can turn back toward you.",
+        "Let go of the pants only after your weight is on them, then settle in [side control](side-control) or knee on belly."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Bending over with your head low. They can grab your collar or neck and pull you back into guard.",
+        "Moving your feet slowly. The pass works by getting around before they turn to face you.",
+        "Releasing the legs before your weight is on them. They square up and recover guard."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they turn to face you, go back the other way; changing direction is a big part of this pass. If they block with a knee in front of them, switch to the [knee slice](knee-slice-pass). If they turn their hips away, use the [leg drag](leg-drag-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Torreando or toreando: which spelling is correct?",
+      "a": "Both are used for the same pass. The name comes from the bullfighter, who moves the bull to one side with the cape while stepping the other way."
+    },
+    {
+      "q": "Does the torreando work in no-gi?",
+      "a": "Yes. Without pants to hold, you grip the knees or ankles instead. The grips are easier to break, so speed matters more."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "knee-slice-pass",
+    "leg-drag-pass",
+    "open-guard"
+  ],
+  "video": "DzgJ9_S8TCw"
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Stack Pass in BJJ: How to Pass by Stacking the Guard",
+  "description": "The stack pass folds your opponent onto their upper back with one arm under their leg, so their hips cannot move.",
+  "h1": "Stack Pass",
+  "lede": "The stack pass folds your opponent onto their upper back with one arm under their leg, so their hips cannot move. It is a basic pressure pass after you open the closed guard, and it also works against open guards where they stay flat.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Open the [closed guard](closed-guard) with good posture first. As their legs come apart, slide one arm under one of their legs before they can put a foot on your hip."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Slide one arm under their leg so the back of their knee rests on your shoulder.",
+        "With that hand, reach across and grip deep in their collar on the far side, thumb inside.",
+        "Come up on your toes and drive your weight forward, folding their knee toward their face so their weight goes onto their upper back.",
+        "Pin their other knee to the mat with your free hand.",
+        "Keep them stacked and walk around their legs to the side, sliding your shoulder off their leg until your chest is on theirs in [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Not stacking enough. If their hips stay on the mat, they can hip escape and bring the leg back in front of you.",
+        "Letting the stack go loose with your head down. With one of your arms under a leg, they can throw the other leg over your neck for a [triangle choke](triangle-choke).",
+        "Driving with your neck instead of your legs. Push forward from your feet and hips so the pressure stays strong."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they free the leg and get a foot back on your hip, keep the collar grip, get your second arm under their legs and switch to the [double under pass](double-under-pass). If they start to roll back over their shoulder to escape, step back and stay on top rather than follow them into a scramble."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the stack pass safe against the triangle?",
+      "a": "It is safe while they stay stacked and your head stays up. The danger comes when the stack goes loose and one of your arms is still between their legs."
+    },
+    {
+      "q": "How many points is a guard pass worth?",
+      "a": "Under IBJJF rules, passing the guard is worth 3 points once you hold the top position for three seconds."
+    }
+  ],
+  "related": [
+    "double-under-pass",
+    "over-under-pass",
+    "closed-guard",
+    "triangle-choke"
+  ]
+}

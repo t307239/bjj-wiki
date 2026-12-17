@@ -1,0 +1,56 @@
+{
+  "kind": "escape",
+  "title": "Frame no Jiu-Jitsu: como criar espaço por baixo",
+  "description": "O frame é um braço ou uma perna dobrada que você trava entre você e o adversário para manter a distância. Como montar e usar o frame para escapar.",
+  "h1": "Frame (enquadramento)",
+  "lede": "O frame é um braço ou uma perna dobrada que você trava entre você e o adversário para manter a distância. É assim que você segura a pressão por baixo e cria o espaço para escapar ou repor a guarda.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Antes de fazer o frame, mantenha os cotovelos colados nas costelas e as mãos perto do pescoço. Frames montados a partir dessa posição fechada são fortes. Braços esticados são fáceis de prender ou atacar.",
+        "Pense no frame como uma escora, não como um empurrão. Você segura uma forma para que o peso dele caia nos seus ossos, não nos seus músculos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Por baixo dos 100 quilos, coloque um antebraço no pescoço ou na clavícula dele e a outra mão no quadril dele.",
+        "Mantenha os dois cotovelos dobrados e trave o ângulo, para que o peso dele passe pelo seu antebraço até o tatame.",
+        "Quando ele pressionar, não tente empurrá-lo. Segure o frame e afaste o seu quadril com uma [fuga de quadril](shrimp-escape).",
+        "Coloque o joelho no espaço que você acabou de abrir, entre o seu corpo e o dele.",
+        "Mantenha um frame no quadril ou no ombro dele até as suas pernas voltarem para a frente e você ter guarda ou meia-guarda."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empurrar com os braços esticados. Braços esticados cansam rápido e dão a ele um braço para prender ou atacar.",
+        "Fazer o frame sem mexer o quadril. O frame só para ele por um instante; o espaço vem do quadril se afastando.",
+        "Deixar o cotovelo se afastar das costelas. Ele pode passar por cima dele ou encaixar o braço por baixo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele esmagar o frame com muito peso, vire de lado para ele e refaça o frame dali. Frames com as pernas funcionam do mesmo jeito na guarda aberta: a canela no quadril dele ou o pé no quadril mantém a distância enquanto você trabalha a [retenção de guarda](guard-retention). Se você acabar por baixo da montada, faça o frame no quadril e use a [fuga de cotovelo-joelho](elbow-knee-escape)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre frame e empurrar?",
+      "a": "Empurrar usa força para mover o adversário, e você cansa rápido. O frame é uma forma fixa que segura ele no lugar enquanto você move o seu próprio corpo."
+    },
+    {
+      "q": "Onde fazer o frame nos 100 quilos?",
+      "a": "Os frames mais comuns são um antebraço no pescoço ou na clavícula dele e a outra mão no quadril. Juntos, eles impedem que ele se aproxime enquanto você faz a fuga de quadril."
+    }
+  ],
+  "related": [
+    "shrimp-escape",
+    "elbow-knee-escape",
+    "side-control",
+    "guard-retention"
+  ]
+}

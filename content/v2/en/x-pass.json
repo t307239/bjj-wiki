@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "X-Pass in BJJ: Standing Pass Against Open Guard",
+  "description": "The X-pass is a standing pass against open guard where you push one knee down and step deep past their hip to land in side control.",
+  "h1": "X-Pass",
+  "lede": "The X-pass is a standing pass against open guard where you push one knee down and step deep past their hip to land in side control. It is quick and works well against butterfly and seated guards that have no grips on you yet.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Stand in front of a seated or [butterfly guard](butterfly-guard). Clear or break any grips on your sleeves first, because the pass needs you to move freely."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Grip their knee with one hand and their collar or sleeve with the other.",
+        "Push that knee down and toward the other side, so their legs turn away from you.",
+        "Step the foot on the same side as your knee grip deep past their hip, to the outside of their legs.",
+        "Lower your hips and bring your chest toward theirs while the knee stays pinned.",
+        "Bring your other knee in tight to their hip and settle into [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Stepping short. If your foot lands in front of their hip, they can turn in and put a hook back.",
+        "Letting go of the knee too soon. The knee comes back up and blocks you.",
+        "Leaning over a seated guard before you step. They can grab you and sweep."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they turn in and catch your leg as you step, change direction and pass to the other side, or switch to the [toreando pass](torreando-pass). If they end up with one of your legs trapped, stay low and work to free it as you would in [half guard](half-guard)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does the X-pass work in no-gi?",
+      "a": "Yes. Without pant grips, push the knee with your hand on top of it and control their wrist or shoulder with your other hand."
+    },
+    {
+      "q": "When should I use the X-pass instead of the toreando?",
+      "a": "The X-pass works best when their knees are up and close to you, as in butterfly guard. The toreando is often easier when their legs are extended or their feet are on your hips."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "torreando-pass",
+    "knee-slice-pass",
+    "open-guard"
+  ]
+}

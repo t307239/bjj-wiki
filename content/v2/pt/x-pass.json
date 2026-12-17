@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Passagem em X (X-pass) no Jiu-Jitsu: passo a passo",
+  "description": "A passagem em X é uma passagem em pé contra a guarda aberta: você empurra um joelho para baixo e dá um passo fundo além do quadril dele.",
+  "h1": "Passagem em X (X-pass)",
+  "lede": "A passagem em X é uma passagem em pé contra a guarda aberta: você empurra um joelho para baixo e dá um passo fundo além do quadril dele para cair nos 100 quilos. É rápida e funciona bem contra a guarda borboleta e guardas sentadas que ainda não têm pegada em você.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Fique em pé na frente de uma guarda sentada ou da [guarda borboleta](butterfly-guard). Antes, tire ou quebre qualquer pegada nas suas mangas, porque a passagem precisa de movimento livre."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Segure o joelho dele com uma mão e a gola ou a manga com a outra.",
+        "Empurre esse joelho para baixo e para o outro lado, de modo que as pernas dele virem para longe de você.",
+        "Dê um passo fundo com o pé do mesmo lado da mão no joelho, passando o quadril dele, por fora das pernas.",
+        "Abaixe o quadril e leve o peito em direção ao dele, mantendo o joelho preso.",
+        "Traga o outro joelho colado no quadril dele e estabilize nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dar um passo curto. Se o pé cai na frente do quadril dele, ele vira para você e recoloca o gancho.",
+        "Soltar o joelho cedo demais. O joelho volta e bloqueia você.",
+        "Se inclinar sobre a guarda sentada antes do passo. Ele agarra você e raspa."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele virar para você e pegar a sua perna no passo, mude de direção e passe para o outro lado, ou mude para o [toreando](torreando-pass). Se ele prender uma das suas pernas, fique baixo e solte a perna como faria na [meia-guarda](half-guard)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A passagem em X funciona no sem kimono?",
+      "a": "Sim. Sem pegada na calça, empurre o joelho com a mão por cima dele e controle o punho ou o ombro dele com a outra mão."
+    },
+    {
+      "q": "Quando usar a passagem em X em vez do toreando?",
+      "a": "A passagem em X funciona melhor quando os joelhos dele estão levantados e perto de você, como na guarda borboleta. O toreando costuma ser mais fácil quando as pernas dele estão esticadas ou os pés estão no seu quadril."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "torreando-pass",
+    "knee-slice-pass",
+    "open-guard"
+  ]
+}

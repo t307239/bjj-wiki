@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Raspagem pêndulo da guarda fechada: passo a passo",
+  "description": "A raspagem pêndulo é uma raspagem da guarda fechada em que você balança uma perna bem alto, como um pêndulo, para girar o adversário.",
+  "h1": "Raspagem pêndulo",
+  "lede": "A raspagem pêndulo é uma raspagem da guarda fechada em que você balança uma perna bem alto, como um pêndulo, para girar o adversário sobre um braço que você prendeu. Muitas academias chamam a mesma raspagem de raspagem flor.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use da [guarda fechada](closed-guard) quando a postura dele está quebrada, ou quando você ataca o [armlock](armbar) e ele defende jogando o peso em você."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Segure uma das mangas ou um dos punhos dele e mantenha esse braço colado em você, para que ele não apoie a mão.",
+        "Passe o outro braço fundo por baixo da perna do lado oposto, segurando atrás do joelho ou na calça.",
+        "Abra a guarda e leve o quadril um pouco para fora, em ângulo, para o lado da perna que você segura.",
+        "Balance a perna desse mesmo lado bem alto por cima das costas dele, enquanto a outra perna corta o joelho dele do lado do braço preso.",
+        "Use o balanço e levante a perna que você segura, para que ele gire sobre o braço preso. Suba por cima na [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Balançar a perna baixo. Quanto mais alto e longo o balanço, mais fácil o giro.",
+        "Segurar a perna de forma rasa. Uma pegada funda atrás do joelho deixa você levantar.",
+        "Soltar a manga. Ele apoia a mão e para a raspagem."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele fizer base com a perna livre, mantenha o braço e mude para o armlock: você já está em ângulo e com o braço dele preso. Se perder o ângulo, feche a guarda, quebre a postura dele de novo e repita."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A raspagem pêndulo é a mesma coisa que a raspagem flor?",
+      "a": "Sim. A maioria das academias usa os dois nomes para a mesma raspagem da guarda fechada. A página da [raspagem flor](flower-sweep) explica com palavras um pouco diferentes."
+    },
+    {
+      "q": "Por que eu não consigo levantar o parceiro na raspagem pêndulo?",
+      "a": "Normalmente falta ângulo ou o balanço da perna está baixo. Leve mais o quadril para fora e balance a perna mais alto; o impulso faz a maior parte do trabalho."
+    }
+  ],
+  "related": [
+    "flower-sweep",
+    "closed-guard",
+    "armbar",
+    "hip-bump-sweep"
+  ],
+  "video": "E3zq1vTOwt4"
+}

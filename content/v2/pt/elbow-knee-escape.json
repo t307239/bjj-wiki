@@ -1,0 +1,55 @@
+{
+  "kind": "escape",
+  "title": "Fuga de cotovelo-joelho da montada: passo a passo",
+  "description": "A fuga de cotovelo-joelho usa um frame e uma fuga de quadril para colocar o seu joelho de volta entre as pernas do adversário. Como sair da montada.",
+  "h1": "Fuga de cotovelo-joelho",
+  "lede": "A fuga de cotovelo-joelho usa um frame e uma fuga de quadril para colocar o seu joelho de volta entre as pernas do adversário. Ela leva você de baixo da montada para a meia-guarda e depois para a guarda.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Cotovelos fechados, mãos perto do pescoço, queixo baixo. Não empurre o peito dele com os braços esticados; isso entrega o [armlock](armbar)."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Faça o frame com as duas mãos no quadril ou na coxa dele de um lado, com os cotovelos perto do corpo.",
+        "Vire de lado na direção do frame e faça a [fuga de quadril](shrimp-escape), para que o joelho dele escorregue em direção ao seu quadril.",
+        "Junte o cotovelo e o joelho e coloque o seu joelho de baixo por dentro, por baixo da perna dele.",
+        "Prenda a perna dele com as suas duas pernas para segurar a meia-guarda.",
+        "Faça o frame de novo, faça a fuga de quadril para o outro lado e coloque o outro joelho para repor a guarda completa."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Ficar de costas enquanto empurra. Sem virar de lado, o quadril não se move o suficiente.",
+        "Deixar espaço entre o cotovelo e o joelho. O joelho dele volta a subir e ele mantém a montada.",
+        "Esticar os braços para cima em vez de fazer o frame no quadril. O seu braço vira alvo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele bloquear o seu joelho, vá para o outro lado ou use o [upa](bridge-and-roll): a ponte faz ele apoiar a mão ou subir, e é nessa hora que o joelho entra. Se você só conseguir a meia-guarda, já é um bom resultado. Pegue o underhook e trabalhe da [meia-guarda](half-guard)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A fuga de cotovelo-joelho é a mesma coisa que a fuga de quadril?",
+      "a": "É a versão da fuga de quadril para sair da montada. Também é chamada de fuga joelho-cotovelo."
+    },
+    {
+      "q": "Upa ou cotovelo-joelho: qual é melhor para sair da montada?",
+      "a": "Os dois funcionam juntos. A ponte faz ele apoiar ou subir, e isso abre o espaço que a fuga de cotovelo-joelho precisa. Aprenda os dois e alterne entre eles."
+    }
+  ],
+  "related": [
+    "mount",
+    "bridge-and-roll",
+    "shrimp-escape",
+    "half-guard"
+  ]
+}

@@ -79,7 +79,12 @@ def attr(s: str) -> str:
 
 def redirected() -> set[str]:
     with open(REPO / "data" / "redirects.csv", encoding="utf-8") as f:
-        return {r["slug"] for r in csv.DictReader(f)}
+        gone = {r["slug"] for r in csv.DictReader(f)}
+    # Why: redirects.csv に無い古い転送ページ（meta refresh だけのページ）もある。リンク先にしない
+    for fp in (REPO / "en").glob("*.html"):
+        if 'http-equiv="refresh"' in fp.read_text(encoding="utf-8", errors="ignore")[:6000]:
+            gone.add(fp.stem)
+    return gone
 
 
 def glossary() -> dict[str, dict[str, str]]:
@@ -234,6 +239,9 @@ def build_head(head: str, d: dict, lang: str, slug: str, video: str | None) -> s
         elif typ == "VideoObject":
             obj["name"] = d["h1"]
             obj["description"] = desc
+            if video:
+                obj["embedUrl"] = f"https://www.youtube.com/embed/{video}"
+                obj["thumbnailUrl"] = f"https://i.ytimg.com/vi/{video}/hqdefault.jpg"
         elif typ == "FAQPage":
             return ""  # 下で作り直す
         else:
@@ -242,6 +250,23 @@ def build_head(head: str, d: dict, lang: str, slug: str, video: str | None) -> s
 
     head = re.sub(r'(<script type="application/ld\+json">\s*)([\s\S]*?)(\s*</script>)', fix_ld, head)
     head = re.sub(r"\n\s*\n+", "\n", head)
+    if video:
+        if '"VideoObject"' in head:
+            head = re.sub(r'(<meta property="og:video" content=")[^"]*(")',
+                          lambda m: m.group(1) + f"https://www.youtube.com/embed/{video}" + m.group(2), head, count=1)
+        else:
+            # 動画の構造化データと og:video（check_videoobject_when_yt_embed / check_og_video_when_yt が見る）
+            vo = {"@context": "https://schema.org", "@type": "VideoObject", "name": d["h1"], "description": desc,
+                  "thumbnailUrl": f"https://i.ytimg.com/vi/{video}/hqdefault.jpg",
+                  "uploadDate": "2026-12-17T00:00:00+09:00",
+                  "embedUrl": f"https://www.youtube.com/embed/{video}", "inLanguage": lang}
+            block = ("<!-- z260o-videoobject -->\n"
+                     f'<script type="application/ld+json">{json.dumps(vo, ensure_ascii=False)}</script>\n'
+                     f'<meta property="og:video" content="https://www.youtube.com/embed/{video}">\n'
+                     '<meta property="og:video:type" content="text/html">\n'
+                     '<meta property="og:video:width" content="560">\n'
+                     '<meta property="og:video:height" content="315">\n')
+            head = head.replace("</head>", block + "</head>", 1)
     faq = d.get("faq", [])
     if faq:
         ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

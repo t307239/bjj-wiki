@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Anaconda Choke: Setup and Gator Roll Finish",
+  "description": "The anaconda choke traps the head and one arm from the front headlock and usually finishes with a roll.",
+  "h1": "Anaconda Choke",
+  "lede": "The anaconda choke traps the head and one arm from the front headlock and usually finishes with a roll. It is a common attack when the opponent is on their knees or shoots in low.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Start from the [front headlock](front-headlock), or when they are in [turtle](turtle-position) with their head near your chest. You need their head and one arm close together."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Slide your arm under their neck from the front, then up under one of their arms, so the head and that arm are inside your loop.",
+        "Grab your other biceps with that hand and put your free hand on their back or behind their head.",
+        "Squeeze to make the grip tight before you move.",
+        "Step to the side of the trapped arm and roll onto your shoulder under them, so they turn onto their back. This is the gator roll.",
+        "After the roll, keep them close, bring your hips toward them and squeeze your elbows together. Apply it slowly in training so your partner has time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rolling before the grip is tight. The head slips out during the roll.",
+        "Rolling the wrong way. Roll toward the trapped arm, or the choke opens.",
+        "Holding with the hands only. The squeeze comes from closing your elbows and chest."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they post a hand and block the roll, switch to the [D'Arce choke](darce-choke) from the same head-and-arm control. If their arm slips out, keep the head and go for the [guillotine choke](guillotine-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is a gator roll?",
+      "a": "It is the roll used to finish the anaconda. You roll onto your shoulder under them, so they land on their back with the head and arm still trapped."
+    },
+    {
+      "q": "Is the anaconda the same as the D'Arce choke?",
+      "a": "No. Both trap the head and one arm, but the arm path is reversed. In the anaconda your arm goes under the neck first; in the D'Arce it goes under the arm first."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "darce-choke",
+    "guillotine-choke",
+    "turtle-position"
+  ]
+}

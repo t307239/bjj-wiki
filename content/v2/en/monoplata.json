@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Monoplata in BJJ: The One-Leg Shoulder Lock Explained",
+  "description": "The monoplata is a shoulder lock in which you trap the opponent's arm with one leg, like a one-leg omoplata. Setup and finish from the top.",
+  "h1": "Monoplata",
+  "lede": "The monoplata is a shoulder lock in which you trap the opponent's arm with one leg, like a one-leg omoplata. The name is used for a few setups; this page covers a common one from top side control.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "You are on top in [side control](side-control), and your opponent fights for an underhook, often coming up on their side. Instead of fighting the underhook, you use it."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Lean your weight toward their head so the leg near their hips gets light.",
+        "Step that leg over their body into mount, with your foot flat on the mat and your knee close to their shoulder. Their underhook arm is now trapped.",
+        "Clamp the arm between your ribs and the top of your thigh. Your hands stay free.",
+        "Pinch your armpit around their arm, bring your elbows to your sides, turn your hips and lean back to load the shoulder.",
+        "Lean back slowly in training so your partner has time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Holding the arm with your hands. The trap is made with your ribs and thigh, so your hands stay free for the finish or other attacks.",
+        "Stepping over without first leaning toward their head. Your leg stays heavy, and they come up to their knees."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they straighten the arm to pull it out, switch to the [armbar](armbar). If they bend and hide the arm, your free hands can take a [kimura](kimura) grip on the same arm."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between the omoplata and the monoplata?",
+      "a": "The [omoplata](omoplata) traps the arm with both legs, usually from the bottom. The monoplata traps it with one leg, often from the top, and leaves your hands free."
+    },
+    {
+      "q": "Does the monoplata work in no-gi?",
+      "a": "Yes. The top version uses no grips on the gi, only your legs, ribs and body position."
+    }
+  ],
+  "related": [
+    "omoplata",
+    "kimura",
+    "armbar",
+    "side-control"
+  ],
+  "video": "hdvgFwEb7PU"
+}

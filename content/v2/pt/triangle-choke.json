@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Triângulo da guarda fechada: passo a passo no Jiu-Jitsu",
+  "description": "O triângulo prende a cabeça e um braço do adversário entre as suas pernas e aperta o pescoço com a sua coxa e o próprio ombro dele.",
+  "h1": "Triângulo",
+  "lede": "O triângulo prende a cabeça e um braço do adversário entre as suas pernas e aperta o pescoço com a sua coxa e o próprio ombro dele. É um dos ataques principais da guarda fechada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Da [guarda fechada](closed-guard), quebre a postura dele puxando a cabeça ou a gola para baixo. O triângulo precisa de um braço dele dentro das suas pernas e o outro fora.",
+        "Um bom momento é quando ele empurra seu quadril ou sua barriga com uma mão. É essa mão que você tira do caminho."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Controle um punho e empurre-o para o chão ao lado do seu quadril, deixando esse braço de fora.",
+        "Suba a perna desse mesmo lado alto por cima do ombro dele e atrás do pescoço, mantendo o outro braço dele dentro.",
+        "Segure sua canela para manter a cabeça dele baixa e trave o tornozelo dessa perna atrás do joelho da outra perna.",
+        "Puxe o braço preso dele para frente do pescoço e gire o quadril para ficar um pouco de lado em relação a ele.",
+        "Feche os joelhos e puxe a cabeça dele para baixo. No treino, vá devagar para o parceiro ter tempo de bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Travar as pernas retas na frente da cabeça dele. Sem ângulo, o estrangulamento fica frouxo.",
+        "Deixar os dois braços dentro ou os dois fora. Com os dois dentro ele bloqueia; com os dois fora não há o que apertar.",
+        "Deixar ele levantar a postura antes de travar bem. Continue puxando a cabeça para baixo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele ficar em pé e empilhar você, mantenha as pernas travadas e ataque o [armlock](armbar) no braço preso. Se ele soltar o braço e levantar a postura, vá para a [omoplata](omoplata) no braço que você ainda controla ou feche a guarda de novo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Por que meu triângulo não encaixa?",
+      "a": "Normalmente falta ângulo ou o braço preso não está na frente do pescoço. Gire o quadril para ficar mais de lado e puxe esse braço antes de apertar."
+    },
+    {
+      "q": "Faixa branca pode usar o triângulo?",
+      "a": "Sim. Nas regras da IBJJF, o triângulo é permitido em todas as faixas adultas."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "armbar",
+    "omoplata",
+    "arm-triangle-choke"
+  ]
+}

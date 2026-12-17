@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Scissor Sweep from Closed Guard: Step-by-Step BJJ Guide",
+  "description": "The scissor sweep is a basic sweep from closed guard: one shin goes across their belly, the other leg chops their knee.",
+  "h1": "Scissor Sweep",
+  "lede": "The scissor sweep is a basic sweep from closed guard: one shin goes across their belly, the other leg chops their knee, and they fall to the side where you hold the sleeve. It is one of the first sweeps most people learn.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use it from [closed guard](closed-guard) when they are kneeling with their weight back, or right after you break their posture and they try to sit back up."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Grip the sleeve of one of their arms. With your other hand, grip their collar on the same side, high near the neck.",
+        "Open your guard, shrimp your hips out a little and turn onto your side, on the sleeve side.",
+        "Bring the shin of your top leg across their belly, and put your bottom leg flat on the mat behind their knee on the sleeve side.",
+        "Pull them forward with both grips so their weight comes onto your shin.",
+        "Chop your bottom leg back against their knee while you kick your top leg over. They fall to the sleeve side, where they cannot post.",
+        "Follow them over and come up into [mount](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Not loading their weight. If they stay sitting back, the chop has nothing to move.",
+        "Letting go of the sleeve. Their free hand posts on the mat and stops the sweep.",
+        "Lying flat on your back. Turn onto your side so your legs can scissor."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they base out by widening the knee on the sleeve side, close your guard again and wait for them to sit up tall, then go for the [hip bump sweep](hip-bump-sweep). If they keep their weight back and you cannot load them, break their posture first and try again."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many points is a sweep worth?",
+      "a": "Under IBJJF rules, a sweep is worth 2 points when you start from guard, end on top and hold the position for three seconds."
+    },
+    {
+      "q": "Does the scissor sweep work in no-gi?",
+      "a": "Yes. Without a collar and sleeve, control their wrist on the side you sweep to and grip behind their neck with your other hand."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "hip-bump-sweep",
+    "flower-sweep",
+    "mount"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Leg Drag Pass: Step by Step BJJ Guide",
+  "description": "The leg drag pulls one of your opponent's legs across their body so their hips turn sideways. How to pass to side control or take the back.",
+  "h1": "Leg Drag Pass",
+  "lede": "The leg drag pulls one of your opponent's legs across their body so their hips turn sideways and both legs end up on one side. From there you pin their hips and pass to side control, or take the back if they turn away.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use it against open guard when one of their legs is extended or a foot is on your hip. Grip the pants or the ankle of that leg, and keep your posture up so they cannot pull you in."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Grip the leg at the ankle or the pants near the ankle, with your other hand on the knee.",
+        "Pull that leg across their body to the other side, so their hips turn sideways.",
+        "Step in and trap the leg against your hip and thigh, keeping their knees pointed away from you.",
+        "Drop your chest onto them and grip their far collar or underhook their far arm.",
+        "Keep their hips turned, then step around and settle into [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dragging the leg without stepping in. Their hips turn back and they square up again.",
+        "Keeping your hips high and far away. Space at the hips lets them recover guard.",
+        "Letting go of the leg before your chest and hips pin them."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they turn back toward you, go the other way with the [torreando](torreando-pass). If they keep turning away onto their knees, follow them and take the back with hooks. If they recover half guard, change to the [knee slice](knee-slice-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does the leg drag work in no-gi?",
+      "a": "Yes. Grip the ankle or behind the knee instead of the pants. The idea of turning their hips sideways is the same."
+    },
+    {
+      "q": "Why does the leg drag often lead to the back?",
+      "a": "Their hips are already turned away from you. If they keep turning to escape, their back faces you and you can put your hooks in."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "torreando-pass",
+    "knee-slice-pass",
+    "back-mount"
+  ],
+  "video": "wH9uD68Stxg"
+}

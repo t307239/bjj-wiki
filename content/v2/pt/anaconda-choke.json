@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Estrangulamento anaconda: como fazer e finalizar",
+  "description": "O anaconda prende a cabeça e um braço a partir do front headlock e normalmente finaliza com um rolamento.",
+  "h1": "Estrangulamento anaconda",
+  "lede": "O anaconda prende a cabeça e um braço a partir do front headlock e normalmente finaliza com um rolamento. É um ataque comum quando o adversário está de quatro apoios ou entra baixo numa queda.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Comece do [front headlock](front-headlock), ou quando ele estiver na [tartaruga](turtle-position) com a cabeça perto do seu peito. Você precisa da cabeça e de um braço dele juntos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Passe o braço por baixo do pescoço dele pela frente e depois por baixo de um dos braços dele, para que a cabeça e esse braço fiquem dentro do seu laço.",
+        "Com essa mão, segure o bíceps do outro braço e apoie a mão livre nas costas ou atrás da cabeça dele.",
+        "Aperte para firmar a pegada antes de se mexer.",
+        "Dê um passo para o lado do braço preso e role sobre o ombro por baixo dele, para ele virar de costas. Esse é o gator roll.",
+        "Depois do rolamento, mantenha ele perto, aproxime o quadril e aperte juntando os cotovelos. No treino, aplique devagar para o parceiro ter tempo de bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rolar antes de a pegada estar apertada. A cabeça escapa no meio do rolamento.",
+        "Rolar para o lado errado. Role para o lado do braço preso, senão o estrangulamento abre.",
+        "Segurar só com as mãos. O aperto vem de fechar os cotovelos e o peito."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele apoiar a mão e bloquear o rolamento, troque para o [D'Arce](darce-choke) com o mesmo controle de cabeça e braço. Se o braço dele escapar, mantenha a cabeça e vá para a [guilhotina](guillotine-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O que é o gator roll?",
+      "a": "É o rolamento usado para finalizar o anaconda. Você rola sobre o ombro por baixo dele, e ele cai de costas com a cabeça e o braço ainda presos."
+    },
+    {
+      "q": "O anaconda é o mesmo que o D'Arce?",
+      "a": "Não. Os dois prendem a cabeça e um braço, mas o caminho do braço é o contrário. No anaconda seu braço passa primeiro por baixo do pescoço; no D'Arce, primeiro por baixo do braço."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "darce-choke",
+    "guillotine-choke",
+    "turtle-position"
+  ]
+}

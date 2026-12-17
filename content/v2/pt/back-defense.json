@@ -1,0 +1,56 @@
+{
+  "kind": "escape",
+  "title": "Defesa das costas no Jiu-Jitsu: como escapar",
+  "description": "A defesa das costas é como sobreviver e escapar quando o adversário está atrás de você com os ganchos. O primeiro trabalho é proteger o pescoço.",
+  "h1": "Defesa das costas",
+  "lede": "A defesa das costas é como sobreviver e escapar quando o adversário está atrás de você com os ganchos. O primeiro trabalho é proteger o pescoço; a fuga vem depois que o pescoço está seguro.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Leve as duas mãos ao pescoço e abaixe o queixo. A maioria das finalizações nas costas são estrangulamentos, como o [mata-leão](rear-naked-choke), então o pescoço vem antes de tudo.",
+        "Observe a [pegada cinto de segurança](seat-belt-control). O braço que passa por cima do seu ombro é o braço do estrangulamento, e é esse braço que você precisa controlar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Segure o punho do braço do estrangulamento com as duas mãos e mantenha-o longe do pescoço.",
+        "Escorregue o quadril para a frente e a cabeça para baixo, em direção ao lado do braço do estrangulamento.",
+        "Leve os ombros e a parte de cima das costas ao tatame desse lado, ao lado do corpo dele e não em cima.",
+        "Tire o gancho desse lado da sua coxa com a mão ou com o outro pé e passe a sua perna por cima dele.",
+        "Vire de frente para ele e suba por cima, normalmente dentro da guarda ou da meia-guarda dele."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Baixar as mãos para brigar com os ganchos primeiro. O estrangulamento entra enquanto as mãos estão baixas.",
+        "Virar de frente para ele com as costas ainda no peito dele. As costas precisam chegar ao tatame antes, senão ele acompanha o giro.",
+        "Levar a mão para trás, na cabeça dele. O braço levantado deixa o pescoço aberto e é fácil de prender."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele não deixar você chegar ao tatame, mantenha as duas mãos no braço do estrangulamento e desça aos poucos. Se ele trocar a pegada para o outro lado, troque também a direção da fuga. Se você cair de joelhos, está na [tartaruga](turtle-position): feche os cotovelos nos joelhos e trabalhe para voltar à guarda."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Para que lado escapar das costas?",
+      "a": "A maioria dos professores ensina a escapar para o lado do braço do estrangulamento, o que passa por cima do ombro. Com os ombros no tatame desse lado, você consegue tirar o gancho e virar de frente."
+    },
+    {
+      "q": "Quantos pontos vale a pegada nas costas?",
+      "a": "Nas regras da IBJJF, a pegada nas costas com os dois ganchos vale 4 pontos depois de mantida por três segundos."
+    }
+  ],
+  "related": [
+    "back-mount",
+    "rear-naked-choke",
+    "seat-belt-control",
+    "turtle-position"
+  ]
+}

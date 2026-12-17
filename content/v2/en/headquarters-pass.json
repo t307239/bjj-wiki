@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Headquarters Pass in BJJ: Position, Grips and Finishes",
+  "description": "The headquarters position is a passing base where you trap one of their legs between your knees and keep your hips low.",
+  "h1": "Headquarters Pass",
+  "lede": "The headquarters position is a passing base where you trap one of their legs between your knees and keep your hips low. From there you can knee slice, leg drag or step around, so it works as a hub for passing open guard.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use it against open guards where they keep a foot on your hip or hook your leg, such as the [De La Riva guard](de-la-riva-guard). Clear the foot on your hip first, then drop into the position before they can put the hook back."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Grip both of their knees or pant legs and push one knee down toward the mat.",
+        "Step your inside leg between their legs and drop that knee to the mat. Post your outside foot wide, so their leg is trapped between your knees.",
+        "Keep your hips low and your head above their hips. Use your hands to keep their knees pinned so they cannot turn toward you and put a knee back in front of you.",
+        "To finish with a [knee slice](knee-slice-pass), slide your inside knee across their trapped thigh to the mat while you take a cross-face or an underhook.",
+        "Pull your back leg free, bring your chest onto theirs and settle into [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Standing too tall. With your hips high, they can push your knee away and bring their leg back inside.",
+        "Staying in the position too long. It is a place to choose a pass, not to rest.",
+        "Trapping with your arms only. Your knees and hips hold the leg; the hands just keep the knees down."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they turn in and bring their knee back in front of you, switch direction: grab the other leg and pull it across for the [leg drag](leg-drag-pass). If they block the knee slice with a strong frame on your shoulder, step back out and go around their legs to the other side."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is headquarters a pass or a position?",
+      "a": "It is a position you pass from. Holding it does not score by itself; you score once you get past the legs and hold a top position."
+    },
+    {
+      "q": "Does the headquarters pass work in no-gi?",
+      "a": "Yes. Without the gi you control their knees and hips with your hands instead of gripping the pants, but the position and the passes are the same."
+    }
+  ],
+  "related": [
+    "knee-slice-pass",
+    "leg-drag-pass",
+    "torreando-pass",
+    "de-la-riva-guard"
+  ],
+  "video": "WFaBuxpRM7U"
+}

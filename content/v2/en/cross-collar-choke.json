@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Cross Collar Choke from Closed Guard: BJJ Guide",
+  "description": "The cross collar choke uses both hands deep in the opponent's collar, crossed at the wrists. How to finish it from closed guard.",
+  "h1": "Cross Collar Choke",
+  "lede": "The cross collar choke uses both hands deep in the opponent's collar, crossed at the wrists, to squeeze the sides of the neck. It works from closed guard and mount; this page covers the closed guard version.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "In [closed guard](closed-guard), break their posture first. Pull them down with your knees and hands so their head comes close to your chest. A choke on someone who sits tall rarely works."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Open their collar with one hand and slide the other hand in deep, four fingers inside and palm up, as far toward the back of the neck as you can.",
+        "Bring your second hand over the first and grab the other side of the collar, thumb inside and palm down.",
+        "Keep pulling them down with your legs so they cannot posture up.",
+        "Spread your elbows out and down and turn your wrists so the edges of your forearms press into the sides of their neck.",
+        "Squeeze slowly in training and give your partner time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "A shallow first grip. If your hand stays near their chin instead of behind the neck, the choke has no pressure.",
+        "Letting them posture up while you take the second grip. Keep them broken down with your legs.",
+        "Pulling straight toward your chest with your arms only. The pressure comes from spreading the elbows and turning the wrists."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they posture up and push your arms away, their hands are busy defending. Let go of the second grip and attack the arm that is pushing with an [armbar](armbar) or a triangle. From [mount](mount), the grips are the same, and you finish by bringing your head down to the mat beside theirs."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should the second hand be thumb in or fingers in?",
+      "a": "Both are taught. A common closed guard version uses fingers in for the first hand and thumb in for the second. What matters most is that the first grip is deep."
+    },
+    {
+      "q": "Is the cross collar choke legal for white belts?",
+      "a": "Yes. Collar chokes like this one are legal at every adult belt level under IBJJF rules."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "mount",
+    "armbar",
+    "baseball-choke"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Passagem de pressão no Jiu-Jitsu: passando a meia-guarda",
+  "description": "Uma passagem de pressão usa o peso do corpo, não a velocidade, para deixar o adversário de costas e passar as pernas dele.",
+  "h1": "Passagem de pressão",
+  "lede": "Uma passagem de pressão usa o peso do corpo, não a velocidade, para deixar o adversário de costas e passar as pernas dele. Esta página mostra a mais comum: passar a meia-guarda com cross-face e underhook e depois soltar a perna presa.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Comece por cima na [meia-guarda](half-guard), com uma perna sua presa entre as dele. Antes de tentar soltar a perna, ganhe a parte de cima: ele deve estar de costas no tatame, não de lado com o underhook."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Coloque o peito sobre o dele e pegue o cross-face: o antebraço no lado do rosto dele, passando a mão por baixo do ombro do outro lado, para que a cabeça dele vire para longe de você.",
+        "Com o outro braço, pegue o underhook para que ele não pegue o dele.",
+        "Mantenha o quadril baixo e pesado e abra a perna livre para trás como base, para que o seu peso fique sobre ele.",
+        "Use o pé ou o joelho da perna livre para empurrar o joelho de cima dele para baixo e tire a perna presa aos poucos.",
+        "Com o pé livre, deslize o joelho para a [montada](mount) ou estabilize nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Tentar soltar a perna primeiro. Sem cross-face e underhook, ele vira de lado e sobe em você.",
+        "Apoiar o peso nos seus joelhos em vez de nele. Mantenha o quadril baixo para que cada movimento custe energia a ele.",
+        "Empurrar reto para a frente sem base. Com o peso muito à frente, ele consegue raspar você por cima."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele ganhar o underhook e virar de lado, pare de trabalhar a perna e deixe ele de costas de novo com o cross-face antes de continuar. Se ele voltar para a guarda fechada, refaça a postura, abra a guarda e volte para a meia-guarda do seu jeito."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A passagem de pressão é melhor que a passagem de velocidade?",
+      "a": "Nenhuma é melhor. A passagem de pressão é mais lenta e cansa quem está por baixo; a de velocidade funciona melhor contra guardas flexíveis, difíceis de prender. A maioria usa as duas."
+    },
+    {
+      "q": "Por que eu sou raspado quando passo com pressão?",
+      "a": "Normalmente o seu peso está muito à frente ou ele tem o underhook. Abra a perna livre como base e ganhe o underhook antes de trabalhar a perna presa."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "smash-pass",
+    "side-control",
+    "mount"
+  ]
+}

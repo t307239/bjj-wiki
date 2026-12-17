@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Guard Passing in BJJ: How to Pass the Guard",
+  "description": "A guard pass means getting past your opponent's legs to a pin such as side control or mount. Key ideas, steps and common mistakes.",
+  "h1": "Guard Pass",
+  "lede": "A guard pass means getting past your opponent's legs to a pin such as side control, mount or knee on belly. Under IBJJF rules a completed pass scores 3 points.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Start with good posture and grips. In closed guard, open the guard first; against open guard, control their legs, their hips or both before you try to go around.",
+        "Most passes fall into two groups. Pressure passes pin the hips and go through the legs. Speed passes move the legs out of the way and go around them."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Keep your posture: head up, back straight, hands on their hips or legs rather than reaching for their neck.",
+        "Control their legs with grips on the pants, knees or ankles so their feet cannot stay on you.",
+        "Move their legs to one side, or step to the side your grips open up.",
+        "Get past their knees and bring your chest onto theirs with your hips low.",
+        "Hold the pin until they stop moving, then settle into [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Passing with your hands while your hips stay back. Their legs come back in front of you.",
+        "Reaching into the guard with your arms. It gives them grips for sweeps and submissions such as the triangle.",
+        "Letting go as soon as you get past the legs. They recover guard before you settle."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they recover guard, start again but change something: go to the other side, or switch from a speed pass to a pressure pass. Passes that combine well are the [torreando](torreando-pass), the [knee slice](knee-slice-pass) and the [leg drag](leg-drag-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many points is a guard pass worth?",
+      "a": "Under IBJJF rules, passing the guard is worth 3 points once you hold the position for three seconds."
+    },
+    {
+      "q": "Which passes should a beginner learn first?",
+      "a": "Learn to open the closed guard with good posture, then one pressure pass and one speed pass, such as the knee slice and the torreando."
+    }
+  ],
+  "related": [
+    "torreando-pass",
+    "knee-slice-pass",
+    "leg-drag-pass",
+    "side-control"
+  ]
+}
