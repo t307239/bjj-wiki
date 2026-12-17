@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Treino de jiu-jitsu em casa: espaço, tatame e drills",
+  "description": "Um pequeno espaço em casa permite treinar os movimentos do jiu-jitsu entre as aulas. O espaço e o tatame de que você precisa, os drills e a segurança.",
+  "h1": "Como montar um espaço de treino em casa",
+  "lede": "Um pequeno espaço em casa permite treinar os movimentos do jiu-jitsu entre as aulas. Você não precisa de muito: um chão livre, algumas placas de tatame e uma rotina curta para repetir. O treino em casa soma repetições, mas não substitui a aula com parceiro.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Libere um espaço de alguns metros de cada lado, longe de móveis e quinas.",
+        "As placas de EVA de encaixe são a escolha mais comum. Use placas mais grossas se for rolar ou cair nelas.",
+        "Sessões curtas e frequentes rendem mais que sessões longas e raras. Quinze a vinte minutos algumas vezes por semana bastam.",
+        "Um celular apoiado num suporte permite filmar os drills e corrigir a técnica.",
+        "Um boneco de grappling é opcional. A maioria dos drills solo usa só o corpo."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Aqueça por alguns minutos e escolha de três a cinco movimentos. Bons básicos são a [fuga de quadril](hip-escape), a ponte, o [levantar técnico](technical-standup), os rolamentos para frente e para trás e o [granby roll](granby-roll). Faça cada um devagar, dos dois lados, antes de acelerar.",
+        "Quando os básicos estiverem fluindo, junte-os em sequências curtas, como uma ponte seguida de fuga de quadril e recomposição da guarda. Também vale repassar sozinho, passo a passo, uma técnica da aula, para ela ficar fresca no próximo treino.",
+        "Se um parceiro de treino vier, mantenha o ritmo leve e a área livre. Sem professor e sem um tatame grande, vá devagar, bata cedo e solte as finalizações devagar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Treinar em chão duro. Joelhos, cotovelos e a parte de trás da cabeça recebem o impacto.",
+        "Fazer todos os drills rápido e de qualquer jeito. Repetições lentas e limpas criam hábitos melhores.",
+        "Trocar a aula pelo treino em casa. Tempo de reação e timing só vêm treinando com parceiro."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Dá para aprender jiu-jitsu só em casa, sem academia?",
+      "a": "Não por completo. Os drills solo melhoram o movimento e o condicionamento, mas você precisa de parceiros e de um professor para aprender timing, pressão e técnica segura."
+    }
+  ],
+  "related": [
+    "hip-escape",
+    "technical-standup",
+    "granby-roll",
+    "bjj-drilling-vs-rolling"
+  ]
+}

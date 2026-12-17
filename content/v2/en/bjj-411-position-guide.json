@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "4-11 (Saddle) Position in BJJ: Control, Attacks, Rules",
+  "description": "The 4-11, also called the saddle or honey hole, is a leg entanglement that traps one of their legs between yours. How it works and how to train it safely.",
+  "h1": "The 4-11 Position (Saddle)",
+  "lede": "The 4-11, also called the saddle or honey hole, is a leg entanglement that traps one of their legs between yours. It is a strong position for the inside heel hook, so it belongs mostly to advanced no-gi training. Learn it slowly, and check your event's rules before you use it.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "The shape: your inside leg goes between their legs, and your outside leg crosses over their trapped thigh. Lock the outside foot behind your inside knee, like a triangle.",
+        "Their trapped foot ends up across your body. That exposes the heel for the [inside heel hook](inside-heel-hook).",
+        "Control comes from your hips and knees. Keep your hips close to theirs and squeeze your knees so their knee cannot slide out.",
+        "Rules vary. Heel hooks and reaping, where your leg crosses their knee line from the outside, are banned in many divisions and allowed in others depending on belt and rule set. Check the rulebook for each event.",
+        "The knee can be injured with little warning pain. Tap early, and release slowly."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Common entries come from other leg entanglements, such as single leg X or the [50-50 guard](50-50-guard). From there you move your outside leg over their hip and lock the triangle. Make sure the lock is tight and their knee is past your hips before you think about a finish.",
+        "To attack, control first and finish second. Keep their heel tight to your body and turn slowly with your whole upper body. If they hide the heel, the same position also leads to a straight [ankle lock](ankle-lock), a [toe hold](toe-hold) or a [knee bar](knee-bar).",
+        "If you are caught on the bottom, hide your heel first. Then push their top leg down to break the triangle and work to pull your knee out past their hips. Do not spin hard while your heel is trapped. Turning against a heel hook is a common way to get hurt."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Attacking the heel before the knee is controlled. They pull the knee free and the attack falls apart.",
+        "Leaving the triangle loose. A gap between your legs lets them clear your top leg and escape.",
+        "Finishing fast, or spinning out fast on defense. Both put the knee at risk before a tap is possible."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are the 4-11, the saddle and the honey hole the same position?",
+      "a": "Yes. They are different names for the same leg entanglement. Some coaches use the names for slightly different details, but the basic shape is the same."
+    },
+    {
+      "q": "Can I use the 4-11 in competition?",
+      "a": "It depends on the event, your belt and your division. Many rule sets limit heel hooks and reaping to advanced no-gi divisions. Read the rulebook for your event before you use it."
+    }
+  ],
+  "related": [
+    "inside-heel-hook",
+    "heel-hook",
+    "50-50-guard",
+    "bjj-leg-entanglement-fundamentals"
+  ]
+}

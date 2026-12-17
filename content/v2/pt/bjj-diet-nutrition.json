@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Alimentação no Jiu-Jitsu: como comer bem para treinar",
+  "description": "Comer bem para o Jiu-Jitsu é, no geral, simples: refeições regulares com comida de verdade, água suficiente e algo leve antes do treino.",
+  "h1": "Alimentação e nutrição",
+  "lede": "Comer bem para o Jiu-Jitsu é, no geral, simples: refeições regulares com comida de verdade, água suficiente e algo leve antes do treino. Não é preciso dieta especial. Hábitos pequenos e constantes fazem mais do que qualquer suplemento.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Faça refeições regulares com proteína, carboidratos e verduras ou frutas.",
+        "Coma uma refeição algumas horas antes do treino, ou um lanche leve se a aula estiver perto.",
+        "Depois do treino, faça uma refeição normal com proteína e carboidratos.",
+        "Beba água ao longo do dia, não só durante a aula.",
+        "Comida em primeiro lugar. Suplementos não compensam refeições ruins nem pouco sono."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Monte a maior parte das refeições com alimentos que caem bem para você: arroz, batata, aveia ou pão; peixe, carne, ovos, feijão ou tofu; e bastante verdura e fruta. Comer em horários regulares mantém a energia estável e ajuda o corpo a se recuperar depois de rolas duros.",
+        "Antes da aula, uma refeição conhecida algumas horas antes funciona bem. Se o tempo for curto, coma algo leve e fácil de digerir, como uma banana ou um iogurte. Comida pesada e gordurosa logo antes de rolar pode embrulhar o estômago quando você estiver de cabeça para baixo ou sob pressão.",
+        "Beba água com frequência, e um pouco mais em dias quentes ou depois de treinos em que suou muito. Urina clara é um sinal simples de que você está bebendo o suficiente. No dia do campeonato, coma o que já come nos treinos e deixe lanches leves e água prontos para os intervalos entre as lutas."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Treinar de estômago vazio e ficar sem gás no meio da aula.",
+        "Testar comidas ou suplementos novos no dia do campeonato.",
+        "Cortar muita comida para perder peso enquanto treina pesado. A energia, a recuperação e o humor pioram."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Preciso de suplementos para o Jiu-Jitsu?",
+      "a": "A maioria das pessoas não precisa. Refeições regulares, água e sono cobrem o básico. Se quiser experimentar algum, fale antes com um médico ou nutricionista, principalmente se você toma remédios ou tem algum problema de saúde."
+    },
+    {
+      "q": "Posso treinar em jejum?",
+      "a": "Algumas pessoas se sentem bem numa aula leve de técnica, mas rolar forte de estômago vazio costuma ir mal. Se você faz jejum, organize as refeições para comer algumas horas antes do treino."
+    }
+  ],
+  "related": [
+    "bjj-weight-cutting",
+    "bjj-active-recovery-bjj",
+    "bjj-competition-guide",
+    "bjj-injury-prevention"
+  ]
+}

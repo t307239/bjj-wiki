@@ -262,6 +262,14 @@ def build_head(head: str, d: dict, lang: str, slug: str, video: str | None) -> s
                 obj["thumbnailUrl"] = f"https://i.ytimg.com/vi/{video}/hqdefault.jpg"
         elif typ == "FAQPage":
             return ""  # 下で作り直す
+        elif typ == "HowTo":
+            # Why: 古い本文の手順が残ると、検索結果に書き直す前の文が出る。手順の節から作り直し、無ければ外す
+            steps = next((s.get("items", []) for s in d["sections"] if s["role"] == "steps"), [])
+            if not steps:
+                return ""
+            obj["name"], obj["description"] = d["h1"], desc
+            obj["step"] = [{"@type": "HowToStep", "position": i, "text": plain(x)}
+                           for i, x in enumerate(steps, 1)]
         else:
             return m.group(0)
         return m.group(1) + json.dumps(obj, ensure_ascii=False) + m.group(3)

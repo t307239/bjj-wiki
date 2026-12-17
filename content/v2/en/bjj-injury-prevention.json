@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Injury Prevention: How to Train for the Long Run",
+  "description": "Most BJJ injuries come from rolling too hard, tapping too late and skipping the warm-up. Simple habits keep you on the mat for years.",
+  "h1": "Injury Prevention",
+  "lede": "Most BJJ injuries come from rolling too hard, tapping too late and skipping the warm-up. Simple habits keep you on the mat for years. This page covers the habits that protect your knees, shoulders, neck and fingers.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Tap early and tap often. In leg locks like the [heel hook](heel-hook), the knee can be hurt before you feel much pain.",
+        "Warm up every session with easy movement for the neck, shoulders, hips and knees.",
+        "Choose your partners and your pace. Roll hard only with people who stay in control.",
+        "Sleep, rest days and regular meals give your body time to repair.",
+        "Sharp pain, swelling or a joint that feels loose is a reason to stop and see a doctor."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Start each class with a few minutes of joint movement and light drills, as in a [warm-up routine](bjj-warm-up-routine). When you roll, protect the joints that get hurt most. Keep your elbows close to your body when someone attacks an arm, tuck your chin in scrambles and takedowns, and tap before a knee or shoulder is twisted.",
+        "Build some general strength outside class with simple exercises for the legs, hips, back and shoulders. Strong muscles help support the joints. Start light and add a little at a time.",
+        "Train at a pace you can keep for years. As you get older or busier, do more technique and drilling and fewer hard rounds. Tell your partners about any injury before you roll, and work around it instead of through it."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Holding out in a submission out of pride. One more second is often how a ligament tears.",
+        "Rolling hard on a sore joint. Small injuries get bigger when you keep loading them.",
+        "Fighting to keep a grip while your partner rips it away. Fingers get sprained this way, especially in the gi."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I keep training with an injury?",
+      "a": "Sometimes, if a doctor or physical therapist agrees. Tell your coach and partners, avoid the positions that hurt, and stick to drills that do not load the injured area."
+    },
+    {
+      "q": "Is BJJ safe for older beginners?",
+      "a": "Many people start or keep training later in life. Warm up well, take rest days, roll hard less often, and check with a doctor before you start if you have health concerns."
+    }
+  ],
+  "related": [
+    "bjj-warm-up-routine",
+    "bjj-injury-from-submissions",
+    "bjj-active-recovery-bjj",
+    "bjj-strength-program"
+  ]
+}

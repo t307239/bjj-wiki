@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Prevenção de lesões no Jiu-Jitsu: treine por muitos anos",
+  "description": "A maioria das lesões no Jiu-Jitsu vem de rolar forte demais, bater tarde e pular o aquecimento. Hábitos simples mantêm você no tatame por anos.",
+  "h1": "Prevenção de lesões",
+  "lede": "A maioria das lesões no Jiu-Jitsu vem de rolar forte demais, bater tarde e pular o aquecimento. Hábitos simples mantêm você no tatame por anos. Esta página mostra os hábitos que protegem joelhos, ombros, pescoço e dedos.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Bata cedo e bata sempre que precisar. Em chaves de pé como a [chave de calcanhar](heel-hook), o joelho pode se machucar antes de doer muito.",
+        "Aqueça em todo treino, movendo com calma o pescoço, os ombros, o quadril e os joelhos.",
+        "Escolha os parceiros e o ritmo. Role forte só com quem tem controle.",
+        "Sono, dias de descanso e refeições regulares dão tempo para o corpo se recuperar.",
+        "Dor aguda, inchaço ou uma articulação que parece solta são motivo para parar e procurar um médico."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Comece cada aula com alguns minutos de mobilidade e drills leves, como numa [rotina de aquecimento](bjj-warm-up-routine). No rola, proteja as articulações que mais se machucam. Mantenha os cotovelos perto do corpo quando atacarem seu braço, encolha o queixo nas trocas de posição e nas quedas, e bata antes de o joelho ou o ombro torcer.",
+        "Fora da aula, faça exercícios simples de força para pernas, quadril, costas e ombros. Músculos fortes ajudam a sustentar as articulações. Comece leve e aumente aos poucos.",
+        "Treine num ritmo que você consiga manter por anos. Com a idade ou com menos tempo, faça mais técnica e drills e menos rolas fortes. Avise os parceiros sobre qualquer lesão antes de rolar e treine em volta dela, não por cima dela."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Segurar a finalização por orgulho. Um segundo a mais muitas vezes é o que rompe um ligamento.",
+        "Rolar forte com uma articulação dolorida. Lesões pequenas crescem quando você continua forçando.",
+        "Brigar para manter a pegada enquanto o parceiro a arranca. É assim que os dedos se machucam, principalmente no kimono."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Posso continuar treinando com uma lesão?",
+      "a": "Às vezes, se um médico ou fisioterapeuta liberar. Avise o professor e os parceiros, evite as posições que doem e fique em drills que não forcem a área lesionada."
+    },
+    {
+      "q": "Jiu-Jitsu é seguro para quem começa mais velho?",
+      "a": "Muita gente começa ou continua treinando com mais idade. Aqueça bem, tire dias de descanso, faça menos rolas fortes e consulte um médico antes de começar se tiver alguma preocupação de saúde."
+    }
+  ],
+  "related": [
+    "bjj-warm-up-routine",
+    "bjj-injury-from-submissions",
+    "bjj-active-recovery-bjj",
+    "bjj-strength-program"
+  ]
+}

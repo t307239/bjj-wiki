@@ -1,0 +1,55 @@
+{
+  "kind": "idea",
+  "title": "BJJ Weight Cutting: Choose a Weight Class You Can Make",
+  "description": "Weight cutting means losing weight to compete in a lighter class. The safest plan is to pick a class near your normal weight and get there slowly.",
+  "h1": "Weight Cutting",
+  "lede": "Weight cutting means losing weight to compete in a lighter class. The safest plan is to pick a class near your normal weight and get there slowly. Fast cuts can harm your health and usually make you weaker on the mat.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Choose a weight class you can make safely while eating and drinking normally.",
+        "If you need to lose some weight, start weeks or months ahead and lose it gradually.",
+        "Many BJJ events weigh you in shortly before your first match, so there is little time to recover from a hard cut.",
+        "At many gi events you weigh in wearing your gi, so check your weight with it on.",
+        "Talk to a doctor or registered dietitian before you lose weight for a competition."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Start by learning your normal weight. Weigh yourself in the morning on several days, then read the divisions and weigh-in rules of the event you want to enter. Pick the class you can reach without going hungry or drying yourself out.",
+        "If you choose a slightly lighter class, give yourself plenty of time. Eat fewer sweets, snacks and sugary drinks, keep eating regular meals, and keep training as usual. Losing weight slowly lets you keep your strength and recover from class.",
+        "Stay away from quick fixes such as skipping meals or cutting back on water. They can cause dizziness, cramps and serious health problems, and they leave you tired when the match starts. If you feel dizzy or confused, or your heart races, stop and get medical help."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Picking a class far below your normal weight to face smaller opponents.",
+        "Leaving the weight loss to the last week before the event.",
+        "Making weight but arriving weak and drained. Passing the scale does not win the match."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should I cut weight for my first competition?",
+      "a": "Usually not. Compete close to your normal weight, focus on your game, and learn how the event runs."
+    },
+    {
+      "q": "What happens if I miss weight?",
+      "a": "It depends on the event. At many events, including IBJJF ones, missing weight means you cannot compete in that division, so check the rules well before the day."
+    },
+    {
+      "q": "Should teenagers cut weight?",
+      "a": "No. Young athletes are still growing and should not diet hard to make a class. They should compete at their natural weight and talk to a doctor about any weight concerns."
+    }
+  ],
+  "related": [
+    "bjj-diet-nutrition",
+    "bjj-competition-guide",
+    "bjj-competition-mindset",
+    "bjj-rules-for-beginners"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "idea",
+  "title": "BJJ Purple Belt: What It Usually Takes",
+  "description": "Purple belt is the middle rank in adult BJJ, after blue and before brown. What instructors usually expect, and how to work toward it.",
+  "h1": "BJJ Purple Belt Requirements",
+  "lede": "Purple belt is the middle rank in adult BJJ, after blue and before brown. There is no single rule list: each academy and instructor sets its own standards. Most expect a purple belt to have a working game with real strengths and to understand why their techniques work.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "A reliable main game: one guard, one or two passes and a few finishes that work against resistance.",
+        "Linking techniques into chains instead of trying single moves.",
+        "Solid defense and escapes from mount, side control and the back.",
+        "Understanding why techniques work, well enough to explain them.",
+        "Helping lower belts in class."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Look honestly at your game and find the biggest gap. Many people reach blue belt with a good guard but weak top pressure, or good offense but leaky defense. Work on that gap a few weeks at a time, and ask a coach to watch you roll.",
+        "Make your techniques connect: if they defend the sweep, take the back; if they block the pass, switch sides. Start on areas you have skipped, such as takedowns or the basics of leg locks like the [heel hook](heel-hook), slowly and with guidance.",
+        "Teaching is good practice. Explaining a technique to a newer student shows you which parts you really understand. Competition is not usually required, but it is a useful test."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Chasing complicated new moves instead of mastering a few.",
+        "Leaving weak areas, like takedowns or bottom escapes, untouched for years.",
+        "Treating leg locks casually. Apply them slowly, and tap early when caught in one."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long does it take to reach purple belt?",
+      "a": "It varies a lot by person and academy. How often you train, your background and your instructor's standards all matter, so there is no fixed number of years."
+    },
+    {
+      "q": "Do I need to compete for purple belt?",
+      "a": "At most academies, no. Competing is a good way to test your game, but promotion usually depends on what your instructor sees in training."
+    },
+    {
+      "q": "What is the difference between blue and purple belt?",
+      "a": "Blue belts are building their game. Purple belts are expected to have one, link techniques together, defend well and adapt to different partners."
+    }
+  ],
+  "related": [
+    "bjj-blue-belt-game",
+    "bjj-belt-promotion-tips",
+    "bjj-black-belt-guide",
+    "bjj-submission-chain-guide"
+  ]
+}

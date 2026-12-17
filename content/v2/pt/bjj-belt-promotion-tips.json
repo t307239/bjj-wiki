@@ -1,0 +1,55 @@
+{
+  "kind": "idea",
+  "title": "Graduação no Jiu-Jitsu: o que o professor observa",
+  "description": "No Jiu-Jitsu, a troca de faixa não acontece por um calendário fixo. O que os professores costumam observar e como treinar para a graduação vir.",
+  "h1": "Dicas para a graduação no Jiu-Jitsu",
+  "lede": "No Jiu-Jitsu, a troca de faixa não acontece por um calendário fixo. O professor decide olhando como você usa a técnica contra quem resiste, o que você entende e como você treina com os outros. Os critérios mudam de academia para academia, então o melhor guia é o seu próprio professor.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Técnica sob resistência: saídas, manter a posição e algumas técnicas que funcionam no rola.",
+        "Entendimento: saber por que uma técnica funciona e o que vem depois.",
+        "Constância: treinar com regularidade por meses e anos.",
+        "Atitude: bater cedo, cuidar dos parceiros e ajudar quem está começando.",
+        "Graus: muitas academias colocam graus na faixa para marcar o progresso entre uma faixa e outra. A forma de dar os graus varia."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Treine com regularidade e aproveite cada aula. Repita a técnica do dia com cuidado e depois teste no rola. Veja onde você trava com mais frequência e trabalhe esse ponto fraco por algumas semanas.",
+        "Role com vários parceiros, inclusive faixas mais graduadas, e pergunte o que você pode melhorar. Competir é uma forma de testar seu jogo sob pressão, mas muita gente é graduada sem nunca competir.",
+        "Em vez de perguntar quando vem a próxima faixa, pergunte ao professor no que você deve trabalhar. A resposta vira um plano claro, e a graduação costuma vir com o trabalho constante."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Comparar o seu tempo com o dos outros. Cada um treina numa frequência, e cada academia tem seus critérios.",
+        "Rolar forte para impressionar. Machucar parceiros ou não bater conta contra você, não a favor.",
+        "Juntar muitas técnicas novas em vez de deixar alguns fundamentos confiáveis."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quanto tempo leva cada faixa?",
+      "a": "Não existe um tempo fixo. Depende de quantas vezes você treina, da sua experiência anterior e dos critérios da sua academia. O professor pode dizer o que ainda falta você trabalhar."
+    },
+    {
+      "q": "Posso perguntar ao professor sobre a minha graduação?",
+      "a": "Perguntar o que melhorar costuma ser mais útil do que perguntar quando você vai trocar de faixa. Mostra o foco certo e te dá algo concreto para treinar."
+    },
+    {
+      "q": "Preciso competir para ser graduado?",
+      "a": "Normalmente não. A competição pode mostrar seu nível sob pressão, mas a maioria das academias gradua pelo que vê nos treinos."
+    }
+  ],
+  "related": [
+    "bjj-belt-system",
+    "bjj-training-tips",
+    "bjj-blue-belt-game",
+    "bjj-drilling-vs-rolling"
+  ]
+}

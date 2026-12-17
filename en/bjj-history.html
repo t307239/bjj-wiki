@@ -122,7 +122,7 @@
 <script>
 (function(){
   var shown=false;
-  function show(){if(!shown&&!localStorage.getItem('cta_closed')){document.getElementById('floatCta').style.display='block';shown=true;}}
+  function show(){if(!shown&&!localStorage.getItem('cta_closed')){(document.getElementById('floatCta')||{style:{}}).style.display='block';shown=true;}}
   setTimeout(show,30000);
   window.addEventListener('scroll',function(){if(window.scrollY/document.body.scrollHeight>.5)show();});
 })();
