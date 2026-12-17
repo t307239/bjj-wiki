@@ -125,6 +125,9 @@ def main() -> int:
             html = fp.read_text(encoding="utf-8")
         except Exception:
             continue
+        # 転送ページ（z262）は本文がないので対象外
+        if "z262-redirect" in html[:1000]:
+            continue
 
         title = extract_field(html, r"<title[^>]*>(.*?)</title>")
         h1 = extract_field(html, r"<h1[^>]*>(.*?)</h1>")

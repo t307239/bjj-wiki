@@ -48,7 +48,7 @@
    "heading": "Related Attack Systems",
    "id": null,
    "blocks": [
-    "<ul><li><a href=\"bjj-rear-naked-choke.html\">Rear Naked Choke</a></li><li><a href=\"bjj-back-take-guide.html\">Back Take Guide</a></li><li><a href=\"bjj-back-control-body-triangle.html\">Body Scissor Choke</a></li></ul>"
+    "<ul><li><a href=\"rear-naked-choke.html\">Rear Naked Choke</a></li><li><a href=\"backtake.html\">Back Take Guide</a></li><li><a href=\"body-triangle.html\">Body Scissor Choke</a></li></ul>"
    ]
   }
  ],
@@ -83,12 +83,11 @@
  ],
  "related": [
   "back-control",
-  "back-take",
   "backtake",
-  "bjj-arm-drag-to-back",
+  "arm-drag",
   "bjj-arm-trap-from-back",
-  "bjj-armbar-from-back"
+  "armbar"
  ],
  "notes": {},
- "source_sha1": "9e1de0e85a4e2fb76103ed9dfd1f3b6029fe669f"
+ "source_sha1": "cf4ab2fc518b066a6c554eb5956e43731c5280b4"
 }

@@ -238,9 +238,9 @@
     <a href="../pt/bjj-411-position-guide.html">4/11 Position Guide</a>
     <a href="../pt/bjj-bad-position-survival.html">Bad Position Survival Guide</a>
     <a href="../pt/bjj-crossbody-position.html">Crossbody Position Guide</a>
-    <a href="../pt/bjj-crucifix-position-system.html">BJJ <strong>Crucifix</strong> Position System</a>
+    <a href="../pt/bjj-crucifix-position.html">BJJ <strong>Crucifix</strong> Position System</a>
     <a href="../pt/bjj-crucifix-position.html">✝️ BJJ Crucifix Position</a>
-    <a href="../pt/bjj-dog-bar-position.html">Dog Bar Position</a>
+    <a href="../pt/best-bjj-leg-locks.html">Dog Bar Position</a>
   </div>
 </div>
 <!-- z243-bottom-cta -->
@@ -260,11 +260,11 @@ const POSITIONS = {
     emoji: '🤼',
     desc: 'Todas as lutas de BJJ começam em pé. O objetivo é derrubar o adversário e conquistar uma posição dominante. A habilidade de derrubada é frequentemente subestimada no BJJ.',
     techniques: [
-      { name: 'Rasteira Dupla (Double Leg)', link: 'bjj-double-leg-takedown.html' },
-      { name: 'Rasteira Simples (Single Leg)', link: 'bjj-single-leg-takedown.html' },
+      { name: 'Rasteira Dupla (Double Leg)', link: 'double-leg-takedown.html' },
+      { name: 'Rasteira Simples (Single Leg)', link: 'single-leg-takedown.html' },
       { name: 'Osoto Gari / Quadril', link: 'bjj-takedown-entry-systems.html' },
       { name: 'Snap Down', link: 'bjj-takedown-entry-systems.html' },
-      { name: 'Estratégia de Puxada de Guarda', link: 'bjj-guard-pull-strategy.html' },
+      { name: 'Estratégia de Puxada de Guarda', link: 'bjj-guard-pull-system.html' },
       { name: 'Body Lock Takedown', link: 'bjj-takedown-entry-systems.html' },
     ],
     transitions: [
@@ -282,14 +282,14 @@ const POSITIONS = {
     emoji: '🛡️',
     desc: 'A guarda fechada é a posição de guarda fundamental do BJJ. As pernas são travadas ao redor da cintura do adversário. Rica em raspagens, finalizações e oportunidades de pegar as costas.',
     techniques: [
-      { name: 'Triângulo', link: 'bjj-triangle-choke-guide.html' },
-      { name: 'Armlock da Guarda', link: 'bjj-armbar-guide.html' },
+      { name: 'Triângulo', link: 'triangle-choke.html' },
+      { name: 'Armlock da Guarda', link: 'armbar.html' },
       { name: 'Omoplata', link: 'bjj-omoplata-guide.html' },
-      { name: 'Raspagem do Quadril', link: 'bjj-hip-bump-sweep-guide.html' },
-      { name: 'Raspagem de Tesoura', link: 'bjj-scissor-sweep-guide.html' },
-      { name: 'Kimura da Guarda', link: 'bjj-kimura-from-guard.html' },
-      { name: 'Raspagem da Flor', link: 'bjj-flower-sweep-guide.html' },
-      { name: 'Pegada de Costas da Guarda', link: 'bjj-back-take-from-guard-system.html' },
+      { name: 'Raspagem do Quadril', link: 'hip-bump-sweep.html' },
+      { name: 'Raspagem de Tesoura', link: 'scissor-sweep.html' },
+      { name: 'Kimura da Guarda', link: 'kimura.html' },
+      { name: 'Raspagem da Flor', link: 'flower-sweep.html' },
+      { name: 'Pegada de Costas da Guarda', link: 'backtake.html' },
     ],
     transitions: [
       '→ Meia Guarda (guarda aberta)',
@@ -297,7 +297,7 @@ const POSITIONS = {
       '→ Controle de Costas (raspagem + pegada)',
       '→ Monte (raspagem bem-sucedida)',
     ],
-    wikiLink: 'bjj-closed-guard-systems.html',
+    wikiLink: 'closed-guard.html',
   },
   'half-guard': {
     title: 'Meia Guarda',
@@ -305,12 +305,12 @@ const POSITIONS = {
     emoji: '🌓',
     desc: 'A meia guarda é uma das posições mais versáteis do BJJ, jogável tanto ofensiva quanto defensivamente. Controle uma perna e dispute o underhook.',
     techniques: [
-      { name: 'Sistema de Raspagem da Meia Guarda', link: 'bjj-half-guard-guide.html' },
-      { name: 'Raspagem Old School', link: 'bjj-half-guard-guide.html' },
-      { name: 'Posição Dogfight', link: 'bjj-half-guard-guide.html' },
-      { name: 'Meia Guarda Profunda', link: 'bjj-deep-half-guard-mastery.html' },
-      { name: 'Pegada de Costas da Meia Guarda', link: 'bjj-half-guard-guide.html' },
-      { name: 'Raspagem do Garçom', link: 'bjj-half-guard-advanced.html' },
+      { name: 'Sistema de Raspagem da Meia Guarda', link: 'half-guard.html' },
+      { name: 'Raspagem Old School', link: 'half-guard.html' },
+      { name: 'Posição Dogfight', link: 'half-guard.html' },
+      { name: 'Meia Guarda Profunda', link: 'deep-half-guard.html' },
+      { name: 'Pegada de Costas da Meia Guarda', link: 'half-guard.html' },
+      { name: 'Raspagem do Garçom', link: 'half-guard.html' },
     ],
     transitions: [
       '→ Guarda Fechada (recuperação)',
@@ -318,7 +318,7 @@ const POSITIONS = {
       '→ Controle de Costas (raspagem com underhook)',
       '→ Meia Guarda Profunda',
     ],
-    wikiLink: 'bjj-half-guard-guide.html',
+    wikiLink: 'half-guard.html',
   },
   'open-guard': {
     title: 'Guarda Aberta',
@@ -326,12 +326,12 @@ const POSITIONS = {
     emoji: '🌀',
     desc: 'A guarda aberta inclui De La Riva, Spider Guard, X-Guard e mais. Enfatiza quebrar a postura, criar ângulos e entrelaçamentos de pernas.',
     techniques: [
-      { name: 'Guarda De La Riva', link: 'bjj-de-la-riva-guard.html' },
-      { name: 'Spider Guard', link: 'bjj-spider-guard-system.html' },
-      { name: 'Raspagens da X-Guard', link: 'bjj-x-guard-position-guide.html' },
-      { name: 'Berimbolo', link: 'bjj-de-la-riva-guard.html' },
-      { name: 'Retenção de Guarda', link: 'bjj-guard-retention-system.html' },
-      { name: 'Guarda Lasso', link: 'bjj-spider-guard-system.html' },
+      { name: 'Guarda De La Riva', link: 'de-la-riva-guard.html' },
+      { name: 'Spider Guard', link: 'spider-guard.html' },
+      { name: 'Raspagens da X-Guard', link: 'x-guard.html' },
+      { name: 'Berimbolo', link: 'de-la-riva-guard.html' },
+      { name: 'Retenção de Guarda', link: 'guard-retention.html' },
+      { name: 'Guarda Lasso', link: 'spider-guard.html' },
     ],
     transitions: [
       '→ Entrelaçamento de Pernas (entradas de heel hook)',
@@ -339,7 +339,7 @@ const POSITIONS = {
       '→ Monte (após raspagem)',
       '→ Guarda Borboleta',
     ],
-    wikiLink: 'bjj-guard-passing-concepts.html',
+    wikiLink: 'guard-pass.html',
   },
   'butterfly': {
     title: 'Guarda Borboleta',
@@ -347,11 +347,11 @@ const POSITIONS = {
     emoji: '🦋',
     desc: 'A guarda borboleta usa ganchos sob as coxas do adversário para levantar e raspar. Excelente no gi e no-gi. Base do sistema de Marcelo Garcia.',
     techniques: [
-      { name: 'Raspagem Borboleta', link: 'bjj-butterfly-guard.html' },
-      { name: 'Pegada de Costas da Borboleta', link: 'bjj-butterfly-guard.html' },
-      { name: 'Arm Drag para as Costas', link: 'bjj-butterfly-guard.html' },
-      { name: 'Raspagem do Gancho', link: 'bjj-butterfly-guard.html' },
-      { name: 'Guilhotina da Borboleta', link: 'bjj-butterfly-guard.html' },
+      { name: 'Raspagem Borboleta', link: 'butterfly-guard.html' },
+      { name: 'Pegada de Costas da Borboleta', link: 'butterfly-guard.html' },
+      { name: 'Arm Drag para as Costas', link: 'butterfly-guard.html' },
+      { name: 'Raspagem do Gancho', link: 'butterfly-guard.html' },
+      { name: 'Guilhotina da Borboleta', link: 'butterfly-guard.html' },
     ],
     transitions: [
       '→ Controle de Costas (arm drag)',
@@ -359,7 +359,7 @@ const POSITIONS = {
       '→ Meia Guarda (parcial)',
       '→ Entrelaçamento de Pernas (single-leg X)',
     ],
-    wikiLink: 'bjj-butterfly-guard.html',
+    wikiLink: 'butterfly-guard.html',
   },
   'rubber-guard': {
     title: 'Rubber Guard',
@@ -367,17 +367,17 @@ const POSITIONS = {
     emoji: '🕸️',
     desc: 'O rubber guard, desenvolvido por Eddie Bravo, usa flexibilidade extrema de quadril para controlar a postura do adversário com uma perna. Leva ao gogoplata e outras finalizações únicas.',
     techniques: [
-      { name: 'Gogoplata', link: 'bjj-rubber-guard-advanced.html' },
-      { name: 'Mission Control', link: 'bjj-rubber-guard-advanced.html' },
-      { name: 'Posição New York', link: 'bjj-rubber-guard-advanced.html' },
-      { name: 'Omoplata do Rubber', link: 'bjj-rubber-guard-advanced.html' },
+      { name: 'Gogoplata', link: 'rubber-guard.html' },
+      { name: 'Mission Control', link: 'rubber-guard.html' },
+      { name: 'Posição New York', link: 'rubber-guard.html' },
+      { name: 'Omoplata do Rubber', link: 'rubber-guard.html' },
     ],
     transitions: [
       '→ Controle de Costas',
       '→ Entrelaçamento de Pernas',
       '→ Guarda Aberta (flexibilidade necessária)',
     ],
-    wikiLink: 'bjj-rubber-guard-advanced.html',
+    wikiLink: 'rubber-guard.html',
   },
   'mount': {
     title: 'Monte',
@@ -385,12 +385,12 @@ const POSITIONS = {
     emoji: '🏔️',
     desc: 'O monte é uma das posições mais pontuadas no BJJ (4pts). Sentar sobre o peito do adversário com o quadril alto cria pressão esmagadora e ameaças de finalização.',
     techniques: [
-      { name: 'Chave de Braço (Arm Lock) do Monte', link: 'bjj-mount-system.html' },
-      { name: 'Mata Leão (setup)', link: 'bjj-mount-system.html' },
-      { name: 'Triângulo do Monte', link: 'bjj-mount-system.html' },
-      { name: 'Gift Wrap', link: 'bjj-mount-system.html' },
-      { name: 'S-Mount', link: 'bjj-mount-system.html' },
-      { name: 'Ezekiel Choke', link: 'bjj-mount-system.html' },
+      { name: 'Chave de Braço (Arm Lock) do Monte', link: 'mount.html' },
+      { name: 'Mata Leão (setup)', link: 'mount.html' },
+      { name: 'Triângulo do Monte', link: 'mount.html' },
+      { name: 'Gift Wrap', link: 'mount.html' },
+      { name: 'S-Mount', link: 'mount.html' },
+      { name: 'Ezekiel Choke', link: 'mount.html' },
     ],
     transitions: [
       '→ Controle de Costas (pegada de costas)',
@@ -398,7 +398,7 @@ const POSITIONS = {
       '→ Norte-Sul (passo por cima)',
       '→ Meia Guarda (adversário escapa)',
     ],
-    wikiLink: 'bjj-mount-system.html',
+    wikiLink: 'mount.html',
   },
   'side-control': {
     title: 'Cem Quilos (Side Control)',
@@ -406,11 +406,11 @@ const POSITIONS = {
     emoji: '⬛',
     desc: 'O cem quilos é a posição de cima mais comum. O controle é feito com pressão peito a peito, posição do quadril e underhook/crossface.',
     techniques: [
-      { name: 'Kimura do Cem Quilos', link: 'bjj-side-control-escape-guide.html' },
-      { name: 'Americana (Chave de Ombro)', link: 'bjj-side-control-escape-guide.html' },
-      { name: 'D\'arce Choke', link: 'bjj-side-control-escape-guide.html' },
-      { name: 'Paper Cutter Choke', link: 'bjj-collar-choke-system.html' },
-      { name: 'North-South Choke', link: 'bjj-north-south-position-attacks.html' },
+      { name: 'Kimura do Cem Quilos', link: 'side-control.html' },
+      { name: 'Americana (Chave de Ombro)', link: 'side-control.html' },
+      { name: 'D\'arce Choke', link: 'side-control.html' },
+      { name: 'Paper Cutter Choke', link: 'cross-collar-choke.html' },
+      { name: 'North-South Choke', link: 'north-south.html' },
     ],
     transitions: [
       '→ Monte (deslizar)',
@@ -418,7 +418,7 @@ const POSITIONS = {
       '→ Joelho na Barriga',
       '→ Norte-Sul',
     ],
-    wikiLink: 'bjj-side-control-escape-guide.html',
+    wikiLink: 'side-control.html',
   },
   'knee-belly': {
     title: 'Joelho na Barriga',
@@ -426,17 +426,17 @@ const POSITIONS = {
     emoji: '🦵',
     desc: 'O joelho na barriga vale 2 pontos e cria desconforto imediato. É uma posição de transição usada para configurar finalizações e mover para o monte ou controle de costas.',
     techniques: [
-      { name: 'Chave de Braço do KOB', link: 'bjj-knee-on-belly-advanced.html' },
-      { name: 'Bow and Arrow (Gi)', link: 'bjj-back-control-system.html' },
-      { name: 'Baseball Bat Choke', link: 'bjj-baseball-bat-choke-guide.html' },
-      { name: 'Collar Choke', link: 'bjj-collar-choke-system.html' },
+      { name: 'Chave de Braço do KOB', link: 'knee-on-belly.html' },
+      { name: 'Bow and Arrow (Gi)', link: 'back-mount.html' },
+      { name: 'Baseball Bat Choke', link: 'baseball-choke.html' },
+      { name: 'Collar Choke', link: 'cross-collar-choke.html' },
     ],
     transitions: [
       '→ Monte',
       '→ Cem Quilos',
       '→ Controle de Costas',
     ],
-    wikiLink: 'bjj-knee-on-belly-advanced.html',
+    wikiLink: 'knee-on-belly.html',
   },
   'north-south': {
     title: 'Norte-Sul',
@@ -444,16 +444,16 @@ const POSITIONS = {
     emoji: '🧭',
     desc: 'O norte-sul (kami shiho) fica virado para os pés do adversário com pressão peito-rosto. Cria o north-south choke e kimura por cima.',
     techniques: [
-      { name: 'North-South Choke', link: 'bjj-north-south-position-attacks.html' },
-      { name: 'Kimura do Norte-Sul', link: 'bjj-north-south-position-attacks.html' },
-      { name: 'Chave de Braço do N-S', link: 'bjj-north-south-position-attacks.html' },
+      { name: 'North-South Choke', link: 'north-south.html' },
+      { name: 'Kimura do Norte-Sul', link: 'north-south.html' },
+      { name: 'Chave de Braço do N-S', link: 'north-south.html' },
     ],
     transitions: [
       '→ Cem Quilos',
       '→ Monte (passo por cima)',
       '→ Controle de Costas',
     ],
-    wikiLink: 'bjj-north-south-position-attacks.html',
+    wikiLink: 'north-south.html',
   },
   'turtle-top': {
     title: 'Tartaruga (Cima)',
@@ -461,18 +461,18 @@ const POSITIONS = {
     emoji: '🐢',
     desc: 'Quando o atleta de baixo fica em posição de tartaruga (quatro apoios), o de cima pode atacar com estrangulamentos, chaves de perna e pegada de costas.',
     techniques: [
-      { name: 'Clock Choke', link: 'bjj-turtle-top-attacks.html' },
-      { name: 'Bow and Arrow Choke', link: 'bjj-turtle-top-attacks.html' },
-      { name: 'Anaconda Choke', link: 'bjj-turtle-top-attacks.html' },
-      { name: 'Pegada de Costas (Seatbelt)', link: 'bjj-back-control-system.html' },
-      { name: 'Crucifix', link: 'bjj-crucifix-position-system.html' },
+      { name: 'Clock Choke', link: 'turtle-position.html' },
+      { name: 'Bow and Arrow Choke', link: 'turtle-position.html' },
+      { name: 'Anaconda Choke', link: 'turtle-position.html' },
+      { name: 'Pegada de Costas (Seatbelt)', link: 'back-mount.html' },
+      { name: 'Crucifix', link: 'bjj-crucifix-position.html' },
     ],
     transitions: [
       '→ Controle de Costas (seatbelt)',
       '→ Crucifix',
       '→ Cem Quilos',
     ],
-    wikiLink: 'bjj-turtle-top-attacks.html',
+    wikiLink: 'turtle-position.html',
   },
   'back-control': {
     title: 'Controle de Costas',
@@ -480,18 +480,18 @@ const POSITIONS = {
     emoji: '🎯',
     desc: 'O controle de costas (4pts) é a posição mais valiosa do BJJ. O seatbelt e os ganchos proporcionam controle, levando diretamente ao mata leão e outras finalizações.',
     techniques: [
-      { name: 'Mata Leão (RNC)', link: 'bjj-back-control-system.html' },
-      { name: 'Bow and Arrow Choke', link: 'bjj-back-control-system.html' },
+      { name: 'Mata Leão (RNC)', link: 'back-mount.html' },
+      { name: 'Bow and Arrow Choke', link: 'back-mount.html' },
       { name: 'Chave de Braço das Costas', link: 'bjj-back-system-advanced.html' },
       { name: 'Triângulo das Costas', link: 'bjj-back-system-advanced.html' },
-      { name: 'Body Triangle', link: 'bjj-back-control-system.html' },
+      { name: 'Body Triangle', link: 'back-mount.html' },
     ],
     transitions: [
       '→ Monte (adversário rola)',
       '→ Cem Quilos (ganchos perdidos)',
       '→ Tartaruga Cima (costas parcial)',
     ],
-    wikiLink: 'bjj-back-control-system.html',
+    wikiLink: 'back-mount.html',
   },
   'leg-entangle': {
     title: 'Entrelaçamento de Pernas',
@@ -502,17 +502,17 @@ const POSITIONS = {
       { name: 'Heel Hook Interno', link: 'bjj-leg-lock-system.html' },
       { name: 'Heel Hook Externo', link: 'bjj-heel-hook-guide.html' },
       { name: 'Tornozelo Reto (Ankle Lock)', link: 'bjj-leg-lock-system.html' },
-      { name: 'Kneebar (Chave de Joelho)', link: 'bjj-kneebar-guide.html' },
-      { name: 'Calf Slicer', link: 'bjj-calf-slicer-guide.html' },
-      { name: 'Ashi Garami (Single Leg X)', link: 'bjj-ashi-garami-guide.html' },
-      { name: 'Guarda 50/50', link: 'bjj-leg-entanglement-entries.html' },
+      { name: 'Kneebar (Chave de Joelho)', link: 'knee-bar.html' },
+      { name: 'Calf Slicer', link: 'calf-slicer.html' },
+      { name: 'Ashi Garami (Single Leg X)', link: 'best-bjj-leg-locks.html' },
+      { name: 'Guarda 50/50', link: 'best-bjj-leg-locks.html' },
     ],
     transitions: [
       '→ Controle de Costas (heel hook + rolar)',
       '→ Posição de Cima (finalizar ou escapar)',
       '→ Guarda Aberta (entrada falhou)',
     ],
-    wikiLink: 'bjj-leg-entanglement-entries.html',
+    wikiLink: 'best-bjj-leg-locks.html',
   },
   'turtle-bot': {
     title: 'Tartaruga (Baixo)',
@@ -520,16 +520,16 @@ const POSITIONS = {
     emoji: '🐢',
     desc: 'A tartaruga é uma posição defensiva comum após uma passagem de guarda ou queda. O objetivo é recuperar a guarda, virar para uma reversão, ou evitar estrangulamentos.',
     techniques: [
-      { name: 'Granby Roll (Recuperação de Guarda)', link: 'bjj-guard-retention-system.html' },
-      { name: 'Levantar numa Perna', link: 'bjj-guard-retention-system.html' },
-      { name: 'Sentar para a Guarda', link: 'bjj-guard-retention-system.html' },
+      { name: 'Granby Roll (Recuperação de Guarda)', link: 'guard-retention.html' },
+      { name: 'Levantar numa Perna', link: 'guard-retention.html' },
+      { name: 'Sentar para a Guarda', link: 'guard-retention.html' },
     ],
     transitions: [
       '→ Guarda Fechada (rolar por baixo)',
       '→ Meia Guarda (scramble)',
       '→ Controle de Costas (adversário pega)',
     ],
-    wikiLink: 'bjj-guard-retention-system.html',
+    wikiLink: 'guard-retention.html',
   },
 };
 

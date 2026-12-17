@@ -74,12 +74,11 @@
  ],
  "related": [
   "back-control",
-  "back-take",
   "backtake",
-  "bjj-arm-drag-to-back",
+  "arm-drag",
   "bjj-arm-trap-from-back",
-  "bjj-armbar-from-back"
+  "armbar"
  ],
  "notes": {},
- "source_sha1": "5bc64b1b1b1e2bf777b8646ac3c144ee580d9c7a"
+ "source_sha1": "4359586d03e0af478fdba0526c9e892581f43e7f"
 }

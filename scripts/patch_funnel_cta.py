@@ -142,6 +142,10 @@ def patch_file(fp: Path, lang: str, dry_run: bool) -> tuple[bool, list[str]]:
     if lang not in COPY:
         return False, [f"unknown_lang_{lang}"]
 
+    # 転送ページ（z262）には足さない（docs/design/PAGE_DESIGN.md 3章）
+    if "z262-redirect" in c[:1000]:
+        return False, []
+
     copy = COPY[lang]
 
     # ─── z243 rollback: remove z175/z176 markers ────────

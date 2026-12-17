@@ -79,10 +79,9 @@
  "related": [
   "bjj-advantage-system-bjj",
   "bjj-belt-system",
-  "bjj-berimbolo-system",
-  "bjj-inversion-system",
-  "bjj-kneebar-system"
+  "berimbolo",
+  "knee-bar"
  ],
  "notes": {},
- "source_sha1": "5c99066a626c4540554ad05f4f1da0467908c9ce"
+ "source_sha1": "83cd7befc14f6f97a7ccdc97bf70eb1563b15ecd"
 }
