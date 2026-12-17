@@ -532,3 +532,12 @@ a{color:var(--accent)}
 #main .v2-list{padding-left:1.3em;margin:0 0 24px}
 #main .v2-list li{margin:0 0 10px}
 @media(max-width:600px){#main .v2-lede{font-size:19px}}
+/* トップと索引（build_hubs.py）: 見出しごとの一覧。広い画面は2列 */
+#main .v2-hub{list-style:none;padding:0;margin:0 0 48px;columns:2;column-gap:40px}
+#main .v2-hub li{break-inside:avoid;margin:0;padding:9px 0;border-top:1px solid var(--border)}
+#main .v2-hub a{color:var(--text);font-size:17px;text-decoration:none}
+#main .v2-hub a:hover{color:var(--accent)}
+#main .v2-hub .v2-en{display:block;margin-top:2px;font-size:13px;color:var(--muted)}
+#main .v2-az-jump{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 32px;font-size:15px}
+#main .v2-az-jump a{min-width:24px;padding:6px 0;text-align:center}
+@media(max-width:600px){#main .v2-hub{columns:1}}

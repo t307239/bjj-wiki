@@ -13,6 +13,7 @@ verify:
 	@python3 scripts/simplify_pages.py --check
 	@python3 scripts/apply_redirects.py --check
 	@python3 scripts/content_v2/build_v2.py --check
+	@python3 scripts/content_v2/build_hubs.py --check
 	@python3 scripts/build_vercel_json.py --check
 
 # 共通レイアウトにそろえる（生成・パッチの後に実行。何度流しても同じ結果）
