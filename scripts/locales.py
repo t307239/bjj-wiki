@@ -13,8 +13,13 @@ REPO = Path(__file__).resolve().parents[1]
 _DATA = json.loads((REPO / "data" / "locales.json").read_text(encoding="utf-8"))
 
 SOURCE: str = _DATA["source"]
-LOCALES: list[dict[str, str]] = _DATA["locales"]
+# Why: 言語を足すときは訳を何回かに分けて入れる。訳し終わるまではページを作らず、訳だけを確かめたいので
+# "draft": true の言語はページを作る一覧（LANGS）に入れず、DRAFTS に分ける
+ALL_LOCALES: list[dict] = _DATA["locales"]
+LOCALES: list[dict] = [loc for loc in ALL_LOCALES if not loc.get("draft")]
 LANGS: tuple[str, ...] = tuple(loc["code"] for loc in LOCALES)
+# 訳している途中の言語（ページはまだ作らない。訳の形と古さだけ確かめる）
+DRAFTS: tuple[str, ...] = tuple(loc["code"] for loc in ALL_LOCALES if loc.get("draft"))
 # 英語から訳す言語（元の言語を除く）
 TARGETS: tuple[str, ...] = tuple(c for c in LANGS if c != SOURCE)
 # URL の言語部分にそのまま使う正規表現（例: en|ja|pt）

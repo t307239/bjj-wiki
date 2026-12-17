@@ -1,0 +1,183 @@
+# BJJ Wiki — locale strings (es)
+# 英語（en.yml）からの訳。中南米とスペインのどちらでも通じる言葉にする。
+
+nav:
+  home: "🥋 BJJ Wiki"
+  flag:
+    en: "🇺🇸 EN"
+    ja: "🇯🇵 JA"
+    pt: "🇧🇷 PT"
+  # 共通メニュー（normalize_layout.py も同じ値を読む）
+  menu:
+    aria: "Menú del sitio"
+    items:
+      - { href: "index.html", label: "Inicio" }
+      - { href: "techniques-az.html", label: "Índice A-Z" }
+      - { href: "skill-tree.html", label: "Árbol de habilidades" }
+      - { href: "athletes.html", label: "Atletas" }
+
+belt_guide_box:
+  white:
+    badge_text: "Técnica de cinturón blanco"
+    cta_text: "📖 Ver la guía completa → Guía del cinturón blanco"
+    cta_href: "white-belt-bjj-guide.html"
+    color: "#9ca3af"
+  blue:
+    badge_text: "Técnica de cinturón azul"
+    cta_text: "📖 Ver la guía completa → Guía del cinturón azul"
+    cta_href: "blue-belt-bjj-guide.html"
+    color: "#2563eb"
+  purple:
+    badge_text: "Técnica de cinturón morado"
+    cta_text: "📖 Ver la guía completa → Guía del cinturón morado"
+    cta_href: "purple-belt-bjj-guide.html"
+    color: "#9333ea"
+  brown:
+    badge_text: "Técnica de cinturón marrón"
+    cta_text: "📖 Ver la guía completa → Guía del cinturón marrón"
+    cta_href: "brown-belt-bjj-guide.html"
+    color: "#92400e"
+  black:
+    badge_text: "Técnica de cinturón negro"
+    cta_text: "📖 Ver la guía completa → Guía del cinturón negro"
+    cta_href: "black-belt-bjj-guide.html"
+    color: "#1f2937"
+
+toc:
+  title: "Contenido"
+
+related_video:
+  heading: "Video relacionado"
+  intro: "Explicaciones paso a paso de instructores cinturón negro:"
+  search_btn: "▶ Buscar {tech} en YouTube"
+  ugc_prefix: "🥋 ¿No encuentras el detalle que necesitas? Guarda el enlace del video de tu instructor en"
+  ugc_cta_text: "BJJ App (gratis) →"
+  ugc_cta_href: "https://bjj-app.net/login"
+
+athletes:
+  heading: "🏆 Atletas de élite que usan esta técnica"
+
+competition_box:
+  heading: "📋 Reglas de competición"
+  links:
+    - text: "Reglas IBJJF →"
+      href: "ibjjf-rules.html"
+    - text: "Reglas ADCC →"
+      href: "adcc-rules.html"
+    - text: "Guía de competición →"
+      href: "bjj-competition-guide.html"
+
+safety_box:
+  heading: "⚕️ Seguridad y rendimiento"
+  links:
+    - text: "🛡️ Prevención de lesiones"
+      href: "bjj-injury-prevention.html"
+    - text: "🔥 Calentamiento"
+      href: "bjj-warm-up-routine.html"
+    - text: "⚖️ Corte de peso"
+      href: "bjj-weight-cutting.html"
+    - text: "🧠 Mental"
+      href: "bjj-mental-game.html"
+    - text: "📋 Preparación"
+      href: "bjj-competition-prep-checklist.html"
+
+yoga_box:
+  heading: "🧘 Posturas de yoga para mejorar esta técnica"
+  intro: "Estas posturas desarrollan la flexibilidad y la movilidad que necesitas:"
+
+gear_box:
+  heading: "⚙️ Equipo recomendado"
+  default_links:
+    - text: "🥋 Mejor gi de BJJ"
+      href: "best-bjj-gi-guide.html"
+    - text: "🦷 Mejor protector bucal"
+      href: "best-bjj-mouthguard.html"
+
+faq:
+  heading: "Problemas comunes y preguntas frecuentes"
+
+related_techs:
+  heading: "🥋 Técnicas relacionadas"
+
+newsletter:
+  heading: "📬 Recibe BJJ Wiki por correo"
+  body: "Recibe gratis la guía del cinturón blanco y, cada semana, análisis de técnicas y consejos de entrenamiento. Sin spam. Puedes darte de baja cuando quieras."
+  cta_text: "Suscribirme gratis →"
+  cta_href: "https://bjj-wiki.beehiiv.com/subscribe"
+
+dig_deeper:
+  heading: "🔗 Profundiza"
+  subtitle: "Técnicas que se conectan con {tech}"
+
+cta_dynamic:
+  heading: "🥋 ¿Lograste tu primer {tech}? Registra cada finalización."
+  body: "Registra finalizaciones, sesiones y rachas. Gratis para siempre."
+  cta_text: "Probar gratis →"
+
+cta_bottom:
+  heading: "📱 Mira tu entrenamiento como un mapa de calor"
+  body: "Detecta tus posiciones débiles. Sigue tu dominio de las técnicas. Gratis."
+  cta_text: "Abrir BJJ App gratis →"
+
+cta_float:
+  heading: "📱 Registra tu rola"
+  body: "Mapa de calor, mapa de técnicas, rachas. Gratis."
+  cta_text: "Abrir gratis →"
+
+share_bar:
+  heading: "Comparte esta técnica"
+  x_btn: "𝕏 Publicar en X"
+  reddit_btn: "⬆ Reddit"
+  copy_btn: "📋 Copiar enlace"
+  copy_btn_done: "✓ ¡Copiado!"
+  youtube_btn: "▶ Ver en YouTube"
+
+footer:
+  tagline: "BJJ Wiki: la enciclopedia gratuita de técnicas de BJJ"
+  privacy_text: "Política de privacidad"
+  privacy_href: "../privacy.html"
+
+category_label:
+  "Choke": "Estrangulación"
+  "Defense": "Defensa"
+  "Escape": "Escape"
+  "Guard": "Guardia"
+  "Joint Lock": "Llave articular"
+  "Leg Lock": "Llave de pierna"
+  "Passing": "Pase"
+  "Position": "Posición"
+  "Sweep": "Barrido"
+  "Takedown": "Derribo"
+  "Transition": "Transición"
+
+belt_label:
+  "White": "Blanco"
+  "Blue": "Azul"
+  "Purple": "Morado"
+  "Brown": "Marrón"
+  "Black": "Negro"
+
+diff_belt_label:
+  "white": "BLANCO"
+  "blue": "AZUL"
+  "purple": "MORADO"
+  "brown": "MARRÓN"
+  "black": "NEGRO"
+
+diff_level_label:
+  "Beginner": "Principiante"
+  "Intermediate": "Intermedio"
+  "Advanced": "Avanzado"
+
+site:
+  base_url: "https://wiki.bjj-app.net"
+  app_url: "https://bjj-app.net"
+  brand_suffix: "BJJ Wiki en Español"
+  organization_name: "BJJ Wiki"
+  twitter_handle: "@bjj_wiki"
+  ga_id: "G-7LM8L3TRZM"
+  adsense_client: "ca-pub-5529701443220352"
+
+# 題名の下の要約の箱（normalize_layout.py の SUMMARY_LABEL と同じ）
+summary:
+  label: "En resumen"

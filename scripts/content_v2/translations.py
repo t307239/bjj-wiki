@@ -32,7 +32,10 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from locales import LANGS, SOURCE, TARGETS  # noqa: E402
+from locales import DRAFTS, LANGS, SOURCE, TARGETS  # noqa: E402
+
+# 訳を確かめる言語。訳している途中の言語（DRAFTS）も、あるファイルだけは形と古さを確かめる
+CHECKED = TARGETS + DRAFTS
 
 REPO = Path(__file__).resolve().parents[2]
 PAGES = REPO / "content" / "v2"
@@ -93,12 +96,12 @@ def page_units(lang: str) -> dict[str, dict]:
 
 
 def glossary_units() -> dict[str, dict[str, dict]]:
-    by_lang: dict[str, dict[str, dict]] = {lang: {} for lang in LANGS}
+    by_lang: dict[str, dict[str, dict]] = {lang: {} for lang in LANGS + DRAFTS}
     if not GLOSSARY.exists():
         return by_lang
     with open(GLOSSARY, encoding="utf-8") as f:
         for r in csv.DictReader(f):
-            for lang in LANGS:
+            for lang in LANGS + DRAFTS:
                 v = (r.get(lang) or "").strip()
                 if v:
                     by_lang[lang][f"glossary:{r['slug']}"] = {"texts": {"name": v}, "shape": [], "file": GLOSSARY}
@@ -127,7 +130,7 @@ def message_units(lang: str) -> dict[str, dict]:
 def all_units() -> dict[str, dict[str, dict]]:
     gl = glossary_units()
     units = {}
-    for lang in LANGS:
+    for lang in LANGS + DRAFTS:
         u = page_units(lang)
         u.update(gl[lang])
         u.update(message_units(lang))
@@ -146,7 +149,7 @@ def load_lock() -> dict:
 def save_lock(lock: dict) -> None:
     """1行1ページで書く（差分を読みやすくするため）。"""
     lines = ["{"]
-    langs = [lg for lg in TARGETS if lg in lock]
+    langs = [lg for lg in CHECKED if lg in lock]
     for i, lang in enumerate(langs):
         lines.append(f'  {json.dumps(lang)}: {{')
         keys = sorted(lock[lang])
@@ -167,12 +170,15 @@ def compare(units: dict, lock: dict) -> list[dict]:
     """問題の一覧を返す。kind: missing / orphan / shape / unstamped / stale"""
     src = units[SOURCE]
     issues = []
-    for lang in TARGETS:
+    for lang in CHECKED:
         tgt = units[lang]
         recorded = lock.get(lang, {})
         for key, su in src.items():
             tu = tgt.get(key)
             if tu is None:
+                # Why: 訳している途中の言語は、まだ訳していないページがあってよい（ページを作らないので出ない）
+                if lang in DRAFTS:
+                    continue
                 issues.append({"lang": lang, "key": key, "kind": "missing"})
                 continue
             if su["shape"] != tu["shape"]:
@@ -271,15 +277,16 @@ def stamp(units: dict, lock: dict, targets: list[str]) -> int:
     bad = n = 0
     for t in targets:
         lang, _, name = t.partition("/")
-        if lang not in TARGETS:
-            print(f"ERROR {t}: {lang} は訳す言語ではない（{', '.join(TARGETS)}）")
+        if lang not in CHECKED:
+            print(f"ERROR {t}: {lang} は訳す言語ではない（{', '.join(CHECKED)}）")
             bad += 1
             continue
         if name:
             key = name if (":" in name or name == "messages") else f"page:{name}"
             keys = [key]
         else:
-            keys = list(src)
+            # 言語ごと記録するときは、訳のあるものだけ（訳している途中の言語では全部はそろっていない）
+            keys = [k for k in src if k in units[lang]]
         for key in keys:
             su, tu = src.get(key), units[lang].get(key)
             if su is None or tu is None:
@@ -325,7 +332,8 @@ def main() -> int:
         return 0
     report(issues, with_text=a.todo)
     total = sum(len(u) for lang, u in units.items() if lang != SOURCE)
-    print(f"translations: {len(TARGETS)} languages, {total} items, problems: {len(issues) + len(ui)}")
+    draft = f"（訳している途中: {', '.join(DRAFTS)}）" if DRAFTS else ""
+    print(f"translations: {len(CHECKED)} languages{draft}, {total} items, problems: {len(issues) + len(ui)}")
     if (issues or ui) and a.check:
         print("→ 訳し直す所: python3 scripts/content_v2/translations.py --todo"
               "（直したら --stamp ja/<slug> で記録。詳しくは docs/design/TRANSLATIONS.md）")
