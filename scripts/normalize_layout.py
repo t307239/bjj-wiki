@@ -205,7 +205,8 @@ FAQ_HEADINGS = ("faq", "frequently asked", "more questions", "common bjj problem
                 "problemas comuns no bjj")
 RELATED_HEADINGS = ("related techniques", "関連テクニック", "técnicas relacionadas", "related guides",
                     "関連ガイド", "guias relacionados", "related articles", "関連記事",
-                    "artigos relacionados", "dig deeper", "深掘り", "aprofunde-se")
+                    "artigos relacionados", "dig deeper", "深掘り", "aprofunde-se",
+                    "related pages", "関連ページ", "páginas relacionadas")  # 後ろ3つ: content_v2 の見出し
 NEWSLETTER_WORDS = ("newsletter", "ニュースレター")
 RELATED_CLASSES = {"related-section", "athletes-section", "related", "related-links", "cross-links"}
 CTA_CLASSES = {"cta-banner", "app-cta-wrap", "app-cta", "cta", "cta-box", "skill-cta"}

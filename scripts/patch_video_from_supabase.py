@@ -130,6 +130,9 @@ def patch_html(html: str, video_url: str, lang_code: str, force: bool = False) -
     # 転送ページ（z262）には足さない（docs/design/PAGE_DESIGN.md 3章）
     if "z262-redirect" in html[:1000]:
         return None
+    # 書き直したページ（content/v2）は動画を冒頭の1文の下に持つ（yt-wrap ではないので二重に足さない）
+    if "z-content-v2" in html:
+        return None
     if "yt-wrap" in html and not force:
         return None  # 既存 iframe あり、スキップ
 

@@ -1330,6 +1330,11 @@ def main():
             cat = tech["category"]
             techniques_by_category.setdefault(cat, []).append(tech)
 
+            # 書き直したページ（content/v2）は build_v2.py が本文を持つ。上書きしない
+            if os.path.exists(out_path) and "z-content-v2" in open(out_path, encoding="utf-8").read():
+                print(f"[SKIP] {cache_key}: content v2 page")
+                continue
+
             # キャッシュ済みかつファイル存在ならスキップ
             if cache_key in cache and os.path.exists(out_path) and not args.force:
                 continue

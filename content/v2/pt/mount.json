@@ -1,0 +1,29 @@
+{
+  "kind": "position",
+  "title": "Montada no Jiu-Jitsu: como manter e como escapar",
+  "description": "A montada é a posição por cima em que você senta no tronco do adversário com um joelho de cada lado. Como manter, o que atacar e como escapar.",
+  "h1": "Montada",
+  "lede": "A montada é a posição por cima em que você senta no tronco do adversário com um joelho de cada lado do corpo dele. Vale 4 pontos nas regras da IBJJF e é o caminho mais direto para a finalização.",
+  "sections": [
+    {"role": "shape", "paras": [
+      "Seus joelhos ficam no tatame ao lado das costelas dele e o quadril fica baixo, sobre a barriga. O peso desce pelo quadril, não pelos joelhos nem pelas mãos.",
+      "Mantenha o peito alto o bastante para ver os braços dele e deixe as mãos livres para apoiar no tatame se ele der a ponte."
+    ]},
+    {"role": "top", "paras": [
+      "Primeiro fique pesado, depois suba. Leve os joelhos em direção às axilas dele para chegar à montada alta, onde os braços dele não conseguem mais empurrar seu quadril.",
+      "Controle a cabeça e um braço com um cross-face ou com a mão atrás da nuca para que ele não consiga virar. Daí ataque o [armlock](armbar), a [americana](americana), o [estrangulamento cruzado](cross-collar-choke) ou o [katagatame](arm-triangle)."
+    ]},
+    {"role": "bottom", "paras": [
+      "Antes de tudo, cole os cotovelos nas costelas e deixe as mãos perto do pescoço. A maioria das finalizações da montada começa com um braço que se afastou do corpo.",
+      "Há duas fugas principais. No [upa](bjj-trap-and-roll-escape), você prende um braço dele e o pé do mesmo lado e dá uma ponte alta por cima desse ombro. Na [fuga cotovelo-joelho](elbow-knee-escape), você apoia o antebraço no quadril dele, faz a fuga de quadril e coloca o joelho por dentro para recuperar a meia-guarda ou a guarda fechada."
+    ]},
+    {"role": "from_here", "paras": [
+      "Se ele virar de costas para escapar, pegue as costas com os ganchos. Se ele empurrar seu quadril, passe para a [montada em S](s-mount) e finalize no armlock. Se perder o equilíbrio, desça para os [100 quilos](side-control) antes de ser raspado."
+    ]}
+  ],
+  "faq": [
+    {"q": "Quantos pontos vale a montada?", "a": "Nas regras da IBJJF, a montada vale 4 pontos depois de mantida por três segundos."},
+    {"q": "Por que sempre perco a montada na ponte?", "a": "Normalmente um dos seus braços está preso e o pé do mesmo lado está travado, que é exatamente o que a ponte precisa. Mantenha os braços livres, os joelhos abertos e apoie a mão no tatame assim que ele fizer a ponte."}
+  ],
+  "related": ["side-control", "back-mount", "s-mount", "knee-on-belly"]
+}

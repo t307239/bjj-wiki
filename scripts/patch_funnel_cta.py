@@ -145,6 +145,9 @@ def patch_file(fp: Path, lang: str, dry_run: bool) -> tuple[bool, list[str]]:
     # 転送ページ（z262）には足さない（docs/design/PAGE_DESIGN.md 3章）
     if "z262-redirect" in c[:1000]:
         return False, []
+    # 書き直したページ（content/v2）は build_v2.py が本文を持つ
+    if "z-content-v2" in c:
+        return False, []
 
     copy = COPY[lang]
 

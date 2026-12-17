@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Armbar from Mount: Step-by-Step BJJ Guide",
+  "description": "The armbar straightens your opponent's arm across your hips and bends the elbow the wrong way. How to finish it from mount, step by step.",
+  "h1": "Armbar",
+  "lede": "The armbar straightens your opponent's arm across your hips and bends the elbow the wrong way. It works from mount, closed guard and the back; this page covers the version from mount.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Climb to high mount so your knees sit close to their armpits. When they push on your chest or reach up to frame, that arm is the one to take."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Trap the arm against your chest with both arms, their thumb pointing up.",
+        "Shift your weight onto the knee on the trapped-arm side and bring your other foot up beside their head.",
+        "Swing that leg over their face and sit your hips down tight against their shoulder.",
+        "Pinch your knees together, fall back, and keep their wrist hugged to your chest.",
+        "Lift your hips slowly until they tap. In training, go slow so your partner has time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sitting down far from their shoulder. The gap lets them pull the elbow out.",
+        "Letting your knees open. They can then sit up and stack you on your shoulders.",
+        "Bringing the hips up fast. The elbow can be injured before your partner has time to tap."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they grab their own hands, keep the arm tight and break the grip: pull the wrist with your whole body, or hook their forearm with your arm and lean back. If the elbow slips out and you land on your back, you are now in guard. Go for the [triangle choke](triangle-choke) or the [omoplata](omoplata) on the same arm."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which way should the thumb point in an armbar?",
+      "a": "Up, toward the ceiling. With the thumb up, the elbow faces your hips and straightening the arm pressures the joint."
+    },
+    {
+      "q": "Is the armbar legal for white belts?",
+      "a": "Yes. Under IBJJF rules the armbar is legal at every adult belt level."
+    }
+  ],
+  "related": [
+    "mount",
+    "triangle-choke",
+    "kimura",
+    "omoplata"
+  ]
+}

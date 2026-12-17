@@ -280,6 +280,9 @@ def main():
             # 転送ページ（z262）には足さない（docs/design/PAGE_DESIGN.md 3章）
             if "z262-redirect" in html[:1000]:
                 continue
+            # 書き直したページ（content/v2）は build_v2.py が FAQ を持つ
+            if "z-content-v2" in html:
+                continue
             if not re.search(r'class=["\']faq-q["\']', html):
                 targets.append((f, html))
 
