@@ -164,7 +164,7 @@
   </footer>
 </div>
 <script>
-  let _fc=false;const _el=document.getElementById('float-cta');
+  let _fc=false;const _el=(document.getElementById('float-cta')||{style:{}});
   setTimeout(()=>{if(!_fc){_el.style.display='block';_fc=true;}},30000);
   window.addEventListener('scroll',()=>{if(!_fc&&window.scrollY/document.body.scrollHeight>.5){_el.style.display='block';_fc=true;}});
 </script>

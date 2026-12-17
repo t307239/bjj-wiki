@@ -8,6 +8,7 @@ JA/PT page で <div class="breadcrumb"> last crumb が EN 残留していない�
 (z255xx fix_breadcrumb_locale_drift.py で 1,593 page を h1 と sync)
 """
 from __future__ import annotations
+import html as htmllib
 import re
 import sys
 from pathlib import Path
@@ -55,6 +56,14 @@ def check_page(fp: Path, lang: str) -> str | None:
     # BJJ proper noun OK
     if last_text in BJJ_PROPER_NOUNS:
         return None
+
+    # Why: 書き直したページ（z-content-v2）のパンくずは、人が言語ごとに書いた h1 をそのまま使う。
+    # h1 と同じなら言語の取り違えではない
+    h1_m = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.DOTALL)
+    if h1_m and "<!-- z-content-v2 -->" in html:
+        h1_text = htmllib.unescape(re.sub(r"<[^>]+>", "", h1_m.group(1)).strip())
+        if htmllib.unescape(last_text) == h1_text:
+            return None
 
     # Locale-specific check
     if lang == "ja":

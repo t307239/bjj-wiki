@@ -18,6 +18,7 @@ Usage:
 from __future__ import annotations
 import json
 import os
+import html as htmllib
 import re
 import sys
 from collections import Counter, defaultdict
@@ -787,7 +788,12 @@ def check_file(html: str, fp: Path, lang: str, acc: dict) -> None:
             last_m = BREADCRUMB_LAST_RE.search(crumb.replace("\n", " "))
             if last_m:
                 last_text = re.sub(r"<[^>]+>", "", last_m.group(1)).strip()
-                if last_text and last_text not in BJJ_PROPER_NOUNS:
+                # Why: 書き直したページ（z-content-v2）のパンくずは、人が言語ごとに書いた h1 をそのまま使う。
+                # h1 と同じなら言語の取り違えではない（「Frame (enquadramento)」のような技名入りの題名で誤検出していた）
+                h1_m = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.DOTALL)
+                h1_text = htmllib.unescape(re.sub(r"<[^>]+>", "", h1_m.group(1)).strip()) if h1_m else ""
+                same_as_h1 = "<!-- z-content-v2 -->" in html and htmllib.unescape(last_text) == h1_text
+                if last_text and last_text not in BJJ_PROPER_NOUNS and not same_as_h1:
                     if re.search(r"\|\s*BJJ\s*Wiki", last_text, re.IGNORECASE):
                         acc["breadcrumb_locale_drift"].append(
                             (src, f"brand suffix leaked: '{last_text[:60]}'")
