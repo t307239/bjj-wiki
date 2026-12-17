@@ -481,6 +481,71 @@ def recolor_dark(html: str) -> str:
     return head + _recolor_css(body)
 
 
+# ルート直下の独自スタイルのページ（wiki-v2.css を読まず、黒地の :root を直書きしている）
+ROOT_PAGES = ("about.html", "privacy.html", "404.html", "athletes.html")
+# 変数名ごとの白地の値（wiki-v2.css の :root と同じ）
+ROOT_VARS = {"bg": "#ffffff", "surface": LIGHT_CARD, "card": LIGHT_CARD, "border": LIGHT_BORDER,
+             "text": LIGHT_TEXT, "muted": LIGHT_MUTED, "accent": "#0071e3", "accent2": "#0071e3"}
+ROOT_BLOCK = re.compile(r":root\{([^}]*)\}")
+
+
+def restyle_root_page(html: str) -> str:
+    """ルート直下のページを白地にする（何度かけても同じ結果）。
+
+    Why: recolor_dark だけだと --bg が薄い灰になり、面（--surface）と地の区別が消える。
+         変数は名前で役割がわかるので、名前ごとに白地の値へ置き換えてから残りの直書きの色を直す。
+    """
+    def fix_vars(m: re.Match) -> str:
+        body = re.sub(r"--([a-zA-Z0-9-]+)\s*:\s*([^;]+)",
+                      lambda d: f"--{d.group(1)}:{ROOT_VARS.get(d.group(1), d.group(2).strip())}", m.group(1))
+        return ":root{" + body + "}"
+    return recolor_dark(ROOT_BLOCK.sub(fix_vars, html, count=1))
+
+
+# 日本語・ポルトガル語のページに残った英語の見出し（テンプレートや Gemini が英語のまま入れたもの）
+# Why: 見出しは決まった言い回しなので、本文を書き直さなくても対訳で置き換えられる。
+#      生成や毎日の追記のあとにも simplify が走るので、ここに置けば戻らない。
+HEADING_JA = {
+    "Grips &amp; Mechanics": "組み手と体の使い方", "White Belt Warnings": "白帯が気をつけること",
+    "Drill Progressions": "段階的な練習", "When to Use &amp; Counters": "使う場面と相手の返し",
+    "Technical Execution": "動き方", "Foundational Concepts": "基本の考え方",
+    "Application in Sparring": "スパーリングでの使い方", "Setup": "準備", "Finishing": "仕上げ",
+    "Execution": "動き方", "Understand Fundamentals": "基本を理解する",
+    "Refine Under Pressure": "圧力の中で磨く", "Practice Drills": "ドリルで練習する",
+    "Apply in Rolling": "スパーで使う", "Key Principles": "大事な原則", "Variations": "バリエーション",
+    "Fundamentals": "基本", "Advanced Applications": "応用", "Related Articles": "関連記事",
+    "Pro Tips": "上達のコツ", "Key Takeaways": "要点", "FAQ": "よくある質問",
+}
+LABEL_JA = {"WHEN TO ATTEMPT:": "使う場面:", "ATTEMPT WHEN TO:": "使う場面:", "PRIMARY COUNTERS:": "主な返し:"}
+HEADING_PT = {
+    "Grips &amp; Mechanics": "Pegadas e Mecânica", "White Belt Warnings": "Alertas para Faixa Branca",
+    "Drill Progressions": "Progressão de Drills", "When to Use &amp; Counters": "Quando Usar e Contra-ataques",
+    "Technical Execution": "Execução Técnica", "Foundational Concepts": "Conceitos Fundamentais",
+    "Application in Sparring": "Aplicação no Sparring", "Setup": "Preparação", "Finishing": "Finalização",
+    "Execution": "Execução", "Understand Fundamentals": "Entenda os Fundamentos",
+    "Refine Under Pressure": "Refine Sob Pressão", "Practice Drills": "Pratique os Drills",
+    "Apply in Rolling": "Aplique no Rola", "Key Principles": "Princípios-Chave", "Timing": "Tempo",
+    "Related Articles": "Artigos Relacionados", "Related Guides": "Guias Relacionados",
+    "Pro Tips": "Dicas Avançadas", "Key Takeaways": "Pontos-Chave", "Top Picks": "Melhores Escolhas",
+    "Track Your BJJ Progress": "Registre Seu Progresso no BJJ",
+}
+LABEL_PT = {"WHEN TO ATTEMPT:": "Quando tentar:", "PRIMARY COUNTERS:": "Principais contra-ataques:"}
+_HEAD_TAG = re.compile(r"(<(h[23])(?:\s[^>]*)?>)([^<]+)(</\2>)")
+_LABEL_LI = re.compile(r"(<li>)([A-Z][A-Z ]+:)(</li>)")
+
+
+def localize_headings(html: str, lang: str) -> str:
+    """ja/pt の英語のままの見出し（h2/h3）と項目名（li）を対訳に置き換える（何度かけても同じ結果）。
+    完全一致した文字列だけを置き換えるので、商品名などほかの英語には触れない。
+    """
+    heads = {"ja": HEADING_JA, "pt": HEADING_PT}.get(lang)
+    if not heads:
+        return html
+    labels = LABEL_JA if lang == "ja" else LABEL_PT
+    html = _HEAD_TAG.sub(lambda m: m.group(1) + heads.get(m.group(3).strip(), m.group(3)) + m.group(4), html)
+    return _LABEL_LI.sub(lambda m: m.group(1) + labels.get(m.group(2), m.group(2)) + m.group(3), html)
+
+
 def all_lang_html() -> list[Path]:
     return [fp for lang in nl.LANGS for fp in sorted((REPO_ROOT / lang).glob("*.html"))]
 
@@ -513,7 +578,7 @@ def main_cli() -> int:
     extra = [p.resolve() for p in a.files] if a.files else [p for p in all_lang_html() if not a.lang or p.parent.name == a.lang]
     for fp in extra:
         html = fp.read_text(encoding="utf-8")
-        new = restyle_bottom_cta(html)
+        new = localize_headings(restyle_bottom_cta(html), fp.parent.name)
         if not nl.eligible(fp) and "http-equiv=\"refresh\"" not in html:
             new = recolor_dark(new)
         if new == html:
@@ -523,6 +588,20 @@ def main_cli() -> int:
         total["bottom_restyle"] += 1
         if a.apply:
             fp.write_text(new, encoding="utf-8")
+    # ルート直下のページ（言語やファイルの指定がないときだけ）
+    if not a.files and not a.lang:
+        for name in ROOT_PAGES:
+            fp = REPO_ROOT / name
+            if not fp.exists():
+                continue
+            html = fp.read_text(encoding="utf-8")
+            new = restyle_root_page(html)
+            if new == html:
+                continue
+            changed.append(fp)
+            total["root_restyle"] += 1
+            if a.apply:
+                fp.write_text(new, encoding="utf-8")
     if a.check:
         print(f"simplify check: {len(pages)} pages, {len(changed)} not simplified")
         for fp in changed[:20]:
