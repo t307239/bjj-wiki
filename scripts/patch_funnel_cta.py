@@ -186,8 +186,11 @@ def patch_file(fp: Path, lang: str, dry_run: bool) -> tuple[bool, list[str]]:
             actions.append("rm_z224_float")
 
     # ─── z243 inject: Bottom + Float only (旧 z176 と content 同一) ───
+    # 英語の局面ページは本文下の案内をシミュレーター1つにそろえたので、帯と追従ボタンは入れない
+    # （normalize_layout.py が </main> の直前に z243-sim-optout の目印を置く）
+    sim_optout = "<!-- z243-sim-optout -->" in c
     # 1. Bottom CTA — insert before <footer>
-    if "z243-bottom-cta" not in c:
+    if "z243-bottom-cta" not in c and not sim_optout:
         footer_matches = list(FOOTER_RE.finditer(c))
         if footer_matches:
             insert_at = footer_matches[-1].start()
@@ -195,7 +198,7 @@ def patch_file(fp: Path, lang: str, dry_run: bool) -> tuple[bool, list[str]]:
             actions.append("bottom")
 
     # 2. Floating CTA — insert before </body>
-    if "z243-float-cta" not in c:
+    if "z243-float-cta" not in c and not sim_optout:
         m = BODY_END_RE.search(c)
         if m:
             insert_at = m.start()

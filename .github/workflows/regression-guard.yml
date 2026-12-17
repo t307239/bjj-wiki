@@ -226,6 +226,11 @@ jobs:
         id: zindex_hardcode
         run: python3 scripts/check_zindex_hardcode_in_html.py --ci
 
+      # 本文の見出しが <main> の外（画面の全幅）に出ていないか、共通メニューがあるか
+      - name: Check common page layout (normalize_layout --check)
+        id: layout_frame
+        run: python3 scripts/normalize_layout.py --check
+
       - name: Notify Telegram on Critical
         if: failure()
         env:

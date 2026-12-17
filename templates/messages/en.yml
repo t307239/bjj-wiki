@@ -12,6 +12,15 @@ nav:
     en: "🇺🇸 EN"
     ja: "🇯🇵 JA"
     pt: "🇧🇷 PT"
+  # 共通メニュー（normalize_layout.py も同じ値を読む）
+  menu:
+    aria: "Site menu"
+    items:
+      - { href: "index.html", label: "Home" }
+      - { href: "techniques-az.html", label: "A-Z Index" }
+      - { href: "skill-tree.html", label: "Skill Tree" }
+      - { href: "news.html", label: "News" }
+      - { href: "athletes.html", label: "Athletes" }
 
 # Belt-level guide box (technique pages link to belt guide based on level)
 belt_guide_box:
@@ -190,3 +199,7 @@ site:
   twitter_handle: "@bjj_wiki"
   ga_id: "G-7LM8L3TRZM"
   adsense_client: "ca-pub-5529701443220352"
+
+# 題名の下の要約の箱（normalize_layout.py の SUMMARY_LABEL と同じ）
+summary:
+  label: "In short"

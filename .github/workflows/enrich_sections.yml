@@ -61,6 +61,10 @@ jobs:
             echo "all_done=false" >> $GITHUB_OUTPUT
           fi
 
+      # enrich_sections.py は </footer> の手前に節を足すため、共通レイアウトの枠へ戻してから検査する
+      - name: Normalize page layout (common template frame)
+        run: python scripts/normalize_layout.py --apply --lang "${{ steps.lang.outputs.lang }}"
+
       # z261h: drift 防止 — enrich_sections.yml も wiki content を変更するため
       # commit 前に make verify を走らせて drift page が live に流出しないようにする。
       - name: Verify quality (drift detection — z261h)

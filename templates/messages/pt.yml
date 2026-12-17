@@ -7,6 +7,15 @@ nav:
     en: "🇺🇸 EN"
     ja: "🇯🇵 JA"
     pt: "🇧🇷 PT"
+  # 共通メニュー（normalize_layout.py も同じ値を読む）
+  menu:
+    aria: "Menu do site"
+    items:
+      - { href: "index.html", label: "Início" }
+      - { href: "techniques-az.html", label: "Índice A-Z" }
+      - { href: "skill-tree.html", label: "Árvore de Habilidades" }
+      - { href: "news.html", label: "Notícias" }
+      - { href: "athletes.html", label: "Atletas" }
 
 belt_guide_box:
   white:
@@ -177,3 +186,7 @@ site:
   twitter_handle: "@bjj_wiki"
   ga_id: "G-7LM8L3TRZM"
   adsense_client: "ca-pub-5529701443220352"
+
+# 題名の下の要約の箱（normalize_layout.py の SUMMARY_LABEL と同じ）
+summary:
+  label: "Em resumo"

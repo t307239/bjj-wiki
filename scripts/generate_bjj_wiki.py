@@ -1017,7 +1017,7 @@ def article_to_html(tech, lang_code, article, all_techniques):
       <p style="margin:0 0 4px;font-size:.95rem;font-weight:700;color:#e2e2ee">🥋 {_cta_headline}</p>
       <p style="margin:0;font-size:.82rem;color:#7a7a9a">{_cta_sub}</p>
     </div>
-    <a href="https://bjj-app.net/login" target="_blank" rel="noopener noreferrer" onclick="gtag&&gtag('event','app_cta_click',{{page:location.pathname,lang:'{lang_code}',tech:'{tech['slug']}'}})" style="flex-shrink:0;background:var(--accent2,#e94560);color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-size:.85rem;font-weight:700;white-space:nowrap">{'Try Free →' if lang_code=='en' else '無料で試す →' if lang_code=='ja' else 'Experimente Grátis →'}</a>
+    <a href="https://bjj-app.net/login" target="_blank" rel="noopener noreferrer" onclick="gtag&&gtag('event','app_cta_click',{{page:location.pathname,lang:'{lang_code}',tech:'{tech['slug']}'}})" style="flex-shrink:0;background:var(--accent2,#e94560);color:#1c1c1e;padding:10px 20px;border-radius:8px;text-decoration:none;font-size:.85rem;font-weight:700;white-space:nowrap">{'Try Free →' if lang_code=='en' else '無料で試す →' if lang_code=='ja' else 'Experimente Grátis →'}</a>
   </div>
 
   <!-- Share Bar -->

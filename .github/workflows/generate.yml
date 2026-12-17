@@ -119,6 +119,12 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/generate_gear_reviews.py --limit 2
 
+      # 全ページを共通レイアウト（ヘッダー1つ・本文の枠・末尾ブロックの並び）にそろえる。
+      # 上のパッチ類が </main> の外や余分な </div> の後ろに節を足しても、ここで枠の中へ戻す。
+      # make verify の normalize_layout.py --check がこの結果を検査する。
+      - name: Normalize page layout (common template frame)
+        run: python scripts/normalize_layout.py --apply
+
       - name: Update sitemap lastmod
         run: python scripts/patch_sitemap.py
 
