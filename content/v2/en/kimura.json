@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Kimura from Closed Guard: BJJ Step-by-Step Guide",
+  "description": "The kimura is a shoulder lock where you hold the opponent's wrist with a figure-four grip and turn their arm behind their back.",
+  "h1": "Kimura",
+  "lede": "The kimura is a shoulder lock where you hold the opponent's wrist with a figure-four grip and turn their arm behind their back. It works from guard, side control and north-south; this page covers the closed guard version.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "In [closed guard](closed-guard), the kimura often appears when your opponent posts a hand on the mat beside your hip. Break their posture first, then sit up toward that arm as they push back up."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Grab their posted wrist with your hand on the same side.",
+        "Open your guard, sit up, reach your other arm over their shoulder and grab your own wrist to lock the figure-four.",
+        "Fall back at an angle and bring the leg on the trapped-arm side over their back so they cannot posture or roll forward.",
+        "Keep their elbow bent at about 90 degrees and turn their hand up and behind their back, toward their head.",
+        "Turn slowly in training so your partner has time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Letting their arm straighten. With the elbow open, the shoulder pressure disappears.",
+        "Staying square under them. Without the angle and the leg over the back, they can posture up or roll out.",
+        "Cranking fast. The shoulder can be injured before your partner has time to tap."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they grab their own belt or gi to block, keep the figure-four. Their arm is still controlled, so use it for a [hip bump sweep](hip-bump-sweep) or to move toward their back. If they straighten the arm to pull it out, switch to the [armbar](armbar)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why is it called the kimura?",
+      "a": "It is named after the judoka Masahiko Kimura, who used it to defeat Helio Gracie in 1951. In judo it is a form of ude-garami."
+    },
+    {
+      "q": "What is the difference between the kimura and the Americana?",
+      "a": "Both use a figure-four grip on a bent arm. The kimura turns the hand behind the back; the [Americana](americana) turns the arm the other way, with the forearm pointing toward their head."
+    }
+  ],
+  "related": [
+    "americana",
+    "armbar",
+    "closed-guard",
+    "omoplata"
+  ]
+}

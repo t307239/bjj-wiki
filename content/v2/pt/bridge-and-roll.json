@@ -1,0 +1,55 @@
+{
+  "kind": "escape",
+  "title": "Upa (ponte e rolamento): saída da montada",
+  "description": "O upa, também chamado de ponte e rolamento, é uma saída básica da montada. Prenda um braço e um pé, faça a ponte e role o adversário.",
+  "h1": "Upa (ponte e rolamento)",
+  "lede": "O upa, também chamado de ponte e rolamento, é uma saída básica da montada. Você prende um braço do adversário e o pé do mesmo lado, faz a ponte e rola ele, terminando por cima.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Mantenha os cotovelos fechados e as mãos perto do pescoço. Enquanto ele estiver na [montada](mount), proteger os braços e o pescoço vem antes da fuga."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Prenda um braço dele: segure o punho ou a manga e cole o cotovelo dele no seu corpo.",
+        "Prenda o pé dele do mesmo lado, colocando o seu pé por fora do dele.",
+        "Traga o outro calcanhar para perto do quadril para fazer uma ponte alta.",
+        "Suba o quadril na ponte e gire por cima do ombro do lado preso.",
+        "Role junto com ele e caia dentro da guarda dele, endireitando a postura na hora."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Fazer a ponte sem prender o braço. Ele apoia a mão no tatame e fica por cima.",
+        "Prender o braço, mas não o pé. Ele tira esse pé para fora e mantém a base.",
+        "Fazer a ponte só para cima. O rolamento vai na diagonal, por cima do ombro do lado preso."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele apoiar a mão ou abrir a base, normalmente tira o peso ou abre espaço no quadril. Use esse espaço para a [fuga de cotovelo-joelho](elbow-knee-escape). Faça a ponte para ele apoiar, faça a [fuga de quadril](shrimp-escape) quando ele subir e volte ao upa quando o braço dele chegar perto de novo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Onde eu fico depois do upa?",
+      "a": "Por cima, dentro da guarda dele. Endireite a postura e feche os cotovelos na hora, porque ele pode atacar da guarda fechada."
+    },
+    {
+      "q": "Por que a minha ponte não tira ele do lugar?",
+      "a": "Normalmente o braço ou o pé daquele lado está livre, e ele apoia e mantém a base. Prenda os dois do mesmo lado e faça a ponte por cima daquele ombro, não só para cima."
+    }
+  ],
+  "related": [
+    "mount",
+    "elbow-knee-escape",
+    "shrimp-escape",
+    "closed-guard"
+  ]
+}

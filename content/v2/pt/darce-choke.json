@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "D'Arce: como fazer o estrangulamento, passo a passo",
+  "description": "O D'Arce prende a cabeça e um braço passando o seu braço por baixo do braço dele e pela frente do pescoço.",
+  "h1": "D'Arce (estrangulamento)",
+  "lede": "O D'Arce prende a cabeça e um braço passando o seu braço por baixo do braço dele e pela frente do pescoço. Funciona do front headlock, da meia-guarda por cima e quando ele fica de quatro apoios.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Procure o D'Arce no [front headlock](front-headlock), na [meia-guarda](half-guard) por cima quando ele cava o underhook, ou quando ele entra numa queda e a cabeça e um braço ficam perto de você.",
+        "Você precisa da cabeça e de um braço juntos, com o braço dele ao lado do pescoço."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Passe seu braço por baixo do braço dele, pela frente do pescoço e para o outro lado, de modo que a cabeça e esse braço fiquem dentro do seu laço.",
+        "Com a mão desse braço, segure o bíceps do outro braço.",
+        "Coloque a mão livre atrás da cabeça ou nas costas dele.",
+        "Desça o peito sobre o ombro dele e aperte juntando os cotovelos.",
+        "Se ainda não estiver apertado, caia de lado e continue apertando. No treino, aplique devagar para o parceiro ter tempo de bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Passar o braço só até a metade. O braço precisa entrar fundo, até a mão sair do outro lado do pescoço.",
+        "Deixar espaço entre o seu peito e o ombro dele. Ele tira a cabeça."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se o braço dele escapar e só a cabeça ficar dentro, troque para a [guilhotina](guillotine-choke). Se a cabeça escapar mas você ainda tiver o braço, volte para o front headlock e refaça. O [estrangulamento anaconda](anaconda-choke) é um primo próximo que sai da mesma posição."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre o D'Arce e o anaconda?",
+      "a": "Os dois prendem a cabeça e um braço. No D'Arce seu braço passa primeiro por baixo do braço dele e depois pela frente do pescoço. No anaconda ele passa primeiro por baixo do pescoço e depois por baixo do braço, e normalmente finaliza com um rolamento."
+    },
+    {
+      "q": "O D'Arce funciona de kimono?",
+      "a": "Sim. Funciona com e sem kimono; o caminho do braço e a pegada são os mesmos."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "anaconda-choke",
+    "guillotine-choke",
+    "half-guard"
+  ]
+}

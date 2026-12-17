@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Guillotine Choke: How to Do It, Step by Step",
+  "description": "The guillotine choke wraps your arm around the front of the neck while their head is under your armpit.",
+  "h1": "Guillotine Choke",
+  "lede": "The guillotine choke wraps your arm around the front of the neck while their head is under your armpit. It works whenever their head drops in front of you, standing or on the ground.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "The guillotine comes when their head is low in front of you: after a missed takedown, from a [front headlock](front-headlock), or when they lean forward in your [closed guard](closed-guard).",
+        "You can do it with both of their arms outside (no-arm) or with one arm trapped next to the head (arm-in). This page shows the no-arm version from closed guard."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Wrap your arm around their neck so the bony edge of your wrist is under their chin, against the throat.",
+        "Keep their head tight in your armpit and grab your choking hand or wrist with your other hand.",
+        "Keep your guard closed around their waist so they cannot walk around to the side.",
+        "Pull your forearm up into the throat while you push their hips away with your legs. Apply it slowly in training so your partner has time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Holding the head instead of the neck. With your forearm on the face there is no choke.",
+        "Pulling with the arms only. Use your legs to push them away at the same time.",
+        "Falling back with your guard open. They walk to the side, pass, and the choke loses its angle."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they posture up or move to the side to relieve the pressure, let go of the choke and use their movement to sweep or recover guard. When one of their arms is in front of their neck, switch to the [D'Arce choke](darce-choke) or the [anaconda choke](anaconda-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between the arm-in and no-arm guillotine?",
+      "a": "In the no-arm version only the neck is inside your grip. In the arm-in version one of their arms is trapped with the head, which takes away a defending hand but needs a tighter squeeze."
+    },
+    {
+      "q": "How do you defend a guillotine?",
+      "a": "Fight the hands first: pull their wrist down to make room for your neck. Then posture up or move to the side to take away their angle."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "closed-guard",
+    "darce-choke",
+    "anaconda-choke"
+  ]
+}

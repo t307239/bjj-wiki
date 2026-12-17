@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Flower Sweep from Closed Guard: Step-by-Step BJJ Guide",
+  "description": "The flower sweep is a closed guard sweep: you trap one of their arms, hold their opposite leg, and swing your leg up to roll them over.",
+  "h1": "Flower Sweep",
+  "lede": "The flower sweep is a closed guard sweep: you trap one of their arms, hold their opposite leg, and swing your leg up to roll them over the trapped side. Many gyms call the same sweep the pendulum sweep.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use it from [closed guard](closed-guard) when their posture is broken or their weight is forward. It pairs well with the [armbar](armbar): when they defend the arm by leaning into you, the sweep is often there."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Control one of their arms by the sleeve or wrist and keep it tight to your body, so they cannot post it.",
+        "Reach your other arm under their opposite leg and hold it at the knee or the pants.",
+        "Open your guard and shift your hips a little toward the leg you hold, to get an angle.",
+        "Swing the leg on that side up high across their back, like a pendulum. At the same time, chop your other leg against their knee on the trapped-arm side.",
+        "Lift the leg you hold. They roll over toward the arm you trapped. Follow them and come up into [mount](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Letting the trapped arm go. They post that hand on the mat and stop the roll.",
+        "Swinging your leg low or with a bent knee. A high, long swing gives the sweep its power.",
+        "Staying square under them. Without the angle, they are too heavy to lift."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they base out with their free leg, keep the arm and go for the armbar on that arm, or close your guard and set it up again. If they stay heavy and sit back, switch to the scissor sweep while their weight is back."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the flower sweep the same as the pendulum sweep?",
+      "a": "Yes. In most gyms the two names mean the same closed guard sweep: trap an arm, hold the opposite leg, and swing a leg to roll them. See the [pendulum sweep](pendulum-sweep) page for another walkthrough."
+    },
+    {
+      "q": "How many points is the flower sweep worth?",
+      "a": "Under IBJJF rules, a sweep is worth 2 points when you end on top and hold the position for three seconds."
+    }
+  ],
+  "related": [
+    "pendulum-sweep",
+    "closed-guard",
+    "scissor-sweep",
+    "armbar"
+  ],
+  "video": "RYq3p88IcE8"
+}

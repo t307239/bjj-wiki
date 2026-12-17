@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Toe Hold in BJJ: Grip, Finish and Common Mistakes",
+  "description": "The toe hold grips the foot with a figure-four and turns it inward, which twists the ankle and strains the knee. How to grip and finish it.",
+  "h1": "Toe Hold",
+  "lede": "The toe hold grips the foot with a figure-four and turns it inward, which twists the ankle and strains the knee. It works from many leg positions and from the top when a foot is left loose.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Look for the toe hold when their foot is close to your chest and you can hold their leg in place. Common spots are [50-50 guard](50-50-guard), ankle lock positions when they defend by turning the foot, and top positions when a guard player leaves a foot loose.",
+        "Control matters more than the grip. If their knee can move freely, they will turn with the twist."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "With one hand, grip the outside edge of their foot near the little toe.",
+        "Pass your other arm under their ankle, behind the Achilles, and grab your own wrist to make a figure-four.",
+        "Keep their knee bent and trapped with your legs or body so they cannot turn.",
+        "Bend the foot down and turn it inward slowly. In training, go slowly so your partner has time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Gripping near the ankle instead of near the toes. The grip needs the length of the foot to turn it.",
+        "Leaving their knee free. They turn their body with the foot and the pressure disappears."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they straighten the leg to escape, switch to a straight [ankle lock](ankle-lock) or a [knee bar](knee-bar). If they kick free, follow to the top and keep passing."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which way do you turn the foot in a toe hold?",
+      "a": "Inward, toward the inside of their body, while bending the foot down. This twists the ankle and puts strain on the knee."
+    },
+    {
+      "q": "Is the toe hold legal in IBJJF?",
+      "a": "IBJJF restricts the toe hold by belt and age. Check the illegal techniques table in the current IBJJF rules for your division."
+    }
+  ],
+  "related": [
+    "ankle-lock",
+    "knee-bar",
+    "estima-lock",
+    "50-50-guard"
+  ],
+  "video": "o8jrAKnGqnw"
+}

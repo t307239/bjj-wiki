@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Ezequiel da montada: passo a passo no Jiu-Jitsu",
+  "description": "O Ezequiel usa a sua própria manga e a lateral do antebraço para apertar o pescoço.",
+  "h1": "Ezequiel",
+  "lede": "O Ezequiel usa a sua própria manga e a lateral do antebraço para apertar o pescoço. É mais fácil da montada e é um dos poucos estrangulamentos que também funcionam de dentro da guarda.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Na [montada](mount), fique baixo, com o peito perto do dele e os joelhos abertos. Quando ele abraça você ou empurra seu peito, muitas vezes abre espaço para passar um braço por baixo da cabeça dele."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Passe um braço por baixo da cabeça dele e pegue com os dedos por dentro da manga do seu outro braço.",
+        "Leve a mão dessa manga para a frente da garganta dele, com a palma para baixo, de modo que a lateral do antebraço fique atravessada no pescoço.",
+        "Mantenha o peso baixo e os joelhos abertos para ele não conseguir te tirar com a ponte.",
+        "Empurre o antebraço contra a garganta enquanto puxa a pegada da manga, como uma tesoura fechando. No treino, aplique devagar para o parceiro ter tempo de bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Subir o tronco enquanto monta a pegada. Ele faz a ponte e te vira.",
+        "Pegada frouxa na manga. A manga é o ponto de apoio; se escapar, o estrangulamento abre.",
+        "Apertar o rosto ou a mandíbula em vez da garganta."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele encaixar o queixo e bloquear com as duas mãos, os braços dele costumam deixar espaço. Use esse espaço para a [americana](americana) ou para montar o [katagatame](arm-triangle-choke). O [estrangulamento cruzado](cross-collar-choke) é o outro estrangulamento principal de kimono na montada, e os dois combinam bem."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Dá para fazer o Ezequiel sem kimono?",
+      "a": "Sim. Sem kimono você segura o próprio punho ou antebraço em vez da manga. Funciona do mesmo jeito, mas é mais difícil de manter."
+    },
+    {
+      "q": "Dá para fazer o Ezequiel de dentro da guarda?",
+      "a": "Sim, é um dos poucos estrangulamentos que funcionam de dentro da guarda. Mesmo assim, é mais fácil finalizar da montada, com o peso por cima."
+    }
+  ],
+  "related": [
+    "mount",
+    "cross-collar-choke",
+    "arm-triangle-choke",
+    "americana"
+  ]
+}

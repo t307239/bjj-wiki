@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Wrist Lock in BJJ: How to Apply It Safely",
+  "description": "A wrist lock bends the opponent's wrist past its normal range while their forearm is held in place. A common version, step by step.",
+  "h1": "Wrist Lock",
+  "lede": "A wrist lock bends the opponent's wrist past its normal range while their forearm is held in place. It can come from almost any position; this page covers the common one when they grip your collar.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Wrist locks show up when a hand stays in one place, such as a grip on your collar or a hand pushing on your chest. From the top in [side control](side-control) or mount, watch for a collar grip held with a bent elbow."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Pin their hand to your chest with one hand so they cannot let go.",
+        "Keep their elbow bent. A straight arm gives you no leverage on the wrist.",
+        "Bring your other forearm across the top of their forearm, close to the wrist.",
+        "Lean your chest forward and down slowly, bending their wrist toward the inside of their forearm.",
+        "Stop at the first sign of pressure in training. Wrist locks come on fast, and the joint can be hurt before your partner taps."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Bending the wrist fast. There is very little time between pain and injury.",
+        "Letting the elbow straighten. The wrist then moves with the arm and the lock disappears."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they let go of the grip, you have still freed your collar; go back to your pass or your control. If they straighten the arm to escape, a [straight armbar](straight-armbar) is often there. If the arm bends and stays on the mat, the [Americana](americana) is on the same arm."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are wrist locks allowed in BJJ competition?",
+      "a": "It depends on the rule set and the division. Some rules restrict wrist locks for kids or for lower belts, so check the rules of your event before you use one."
+    },
+    {
+      "q": "Why are wrist locks risky in training?",
+      "a": "The wrist is a small joint and the lock uses short movements, so it can go from no pressure to injury quickly. Apply it slowly, and tap early when you are caught."
+    }
+  ],
+  "related": [
+    "straight-armbar",
+    "americana",
+    "kimura",
+    "armbar"
+  ],
+  "video": "HK894wYgVvo"
+}

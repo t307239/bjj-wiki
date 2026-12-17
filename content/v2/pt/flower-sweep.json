@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Raspagem flor da guarda fechada: passo a passo",
+  "description": "A raspagem flor é uma raspagem da guarda fechada: você prende um braço dele, segura a perna do lado oposto e balança a sua perna para cima.",
+  "h1": "Raspagem flor (flower sweep)",
+  "lede": "A raspagem flor é uma raspagem da guarda fechada: você prende um braço dele, segura a perna do lado oposto e balança a sua perna para cima para girá-lo sobre o lado preso. Muitas academias chamam a mesma raspagem de raspagem pêndulo.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use da [guarda fechada](closed-guard) quando a postura dele está quebrada ou o peso dele está para a frente. Ela combina bem com o [armlock](armbar): quando ele defende o braço jogando o peso em você, a raspagem costuma aparecer."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Controle um dos braços dele pela manga ou pelo punho e mantenha colado ao seu corpo, para que ele não apoie essa mão.",
+        "Passe o outro braço por baixo da perna do lado oposto e segure no joelho ou na calça.",
+        "Abra a guarda e leve o quadril um pouco para o lado da perna que você segura, para ganhar ângulo.",
+        "Balance a perna desse lado bem alto por cima das costas dele, como um pêndulo. Ao mesmo tempo, corte com a outra perna o joelho dele do lado do braço preso.",
+        "Levante a perna que você segura. Ele gira para o lado do braço preso. Acompanhe e suba para a [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Soltar o braço preso. Ele apoia a mão no tatame e para o giro.",
+        "Balançar a perna baixo ou com o joelho dobrado. Um balanço alto e longo dá força à raspagem.",
+        "Ficar reto embaixo dele. Sem ângulo, ele fica pesado demais para levantar."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele fizer base com a perna livre, mantenha o braço e vá para o armlock nesse braço, ou feche a guarda e monte de novo. Se ele ficar pesado e sentar para trás, mude para a raspagem de tesoura enquanto o peso dele está atrás."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A raspagem flor é a mesma coisa que a raspagem pêndulo?",
+      "a": "Sim. Na maioria das academias os dois nomes são a mesma raspagem da guarda fechada: prender um braço, segurar a perna oposta e balançar a perna para girá-lo. Veja a página da [raspagem pêndulo](pendulum-sweep) para outra explicação."
+    },
+    {
+      "q": "Quantos pontos vale a raspagem flor?",
+      "a": "Nas regras da IBJJF, a raspagem vale 2 pontos quando você termina por cima e mantém a posição por três segundos."
+    }
+  ],
+  "related": [
+    "pendulum-sweep",
+    "closed-guard",
+    "scissor-sweep",
+    "armbar"
+  ],
+  "video": "RYq3p88IcE8"
+}

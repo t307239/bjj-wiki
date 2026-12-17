@@ -1,0 +1,55 @@
+{
+  "kind": "escape",
+  "title": "Bridge and Roll (Upa): Escape from Mount",
+  "description": "The bridge and roll, also called upa or trap and roll, is a basic escape from mount. Trap an arm and a foot, bridge, and roll them over.",
+  "h1": "Bridge and Roll",
+  "lede": "The bridge and roll, also called upa or trap and roll, is a basic escape from mount. You trap one of your opponent's arms and the foot on the same side, then bridge and roll them over so you end up on top.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Keep your elbows tight and your hands near your neck. While they sit in [mount](mount), protecting your arms and neck comes before the escape."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Trap one of their arms: grab the wrist or sleeve and pin the elbow tight to your body.",
+        "Trap their foot on the same side by placing your foot on the outside of it.",
+        "Bring your other heel close to your hips so you can bridge high.",
+        "Bridge your hips up, then turn over the shoulder on the trapped side.",
+        "Roll with them and land in their guard, posture up right away."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Bridging without trapping the arm. They post a hand on the mat and stay on top.",
+        "Trapping the arm but not the foot. They step that foot out and keep their base.",
+        "Bridging straight up only. The roll goes diagonally over the shoulder on the trapped side."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they post a hand or widen their base, they usually lift their weight or open space at the hips. Use that space for the [elbow-knee escape](elbow-knee-escape). Bridge to make them post, [shrimp](shrimp-escape) when they lift, and go back to the trap and roll when their arm comes close again."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do I end up after a bridge and roll?",
+      "a": "On top, inside their guard. Posture up and keep your elbows in right away, because they can attack from closed guard."
+    },
+    {
+      "q": "Why does my bridge not move them?",
+      "a": "Usually the arm or foot on that side is free, so they post and keep their base. Trap both on the same side, then bridge over that shoulder rather than straight up."
+    }
+  ],
+  "related": [
+    "mount",
+    "elbow-knee-escape",
+    "shrimp-escape",
+    "closed-guard"
+  ]
+}

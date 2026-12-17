@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Raspagem de tesoura da guarda fechada: passo a passo",
+  "description": "A raspagem de tesoura é uma raspagem básica da guarda fechada: uma canela vai atravessada na barriga dele, a outra perna corta o joelho.",
+  "h1": "Raspagem de tesoura",
+  "lede": "A raspagem de tesoura é uma raspagem básica da guarda fechada: uma canela vai atravessada na barriga dele, a outra perna corta o joelho, e ele cai para o lado da manga que você segura. É uma das primeiras raspagens que a maioria aprende.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use da [guarda fechada](closed-guard) quando ele está de joelhos com o peso para trás, ou logo depois de você quebrar a postura dele e ele tentar se endireitar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Segure a manga de um dos braços dele. Com a outra mão, pegue a gola do mesmo lado, bem alto, perto do pescoço.",
+        "Abra a guarda, faça uma pequena fuga de quadril e vire de lado, com o lado da manga para baixo.",
+        "Coloque a canela da perna de cima atravessada na barriga dele e deixe a perna de baixo esticada no tatame, atrás do joelho dele do lado da manga.",
+        "Puxe ele para a frente com as duas pegadas, para que o peso dele venha para a sua canela.",
+        "Corte o joelho dele com a perna de baixo enquanto chuta com a perna de cima. Ele cai para o lado da manga, onde não consegue apoiar a mão.",
+        "Acompanhe o giro e suba para a [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Não trazer o peso dele. Se ele continua sentado para trás, o corte não move nada.",
+        "Soltar a manga. A mão livre dele apoia no tatame e para a raspagem.",
+        "Ficar de costas reto no chão. Vire de lado para as pernas fazerem a tesoura."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele fizer base abrindo o joelho do lado da manga, feche a guarda de novo e, quando ele se endireitar, vá para a [raspagem de quadril](hip-bump-sweep). Se ele mantém o peso para trás e você não consegue trazê-lo, quebre a postura dele primeiro e tente de novo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quantos pontos vale uma raspagem?",
+      "a": "Nas regras da IBJJF, a raspagem vale 2 pontos quando você começa na guarda, termina por cima e mantém a posição por três segundos."
+    },
+    {
+      "q": "A raspagem de tesoura funciona no sem kimono?",
+      "a": "Sim. Sem gola e manga, controle o punho dele do lado para onde você vai raspar e segure atrás do pescoço com a outra mão."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "hip-bump-sweep",
+    "flower-sweep",
+    "mount"
+  ]
+}

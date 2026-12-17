@@ -1,0 +1,56 @@
+{
+  "kind": "escape",
+  "title": "Frames in BJJ: How to Make Space from the Bottom",
+  "description": "A frame is a bent arm or leg that you lock in place between you and your opponent to hold distance. How to build frames and use them to escape.",
+  "h1": "Frame",
+  "lede": "A frame is a bent arm or leg that you lock in place between you and your opponent to hold distance. It is how you stop pressure from the bottom and make the space you need to escape or recover guard.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Before you frame, keep your elbows close to your ribs and your hands near your neck. Frames built from that tight shape are strong. Arms that reach out straight are easy to trap or attack.",
+        "Think of a frame as a brace, not a push. You hold a shape so their weight lands on your bones instead of your muscles."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Under side control, put one forearm across their neck or collarbone and your other hand on their hip.",
+        "Keep both elbows bent and lock the angle, so their weight goes through your forearm and into the mat.",
+        "When they press in, do not try to push them away. Hold the frame and move your hips away from them with a [shrimp](shrimp-escape).",
+        "Slide your knee into the space you just made, between your body and theirs.",
+        "Keep a frame on their hip or shoulder until your legs are back in front and you have guard or half guard."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pushing with straight arms. Straight arms tire fast and give them an arm to pin or attack.",
+        "Framing without moving your hips. The frame only stops them for a moment; the space comes from your hips moving away.",
+        "Letting your elbow drift away from your ribs. They can then step over it or slide an arm under it."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they crush the frame with heavy weight, turn onto your side toward them and rebuild it from there. Leg frames work the same way in open guard: a shin across their hips or a foot on the hip keeps them at distance while you work on [guard retention](guard-retention). If you end up under mount, frame on the hip and use the [elbow-knee escape](elbow-knee-escape)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between a frame and a push?",
+      "a": "A push uses muscle to move them, and you tire quickly. A frame is a fixed shape that holds them in place while you move your own body."
+    },
+    {
+      "q": "Where do I frame from side control?",
+      "a": "The usual frames are one forearm across their neck or collarbone and the other hand on their hip. Together they stop them from coming closer while you shrimp."
+    }
+  ],
+  "related": [
+    "shrimp-escape",
+    "elbow-knee-escape",
+    "side-control",
+    "guard-retention"
+  ]
+}

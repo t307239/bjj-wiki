@@ -1,0 +1,56 @@
+{
+  "kind": "escape",
+  "title": "BJJ Back Defense: How to Escape Back Control",
+  "description": "Back defense is how you survive and escape when your opponent is behind you with hooks in. Protect the neck first, then escape step by step.",
+  "h1": "Back Defense",
+  "lede": "Back defense is how you survive and escape when your opponent is behind you with hooks in. The first job is to protect your neck; the escape comes after your neck is safe.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Bring both hands up to your neck and tuck your chin. Most finishes from the back are chokes such as the [rear naked choke](rear-naked-choke), so the neck comes before anything else.",
+        "Watch the [seat belt](seat-belt-control). The arm that goes over your shoulder is the choking arm, and that is the arm to control."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Grab the wrist of the choking arm with both hands and hold it away from your neck.",
+        "Slide your hips forward and your head down, toward the side of their choking arm.",
+        "Get your shoulders and upper back onto the mat on that side, beside their body rather than on top of it.",
+        "Push their hook on that side off your thigh with your hand or your other foot, and step your leg over it.",
+        "Turn to face them and come up on top, usually inside their guard or half guard."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dropping your hands to fight the hooks first. The choke comes in while your hands are low.",
+        "Turning to face them while your back is still on their chest. Your back has to reach the mat first, or they follow your turn.",
+        "Reaching back for their head. The arm you lift leaves your neck open and is easy to trap."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they stop you from reaching the mat, keep both hands on the choking arm and slide down in small steps. If they switch their grip to the other side, switch your escape direction too. If you roll to your knees, you are in [turtle](turtle-position): keep your elbows tight to your knees and work back to guard."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which side should I escape to from back control?",
+      "a": "Most coaches teach escaping toward the side of the choking arm, the one that goes over your shoulder. Getting your shoulders to the mat there lets you clear that hook and turn in."
+    },
+    {
+      "q": "How many points is back control worth?",
+      "a": "Under IBJJF rules, back control with both hooks in is worth 4 points once it is held for three seconds."
+    }
+  ],
+  "related": [
+    "back-mount",
+    "rear-naked-choke",
+    "seat-belt-control",
+    "turtle-position"
+  ]
+}

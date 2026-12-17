@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Chave de pé reta no Jiu-Jitsu: passo a passo",
+  "description": "A chave de pé reta prende o pé embaixo do seu braço e faz alavanca com o antebraço no tendão de Aquiles, esticando o pé e forçando o tornozelo.",
+  "h1": "Chave de pé reta (straight ankle lock)",
+  "lede": "A chave de pé reta prende o pé embaixo do seu braço e faz alavanca com o antebraço no tendão de Aquiles, esticando o pé e forçando o tornozelo. É a primeira chave de perna que a maioria aprende.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Ela sai do ashi garami, com a perna dele presa entre as suas e um dos seus pés empurrando o quadril dele para manter a distância. Entradas comuns são da [guarda X](x-guard), da single leg X ou quando o passador fica em pé na sua guarda aberta."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Prenda a perna dele entre as suas, com um pé no quadril dele e os joelhos fechados.",
+        "Coloque o pé dele na axila do mesmo lado e segure firme contra as costelas.",
+        "Passe a borda fina do antebraço por baixo do tendão de Aquiles, logo acima do calcanhar, e trave a pegada com a outra mão.",
+        "Empurre o quadril dele com o pé e arqueie as costas devagar. No treino, vá devagar para o parceiro ter tempo de bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Antebraço baixo demais no calcanhar. A pressão não chega; mantenha-o alto no tendão.",
+        "Deixar o joelho dele deslizar em direção ao seu quadril. Ele senta e tira o pé.",
+        "Deitar reto com as pernas soltas. Prenda o quadril dele com o pé antes de arquear."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele esticar os dedos ou girar o pé para escapar, troque para um [toe hold](toe-hold) ou, quando a regra permitir, um [heel hook](heel-hook). Se ele sentar em cima de você, mantenha a perna e suba por cima."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Faixa branca pode usar a chave de pé reta?",
+      "a": "A partir de 1º de janeiro de 2027, as regras da IBJJF não permitem mais a chave de pé reta para faixas brancas nas divisões adulto e master, nem para atletas de 16 e 17 anos de qualquer faixa. Faixas azuis em diante, no adulto e no master, continuam podendo usá-la."
+    },
+    {
+      "q": "Onde fica o antebraço na chave de pé reta?",
+      "a": "Embaixo do tendão de Aquiles, logo acima do calcanhar, com a borda fina do antebraço empurrando para cima."
+    }
+  ],
+  "related": [
+    "heel-hook",
+    "toe-hold",
+    "x-guard",
+    "bjj-leg-entanglement-fundamentals"
+  ]
+}

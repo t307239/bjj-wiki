@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Heel hook no Jiu-Jitsu: como funciona e como finalizar",
+  "description": "O heel hook é uma chave de perna que prende o pé e gira o calcanhar, torcendo o joelho. Como funciona, passo a passo, e como treinar com segurança.",
+  "h1": "Heel hook (chave de calcanhar)",
+  "lede": "O heel hook é uma chave de perna que prende o pé e gira o calcanhar, torcendo o joelho. É uma das finalizações mais fortes do sem kimono e uma das que mais machucam o parceiro.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "O heel hook começa de um entrelaçamento de pernas, com uma perna do adversário presa entre as suas. As duas versões principais são o [heel hook por fora](outside-heel-hook), em que o pé dele fica do mesmo lado do seu corpo, e o [heel hook por dentro](inside-heel-hook), em que o pé dele cruza o seu corpo.",
+        "Nas duas versões, o controle do joelho vem primeiro. Se o joelho dele está preso e ele não consegue girá-lo, o calcanhar está disponível."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Prenda a perna dele entre as suas e feche os joelhos para o joelho dele não escapar.",
+        "Traga o pé dele para baixo do seu braço e segure firme contra as costelas.",
+        "Encaixe o calcanhar dele na dobra do seu cotovelo, com o antebraço enganchado em volta.",
+        "Junte as mãos perto do peito e mantenha o calcanhar colado ao corpo.",
+        "Gire o tronco devagar, levando o calcanhar com os ombros e não com os braços. O joelho pode se machucar antes de o parceiro sentir dor, então vá bem devagar e solte no primeiro tapinha."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Segurar o pé em vez do calcanhar. O calcanhar escapa do cotovelo e ele solta a perna.",
+        "Deixar o joelho dele passar do seu quadril. Com o joelho livre, ele gira junto com a torção e escapa.",
+        "Girar rápido. Um heel hook rápido pode romper os ligamentos do joelho antes de dar tempo de bater."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se o calcanhar escapar, mantenha a perna e troque para um [toe hold](toe-hold) ou uma chave de pé reta. Se ele girar e soltar o joelho, volte ao entrelaçamento e refaça o controle antes de atacar de novo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "O heel hook é permitido nas competições da IBJJF?",
+      "a": "A IBJJF permite o heel hook nas divisões sem kimono adultas de faixa marrom e preta. Ele não é permitido nas divisões com kimono. Outras regras são diferentes, então confira o regulamento de cada evento."
+    },
+    {
+      "q": "Por que o heel hook é considerado perigoso?",
+      "a": "A torção vai para o joelho, e os ligamentos podem romper com pouca dor de aviso. Por isso os dois devem bater cedo e aplicar a posição devagar no treino."
+    }
+  ],
+  "related": [
+    "inside-heel-hook",
+    "outside-heel-hook",
+    "ankle-lock",
+    "bjj-leg-entanglement-fundamentals"
+  ]
+}

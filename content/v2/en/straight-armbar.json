@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Straight Armbar (Ude-Gatame) in BJJ: Step by Step",
+  "description": "A straight armbar straightens the opponent's arm and presses on the elbow without swinging your legs over their body. Step by step.",
+  "h1": "Straight Armbar",
+  "lede": "A straight armbar straightens the opponent's arm and presses on the elbow without swinging your legs over their body. This page covers the common version from the top, where you trap their wrist on your shoulder.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "From [side control](side-control) or mount, people often push on your face or neck with a straight arm to make space. That straight arm is the opening."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Trap their wrist on your shoulder by turning your head toward it and pinching it against your neck.",
+        "Clasp your hands together just above their elbow.",
+        "Keep your weight on them so they cannot turn in and bend the arm.",
+        "Squeeze the elbow toward your chest while your head and shoulder keep the wrist in place, so the arm straightens past its normal range.",
+        "Add pressure slowly in training. A straight elbow can be hurt quickly."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Hands too low on the forearm. The pressure must be at or just above the elbow.",
+        "Letting the arm bend. Once the elbow bends, the straight lock is gone; switch to a bent-arm lock instead."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they bend the arm to escape, it is often in place for the [Americana](americana) or the [kimura](kimura). If they pull the arm free and turn away, keep your top position and look for the regular [armbar](armbar)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between a straight armbar and an armbar?",
+      "a": "Both attack the elbow. In the usual armbar your legs control the arm and your hips do the work. In a straight armbar your hands, head and shoulder do the work, so it needs less movement but precise grips."
+    },
+    {
+      "q": "Is the straight armbar the same as ude-gatame?",
+      "a": "Ude-gatame, the judo lock with the wrist trapped on your shoulder and both hands on the elbow, is one straight armbar. The name straight armbar is also used for other straight-arm locks, for example from guard."
+    }
+  ],
+  "related": [
+    "armbar",
+    "americana",
+    "kimura",
+    "side-control"
+  ]
+}

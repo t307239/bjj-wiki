@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Estima Lock in BJJ: How the Foot Lock Works",
+  "description": "The Estima lock is a twisting foot lock, close to a toe hold, usually done from the top when the guard player puts a foot on your hip.",
+  "h1": "Estima Lock",
+  "lede": "The Estima lock is a twisting foot lock, close to a toe hold, usually done from the top when the guard player puts a foot on your hip. It is named after the Estima brothers, who made it popular in competition.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Watch for a foot placed on your hip while you pass, for example from [De La Riva guard](de-la-riva-guard) or other [open guard](open-guard) positions. That foot is already pinned against your body, which is half of the lock."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Trap their foot against your hip with the arm on the same side wrapped over the top of the foot.",
+        "Reach your other arm under their ankle and grab your own wrist in a figure-four.",
+        "Keep their foot glued to your hip so it cannot slide off.",
+        "Step forward and turn your body slowly, so your hip and the grip twist the foot together. Go slowly in training; the ankle can be hurt quickly."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Letting the foot slide off your hip. Without the hip pinning it, you are left with a weak toe hold.",
+        "Twisting fast. This lock comes on quickly and can injure the ankle before a tap."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they pull the foot back, keep passing; the foot that was on your hip is no longer guarding you. If they keep the foot there but turn it, switch to a [toe hold](toe-hold) or a straight [ankle lock](ankle-lock)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Estima lock the same as a toe hold?",
+      "a": "They are close. Both twist the foot with a figure-four grip. The Estima lock usually starts from the top and uses your hip to pin their foot."
+    },
+    {
+      "q": "Why do people get hurt by the Estima lock?",
+      "a": "Their foot is already pinned, so only a small turn is needed and the pressure comes on with little warning. Tap early, and apply it slowly in training."
+    }
+  ],
+  "related": [
+    "toe-hold",
+    "ankle-lock",
+    "de-la-riva-guard",
+    "open-guard"
+  ],
+  "video": "dwoUiTFBEaM"
+}

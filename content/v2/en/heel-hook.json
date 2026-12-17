@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Heel Hook in BJJ: How It Works and How to Finish It",
+  "description": "The heel hook is a leg lock that traps the foot and turns the heel, which twists the knee. How it works, step by step, and how to train it safely.",
+  "h1": "Heel Hook",
+  "lede": "The heel hook is a leg lock that traps the foot and turns the heel, which twists the knee. It is one of the strongest submissions in no-gi grappling and one of the easiest ways to injure a partner.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Heel hooks start from a leg entanglement, where one of their legs is trapped between yours. The two main versions are the [outside heel hook](outside-heel-hook), where their foot stays on the same side of your body, and the [inside heel hook](inside-heel-hook), where their foot crosses your body.",
+        "In both versions, control of the knee comes first. If their knee is trapped and they cannot turn it free, the heel is there to take."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Trap their leg between your legs and pinch your knees so their knee cannot slide out.",
+        "Bring their foot under your arm and hold it tight to your ribs.",
+        "Cup their heel in the crook of your elbow, with your forearm hooked around it.",
+        "Clasp your hands together close to your chest and keep the heel tight to your body.",
+        "Turn your upper body slowly, rotating the heel with your shoulders rather than your arms. The knee can be injured before your partner feels pain, so go very slowly and let go at the first tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Holding the foot instead of the heel. The heel slides out of your elbow and they free the leg.",
+        "Letting their knee pass your hips. Once the knee is free, they can turn with the twist and escape.",
+        "Turning fast. A quick heel hook can tear knee ligaments before a tap is possible."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If the heel slips out, keep the leg and switch to a [toe hold](toe-hold) or a straight ankle lock. If they turn and free the knee, go back to the entanglement and rebuild your control before you attack again."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are heel hooks legal in IBJJF competition?",
+      "a": "IBJJF allows heel hooks in adult brown and black belt no-gi divisions. They are not allowed in gi divisions. Other rule sets differ, so check the rules of each event."
+    },
+    {
+      "q": "Why are heel hooks considered dangerous?",
+      "a": "The twist goes into the knee, and the ligaments there can tear with little warning pain. That is why both people should tap early and apply the hold slowly in training."
+    }
+  ],
+  "related": [
+    "inside-heel-hook",
+    "outside-heel-hook",
+    "ankle-lock",
+    "bjj-leg-entanglement-fundamentals"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Passagem toreando no Jiu-Jitsu: passo a passo",
+  "description": "A passagem toreando controla as duas pernas do adversário e leva as pernas para um lado enquanto você corre para o outro. Passo a passo.",
+  "h1": "Passagem toreando",
+  "lede": "A passagem toreando controla as duas pernas do adversário e leva as pernas para um lado enquanto você corre para o outro. É uma passagem rápida contra a guarda aberta.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Fique em pé na frente da [guarda aberta](open-guard) dele. Segure as duas calças perto dos joelhos e use as pegadas para tirar os pés dele do seu quadril. No sem kimono, segure os joelhos ou os tornozelos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Segure as duas calças perto dos joelhos e mantenha os braços esticados, para que os pés dele não alcancem você.",
+        "Junte os joelhos dele e empurre para baixo, em direção ao tatame, de um lado.",
+        "Dê a volta rápido pelo outro lado, passando pelos pés dele, sem soltar as pernas.",
+        "Coloque o peito ou o joelho sobre o quadril dele antes que ele vire de volta para você.",
+        "Solte a calça só depois que o seu peso estiver nele e estabilize nos [100 quilos](side-control) ou no joelho na barriga."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Curvar o corpo com a cabeça baixa. Ele pode pegar a sua gola ou o pescoço e puxar você de volta para a guarda.",
+        "Mexer os pés devagar. A passagem funciona porque você contorna antes de ele virar de frente.",
+        "Soltar as pernas antes de colocar o peso. Ele fica de frente e repõe a guarda."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele virar de frente, volte para o outro lado; trocar de direção é parte central desta passagem. Se ele bloquear com o joelho na frente, troque para o [knee slice](knee-slice-pass). Se ele virar o quadril para longe, use o [leg drag](leg-drag-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Toreando ou torreando: qual é o certo?",
+      "a": "As duas grafias são usadas para a mesma passagem. O nome vem do toureiro, que tira o touro para um lado com a capa enquanto passa pelo outro."
+    },
+    {
+      "q": "A toreando funciona no sem kimono?",
+      "a": "Sim. Sem calça para segurar, você pega os joelhos ou os tornozelos. Essas pegadas soltam mais fácil, então a velocidade importa ainda mais."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "knee-slice-pass",
+    "leg-drag-pass",
+    "open-guard"
+  ],
+  "video": "DzgJ9_S8TCw"
+}

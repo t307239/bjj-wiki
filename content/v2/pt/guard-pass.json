@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Passagem de guarda no Jiu-Jitsu: como passar",
+  "description": "Passar a guarda é passar pelas pernas do adversário até uma imobilização, como os 100 quilos ou a montada. Ideias-chave, passos e erros comuns.",
+  "h1": "Passagem de guarda",
+  "lede": "Passar a guarda é passar pelas pernas do adversário até uma imobilização, como os 100 quilos, a montada ou o joelho na barriga. Nas regras da IBJJF, a passagem completa vale 3 pontos.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Comece com boa postura e boas pegadas. Na guarda fechada, abra a guarda primeiro; contra a guarda aberta, controle as pernas, o quadril ou os dois antes de tentar contornar.",
+        "A maioria das passagens se divide em dois grupos. As passagens de pressão prendem o quadril e passam por dentro das pernas. As passagens de velocidade tiram as pernas do caminho e passam por fora."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantenha a postura: cabeça erguida, costas retas, mãos no quadril ou nas pernas dele, sem buscar o pescoço.",
+        "Controle as pernas com pegadas na calça, nos joelhos ou nos tornozelos, para que os pés dele não fiquem em você.",
+        "Leve as pernas dele para um lado, ou dê um passo para o lado que as suas pegadas abriram.",
+        "Passe dos joelhos dele e coloque o seu peito no dele, com o quadril baixo.",
+        "Segure a imobilização até ele parar de se mexer e estabilize nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Passar com as mãos enquanto o quadril fica para trás. As pernas dele voltam para a frente.",
+        "Colocar os braços dentro da guarda. Isso dá pegadas para raspagens e finalizações como o triângulo.",
+        "Soltar assim que passa das pernas. Ele repõe a guarda antes de você estabilizar."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele repuser a guarda, comece de novo, mas mude algo: vá para o outro lado ou troque uma passagem de velocidade por uma de pressão. Passagens que combinam bem são a [toreando](torreando-pass), o [knee slice](knee-slice-pass) e o [leg drag](leg-drag-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quantos pontos vale a passagem de guarda?",
+      "a": "Nas regras da IBJJF, a passagem de guarda vale 3 pontos depois que você mantém a posição por três segundos."
+    },
+    {
+      "q": "Quais passagens um iniciante deve aprender primeiro?",
+      "a": "Aprenda a abrir a guarda fechada com boa postura, depois uma passagem de pressão e uma de velocidade, como o knee slice e a toreando."
+    }
+  ],
+  "related": [
+    "torreando-pass",
+    "knee-slice-pass",
+    "leg-drag-pass",
+    "side-control"
+  ]
+}

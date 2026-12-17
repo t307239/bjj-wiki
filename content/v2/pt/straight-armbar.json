@@ -1,0 +1,54 @@
+{
+  "kind": "submission",
+  "title": "Armlock reto (ude-gatame) no Jiu-Jitsu: passo a passo",
+  "description": "O armlock reto estica o braço do adversário e pressiona o cotovelo sem passar as pernas por cima do corpo dele. Passo a passo.",
+  "h1": "Armlock reto (chave de braço esticado)",
+  "lede": "O armlock reto estica o braço do adversário e pressiona o cotovelo sem passar as pernas por cima do corpo dele. Esta página mostra a versão comum por cima, em que você prende o punho dele no seu ombro.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Nos [100 quilos](side-control) ou na montada, o adversário muitas vezes empurra seu rosto ou pescoço com o braço esticado para criar espaço. Esse braço esticado é a oportunidade."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Prenda o punho dele no seu ombro, virando a cabeça na direção do braço e apertando o punho contra o pescoço.",
+        "Junte as mãos logo acima do cotovelo dele.",
+        "Mantenha o peso sobre ele para ele não virar e dobrar o braço.",
+        "Aperte o cotovelo em direção ao seu peito enquanto a cabeça e o ombro seguram o punho, para o braço esticar além do limite normal.",
+        "No treino, aumente a pressão devagar. O cotovelo esticado se machuca rápido."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Mãos baixas no antebraço. A pressão precisa ficar no cotovelo ou logo acima dele.",
+        "Deixar o braço dobrar. Com o cotovelo dobrado, a chave reta some; troque para uma chave com o braço dobrado."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele dobrar o braço para escapar, muitas vezes o braço fica no lugar certo para a [americana](americana) ou a [kimura](kimura). Se ele tirar o braço e virar para o outro lado, mantenha a posição por cima e procure o [armlock](armbar) normal."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre o armlock reto e o armlock normal?",
+      "a": "Os dois atacam o cotovelo. No armlock normal as pernas controlam o braço e o quadril faz a força. No armlock reto as mãos, a cabeça e o ombro fazem o trabalho, então ele pede menos movimento, mas pegadas precisas."
+    },
+    {
+      "q": "O armlock reto é o mesmo que o ude-gatame?",
+      "a": "O ude-gatame do judô, com o punho preso no ombro e as duas mãos no cotovelo, é um tipo de armlock reto. O nome armlock reto também é usado para outras chaves com o braço esticado, por exemplo da guarda."
+    }
+  ],
+  "related": [
+    "armbar",
+    "americana",
+    "kimura",
+    "side-control"
+  ]
+}

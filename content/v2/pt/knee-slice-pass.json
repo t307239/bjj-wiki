@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Knee slice: passagem com o joelho, passo a passo",
+  "description": "O knee slice, também chamado de knee cut, atravessa o seu joelho por cima da coxa do adversário até o tatame enquanto você prende o tronco dele.",
+  "h1": "Knee slice (passagem de joelho)",
+  "lede": "O knee slice, também chamado de knee cut, atravessa o seu joelho por cima da coxa do adversário até o tatame enquanto você prende a parte de cima do corpo dele. É uma passagem comum contra a guarda aberta e a meia-guarda.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Controle uma das pernas dele e coloque o seu joelho por cima da parte de dentro dessa coxa. Uma pegada na gola ou um underhook do lado de longe mantém o tronco dele no chão enquanto você passa."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Segure a calça ou o joelho da perna que você vai passar, para que ela não volte para a frente.",
+        "Coloque o joelho na coxa dele, logo acima do joelho, com a canela atravessada sobre a coxa.",
+        "Pegue a gola ou o underhook do lado de longe e mantenha o peito pesado sobre ele.",
+        "Deslize o joelho por cima da coxa dele até o tatame do outro lado, com a perna de trás apoiada para equilibrar.",
+        "Solte o pé que ficou preso e estabilize nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Deixar ele pegar o underhook do lado da passagem. Ele pode subir de lado ou pegar as suas costas.",
+        "Deslizar sem pegada no tronco. Ele vira para você e repõe a guarda.",
+        "Manter o quadril alto. As pernas dele encontram espaço para voltar para a frente."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele ganhar o underhook e subir, volte o joelho e passe para o outro lado. Se ele prender a sua perna na [meia-guarda](half-guard), achate ele com o cross-face e trabalhe para soltar o joelho de novo. Se ele bloquear o joelho com a canela, troque para a [toreando](torreando-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Knee slice e knee cut são a mesma passagem?",
+      "a": "Sim. Os dois nomes descrevem a mesma passagem, em que o joelho corta por cima da coxa dele até o tatame."
+    },
+    {
+      "q": "O knee slice funciona no sem kimono?",
+      "a": "Sim. Em vez da pegada na gola, use o underhook ou o cross-face para controlar o tronco dele."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "half-guard",
+    "torreando-pass",
+    "side-control"
+  ]
+}

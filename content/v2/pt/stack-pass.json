@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Passagem empilhando (stack pass) no Jiu-Jitsu",
+  "description": "A passagem empilhando dobra o adversário sobre a parte de cima das costas, com um braço por baixo da perna dele, para que o quadril não se mexa.",
+  "h1": "Passagem empilhando (stack pass)",
+  "lede": "A passagem empilhando dobra o adversário sobre a parte de cima das costas, com um braço por baixo da perna dele, para que o quadril não se mexa. É uma passagem de pressão básica depois de abrir a guarda fechada e também funciona contra guardas abertas em que ele fica deitado.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Abra a [guarda fechada](closed-guard) com boa postura. Quando as pernas dele se soltarem, passe um braço por baixo de uma perna antes que ele coloque o pé no seu quadril."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Passe um braço por baixo da perna dele, com a parte de trás do joelho dele apoiada no seu ombro.",
+        "Com essa mão, cruze e pegue fundo na gola do lado oposto, com o polegar por dentro.",
+        "Fique na ponta dos pés e jogue o peso para a frente, dobrando o joelho dele em direção ao rosto, para que o peso dele vá para a parte de cima das costas.",
+        "Com a mão livre, prenda o outro joelho dele no tatame.",
+        "Mantenha ele empilhado e caminhe em volta das pernas para o lado, tirando o ombro da perna dele até o seu peito ficar sobre o dele nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empilhar pouco. Se o quadril dele continua no tatame, ele faz a fuga de quadril e traz a perna de volta para a frente.",
+        "Soltar a pressão com a cabeça baixa. Com um braço seu por baixo de uma perna, ele pode jogar a outra perna sobre o seu pescoço e encaixar o [triângulo](triangle-choke).",
+        "Empurrar com o pescoço em vez das pernas. Empurre a partir dos pés e do quadril para manter a pressão forte."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele soltar a perna e colocar o pé de volta no seu quadril, mantenha a pegada na gola, passe o segundo braço por baixo das pernas e mude para a [passagem double under](double-under-pass). Se ele começar a rolar para trás por cima do ombro para escapar, recue e continue por cima, sem entrar na disputa."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A passagem empilhando é segura contra o triângulo?",
+      "a": "É segura enquanto ele está empilhado e a sua cabeça está erguida. O perigo vem quando a pressão afrouxa e um dos seus braços ainda está entre as pernas dele."
+    },
+    {
+      "q": "Quantos pontos vale uma passagem de guarda?",
+      "a": "Nas regras da IBJJF, a passagem de guarda vale 3 pontos quando você mantém a posição por cima por três segundos."
+    }
+  ],
+  "related": [
+    "double-under-pass",
+    "over-under-pass",
+    "closed-guard",
+    "triangle-choke"
+  ]
+}

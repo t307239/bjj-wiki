@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Pressure Pass in BJJ: Passing Half Guard with Weight",
+  "description": "A pressure pass uses your body weight, not speed, to flatten your opponent and get past their legs.",
+  "h1": "Pressure Pass",
+  "lede": "A pressure pass uses your body weight, not speed, to flatten your opponent and get past their legs. This page covers the most common one: passing half guard with a cross-face and an underhook, then freeing your trapped leg.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Start on top in [half guard](half-guard) with one of your legs trapped between theirs. Before you try to free the leg, win the upper body: they should be flat on their back, not turned on their side with an underhook."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Drop your chest onto theirs and take a cross-face: your forearm across the side of their face, reaching under their far shoulder, so their head turns away from you.",
+        "With your other arm, take the underhook so they cannot get theirs.",
+        "Keep your hips low and heavy and spread your free leg back as a base, so your weight presses into them.",
+        "Use your free foot or knee to push their top knee down, and pull your trapped leg out a little at a time.",
+        "Once your foot is free, slide your knee across to [mount](mount) or settle into [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Trying to free the leg first. Without the cross-face and the underhook, they turn onto their side and come up on you.",
+        "Resting your weight on your knees instead of on them. Keep your hips down so every movement costs them energy.",
+        "Driving straight forward with no base. If your weight is too far forward, they can roll you over the top."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they win the underhook and turn onto their side, stop working on the leg and flatten them again with the cross-face before you go on. If they push you back into full guard, posture up and open it again, then return to half guard on your terms."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is pressure passing better than speed passing?",
+      "a": "Neither is better. Pressure passing is slower and tiring for the person underneath; speed passing works better against flexible guards that are hard to pin. Most people use both."
+    },
+    {
+      "q": "Why do I keep getting swept when I pressure pass?",
+      "a": "Usually your weight is too far forward or they have the underhook. Keep your free leg wide as a base and win the underhook before you work on your trapped leg."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "smash-pass",
+    "side-control",
+    "mount"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Knee Bar in BJJ: Step-by-Step Guide",
+  "description": "The knee bar straightens your opponent's leg across your hips and bends the knee the wrong way. How to set it up and finish it, step by step.",
+  "h1": "Knee Bar",
+  "lede": "The knee bar straightens your opponent's leg across your hips and bends the knee the wrong way. It works like an armbar on the leg and can be reached from both top and bottom.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "It works on the same idea as the [armbar](armbar): trap the limb, put your hips just past the joint, and straighten it. A common entry is from the top of [half guard](half-guard) or open guard. When one of their legs is isolated, step over it, hug it to your chest, and fall to your side so the leg ends up between yours.",
+        "Position decides everything. Your hips must sit just above their knee, on the thigh, before you finish."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Hug their leg with both arms, with their foot near your shoulder.",
+        "Trap their thigh between your legs and pinch your knees or cross your feet.",
+        "Slide your hips up so they sit just above their knee.",
+        "Pull their foot toward your shoulder and push your hips forward slowly. In training, add pressure slowly so your partner has time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Hips below the knee. The knee can bend and they pull it free.",
+        "Loose legs. They turn their knee out and escape before you finish.",
+        "Pulling with the arms alone. The hips do the work; the arms only keep the foot close."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they bend the knee or turn to face you, keep the leg and switch to a [toe hold](toe-hold). If they pull the leg out, come up on top and continue passing."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can every belt use the knee bar in competition?",
+      "a": "No. IBJJF restricts the knee bar by belt and age. The illegal techniques table in the current IBJJF rules shows which divisions may use it."
+    },
+    {
+      "q": "How is the knee bar different from a heel hook?",
+      "a": "The knee bar straightens the knee, like an armbar on the leg. A heel hook twists the knee by turning the heel."
+    }
+  ],
+  "related": [
+    "heel-hook",
+    "toe-hold",
+    "calf-slicer",
+    "half-guard"
+  ],
+  "video": "g9VeIn85cYU"
+}

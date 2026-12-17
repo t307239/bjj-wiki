@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Guilhotina: como fazer, passo a passo",
+  "description": "A guilhotina passa o braço pela frente do pescoço com a cabeça do adversário embaixo da sua axila.",
+  "h1": "Guilhotina",
+  "lede": "A guilhotina passa o braço pela frente do pescoço com a cabeça do adversário embaixo da sua axila. Funciona sempre que a cabeça dele cai na sua frente, em pé ou no chão.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "A guilhotina aparece quando a cabeça dele fica baixa na sua frente: depois de uma queda que não entrou, do [front headlock](front-headlock) ou quando ele inclina o corpo para frente na sua [guarda fechada](closed-guard).",
+        "Dá para fazer com os dois braços dele de fora (sem braço) ou com um braço preso junto da cabeça (com braço). Esta página mostra a versão sem braço da guarda fechada."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Passe o braço pelo pescoço dele com a parte óssea do punho embaixo do queixo, na garganta.",
+        "Mantenha a cabeça dele presa na sua axila e segure a mão ou o punho do braço que estrangula com a outra mão.",
+        "Mantenha a guarda fechada na cintura dele para ele não andar para o lado.",
+        "Puxe o antebraço para cima contra a garganta enquanto empurra o quadril dele com as pernas. No treino, aplique devagar para o parceiro ter tempo de bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Segurar a cabeça em vez do pescoço. Com o antebraço no rosto não há estrangulamento.",
+        "Puxar só com os braços. Use as pernas para afastar o quadril dele ao mesmo tempo.",
+        "Cair para trás com a guarda aberta. Ele anda para o lado, passa, e a guilhotina perde o ângulo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele levantar a postura ou andar para o lado para aliviar a pressão, solte o estrangulamento e use o movimento dele para raspar ou repor a guarda. Quando um braço dele estiver na frente do pescoço, troque para o [D'Arce](darce-choke) ou para o [estrangulamento anaconda](anaconda-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre guilhotina com braço e sem braço?",
+      "a": "Na versão sem braço só o pescoço fica dentro da pegada. Na versão com braço, um braço dele fica preso junto da cabeça, o que tira uma mão da defesa, mas exige um aperto mais forte."
+    },
+    {
+      "q": "Como defender a guilhotina?",
+      "a": "Primeiro brigue com as mãos: puxe o punho dele para baixo para abrir espaço no pescoço. Depois levante a postura ou ande para o lado para tirar o ângulo dele."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "closed-guard",
+    "darce-choke",
+    "anaconda-choke"
+  ]
+}

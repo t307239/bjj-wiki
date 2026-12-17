@@ -1,0 +1,57 @@
+{
+  "kind": "escape",
+  "title": "Guard Retention in BJJ: How to Keep Your Guard",
+  "description": "Guard retention is how you stop a passer from getting past your legs. How to use frames, hip movement and your legs to keep your guard.",
+  "h1": "Guard Retention",
+  "lede": "Guard retention is how you stop a passer from getting past your legs. It uses frames, hip movement and your legs to keep you facing them until the pass falls apart.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Before you move, protect the space in front of you. Keep your knees and elbows close, your feet active, and a forearm ready to [frame](frame) on their shoulder, hip or head.",
+        "The passer wants to get past your knees and flatten you. As long as you are on your side, facing them, with your legs between you, you still have a guard."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Keep your feet on their hips or knees and push to manage the distance.",
+        "When they move around your legs, turn on your side and use a [hip escape](hip-escape) to face them again.",
+        "Frame with your forearm on their shoulder or neck to stop them from closing the space.",
+        "Bring your bottom knee back between you, then put your feet back on their hips.",
+        "Once you are square again, grip and attack so they have to defend instead of pass."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Lying flat on your back. Turn to your side so your hips can move.",
+        "Reaching with straight arms. Long arms are easy to push away and to attack; keep the elbows close.",
+        "Waiting until they are past your knees. Start moving as soon as they begin to pass."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they get past your knees, catch one leg and recover to [half guard](half-guard). If they pin you flat, stop trying to keep the guard and switch to escaping the pin."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between guard retention and guard recovery?",
+      "a": "Retention stops the passer before they get past your legs. Recovery is getting your guard back after they have partly passed."
+    },
+    {
+      "q": "How do I get better at guard retention?",
+      "a": "Drill hip escapes and frames, then do rounds where your partner only passes and you only keep the guard. Repetition against resistance builds the timing."
+    }
+  ],
+  "related": [
+    "hip-escape",
+    "frame",
+    "open-guard",
+    "half-guard"
+  ],
+  "video": "ce_0XT1BBQA"
+}

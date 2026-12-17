@@ -1,0 +1,55 @@
+{
+  "kind": "submission",
+  "title": "Outside Heel Hook: Step-by-Step BJJ Guide",
+  "description": "The outside heel hook attacks the heel from the outside of the leg, with their foot held on the same side of your body. How to finish it, step by step.",
+  "h1": "Outside Heel Hook",
+  "lede": "The outside heel hook attacks the heel from the outside of the leg, with their foot held on the same side of your body. It is usually finished from outside ashi garami, a leg position close to the one used for the straight ankle lock.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "In outside ashi garami, their leg is between yours and one of your legs crosses over the front of their hip from the outside. You can reach it from single leg X, from [x-guard](x-guard), or when a passer steps deep into your open guard.",
+        "It shares its setup with the [straight ankle lock](ankle-lock), so the two attacks are often trained together."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Trap their leg between your legs, with your outside leg across their hip, and squeeze your knees together.",
+        "Trap their toes in your armpit on the same side and hold the foot tight to your ribs.",
+        "Hook their heel with the crook of your elbow.",
+        "Clasp your hands close to your chest and keep the heel tight to your body.",
+        "Turn your upper body slowly in one piece. The knee can be injured before your partner feels pain, so go slowly and let go at the first tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Letting their knee slide past your hips. With the knee free, they can turn with the twist and escape.",
+        "Gripping the foot instead of the heel. The heel slips out of your elbow."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If the heel slips, keep the leg and go to the straight ankle lock or a [toe hold](toe-hold). If they turn and free the knee, rebuild the entanglement or move to the saddle for the [inside heel hook](inside-heel-hook)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the outside heel hook legal in IBJJF?",
+      "a": "IBJJF allows heel hooks, inside or outside, in adult brown and black belt no-gi divisions. They are not allowed in gi divisions."
+    },
+    {
+      "q": "How is it different from the inside heel hook?",
+      "a": "In the outside heel hook you are on the outside of their leg and their foot stays on the same side of your body. In the inside heel hook you attack from inside their legs and the foot crosses your body."
+    }
+  ],
+  "related": [
+    "heel-hook",
+    "inside-heel-hook",
+    "ankle-lock",
+    "x-guard"
+  ]
+}
