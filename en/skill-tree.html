@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="theme-color" content="#0f172a">
+<meta name="theme-color" content="#ffffff">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="max-image-preview:large, index, follow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,9 +11,9 @@
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link rel="preconnect" href="https://bjj-app.net">
 <link rel="dns-prefetch" href="https://www.google-analytics.com">
-<title>BJJ Skill Tree — Track Your Progress from White to Black Belt | BJJ App Wiki</title>
-<meta name="description" content="Interactive BJJ skill progression tree. Track which techniques you've mastered from white belt basics to black belt advanced submissions. Free progress tracker."><meta property="og:title" content="BJJ Skill Tree — Track Your Belt Progression">
-<meta property="og:description" content="Interactive BJJ skill progression tree. Track which techniques you've mastered from white belt basics to black belt advanced submissions. Free progress tracker.">
+<title>BJJ Skill Tree: Check Off 70 Techniques by Belt</title>
+<meta name="description" content="Tick the techniques you can do, from white belt basics to black belt details. Your progress stays in this browser. Free, no sign-up."><meta property="og:title" content="BJJ Skill Tree: Check Off 70 Techniques by Belt">
+<meta property="og:description" content="Tick the techniques you can do, from white belt basics to black belt details. Your progress stays in this browser. Free, no sign-up.">
 <meta property="og:type" content="article">
     <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ja_JP">
@@ -21,19 +21,15 @@
 <meta property="og:site_name" content="BJJ App Wiki">
 <meta property="og:url" content="https://wiki.bjj-app.net/en/skill-tree.html">
 <meta property="og:image" content="https://bjj-app.net/api/og?mode=technique&category=technique&title=BJJ%20Skill%20Tree%20%E2%80%94%20Track%20Your%20Progress%20from%20White%20to%20Black%20Bel&lang=en">
-<meta property="og:image:alt" content="BJJ Skill Tree — Track Your Progress from White to Black Belt">
+<meta property="og:image:alt" content="BJJ Skill Tree: Check Off 70 Techniques by Belt">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:video" content="https://www.youtube.com/embed/h213m5v8rvg">
-<meta property="og:video:type" content="text/html">
-<meta property="og:video:width" content="560">
-<meta property="og:video:height" content="315">
 <meta property="article:author" content="BJJ App Inc.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@bjj_wiki">
 <meta name="twitter:creator" content="@bjj_wiki">
-<meta name="twitter:title" content="BJJ Skill Tree — Track Your Belt Progression">
-<meta name="twitter:description" content="Interactive BJJ skill progression tree. Track which techniques you've mastered from white belt basics to black belt advanced submissions. Free progress tracker.">
+<meta name="twitter:title" content="BJJ Skill Tree: Check Off 70 Techniques by Belt">
+<meta name="twitter:description" content="Tick the techniques you can do, from white belt basics to black belt details. Your progress stays in this browser. Free, no sign-up.">
 <meta name="twitter:image" content="https://bjj-app.net/api/og?mode=technique&category=technique&title=BJJ%20Skill%20Tree%20%E2%80%94%20Track%20Your%20Progress%20from%20White%20to%20Black%20Bel&lang=en">
 <link rel="canonical" href="https://wiki.bjj-app.net/en/skill-tree.html">
 <link rel="alternate" hreflang="x-default" href="https://wiki.bjj-app.net/en/skill-tree.html">
@@ -44,73 +40,10 @@
 <link rel="apple-touch-icon" sizes="180x180" href="https://wiki.bjj-app.net/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/wiki-v2.css">
-<!-- skill-tree-ui -->
-<style>
-/* 技の地図：余白を広くとり、色は帯の印と進み具合だけに使う */
-.overall-progress{display:flex;align-items:center;gap:12px;margin:24px 0 32px}
-.overall-label{font-size:.85rem;color:#6e6e73;white-space:nowrap}
-.overall-count,.belt-count{font-size:.85rem;color:#6e6e73;white-space:nowrap;font-variant-numeric:tabular-nums}
-.st-track{flex:1;height:6px;background:#e8e8ed;border-radius:3px;overflow:hidden}
-.st-fill{height:100%;width:0;background:#1d1d1f;border-radius:3px;transition:width .3s ease}
-.belt-section{margin:0 0 40px}
-.belt-header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-.belt-badge{font-size:.8rem;font-weight:600;padding:3px 10px;border-radius:999px;background:#f5f5f7;color:#1d1d1f}
-.belt-title{font-weight:600;color:#1d1d1f;flex:1}
-.belt-section>.st-track{margin-bottom:16px}
-.tech-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
-.tech-card{display:flex;align-items:flex-start;gap:12px;padding:14px;border:1px solid #e8e8ed;border-radius:12px;background:#fff;cursor:pointer;transition:border-color .2s}
-.tech-card:hover{border-color:#c7c7cc}
-.tech-card.learned{border-color:#1d1d1f}
-.tech-card.locked{cursor:default;opacity:.5}
-.check-circle{flex:0 0 22px;height:22px;border:1.5px solid #c7c7cc;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:1px}
-.check-icon{font-size:.75rem;color:#fff;visibility:hidden}
-.tech-card.learned .check-circle{background:#1d1d1f;border-color:#1d1d1f}
-.tech-card.learned .check-icon{visibility:visible}
-.tech-info{min-width:0;flex:1}
-.tech-name{font-weight:600;color:#1d1d1f;font-size:.95rem}
-.tech-cat{font-size:.8rem;color:#6e6e73;margin-top:2px}
-.tech-link{display:inline-block;font-size:.8rem;margin-top:6px}
-.lock-icon{font-size:.85rem}
-.gate-banner{text-align:center;padding:32px 20px;border:1px solid #e8e8ed;border-radius:14px;background:#f5f5f7;margin-bottom:16px}
-.gate-banner h2{font-size:1.15rem;margin:0 0 8px}
-.gate-banner p{color:#6e6e73;margin:0 0 16px}
-.gate-btn,.modal-submit{border:0;border-radius:999px;background:#1d1d1f;color:#fff;font-weight:600;padding:10px 20px;cursor:pointer;font-size:.95rem}
-.gate-already,.modal-skip{display:block;margin-top:12px;font-size:.85rem;color:#6e6e73;cursor:pointer}
-.reset-btn{border:1px solid #e8e8ed;background:#fff;border-radius:999px;padding:6px 14px;font-size:.85rem;color:#6e6e73;cursor:pointer}
-.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:9999;align-items:center;justify-content:center;padding:20px}
-.modal-overlay.active{display:flex}
-.modal{position:relative;background:#fff;border-radius:16px;padding:28px 24px;max-width:400px;width:100%;text-align:center}
-.modal h2{font-size:1.15rem;margin:0 0 8px}
-.modal p{color:#6e6e73}
-.modal-close{position:absolute;top:10px;right:14px;border:0;background:none;font-size:1rem;color:#6e6e73;cursor:pointer}
-.modal-input{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #c7c7cc;border-radius:10px;font-size:1rem;margin:8px 0 12px}
-.modal-success{display:none}
-</style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7LM8L3TRZM"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-7LM8L3TRZM');</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5529701443220352" crossorigin="anonymous"></script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "BJJ App Wiki",
-      "item": "https://wiki.bjj-app.net/en/index.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "BJJ Skill Tree — Track Your Progress from White to Black Belt",
-      "item": "https://wiki.bjj-app.net/en/skill-tree.html"
-    }
-  ]
-}</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the BJJ Skill Tree and why is it important?","acceptedAnswer":{"@type":"Answer","text":"The BJJ Skill Tree is a conceptual framework that breaks down Brazilian Jiu-Jitsu into interconnected techniques and positions. It helps practitioners understand how different skills build upon each other, allowing for more strategic learning and a deeper understanding of the art."}},{"@type":"Question","name":"How can I use the BJJ Skill Tree to improve my game?","acceptedAnswer":{"@type":"Answer","text":"To effectively use the Skill Tree, identify your weak areas and focus on the foundational techniques that support them. Prioritize mastering the core branches before branching out into more complex variations, ensuring a solid understanding of each element."}},{"@type":"Question","name":"Is the BJJ Skill Tree a rigid system or can it be adapted?","acceptedAnswer":{"@type":"Answer","text":"The BJJ Skill Tree is a flexible model, not a rigid dogma. While it provides a logical progression, individual learning styles and body types may necessitate slight adaptations. The key is to understand the principles of interconnectedness and build a game that suits you."}}]}
-</script>
-<style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BJJ App Wiki", "item": "https://wiki.bjj-app.net/en/index.html"}, {"@type": "ListItem", "position": 2, "name": "BJJ Skill Tree", "item": "https://wiki.bjj-app.net/en/skill-tree.html"}]}</script><style>
   /* YouTube embed */
   .yt-wrap{background:var(--card);border:1px solid var(--border);
     border-radius:14px;padding:24px;margin-bottom:8px}
@@ -120,10 +53,7 @@
     border-radius:10px}
   .yt-frame-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"BJJ Skill Tree","description":"Interactive BJJ skill progression tree. Track which techniques you've mastered from white belt basics to black belt advanced submissions. Free progress tracker.","url":"https://wiki.bjj-app.net/en/skill-tree.html","totalTime":"PT5M","step":[{"@type":"HowToStep","position":1,"name":"Step 1","text":"Start with controlled drilling of the core mechanics at 30% resistance."},{"@type":"HowToStep","position":2,"name":"Step 2","text":"Progress to positional sparring : your partner starts in the relevant position and you practice Skill Tree with moderate resistance."},{"@type":"HowToStep","position":3,"name":"Step 3","text":"Integrate into flow rolling — actively hunt for Skill Tree opportunities without forcing."},{"@type":"HowToStep","position":4,"name":"Step 4","text":"Add to live sparring with full resistance. Focus on recognizing setups, not just finishing."},{"@type":"HowToStep","position":5,"name":"Step 5","text":"Record and review footage to identify timing gaps and mechanical errors."}]}</script>
 
-<!-- z255jjjj-videoobject -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "BJJ Skill Tree — Video Tutorial", "description": "Interactive BJJ skill progression tree. Track which techniques you've mastered from white belt basics to black belt advanced submissions. Free progress tracker.", "thumbnailUrl": "https://i.ytimg.com/vi/h213m5v8rvg/hqdefault.jpg", "uploadDate": "2026-05-12T00:00:00+09:00", "embedUrl": "https://www.youtube.com/embed/h213m5v8rvg", "inLanguage": "en"}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -134,20 +64,102 @@
     <nav class="lang-nav"><a href="../en/skill-tree.html" class="active" aria-current="page">🇺🇸 EN</a><a href="../ja/skill-tree.html">🇯🇵 JA</a><a href="../pt/skill-tree.html">🇧🇷 PT</a></nav>
   </header>
 <main id="main">
+<div class="breadcrumb"><a href="index.html">BJJ Wiki</a> › BJJ Skill Tree</div>
+<!-- z-content-v2 -->
+<h1>BJJ Skill Tree</h1>
+<p class="v2-lede">Tick the techniques you can already do. Your progress stays in this browser and is not sent anywhere.</p>
+<p class="v2-st-total"><span id="st-count">0</span> of 70 done <button type="button" class="v2-st-reset" id="st-reset" data-confirm="Clear all checks?">Clear all</button></p>
 
+<h2>White belt <span class="v2-st-n" id="st-white">0 / 15</span></h2>
+<ul class="v2-st" data-belt="white">
+<li><input type="checkbox" data-slug="rear-naked-choke" aria-label="Mark Rear Naked Choke as done"><a href="rear-naked-choke.html">Rear Naked Choke</a></li>
+<li><input type="checkbox" data-slug="armbar" aria-label="Mark Armbar as done"><a href="armbar.html">Armbar</a></li>
+<li><input type="checkbox" data-slug="americana" aria-label="Mark Americana as done"><a href="americana.html">Americana</a></li>
+<li><input type="checkbox" data-slug="triangle-choke" aria-label="Mark Triangle Choke as done"><a href="triangle-choke.html">Triangle Choke</a></li>
+<li><input type="checkbox" data-slug="guillotine-choke" aria-label="Mark Guillotine Choke as done"><a href="guillotine-choke.html">Guillotine Choke</a></li>
+<li><input type="checkbox" data-slug="closed-guard" aria-label="Mark Closed Guard as done"><a href="closed-guard.html">Closed Guard</a></li>
+<li><input type="checkbox" data-slug="mount" aria-label="Mark Mount as done"><a href="mount.html">Mount</a></li>
+<li><input type="checkbox" data-slug="side-control" aria-label="Mark Side Control as done"><a href="side-control.html">Side Control</a></li>
+<li><input type="checkbox" data-slug="shrimp-escape" aria-label="Mark Shrimp Escape as done"><a href="shrimp-escape.html">Shrimp Escape</a></li>
+<li><input type="checkbox" data-slug="hip-escape" aria-label="Mark Hip Escape (Shrimp) as done"><a href="hip-escape.html">Hip Escape (Shrimp)</a></li>
+<li><input type="checkbox" data-slug="guard-pass" aria-label="Mark Guard Pass as done"><a href="guard-pass.html">Guard Pass</a></li>
+<li><input type="checkbox" data-slug="scissor-sweep" aria-label="Mark Scissor Sweep as done"><a href="scissor-sweep.html">Scissor Sweep</a></li>
+<li><input type="checkbox" data-slug="hip-bump-sweep" aria-label="Mark Hip Bump Sweep as done"><a href="hip-bump-sweep.html">Hip Bump Sweep</a></li>
+<li><input type="checkbox" data-slug="double-leg-takedown" aria-label="Mark Double Leg Takedown as done"><a href="double-leg-takedown.html">Double Leg Takedown</a></li>
+<li><input type="checkbox" data-slug="sprawl" aria-label="Mark Sprawl as done"><a href="sprawl.html">Sprawl</a></li>
+</ul>
 
-  <div class="hero">
-    <div style="font-size:2.5rem;margin-bottom:8px">🥋</div>
-  <div class="breadcrumb"><a href="index.html">BJJ Wiki</a> › BJJ Skill Tree</div>
-    <h1>BJJ Skill Tree</h1>
+<h2>Blue belt <span class="v2-st-n" id="st-blue">0 / 20</span></h2>
+<ul class="v2-st" data-belt="blue">
+<li><input type="checkbox" data-slug="kimura" aria-label="Mark Kimura as done"><a href="kimura.html">Kimura</a></li>
+<li><input type="checkbox" data-slug="omoplata" aria-label="Mark Omoplata as done"><a href="omoplata.html">Omoplata</a></li>
+<li><input type="checkbox" data-slug="half-guard" aria-label="Mark Half Guard as done"><a href="half-guard.html">Half Guard</a></li>
+<li><input type="checkbox" data-slug="butterfly-guard" aria-label="Mark Butterfly Guard as done"><a href="butterfly-guard.html">Butterfly Guard</a></li>
+<li><input type="checkbox" data-slug="back-mount" aria-label="Mark Back Mount as done"><a href="back-mount.html">Back Mount</a></li>
+<li><input type="checkbox" data-slug="bow-and-arrow-choke" aria-label="Mark Bow and Arrow Choke as done"><a href="bow-and-arrow-choke.html">Bow and Arrow Choke</a></li>
+<li><input type="checkbox" data-slug="darce-choke" aria-label="Mark D'Arce Choke as done"><a href="darce-choke.html">D'Arce Choke</a></li>
+<li><input type="checkbox" data-slug="anaconda-choke" aria-label="Mark Anaconda Choke as done"><a href="anaconda-choke.html">Anaconda Choke</a></li>
+<li><input type="checkbox" data-slug="arm-triangle-choke" aria-label="Mark Arm Triangle Choke as done"><a href="arm-triangle-choke.html">Arm Triangle Choke</a></li>
+<li><input type="checkbox" data-slug="arm-drag" aria-label="Mark Arm Drag as done"><a href="arm-drag.html">Arm Drag</a></li>
+<li><input type="checkbox" data-slug="backtake" aria-label="Mark Back Take as done"><a href="backtake.html">Back Take</a></li>
+<li><input type="checkbox" data-slug="torreando-pass" aria-label="Mark Torreando Pass as done"><a href="torreando-pass.html">Torreando Pass</a></li>
+<li><input type="checkbox" data-slug="knee-slice-pass" aria-label="Mark Knee Slice Pass as done"><a href="knee-slice-pass.html">Knee Slice Pass</a></li>
+<li><input type="checkbox" data-slug="tripod-sweep" aria-label="Mark Tripod Sweep as done"><a href="tripod-sweep.html">Tripod Sweep</a></li>
+<li><input type="checkbox" data-slug="elevator-sweep" aria-label="Mark Elevator Sweep as done"><a href="elevator-sweep.html">Elevator Sweep</a></li>
+<li><input type="checkbox" data-slug="single-leg-takedown" aria-label="Mark Single Leg Takedown as done"><a href="single-leg-takedown.html">Single Leg Takedown</a></li>
+<li><input type="checkbox" data-slug="ankle-lock" aria-label="Mark Straight Ankle Lock as done"><a href="ankle-lock.html">Straight Ankle Lock</a></li>
+<li><input type="checkbox" data-slug="toe-hold" aria-label="Mark Toe Hold as done"><a href="toe-hold.html">Toe Hold</a></li>
+<li><input type="checkbox" data-slug="ezekiel-choke" aria-label="Mark Ezekiel Choke as done"><a href="ezekiel-choke.html">Ezekiel Choke</a></li>
+<li><input type="checkbox" data-slug="knee-on-belly" aria-label="Mark Knee on Belly as done"><a href="knee-on-belly.html">Knee on Belly</a></li>
+</ul>
 
-<div class="difficulty-bar">
-  <span class="belt belt-purple">🥋 Purple</span>
-  <span class="stars">★★★★☆</span>
-  <span class="diff-label">Advanced</span>
-</div>
+<h2>Purple belt <span class="v2-st-n" id="st-purple">0 / 15</span></h2>
+<ul class="v2-st" data-belt="purple">
+<li><input type="checkbox" data-slug="heel-hook" aria-label="Mark Heel Hook as done"><a href="heel-hook.html">Heel Hook</a></li>
+<li><input type="checkbox" data-slug="inside-heel-hook" aria-label="Mark Inside Heel Hook as done"><a href="inside-heel-hook.html">Inside Heel Hook</a></li>
+<li><input type="checkbox" data-slug="outside-heel-hook" aria-label="Mark Outside Heel Hook as done"><a href="outside-heel-hook.html">Outside Heel Hook</a></li>
+<li><input type="checkbox" data-slug="berimbolo" aria-label="Mark Berimbolo as done"><a href="berimbolo.html">Berimbolo</a></li>
+<li><input type="checkbox" data-slug="rubber-guard" aria-label="Mark Rubber Guard as done"><a href="rubber-guard.html">Rubber Guard</a></li>
+<li><input type="checkbox" data-slug="x-guard" aria-label="Mark X-Guard as done"><a href="x-guard.html">X-Guard</a></li>
+<li><input type="checkbox" data-slug="worm-guard" aria-label="Mark Worm Guard as done"><a href="worm-guard.html">Worm Guard</a></li>
+<li><input type="checkbox" data-slug="de-la-riva-guard" aria-label="Mark De La Riva Guard as done"><a href="de-la-riva-guard.html">De La Riva Guard</a></li>
+<li><input type="checkbox" data-slug="50-50-guard" aria-label="Mark 50/50 Guard as done"><a href="50-50-guard.html">50/50 Guard</a></li>
+<li><input type="checkbox" data-slug="lasso-guard" aria-label="Mark Lasso Guard as done"><a href="lasso-guard.html">Lasso Guard</a></li>
+<li><input type="checkbox" data-slug="north-south-choke" aria-label="Mark North-South Choke as done"><a href="north-south-choke.html">North-South Choke</a></li>
+<li><input type="checkbox" data-slug="knee-bar" aria-label="Mark Knee Bar as done"><a href="knee-bar.html">Knee Bar</a></li>
+<li><input type="checkbox" data-slug="calf-slicer" aria-label="Mark Calf Slicer as done"><a href="calf-slicer.html">Calf Slicer</a></li>
+<li><input type="checkbox" data-slug="deep-half-guard" aria-label="Mark Deep Half Guard as done"><a href="deep-half-guard.html">Deep Half Guard</a></li>
+<li><input type="checkbox" data-slug="leg-drag-pass" aria-label="Mark Leg Drag Pass as done"><a href="leg-drag-pass.html">Leg Drag Pass</a></li>
+</ul>
 
-    <p>Check off techniques as you learn them. Track your progress from white belt fundamentals to black belt mastery.</p>
+<h2>Brown belt <span class="v2-st-n" id="st-brown">0 / 10</span></h2>
+<ul class="v2-st" data-belt="brown">
+<li><input type="checkbox" data-slug="reverse-de-la-riva" aria-label="Mark Reverse De La Riva Guard as done"><a href="reverse-de-la-riva.html">Reverse De La Riva Guard</a></li>
+<li><input type="checkbox" data-slug="granby-roll" aria-label="Mark Granby Roll as done"><a href="granby-roll.html">Granby Roll</a></li>
+<li><input type="checkbox" data-slug="baseball-choke" aria-label="Mark Baseball Bat Choke as done"><a href="baseball-choke.html">Baseball Bat Choke</a></li>
+<li><input type="checkbox" data-slug="body-triangle" aria-label="Mark Body Triangle as done"><a href="body-triangle.html">Body Triangle</a></li>
+<li><input type="checkbox" data-slug="loop-choke" aria-label="Mark Loop Choke as done"><a href="loop-choke.html">Loop Choke</a></li>
+<li><input type="checkbox" data-slug="z-guard" aria-label="Mark Z-Guard as done"><a href="z-guard.html">Z-Guard</a></li>
+<li><input type="checkbox" data-slug="double-under-pass" aria-label="Mark Double Under Pass as done"><a href="double-under-pass.html">Double Under Pass</a></li>
+<li><input type="checkbox" data-slug="overhead-sweep" aria-label="Mark Overhead Sweep as done"><a href="overhead-sweep.html">Overhead Sweep</a></li>
+<li><input type="checkbox" data-slug="wrist-lock" aria-label="Mark Wrist Lock as done"><a href="wrist-lock.html">Wrist Lock</a></li>
+<li><input type="checkbox" data-slug="seat-belt-control" aria-label="Mark Seat Belt Control as done"><a href="seat-belt-control.html">Seat Belt Control</a></li>
+</ul>
+
+<h2>Black belt <span class="v2-st-n" id="st-black">0 / 10</span></h2>
+<ul class="v2-st" data-belt="black">
+<li><input type="checkbox" data-slug="estima-lock" aria-label="Mark Estima Lock as done"><a href="estima-lock.html">Estima Lock</a></li>
+<li><input type="checkbox" data-slug="monoplata" aria-label="Mark Monoplata as done"><a href="monoplata.html">Monoplata</a></li>
+<li><input type="checkbox" data-slug="straight-armbar" aria-label="Mark Straight Armbar as done"><a href="straight-armbar.html">Straight Armbar</a></li>
+<li><input type="checkbox" data-slug="clock-choke" aria-label="Mark Clock Choke as done"><a href="clock-choke.html">Clock Choke</a></li>
+<li><input type="checkbox" data-slug="lapel-choke" aria-label="Mark Lapel Choke as done"><a href="lapel-choke.html">Lapel Choke</a></li>
+<li><input type="checkbox" data-slug="x-guard-sweep" aria-label="Mark X-Guard Sweep as done"><a href="x-guard-sweep.html">X-Guard Sweep</a></li>
+<li><input type="checkbox" data-slug="pendulum-sweep" aria-label="Mark Pendulum Sweep as done"><a href="pendulum-sweep.html">Pendulum Sweep</a></li>
+<li><input type="checkbox" data-slug="balloon-sweep" aria-label="Mark Balloon Sweep as done"><a href="balloon-sweep.html">Balloon Sweep</a></li>
+<li><input type="checkbox" data-slug="sickle-sweep" aria-label="Mark Sickle Sweep as done"><a href="sickle-sweep.html">Sickle Sweep</a></li>
+<li><input type="checkbox" data-slug="flower-sweep" aria-label="Mark Flower Sweep as done"><a href="flower-sweep.html">Flower Sweep</a></li>
+</ul>
+
 <div class="inline-cta">
   <div class="inline-cta-text">
     <p class="inline-cta-title">📱 Track every roll like the pros</p>
@@ -155,555 +167,31 @@
   </div>
   <a class="inline-cta-btn" href="https://bjj-app.net/login?ref=wiki&page=skill-tree-inline" target="_blank" rel="noopener noreferrer" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'inline',lang:'en'})">Try Free →</a>
 </div>
-
-    <button type="button" class="reset-btn" onclick="resetProgress()">↺ Reset Progress</button>
-  </div>
-
-  <!-- Overall progress bar -->
-  <div class="overall-progress">
-    <span class="overall-label">Overall Progress</span>
-    <div class="st-track"><div class="st-fill" id="overall-bar"></div></div>
-    <span class="overall-count" id="overall-count">0 / 0</span>
-  </div>
-
-  <!-- ===== WHITE BELT ===== -->
-  <div class="belt-section" id="section-white">
-    <div class="belt-header">
-      <span class="belt-badge badge-white">⬜ White Belt</span>
-      <span class="belt-title">Fundamentals</span>
-      
-      <span class="belt-count" id="count-white">0 / 15</span>
-    </div>
-    <div class="st-track"><div class="st-fill" id="bar-white"></div></div>
-    <div class="tech-grid" id="grid-white"></div>
-  
-  </div>
-
-  <!-- ===== BLUE BELT ===== -->
-  <div class="belt-section" id="section-blue">
-    <div class="belt-header">
-      <span class="belt-badge badge-blue">🔵 Blue Belt</span>
-      <span class="belt-title">Intermediate Game</span>
-      
-      <span class="belt-count" id="count-blue">0 / 20</span>
-    </div>
-    <div class="st-track"><div class="st-fill" id="bar-blue"></div></div>
-    <div class="tech-grid" id="grid-blue"></div>
-  
-  </div>
-
-  <!-- ===== PURPLE BELT (GATED) ===== -->
-  <div class="belt-section" id="section-purple">
-    <div class="belt-header">
-      <span class="belt-badge badge-purple">🟣 Purple Belt</span>
-      <span class="belt-title">Advanced Techniques</span>
-      
-      <span class="belt-count" id="count-purple">🔒 Locked</span>
-    </div>
-    <div class="st-track"><div class="st-fill" id="bar-purple"></div></div>
-    <div id="purple-gate">
-      <div class="gate-banner">
-        <div style="font-size:2rem;margin-bottom:8px">🔐</div>
-        <h2>Unlock Purple Belt & Beyond</h2>
-        <p>Advanced leg locks, inversions, berimbolo, rubber <strong>guard</strong> and 25+ more techniques. Free — just drop your email.</p>
-        <button type="button" class="gate-btn" onclick="openModal()">🔓 Unlock Advanced Techniques</button>
-        <div class="gate-already" onclick="unlockAdvanced('skip')">Already subscribed? Click here →</div>
-      </div>
-    </div>
-    <div class="tech-grid" id="grid-purple" style="display:none"></div>
-  
-  </div>
-
-  <!-- ===== BROWN BELT (GATED) ===== -->
-  <div class="belt-section" id="section-brown" style="display:none">
-    <div class="belt-header">
-      <span class="belt-badge badge-brown">🟤 Brown Belt</span>
-      <span class="belt-title">Expert Concepts</span>
-      
-      <span class="belt-count" id="count-brown">0 / 10</span>
-    </div>
-    <div class="st-track"><div class="st-fill" id="bar-brown"></div></div>
-    <div class="tech-grid" id="grid-brown"></div>
-  
-  </div>
-
-  <!-- ===== BLACK BELT (GATED) ===== -->
-  <div class="belt-section" id="section-black" style="display:none">
-    <div class="belt-header">
-      <span class="belt-badge badge-black">⬛ Black Belt</span>
-      <span class="belt-title">Mastery</span>
-      
-      <span class="belt-count" id="count-black">0 / 10</span>
-    </div>
-    <div class="st-track"><div class="st-fill" id="bar-black"></div></div>
-    <div class="tech-grid" id="grid-black"></div>
-  
-  </div>
-
-  <div style="background:#f5f5f7;border:1px solid #3b2d6e;border-radius:14px;padding:24px;margin-top:40px;text-align:center">
-    <h3 class="app-cta-title">📱 Track This <strong>Technique</strong> in BJJ App</h3>
-    <p class="app-cta-desc">Log your sessions, save techniques, and keep your training streak alive. Free.</p>
-    
-  </div>
-
-  <section class="wc-section-divider">
-  <h2 style="color:#1d1d1f;font-size:1.2rem;font-weight:800;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.08)">Common Mistakes in Skill Tree</h2>
-  
-  <div style="margin-bottom:16px;padding:14px 16px;background:#f5f5f7;border-left:3px solid #dc2626;border-radius:0 8px 8px 0">
-    <h2 class="wc-card-warn-title">Rushing the Setup</h2>
-    <p class="wc-muted">Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>
-  </div>
-  <div style="margin-bottom:16px;padding:14px 16px;background:#f5f5f7;border-left:3px solid #dc2626;border-radius:0 8px 8px 0">
-    <h2 class="wc-card-warn-title">Using Strength Over Technique</h2>
-    <p class="wc-muted">Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>
-  </div>
-  <div style="margin-bottom:16px;padding:14px 16px;background:#f5f5f7;border-left:3px solid #dc2626;border-radius:0 8px 8px 0">
-    <h3 class="wc-card-warn-title">Skipping <strong>Drilling</strong></h3>
-    <p class="wc-muted">Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>
-  </div>
-  <div style="margin-bottom:16px;padding:14px 16px;background:#f5f5f7;border-left:3px solid #dc2626;border-radius:0 8px 8px 0">
-    <h2 class="wc-card-warn-title">Ignoring Defensive Reactions</h2>
-    <p class="wc-muted">Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>
-  </div>
-</section>
-<section class="wc-section-divider">
-  <h2 style="color:#1d1d1f;font-size:1.2rem;font-weight:800;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.08)">Training Tips for Skill Tree</h2>
-  
-  <div style="margin-bottom:16px;padding:14px 16px;background:#f5f5f7;border-left:3px solid #16a34a;border-radius:0 8px 8px 0">
-    <h3 class="wc-card-tip-title">Shadow Drill at Full Speed</h3>
-    <p class="wc-muted">Perform the technique slowly, then progressively increase to competition speed while maintaining crisp mechanics. Video yourself to catch form breakdowns.</p>
-  </div>
-  <div style="margin-bottom:16px;padding:14px 16px;background:#f5f5f7;border-left:3px solid #16a34a;border-radius:0 8px 8px 0">
-    <h3 class="wc-card-tip-title">Use a Skilled Partner</h3>
-    <p class="wc-muted">Training with a partner who can give realistic resistance and honest feedback accelerates technical development more than repetitions with a passive uke.</p>
-  </div>
-  <div style="margin-bottom:16px;padding:14px 16px;background:#f5f5f7;border-left:3px solid #16a34a;border-radius:0 8px 8px 0">
-    <h3 class="wc-card-tip-title">Isolate Weak Phases</h3>
-    <p class="wc-muted">Break the technique into phases and identify which phase breaks down under pressure. Spend disproportionate drilling time on that specific phase.</p>
-  </div>
-  <div style="margin-bottom:16px;padding:14px 16px;background:#f5f5f7;border-left:3px solid #16a34a;border-radius:0 8px 8px 0">
-    <h3 class="wc-card-tip-title">Compete in Tournaments</h3>
-    <p class="wc-muted">Competition reveals real weaknesses that controlled training obscures. Even white belts benefit from early competitive experience.</p>
-  </div>
-</section>
-<section class="wc-section-divider">
-  <h2 style="color:#1d1d1f;font-size:1.2rem;font-weight:800;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.08)">Learning Progression for Skill Tree</h2>
-  <ol style="padding-left:20px;margin:0"><li class="wc-muted-mb8">Start with controlled drilling of the core mechanics at 30% resistance.</li><li class="wc-muted-mb8">Progress to positional <strong>sparring</strong>: your partner starts in the relevant position and you practice Skill Tree with moderate resistance.</li><li class="wc-muted-mb8">Integrate into flow rolling — actively hunt for Skill Tree opportunities without forcing.</li><li class="wc-muted-mb8">Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li class="wc-muted-mb8">Record and review footage to identify timing gaps and mechanical errors.</li></ol>
-</section>
-<section id="faq" class="wc-section-divider">
-  <h2 style="color:#1d1d1f;font-size:1.2rem;font-weight:800;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.08)">Frequently Asked Questions</h2>
-  
-  <div class="faq-item" class="wc-card-info">
-    <h3 class="wc-card-info-title">How long does it take to learn Skill Tree?</h3>
-    <p class="wc-muted">Most practitioners develop functional competency with Skill Tree within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years.</p>
-  </div>
-  <div class="faq-item" class="wc-card-info">
-    <h3 class="wc-card-info-title">Is Skill Tree effective for beginners?</h3>
-    <p class="wc-muted">Yes. Skill Tree is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries.</p>
-  </div>
-  <div class="faq-item" class="wc-card-info">
-    <h3 class="wc-card-info-title">How often should I drill Skill Tree?</h3>
-    <p class="wc-muted">3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume.</p>
-  </div>
-  <div class="faq-item" class="wc-card-info">
-    <h3 class="wc-card-info-title">What positions connect to Skill Tree?</h3>
-    <p class="wc-muted">BJJ is a linked system. Skill Tree flows naturally to and from related positions. Study transitions in both directions to build a complete positional game.</p>
-  </div>
-</section>
-
-</div>
-
-<!-- Email Modal -->
-<div class="modal-overlay" id="modal">
-  <div class="modal">
-    <button type="button" class="modal-close" onclick="closeModal()">✕</button>
-    <div id="modal-form">
-      <div style="font-size:2rem;margin-bottom:12px">🥋</div>
-<h2>Unlock Purple Belt +</h2>
-      <p>Get instant access to advanced techniques — heel hooks, berimbolo, inversions & more. Plus weekly BJJ tips in your inbox.</p>
-      <input class="modal-input" type="email" id="modal-email" placeholder="your@email.com" autocomplete="email">
-      <button type="button" class="modal-submit" onclick="handleSubscribe()">🔓 Unlock & Subscribe</button>
-      <span class="modal-skip" onclick="unlockAdvanced('skip')">Skip, just unlock for now →</span>
-    </div>
-    <div class="modal-success" id="modal-success">
-      <div style="font-size:2.5rem;margin-bottom:12px">✅</div>
-      <h2>You're In!</h2>
-      <p style="color:var(--muted)">Advanced techniques are now unlocked. Check your inbox for the confirmation email.</p>
-    </div>
-  </div>
-</div>
-
-<script>
-// ===== DATA =====
-const WIKI = "https://wiki.bjj-app.net/en/";
-
-const BELTS = {
-  white: {
-    label: "White Belt", total: 15,
-    techs: [
-      {slug:"rear-naked-choke",   name:"Rear Naked Choke",   cat:"Choke"},
-      {slug:"armbar",             name:"Armbar",             cat:"Joint Lock"},
-      {slug:"americana",          name:"Americana",          cat:"Joint Lock"},
-      {slug:"triangle-choke",     name:"Triangle Choke",     cat:"Choke"},
-      {slug:"guillotine-choke",   name:"Guillotine Choke",   cat:"Choke"},
-      {slug:"closed-guard",       name:"Closed Guard",       cat:"Guard"},
-      {slug:"mount",              name:"Mount",              cat:"Position"},
-      {slug:"side-control",       name:"Side Control",       cat:"Position"},
-      {slug:"shrimp-escape",      name:"Shrimp Escape",      cat:"Escape"},
-      {slug:"hip-escape",         name:"Hip Escape",         cat:"Defense"},
-      {slug:"guard-pass",         name:"Guard Pass",         cat:"Passing"},
-      {slug:"scissor-sweep",      name:"Scissor Sweep",      cat:"Sweep"},
-      {slug:"hip-bump-sweep",     name:"Hip Bump Sweep",     cat:"Sweep"},
-      {slug:"double-leg-takedown",name:"Double Leg Takedown",cat:"Takedown"},
-      {slug:"sprawl",             name:"Sprawl",             cat:"Defense"},
-    ]
-  },
-  blue: {
-    label: "Blue Belt", total: 20,
-    techs: [
-      {slug:"kimura",             name:"Kimura",             cat:"Joint Lock"},
-      {slug:"omoplata",           name:"Omoplata",           cat:"Joint Lock"},
-      {slug:"half-guard",         name:"Half Guard",         cat:"Guard"},
-      {slug:"butterfly-guard",    name:"Butterfly Guard",    cat:"Guard"},
-      {slug:"back-mount",         name:"Back Mount",         cat:"Position"},
-      {slug:"bow-and-arrow-choke",name:"Bow & Arrow Choke",  cat:"Choke"},
-      {slug:"darce-choke",        name:"D'Arce Choke",       cat:"Choke"},
-      {slug:"anaconda-choke",     name:"Anaconda Choke",     cat:"Choke"},
-      {slug:"arm-triangle-choke", name:"Arm Triangle",       cat:"Choke"},
-      {slug:"arm-drag",           name:"Arm Drag",           cat:"Transition"},
-      {slug:"backtake",           name:"Back Take",          cat:"Transition"},
-      {slug:"torreando-pass",     name:"Torreando Pass",     cat:"Passing"},
-      {slug:"knee-slice-pass",    name:"Knee Slice Pass",    cat:"Passing"},
-      {slug:"tripod-sweep",       name:"Tripod Sweep",       cat:"Sweep"},
-      {slug:"elevator-sweep",     name:"Elevator Sweep",     cat:"Sweep"},
-      {slug:"single-leg-takedown",name:"Single Leg Takedown",cat:"Takedown"},
-      {slug:"ankle-lock",         name:"Ankle Lock",         cat:"Leg Lock"},
-      {slug:"toe-hold",           name:"Toe Hold",           cat:"Leg Lock"},
-      {slug:"ezekiel-choke",      name:"Ezekiel Choke",      cat:"Choke"},
-      {slug:"knee-on-belly",      name:"Knee on Belly",      cat:"Position"},
-    ]
-  },
-  purple: {
-    label: "Purple Belt", total: 15,
-    techs: [
-      {slug:"heel-hook",          name:"Heel Hook",          cat:"Leg Lock"},
-      {slug:"inside-heel-hook",   name:"Inside Heel Hook",   cat:"Leg Lock"},
-      {slug:"outside-heel-hook",  name:"Outside Heel Hook",  cat:"Leg Lock"},
-      {slug:"berimbolo",          name:"Berimbolo",          cat:"Guard"},
-      {slug:"rubber-guard",       name:"Rubber Guard",       cat:"Guard"},
-      {slug:"x-guard",            name:"X-Guard",            cat:"Guard"},
-      {slug:"worm-guard",         name:"Worm Guard",         cat:"Guard"},
-      {slug:"de-la-riva-guard",   name:"De La Riva Guard",   cat:"Guard"},
-      {slug:"50-50-guard",        name:"50/50 Guard",        cat:"Guard"},
-      {slug:"lasso-guard",        name:"Lasso Guard",        cat:"Guard"},
-      {slug:"north-south-choke",  name:"North-South Choke",  cat:"Choke"},
-      {slug:"knee-bar",           name:"Knee Bar",           cat:"Leg Lock"},
-      {slug:"calf-slicer",        name:"Calf Slicer",        cat:"Leg Lock"},
-      {slug:"deep-half-guard",    name:"Deep Half Guard",    cat:"Guard"},
-      {slug:"leg-drag-pass",      name:"Leg Drag Pass",      cat:"Passing"},
-    ]
-  },
-  brown: {
-    label: "Brown Belt", total: 10,
-    techs: [
-      {slug:"reverse-de-la-riva", name:"Reverse De La Riva", cat:"Guard"},
-      {slug:"granby-roll",        name:"Granby Roll",        cat:"Transition"},
-      {slug:"baseball-choke",     name:"Baseball Choke",     cat:"Choke"},
-      {slug:"body-triangle",      name:"Body Triangle",      cat:"Position"},
-      {slug:"loop-choke",         name:"Loop Choke",         cat:"Choke"},
-      {slug:"z-guard",            name:"Z-Guard",            cat:"Guard"},
-      {slug:"double-under-pass",  name:"Double Under Pass",  cat:"Passing"},
-      {slug:"overhead-sweep",     name:"Overhead Sweep",     cat:"Sweep"},
-      {slug:"wrist-lock",         name:"Wrist Lock",         cat:"Joint Lock"},
-      {slug:"seat-belt-control",  name:"Seat Belt Control",  cat:"Position"},
-    ]
-  },
-  black: {
-    label: "Black Belt", total: 10,
-    techs: [
-      {slug:"estima-lock",        name:"Estima Lock",        cat:"Leg Lock"},
-      {slug:"monoplata",          name:"Monoplata",          cat:"Joint Lock"},
-      {slug:"straight-armbar",    name:"Straight Armbar",    cat:"Joint Lock"},
-      {slug:"clock-choke",        name:"Clock Choke",        cat:"Choke"},
-      {slug:"lapel-choke",        name:"Lapel Choke",        cat:"Choke"},
-      {slug:"x-guard-sweep",      name:"X-Guard Sweep",      cat:"Sweep"},
-      {slug:"pendulum-sweep",     name:"Pendulum Sweep",     cat:"Sweep"},
-      {slug:"balloon-sweep",      name:"Balloon Sweep",      cat:"Sweep"},
-      {slug:"sickle-sweep",       name:"Sickle Sweep",       cat:"Sweep"},
-      {slug:"flower-sweep",       name:"Flower Sweep",       cat:"Sweep"},
-    ]
-  }
-};
-
-const STORAGE_KEY = "bjj_skill_tree_v2";
-const UNLOCK_KEY  = "bjj_skill_tree_unlocked";
-
-// ===== STATE =====
-function getProgress() {
-  try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; }
-  catch(e) { return {}; }
-}
-function saveProgress(p) { localStorage.setItem(STORAGE_KEY, JSON.stringify(p)); }
-function isUnlocked() { return localStorage.getItem(UNLOCK_KEY) === "1"; }
-function setUnlocked() { localStorage.setItem(UNLOCK_KEY, "1"); }
-
-// ===== RENDER =====
-function renderBelt(belt) {
-  const data  = BELTS[belt];
-  const prog  = getProgress();
-  const grid  = document.getElementById("grid-" + belt);
-  const bar   = document.getElementById("bar-" + belt);
-  const count = document.getElementById("count-" + belt);
-  if (!grid) return;
-
-  const locked = (belt === "purple" || belt === "brown" || belt === "black") && !isUnlocked();
-
-  grid.innerHTML = data.techs.map(t => {
-    const done = !!prog[t.slug];
-    const lockedClass = locked ? " locked" : "";
-    const learnedClass = done && !locked ? " learned" : "";
-    return `
-      <div class="tech-card${learnedClass}${lockedClass}" id="card-${t.slug}"
-           onclick="${locked ? '' : `toggleTech('${t.slug}')`}">
-        <div class="check-circle"><span class="check-icon">✓</span></div>
-        <div class="tech-info">
-          <div class="tech-name">${t.name}</div>
-          <div class="tech-cat">${t.cat}</div>
-          ${locked ? '' : `<a class="tech-link" href="${WIKI}${t.slug}.html" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">View technique →</a>`}
-        </div>
-        ${locked ? '<span class="lock-icon">🔒</span>' : ''}
-      </div>`;
-  }).join("");
-
-  if (locked) {
-    if (count) count.textContent = "🔒 Locked";
-    if (bar) bar.style.width = "0%";
-    return;
-  }
-
-  const learned = data.techs.filter(t => prog[t.slug]).length;
-  const pct = Math.round(learned / data.techs.length * 100);
-  if (bar) bar.style.width = pct + "%";
-  if (count) count.textContent = `${learned} / ${data.techs.length}`;
-}
-
-function renderAll() {
-  Object.keys(BELTS).forEach(renderBelt);
-  updateOverall();
-
-  // Show/hide gated sections
-  const unlocked = isUnlocked();
-  ["brown","black"].forEach(b => {
-    const sec = document.getElementById("section-" + b);
-    if (sec) sec.style.display = unlocked ? "" : "none";
-  });
-  if (unlocked) {
-    const gate = document.getElementById("purple-gate");
-    const gridPurple = document.getElementById("grid-purple");
-    const countPurple = document.getElementById("count-purple");
-    if (gate) gate.style.display = "none";
-    if (gridPurple) gridPurple.style.display = "";
-    // Re-render count
-    const prog = getProgress();
-    const purpleLearned = BELTS.purple.techs.filter(t => prog[t.slug]).length;
-    const pct = Math.round(purpleLearned / BELTS.purple.techs.length * 100);
-    const bar = document.getElementById("bar-purple");
-    if (bar) bar.style.width = pct + "%";
-    if (countPurple) countPurple.textContent = `${purpleLearned} / ${BELTS.purple.techs.length}`;
-  }
-}
-
-function updateOverall() {
-  const prog = getProgress();
-  const allTechs = Object.values(BELTS).flatMap(b => b.techs);
-  const learned = allTechs.filter(t => prog[t.slug]).length;
-  const total = allTechs.length;
-  const bar = document.getElementById("overall-bar");
-  const countEl = document.getElementById("overall-count");
-  if (bar) bar.style.width = Math.round(learned/total*100) + "%";
-  if (countEl) countEl.textContent = `${learned} / ${total}`;
-}
-
-// ===== TOGGLE =====
-function toggleTech(slug) {
-  const prog = getProgress();
-  prog[slug] = !prog[slug];
-  if (!prog[slug]) delete prog[slug];
-  saveProgress(prog);
-
-  // Find which belt
-  for (const belt of Object.keys(BELTS)) {
-    if (BELTS[belt].techs.find(t => t.slug === slug)) {
-      renderBelt(belt);
-      break;
-    }
-  }
-  updateOverall();
-
-  // Analytics
-  if (window.gtag) gtag('event', prog[slug] === undefined ? 'technique_unchecked' : 'technique_checked', {technique: slug});
-}
-
-function resetProgress() {
-  if (!confirm("Reset all progress?")) return;
-  localStorage.removeItem(STORAGE_KEY);
-  renderAll();
-}
-
-// ===== MODAL =====
-function openModal() {
-  document.getElementById("modal").classList.add("active");
-  document.getElementById("modal-email").focus();
-}
-function closeModal() {
-  document.getElementById("modal").classList.remove("active");
-}
-document.getElementById("modal").addEventListener("click", function(e) {
-  if (e.target === this) closeModal();
-});
-
-function handleSubscribe() {
-  const email = document.getElementById("modal-email").value.trim();
-  if (!email || !email.includes("@")) {
-    document.getElementById("modal-email").style.borderColor = "#ef4444";
-    return;
-  }
-  
-  // Why: 以前の登録先（存在しないドメイン）にメールアドレスを送っていて、しかも変数名の誤りでスクリプト全体が動いていなかった。
-  // 送り先はないので外し、入力後に上級の技を開く動きだけ残す
-
-  // Show success & unlock
-  document.getElementById("modal-form").style.display = "none";
-  document.getElementById("modal-success").style.display = "block";
-
-  // Analytics
-  if (window.gtag) gtag('event', 'skill_tree_subscribe', {email_domain: email.split('@')[1]});
-
-  setTimeout(() => {
-    unlockAdvanced("subscribed");
-    closeModal();
-  }, 2000);
-}
-
-function unlockAdvanced(method) {
-  setUnlocked();
-  closeModal();
-  renderAll();
-  if (window.gtag) gtag('event', 'skill_tree_unlock', {method: method});
-  // Smooth scroll to purple section
-  setTimeout(() => {
-    const sec = document.getElementById("section-purple");
-    if (sec) sec.scrollIntoView({behavior:"smooth", block:"start"});
-  }, 300);
-}
-
-// Enter key on modal
-document.getElementById("modal-email").addEventListener("keydown", function(e) {
-  if (e.key === "Enter") handleSubscribe();
-});
-
-// ===== INIT =====
-renderAll();
-</script>
-
-    <p style="margin:0;color:#1d1d1f;font-size:.95rem">Level up your BJJ Skill Tree — Track Your Progress from White to Black Belt.</p>
-  
-</div>
-
 <script>
 (function(){
-  if(localStorage.getItem('cta_dismissed')) return;
-  var el=(document.getElementById('float-cta')||{style:{}});
-  var shown=false;
-  function show(){if(!shown){shown=true;el.style.display='block';}}
-  setTimeout(show,30000);
-  window.addEventListener('scroll',function(){if((window.scrollY/(document.body.scrollHeight-window.innerHeight))>.5)show();},{passive:true});
-})();
-</script>
-
-<script>
-(function(){
-  if(window.innerWidth<1200)return;
-  var hs=document.querySelectorAll('.container h2');
-  if(hs.length<2)return;
-  // assign IDs
-  hs.forEach(function(h,i){if(!h.id)h.id='hs'+i;});
-  // build sidebar
-  var sb=document.createElement('nav');
-  sb.className='wiki-sidebar';
-  var logo=document.createElement('div');
-  logo.className='wiki-sidebar-logo';
-  logo.innerHTML='BJJ<span>Wiki</span>';
-  sb.appendChild(logo);
-  var ttl=document.createElement('div');
-  ttl.className='wiki-sidebar-title';
-  ttl.textContent='On This Page';
-  sb.appendChild(ttl);
-  var links=[];
-  hs.forEach(function(h){
-    var a=document.createElement('a');
-    a.className='wiki-toc-link';
-    a.href='#'+h.id;
-    a.textContent=h.textContent.replace(/^[\s\u200b]+/,'');
-    sb.appendChild(a);
-    links.push(a);
-  });
-  document.body.appendChild(sb);
-  // IntersectionObserver
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){
-          links.forEach(function(l){l.classList.remove('active');});
-          var al=sb.querySelector('a[href="#'+e.target.id+'"]');
-          if(al)al.classList.add('active');
-        }
-      });
-    },{rootMargin:'-15% 0px -75% 0px'});
-    hs.forEach(function(h){io.observe(h);});
+  var KEY="bjj_skill_tree_v2";
+  function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
+  function save(p){try{localStorage.setItem(KEY,JSON.stringify(p))}catch(e){}}
+  var boxes=document.querySelectorAll('.v2-st input[type=checkbox]');
+  function paint(){
+    var p=load(),all=0;
+    boxes.forEach(function(b){b.checked=!!p[b.dataset.slug];if(b.checked)all++;});
+    document.querySelectorAll('.v2-st').forEach(function(ul){
+      var n=ul.querySelectorAll('input:checked').length;
+      var c=document.getElementById('st-'+ul.dataset.belt);
+      if(c)c.textContent=n+' / '+ul.querySelectorAll('input').length;
+    });
+    var t=document.getElementById('st-count');if(t)t.textContent=all;
   }
+  boxes.forEach(function(b){b.addEventListener('change',function(){
+    var p=load();if(b.checked)p[b.dataset.slug]=true;else delete p[b.dataset.slug];save(p);paint();
+    if(window.gtag)gtag('event',b.checked?'technique_checked':'technique_unchecked',{technique:b.dataset.slug});
+  });});
+  var r=document.getElementById('st-reset');
+  if(r)r.addEventListener('click',function(){if(confirm(r.dataset.confirm)){save({});paint();}});
+  paint();
 })();
 </script>
-
-<div class="cta-banner"><a href="https://bjj-app.net/login?ref=wiki&page=skill-tree">🥋 Track your BJJ training for free — Try BJJ App →</a></div>
-
-  <div class="yt-wrap">
-    <h2 class="yt-label">Related Video</h2>
-    <div class="yt-frame-wrap">
-      <iframe
-        src="https://www.youtube.com/embed/h213m5v8rvg?rel=0&modestbranding=1"
-        width="560"
-        height="315"
-        title="BJJ technique tutorial"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen
-        loading="lazy">
-      </iframe>
-    </div>
-  </div>
-  <div class="share-bar">
-<span style="color:var(--muted);font-size:.85rem">Share:</span>
-<a href="https://twitter.com/intent/tweet?url=https://wiki.bjj-app.net/en/skill-tree.html&text=BJJ Skill Tree — Track Your Progress from White to Black Belt | BJJ Wiki" target="_blank" rel="noopener noreferrer">𝕏 Post</a>
-<a href="https://www.reddit.com/submit?url=https://wiki.bjj-app.net/en/skill-tree.html&title=BJJ Skill Tree — Track Your Progress from White to Black <strong>Belt</strong> | BJJ Wiki" target="_blank" rel="noopener noreferrer">Reddit</a>
-</div>
-<div class="beehiiv-wrap"><h2>📬 Free BJJ Newsletter</h2>
-<p>Get the free BJJ White Belt Guide plus technique breakdowns, training tips &amp; exclusive content every week. No spam. Unsubscribe anytime.</p>
-<a class="beehiiv-btn" href="https://bjj-wiki.beehiiv.com/subscribe" target="_blank" rel="noopener noreferrer">Get Free Access →</a></div>
-<section class="faq-section">
-  <h2>More Questions</h2>
-    <details><summary>What is the BJJ Skill Tree and why is it important?</summary><p>The BJJ Skill Tree is a conceptual framework that breaks down Brazilian Jiu-Jitsu into interconnected techniques and positions. It helps practitioners understand how different skills build upon each other, allowing for more strategic learning and a deeper understanding of the art.</p></details>
-    <details><summary>How can I use the BJJ Skill Tree to improve my game?</summary><p>To effectively use the Skill Tree, identify your weak areas and focus on the foundational techniques that support them. Prioritize mastering the core branches before branching out into more complex variations, ensuring a solid understanding of each element.</p></details>
-    <details><summary>Is the BJJ Skill Tree a rigid system or can it be adapted?</summary><p>The BJJ Skill Tree is a flexible model, not a rigid dogma. While it provides a logical progression, individual learning styles and body types may necessitate slight adaptations. The key is to understand the principles of interconnectedness and build a game that suits you.</p></details>
-</section>
-<section style="background:var(--card,#f5f5f7);border-top:1px solid var(--border,rgba(255,255,255,0.10));padding:32px 0;margin-top:32px">
-  <h2 style="color:var(--text,#1d1d1f);font-size:1.3rem;margin-bottom:20px">Common BJJ Problems & FAQ</h2>
-  <div class="faq" style="background:var(--card,#f5f5f7);border:1px solid var(--border,rgba(255,255,255,0.10));border-radius:12px;padding:20px;margin-bottom:16px"><div class="faq-q" style="font-weight:700;color:var(--accent,#7c3aed);margin-bottom:8px">Q: As a complete beginner in BJJ, I'm struggling to understand the concept of the 'BJJ Skill Tree' and how different techniques connect, can you explain what it is and why it's important for my learning progression?</div><p style="color:#1d1d1f;margin:0">The 'BJJ Skill Tree' is a conceptual framework where foundational techniques like the hip escape and shrimp are the roots, branching out to more complex positions and submissions. Mastering these fundamental movements allows you to efficiently generate power and control, creating the necessary biomechanical leverage for subsequent techniques to be effective.</p></div>
-  <div class="faq" style="background:var(--card,#f5f5f7);border:1px solid var(--border,rgba(255,255,255,0.10));border-radius:12px;padding:20px;margin-bottom:16px"><div class="faq-q" style="font-weight:700;color:var(--accent,#7c3aed);margin-bottom:8px">Q: When I try to execute a guard pass from the 'BJJ Skill Tree', I feel like I'm just muscling my way through and getting stuck, what are the key biomechanical principles I should focus on to improve my guard passing?</div><p style="color:#1d1d1f;margin:0">Effective guard passing relies on breaking your opponent's base and posture through precise weight distribution and leverage, not brute strength. Focus on driving your hips into their hips to off-balance them, using your shoulder to apply pressure to their chest or shoulder to control their upper body, and keeping your base low and stable to prevent them from re-guarding.</p></div>
-  <div class="faq" style="background:var(--card,#f5f5f7);border:1px solid var(--border,rgba(255,255,255,0.10));border-radius:12px;padding:20px;margin-bottom:16px"><div class="faq-q" style="font-weight:700;color:var(--accent,#7c3aed);margin-bottom:8px">Q: I'm finding it difficult to maintain a dominant position like side control in BJJ, and my opponent seems to escape easily; what are the biomechanical adjustments I need to make to solidify my control according to the 'BJJ Skill Tree' principles?</div><p style="color:#1d1d1f;margin:0">To solidify side control, you need to create a strong, stable base by driving your weight through your opponent's sternum and hips, not just resting on them. Utilize your shoulder and chest to pin their far shoulder and hip, respectively, while keeping your hips low and tight to their body to prevent them from creating space and bridging effectively.</p></div>
-</section>
-
-<!-- z243-bottom-cta --><div class="z243-bottom-cta wb-cta"><div>See your training as a heatmap</div><div>Map weak positions. Track technique mastery. Free forever.</div><a href="https://bjj-app.net/login?ref=wiki&page=bottom" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'bottom',lang:'en'})">Open BJJ App — Free →</a></div>
 </main>
 <footer>
     <p>BJJ Wiki — The free BJJ technique encyclopedia</p>

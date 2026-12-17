@@ -541,3 +541,19 @@ a{color:var(--accent)}
 #main .v2-az-jump{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 32px;font-size:15px}
 #main .v2-az-jump a{min-width:24px;padding:6px 0;text-align:center}
 @media(max-width:600px){#main .v2-hub{columns:1}}
+/* 技の地図（build_tools.py）: 帯ごとのチェック一覧。チェックはブラウザの中だけに残る */
+#main .v2-st-total{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin:0 0 8px;font-size:17px;color:var(--text)}
+#main .v2-st-total #st-count{font-weight:600}
+#main .v2-st-reset{background:none;border:0;padding:6px 0;color:var(--accent);font:inherit;font-size:15px;cursor:pointer}
+#main .v2-st-n{margin-left:8px;font-size:14px;font-weight:400;color:var(--muted)}
+#main .v2-st{list-style:none;padding:0;margin:0 0 40px;columns:2;column-gap:40px}
+#main .v2-st li{display:flex;align-items:center;gap:12px;break-inside:avoid;margin:0;padding:8px 0;border-top:1px solid var(--border)}
+#main .v2-st input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--accent);cursor:pointer}
+#main .v2-st a{color:var(--text);font-size:17px}
+#main .v2-st a:hover{color:var(--accent)}
+@media(max-width:600px){#main .v2-st{columns:1}}
+/* シミュレーターの有料版の案内。地の色に合わせる */
+#main .v2-sim-unlock{margin-top:32px;padding:24px;border:1px solid var(--border);border-radius:14px;text-align:center}
+#main .v2-sim-unlock-title{font-weight:600;color:var(--text);font-size:17px;margin-bottom:6px}
+#main .v2-sim-unlock-body{font-size:15px;color:var(--muted);margin-bottom:16px}
+#main .v2-sim-unlock-btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 24px;border-radius:980px;font-weight:600}

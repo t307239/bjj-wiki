@@ -147,15 +147,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div id="read-progress" class="progress-bar"></div>
 
 <div class="hero">
-  <div class="hero-badge">🎮 Interactive</div>
   <div class="breadcrumb"><a href="index.html">BJJ Wiki</a> › Sparring Simulator</div>
   <h1>BJJ <span>Sparring</span> Simulator</h1>
 
-<div class="difficulty-bar">
-  <span class="belt belt-purple">🥋 Purple</span>
-  <span class="stars">★★★☆☆</span>
-  <span class="diff-label">Intermediate</span>
-</div>
 
   <p>Face real match scenarios and choose your <strong>technique</strong>. Every decision has consequences — just like the mat.</p>
 <div class="inline-cta">
@@ -218,10 +212,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- Final screen -->
   <div class="final-screen" id="final-screen" style="display:none">
     <div style="font-size:4rem">🏆</div>
-      <div id="toc" class="toc">
-    <div class="toc-title">Contents</div>
-    <ul class="toc-list" id="toc-list"></ul>
-  </div>
 <h2>Training Session Complete!</h2>
     <div id="belt-earned"></div>
     <div class="score-grid">
@@ -235,10 +225,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a class="btn-share" id="final-share" href="#" target="_blank" rel="noopener noreferrer">Share Result 𝕏</a>
       <a class="btn-next" href="skill-tree.html" style="text-decoration:none;display:inline-block">🌳 Skill Tree</a>
     </div>
-    <div class="sim-unlock" style="margin-top:1.5rem;padding:1.25rem;border:2px solid #eab308;border-radius:14px;background:#f5f5f7;text-align:center">
-      <div style="font-weight:700;color:#fde68a;font-size:1.05rem;margin-bottom:.35rem">🔒 3 more scenarios: back control, mount escape, takedowns</div>
-      <div style="font-size:.9rem;color:#1d1d1f;margin-bottom:1rem">Unlock every scenario with BJJ App Pro.</div>
-      <a href="https://bjj-app.net/simulator?ref=wiki_sim" style="display:inline-block;background:#eab308;color:#1d1d1f;padding:12px 26px;border-radius:10px;text-decoration:none;font-weight:700" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'sim_unlock',lang:'en'})">Unlock all scenarios →</a>
+    <div class="sim-unlock v2-sim-unlock">
+      <div class="v2-sim-unlock-title">🔒 3 more scenarios: back control, mount escape, takedowns</div>
+      <div class="v2-sim-unlock-body">Unlock every scenario with BJJ App Pro.</div>
+      <a href="https://bjj-app.net/simulator?ref=wiki_sim" class="v2-sim-unlock-btn" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'sim_unlock',lang:'en'})">Unlock all scenarios →</a>
     </div>
 
     
@@ -259,8 +249,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>Yes, completely free. No login required. Works on mobile and desktop.</p>
     </details>
   </div>
-
-  <p style="margin:0 0 16px;color:#1d1d1f;font-size:.9rem">Training tips, new technique breakdowns, and competition insights — weekly, free.</p>
   
 </div>
 
