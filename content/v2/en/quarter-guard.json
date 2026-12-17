@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Quarter Guard in BJJ: Recover It or Pass Through It",
+  "description": "Quarter guard is the moment when a half guard is almost passed. How the top player clears the last hook and how the bottom player gets their guard back.",
+  "h1": "Quarter Guard",
+  "lede": "Quarter guard is the moment when a half guard is almost passed and the bottom player holds on with only a foot hook. The bottom player must get their guard back fast, while the top player wants to clear the foot and finish the pass.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "The top player has freed most of their leg and their hips are past your knees. You still hold their foot or ankle with one hook, so the pass is not finished yet.",
+        "Their chest and hips are usually on you, which makes quarter guard a weak spot for the bottom player. Many half guard passes go through it just before the top player reaches side control or mount."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "For the person passing, the job is to finish what you started. Keep your chest heavy, control the head with a crossface and block their near arm so they cannot turn in.",
+        "Then clear the last hook. Kick the foot free, step over it with your free leg, or keep driving your knee across in a [knee slice](knee-slice-pass) until the foot comes loose. Settle into [side control](side-control) right away."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "For the bottom player, act before they settle. Frame on their hip or neck, turn onto your side and [hip escape](hip-escape) away to make space.",
+        "Use that space to bring your knee back inside and recover [half guard](half-guard), or go under them into [deep half guard](deep-half-guard). If you cannot make space, fight for the [underhook](underhook) and come up on your side."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Once half guard is back, rebuild your frames and work for the underhook again. In rulesets that allow leg locks, the hook can lead into a leg entanglement, but heel hooks are restricted in many divisions, so check your ruleset.",
+        "From the top, if they recover half guard, go back to passing with crossface and underhook control rather than forcing the step-over."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is quarter guard the same as half guard?",
+      "a": "No. In half guard your legs trap their leg around the knee or thigh. In quarter guard you hold only the foot or ankle, so the pass is nearly done and you have much less control."
+    },
+    {
+      "q": "What should I do first in quarter guard?",
+      "a": "Make space and recover half guard. Sweeps and attacks come after you have a real guard again."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "deep-half-guard",
+    "knee-slice-pass",
+    "guard-retention"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Over-Under Pass: Step by Step BJJ Guide",
+  "description": "The over-under pass controls your opponent's legs with one arm under one leg and the other arm over the other leg. Step by step.",
+  "h1": "Over-Under Pass",
+  "lede": "The over-under pass controls your opponent's legs with one arm under one leg and the other arm over the other leg. You pin their hips with your head and shoulder, then walk around to side control.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "It works against open guard and half guard when you are close to their hips, for example after they block a [knee slice](knee-slice-pass). In the gi, your over arm grips the pants or belt at the hip. In no-gi, hold the thigh or the hip instead."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Drop your hips and slide your left arm under their right leg, so that leg rests on your left shoulder.",
+        "Wrap your right arm over their left thigh and grip the pants or belt at the hip, pinning that leg to the mat.",
+        "Put your head on their stomach and drive your shoulder forward, folding the underhooked leg toward their chest so their hips come off the mat.",
+        "Come up on your toes with your hips low and walk your feet around to your right, toward the side of your over arm.",
+        "Keep their hips pinned as you come around, then slide your chest onto theirs and settle into [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pushing with your arms while your hips stay high. Drive from your legs, or they push your head away and recover guard.",
+        "Loose grips with your head in the middle. Their free leg can go over your neck for a [triangle choke](triangle-choke).",
+        "Letting go of their hips while you walk around. They turn in and get a knee back in front of you."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they turn toward you and block with a knee, keep the arm under their leg and switch to the [stack pass](stack-pass), or let go of the pinned leg and pull it across for the [leg drag](leg-drag-pass). If both legs come loose, get your second arm under them and go to the [double under pass](double-under-pass). If they roll back over their shoulder, stay heavy on their hips instead of following them."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which side do I pass to in the over-under?",
+      "a": "Usually toward the side of your over arm. The underhooked leg stays folded on your shoulder while you walk around."
+    },
+    {
+      "q": "Does the over-under pass work in no-gi?",
+      "a": "Yes. Without pants or a belt to hold, grip the thigh or the hip, and keep the same head and shoulder pressure."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "pressure-pass",
+    "stack-pass",
+    "double-under-pass"
+  ]
+}

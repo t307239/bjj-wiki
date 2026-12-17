@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Crab Guard in BJJ: Back Takes and Leg Attacks",
+  "description": "The crab guard, often called the crab ride, is a position where you sit behind and to the side of your opponent's hips. How to use it and stop it.",
+  "h1": "Crab Guard",
+  "lede": "The crab guard, often called the crab ride, is a position where you sit behind and to the side of your opponent's hips with your legs hooked on theirs. From there you can go to the back or attack the legs.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "You sit or lie on your side next to one of their hips, turned toward their back. One leg hooks inside their near thigh and the other reaches across toward their far leg, so your legs steer their hips.",
+        "Your hands help from above, often around the waist or on the hips. The other person is usually sitting, kneeling or trying to stand, and has trouble turning to face you."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "If you are the one being ridden, the goal is to turn and face them with your hips low. Clear the near hook with your hands, keep your knees together and your heels close to your body.",
+        "Defending one danger tends to open the other. If you only protect your back, you can feed them a leg; if you only hide your legs, you can give up the back. Free the hook first, then turn in small steps."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Use the hooks to steer their hips. When they sit forward or turn away, follow them, take a [seat belt](seat-belt-control) and put your hooks in for the back.",
+        "When they turn toward you, their legs come close to yours, and you can move into a leg entanglement. Some players also roll under them to come out behind them, a move often called the tornado roll. It needs good timing and a safe roll over the shoulder, not the neck."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "From the crab you can go to [back control](back-mount), to leg entanglements such as [50/50 guard](50-50-guard), or to the truck, where you lock one of their legs between yours from behind. The truck leads to back takes, the [calf slicer](calf-slicer) and the [twister](twister). Many rulesets restrict calf slicers and spinal locks like the twister, so check yours."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the crab guard legal in competition?",
+      "a": "The position itself is allowed. Some attacks from it, such as the calf slicer and the twister, are restricted by belt, age or division in many rulesets, so check the rules of your event."
+    },
+    {
+      "q": "Is the crab guard a good position for beginners?",
+      "a": "It is an advanced position. Learn back control, the seat belt and basic leg entanglement defense first, then add the crab once those feel solid."
+    }
+  ],
+  "related": [
+    "backtake",
+    "seat-belt-control",
+    "bjj-leg-entanglement-fundamentals",
+    "calf-slicer"
+  ]
+}

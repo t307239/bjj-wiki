@@ -1,0 +1,52 @@
+{
+  "kind": "pass",
+  "title": "Folding Pass: Step by Step BJJ Guide",
+  "description": "The folding pass folds your opponent's knees toward their chest and pins them there with your weight. Step by step.",
+  "h1": "Folding Pass",
+  "lede": "The folding pass folds your opponent's knees toward their chest and pins them there with your weight, so their hips cannot turn and their legs cannot frame. Then you walk around their legs to side control.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use it against open guard when their knees are bent and close to their body, or when they lie flat to block another pass. Grip both knees or the pants at the knees. In no-gi, cup the backs of the knees or hold the shins.",
+        "The idea is close to the [stack pass](stack-pass), but you fold both legs together instead of lifting one leg onto your shoulder."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Grip both of their knees or pant legs and push their knees together.",
+        "Step in and drive their knees toward their chest, so their hips roll up off the mat.",
+        "Bring your chest down onto the backs of their legs and keep your hips low, so the fold stays tight.",
+        "Pick a side and walk your feet around their legs, keeping your weight on them.",
+        "Slide your chest from their legs onto their torso, get a cross-face and settle into [side control](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Folding with your arms only. Use your body weight and your legs, or they push you away and bring their feet back to your hips.",
+        "Letting the fold loosen while you walk around. Their hips come back down and they turn in to recover guard.",
+        "Driving too far forward over their head. They can roll back over their shoulder and get out."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they push their knees apart and get a foot on your hip, slide one arm under a leg and change to the [stack pass](stack-pass). If they turn their knees to one side, pin them there and finish with the [smash pass](smash-pass). If they recover half guard, flatten them with a cross-face and work your knee free."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the folding pass hard on my partner's neck?",
+      "a": "Folding puts weight on their upper back and neck. Apply it steadily instead of dropping your weight, and ease off when your partner taps or says stop."
+    }
+  ],
+  "related": [
+    "stack-pass",
+    "smash-pass",
+    "guard-pass",
+    "pressure-pass"
+  ]
+}

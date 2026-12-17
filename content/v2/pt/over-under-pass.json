@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Passagem over-under: passo a passo no jiu-jitsu",
+  "description": "A passagem over-under controla as pernas do adversário com um braço por baixo de uma perna e o outro por cima da outra perna. Passo a passo.",
+  "h1": "Passagem over-under",
+  "lede": "A passagem over-under controla as pernas do adversário com um braço por baixo de uma perna e o outro por cima da outra perna. Você prende o quadril dele com a cabeça e o ombro e depois dá a volta até os 100 quilos.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Ela funciona contra a guarda aberta e a meia-guarda quando você já está perto do quadril dele, por exemplo depois que ele bloqueia o [knee slice](knee-slice-pass). De kimono, o braço de cima segura a calça ou a faixa na altura do quadril. Sem kimono, segure a coxa ou o quadril."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Abaixe o quadril e passe o braço esquerdo por baixo da perna direita dele, deixando essa perna apoiada no seu ombro esquerdo.",
+        "Passe o braço direito por cima da coxa esquerda dele e segure a calça ou a faixa no quadril, prendendo essa perna no tatame.",
+        "Coloque a cabeça na barriga dele e empurre com o ombro, dobrando a perna de baixo em direção ao peito dele para que o quadril saia do tatame.",
+        "Fique na ponta dos pés com o quadril baixo e caminhe para a sua direita, para o lado do braço que está por cima.",
+        "Mantenha o quadril dele preso enquanto dá a volta, depois passe o peito para o peito dele e estabilize nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empurrar só com os braços e o quadril alto. Empurre com as pernas, senão ele afasta a sua cabeça e repõe a guarda.",
+        "Pegadas frouxas com a cabeça no meio. A perna livre dele pode passar por cima do seu pescoço para o [triângulo](triangle-choke).",
+        "Soltar o quadril dele enquanto dá a volta. Ele vira para você e coloca o joelho de volta na frente."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele virar para você e bloquear com o joelho, mantenha o braço por baixo da perna e troque para a [passagem empilhando](stack-pass), ou solte a perna presa e puxe para o lado no [leg drag](leg-drag-pass). Se as duas pernas ficarem soltas, passe o outro braço por baixo também e vá para a [double under](double-under-pass). Se ele rolar para trás por cima do ombro, fique pesado no quadril dele em vez de ir atrás."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Para que lado eu passo na over-under?",
+      "a": "Normalmente para o lado do braço que está por cima. A perna de baixo continua dobrada no seu ombro enquanto você dá a volta."
+    },
+    {
+      "q": "A over-under funciona sem kimono?",
+      "a": "Sim. Sem calça ou faixa para segurar, pegue a coxa ou o quadril e mantenha a mesma pressão com a cabeça e o ombro."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "pressure-pass",
+    "stack-pass",
+    "double-under-pass"
+  ]
+}

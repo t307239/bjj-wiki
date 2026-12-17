@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "BJJ Guard Work for MMA: What Changes With Strikes",
+  "description": "Guard work in MMA follows the same ideas as in BJJ, but strikes change the priorities. Stay safe first, then attack or get back up.",
+  "h1": "BJJ Guard Work for MMA",
+  "lede": "Guard work in MMA follows the same ideas as in BJJ, but strikes change the priorities. Stay safe first, then attack or get back up. A guard that works in sport BJJ often needs changes once your opponent can punch.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Your first job on the bottom is to avoid damage. Control their posture or keep them at a distance where strikes are weak.",
+        "Keep them close or keep them far. The middle distance, where they have room to punch, is the most dangerous.",
+        "Attack when their posture breaks. Chokes like the [triangle](triangle-choke) and the guillotine, and arm attacks, are common from guard.",
+        "Getting back to your feet is often the best result. Plan how you will stand up from each guard.",
+        "Use the cage or wall to help you stand, and stop them from using it to pin you."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "In [closed guard](closed-guard), pull them down and hold their head and arms so they cannot post up and strike. When they stand or posture up, switch to feet on their hips and make distance. From [half guard](half-guard), fight for the underhook and use it to come up to your knees or feet.",
+        "When you get space, stand up with the [technical stand-up](technical-standup) instead of turning your back. If a submission attempt fails, return to control or stand up rather than holding a long attack under strikes.",
+        "Train these rounds with gloves and light, controlled strikes, under a coach. Agree on the pace with your partner before you start."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Using a sport guard with no changes, such as lying flat with long sleeve grips while they strike freely.",
+        "Staying on your back with no plan. The referee may stand you up, and you lose time and rounds.",
+        "Holding a failed submission too long. Each second spent stuck is time they can strike."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which guards work best in MMA?",
+      "a": "Closed guard and half guard are the most common, because they control posture and give ways to stand up. Guards that depend on gi grips need changes in MMA."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "half-guard",
+    "technical-standup",
+    "rubber-guard"
+  ]
+}

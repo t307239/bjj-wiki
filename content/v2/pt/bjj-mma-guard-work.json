@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "Guarda do jiu-jitsu no MMA: o que muda com golpes",
+  "description": "O trabalho de guarda no MMA segue as mesmas ideias do jiu-jitsu, mas os golpes mudam as prioridades. Primeiro se proteja, depois ataque ou levante.",
+  "h1": "Trabalho de guarda para o MMA",
+  "lede": "O trabalho de guarda no MMA segue as mesmas ideias do jiu-jitsu, mas os golpes mudam as prioridades. Primeiro se proteja, depois ataque ou levante. Uma guarda que funciona no jiu-jitsu esportivo muitas vezes precisa de ajustes quando o adversário pode bater.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Sua primeira tarefa por baixo é não tomar dano. Controle a postura dele ou mantenha uma distância em que os golpes fiquem fracos.",
+        "Mantenha ele perto ou longe. A distância do meio, em que ele tem espaço para socar, é a mais perigosa.",
+        "Ataque quando a postura dele quebrar. Estrangulamentos como o [triângulo](triangle-choke) e a guilhotina, e ataques ao braço, são comuns da guarda.",
+        "Voltar a ficar de pé muitas vezes é o melhor resultado. Planeje como levantar de cada guarda.",
+        "Use a grade ou a parede para levantar e não deixe ele usar a grade para prender você."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Na [guarda fechada](closed-guard), puxe ele para baixo e segure a cabeça e os braços para ele não conseguir se apoiar e bater. Quando ele levantar ou subir a postura, mude para os pés no quadril dele e crie distância. Na [meia-guarda](half-guard), brigue pelo underhook e use-o para subir de joelhos ou ficar de pé.",
+        "Quando tiver espaço, levante com a [levantada técnica](technical-standup) em vez de dar as costas. Se uma finalização falhar, volte ao controle ou levante, em vez de insistir num ataque longo tomando golpes.",
+        "Treine esses rounds com luvas e golpes leves e controlados, com um professor. Combine o ritmo com o parceiro antes de começar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Usar a guarda esportiva sem ajustes, como ficar deitado com pegadas longas na manga enquanto ele bate à vontade.",
+        "Ficar de costas sem plano. O árbitro pode colocar a luta em pé, e você perde tempo e rounds.",
+        "Insistir numa finalização que falhou. Cada segundo preso é tempo para ele bater."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quais guardas funcionam melhor no MMA?",
+      "a": "A guarda fechada e a meia-guarda são as mais comuns, porque controlam a postura e dão caminhos para levantar. Guardas que dependem de pegadas no kimono precisam de ajustes no MMA."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "half-guard",
+    "technical-standup",
+    "rubber-guard"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "pass",
+  "title": "Passagem dobrando as pernas: passo a passo no jiu-jitsu",
+  "description": "Na passagem dobrando as pernas você dobra os joelhos do adversário em direção ao peito dele e prende ali com o seu peso.",
+  "h1": "Passagem dobrando as pernas (folding pass)",
+  "lede": "Na passagem dobrando as pernas você dobra os joelhos do adversário em direção ao peito dele e prende ali com o seu peso. Assim ele não consegue girar o quadril nem fazer frames com as pernas. Depois você dá a volta nas pernas dele até os 100 quilos.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Use contra a guarda aberta quando os joelhos dele estão dobrados e perto do corpo, ou quando ele fica deitado de costas para bloquear outra passagem. Segure os dois joelhos ou a calça na altura dos joelhos. Sem kimono, segure atrás dos joelhos ou as canelas.",
+        "A ideia é parecida com a [passagem empilhando](stack-pass), mas você dobra as duas pernas juntas em vez de levar uma perna para o ombro."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Segure os dois joelhos ou a calça dele e junte os joelhos.",
+        "Dê um passo à frente e empurre os joelhos dele em direção ao peito, para que o quadril dele saia do tatame.",
+        "Coloque o peito na parte de trás das pernas dele e mantenha o quadril baixo, para que as pernas continuem bem dobradas.",
+        "Escolha um lado e caminhe em volta das pernas dele, sem tirar o peso.",
+        "Passe o peito das pernas para o tronco dele, pegue o cross-face e estabilize nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dobrar só com os braços. Use o peso do corpo e as pernas, senão ele empurra você e coloca os pés de volta no seu quadril.",
+        "Deixar as pernas dele desdobrarem enquanto você dá a volta. O quadril dele volta para o tatame e ele vira para repor a guarda.",
+        "Ir para a frente demais, por cima da cabeça dele. Ele pode rolar para trás por cima do ombro e escapar."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele abrir os joelhos e colocar um pé no seu quadril, passe um braço por baixo de uma perna e troque para a [passagem empilhando](stack-pass). Se ele virar os joelhos para um lado, prenda ali e termine com a [passagem smash](smash-pass). Se ele repor a meia-guarda, achate ele com o cross-face e solte o seu joelho."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A passagem dobrando as pernas força o pescoço do parceiro?",
+      "a": "Dobrar as pernas coloca peso na parte de cima das costas e no pescoço dele. Aplique a pressão aos poucos, sem soltar o peso de uma vez, e alivie quando o parceiro bater ou pedir para parar."
+    }
+  ],
+  "related": [
+    "stack-pass",
+    "smash-pass",
+    "guard-pass",
+    "pressure-pass"
+  ]
+}

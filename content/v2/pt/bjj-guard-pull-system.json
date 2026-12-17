@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Puxar para a guarda no Jiu-Jitsu: quando e como fazer",
+  "description": "Puxar para a guarda é levar a luta para o chão sentando na sua guarda em vez de buscar a queda. Quando puxar, como fazer e como evitar lesões.",
+  "h1": "Puxar para a guarda",
+  "lede": "Puxar para a guarda é levar a luta para o chão sentando na sua guarda em vez de buscar a queda. Feito com pegadas e controle, é uma estratégia normal para quem é mais forte por baixo do que em pé.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Garanta as pegadas primeiro. Puxar sem pegada deixa o adversário recuar ou começar a passar quando você cai.",
+        "Sente perto dele. Cair longe dá tempo e espaço para ele passar.",
+        "Puxe para uma guarda que você conhece bem, como a guarda fechada, a guarda aranha ou a guarda sentada.",
+        "Nas regras da IBJJF, puxar para a guarda não dá pontos para ninguém. Outras regras podem punir, então confira as do seu evento.",
+        "Pular para a guarda coloca os dois em risco. Muitas academias e algumas categorias não permitem."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "A puxada mais comum no kimono usa gola e manga. Sua mão direita pega a gola dele e a esquerda pega a manga, você coloca um pé no quadril dele e senta perto do outro calcanhar enquanto o puxa para você. Caia com os pés já trabalhando, por exemplo na [guarda aranha](spider-guard) ou na [guarda fechada](closed-guard).",
+        "Sentar direto é mais simples. Segure uma pegada, sente perto dos pés dele e jogue a [guarda sentada](sitting-guard) ou a guarda borboleta. No sem kimono, use o punho, a nuca ou um underhook no lugar do kimono e fique perto ao sentar.",
+        "Puxe quando as pegadas estiverem firmes e ele estiver parado, não enquanto ele recua. Se for pular para a guarda fechada, faça só com um parceiro que concorde e esteja pronto para segurar seu peso, porque cair para trás com você em cima pode machucar os joelhos dele."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Puxar sem pegada e cair de costas no chão enquanto ele contorna suas pernas.",
+        "Puxar de longe demais, ficando sentado sozinho no tatame enquanto ele começa a passar.",
+        "Pular na guarda de um parceiro que não está pronto. Os joelhos dele e as suas costas correm risco."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Puxar para a guarda é um mau hábito?",
+      "a": "Não. É uma estratégia comum para quem tem as melhores posições por baixo. Mas você abre mão de pontuar com a queda, então funciona melhor quando sua guarda é mais forte que sua luta em pé."
+    },
+    {
+      "q": "Puxar para a guarda dá pontos?",
+      "a": "Nas regras da IBJJF, puxar para a guarda não dá pontos para nenhum dos dois. Quem está por cima pontua passando, e você pontua raspando."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "sitting-guard",
+    "spider-guard",
+    "bjj-takedowns-guide"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Quarter guard no Jiu-Jitsu: recuperar ou passar",
+  "description": "A quarter guard é o momento em que a meia-guarda está quase passada. Como quem está por cima solta o último gancho e quem está por baixo repõe a guarda.",
+  "h1": "Quarter guard",
+  "lede": "A quarter guard é o momento em que a meia-guarda está quase passada e quem está por baixo só segura com um gancho de pé. Quem está por baixo precisa recuperar a guarda rápido, e quem está por cima quer soltar o pé e terminar a passagem.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quem está por cima já soltou quase toda a perna e o quadril dele passou dos seus joelhos. Você ainda segura o pé ou o tornozelo dele com um gancho, então a passagem ainda não terminou.",
+        "O peito e o quadril dele normalmente estão em cima de você, o que faz da quarter guard um ponto fraco para quem está por baixo. Muitas passagens de meia-guarda passam por ela logo antes de chegar aos 100 quilos ou à montada."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quem está passando, o trabalho é terminar o que começou. Mantenha o peito pesado, controle a cabeça com um cross-face e bloqueie o braço de perto dele para que ele não vire para dentro.",
+        "Depois solte o último gancho. Chute o pé para soltar, passe por cima com a perna livre ou continue empurrando o joelho como no [knee slice](knee-slice-pass) até o pé soltar. Estabilize nos [100 quilos](side-control) na hora."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quem está por baixo, aja antes que ele se acomode. Apoie o antebraço no quadril ou no pescoço dele, fique de lado e faça a [fuga de quadril](hip-escape) para criar espaço.",
+        "Use esse espaço para colocar o joelho de volta por dentro e recuperar a [meia-guarda](half-guard), ou entre por baixo dele na [meia-guarda profunda](deep-half-guard). Se não conseguir criar espaço, brigue pelo [underhook](underhook) e suba de lado."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Com a meia-guarda de volta, refaça as defesas com os braços e trabalhe de novo pelo underhook. Nas regras que permitem chaves de perna, o gancho pode levar a um enrosco de pernas, mas o heel hook é restrito em muitas categorias, então confira as regras do seu evento.",
+        "Por cima, se ele recuperar a meia-guarda, volte a passar com cross-face e underhook em vez de forçar a passada por cima."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quarter guard é o mesmo que meia-guarda?",
+      "a": "Não. Na meia-guarda suas pernas prendem a perna dele na altura do joelho ou da coxa. Na quarter guard você segura só o pé ou o tornozelo, então a passagem está quase feita e você tem bem menos controle."
+    },
+    {
+      "q": "O que fazer primeiro na quarter guard?",
+      "a": "Criar espaço e recuperar a meia-guarda. Raspagens e ataques vêm depois que você tiver uma guarda de verdade de novo."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "deep-half-guard",
+    "knee-slice-pass",
+    "guard-retention"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "K-Guard no Jiu-Jitsu: entrada para chaves de perna e costas",
+  "description": "A K-guard é uma guarda aberta em que você deita de lado, com uma perna entre as pernas do adversário. Como funciona e como passar.",
+  "h1": "K-Guard",
+  "lede": "A K-guard é uma guarda aberta em que você deita de lado, com uma perna entre as pernas do adversário e o outro pé no quadril dele. Ela é usada principalmente como entrada para chaves de perna e pegadas de costas.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "O adversário normalmente está de joelhos ou em pé na sua frente. Você vira de lado para que as suas pernas apontem para uma das pernas dele. A perna de dentro passa entre as pernas dele, e o pé de fora empurra o quadril ou a coxa mais próxima. Vistas de cima, as pernas dobradas lembram um pouco a letra K.",
+        "As mãos seguram a perna mais próxima dele, por exemplo no tornozelo, na calça ou atrás do joelho. A ideia é manter essa perna perto de você e não deixar o quadril dele pressionar para a frente."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quem passa, fique baixo e tire o peso da perna mais próxima. Tire o pé do seu quadril, prenda as pernas dele no tatame e dê a volta para o lado, ou abaixe o quadril para ele não entrar por baixo.",
+        "Não fique em pé alto com o peso na perna mais próxima. É exatamente a perna que ele quer enroscar."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Quem faz a guarda usa a perna de dentro para levantar e girar por baixo da perna mais próxima. Daí você pode entrar em enroscos de perna como a [guarda 50/50](50-50-guard) e atacar o pé, onde as regras permitirem.",
+        "Se ele virar de costas para proteger a perna, vá para trás dele e [pegue as costas](backtake). Se ele começar a passar para o lado da sua cabeça, traga os joelhos de volta para dentro e volte para a [guarda aberta](open-guard)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "A K-guard leva à [guarda X](x-guard) quando ele fica alto, à 50/50 quando ele pisa fundo, e ao [heel hook por dentro](inside-heel-hook) ou à [chave de pé reta](ankle-lock) quando você controla a perna. Treine chaves de perna devagar, com um parceiro que bate cedo, e solte devagar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Heel hook a partir da K-guard é permitido na IBJJF?",
+      "a": "A IBJJF só permite heel hooks nas divisões sem kimono de faixa marrom e preta, no adulto, e não no kimono. Outros eventos têm regras próprias, então confira antes de competir."
+    },
+    {
+      "q": "A K-guard é para iniciantes?",
+      "a": "As entradas são seguras para treinar, mas as chaves de perna que vêm depois pedem cuidado. Aprenda antes o básico da guarda aberta e a defesa de chaves de perna."
+    }
+  ],
+  "related": [
+    "bjj-leg-entanglement-fundamentals",
+    "50-50-guard",
+    "inside-heel-hook",
+    "x-guard"
+  ]
+}

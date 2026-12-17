@@ -1,0 +1,52 @@
+{
+  "kind": "pass",
+  "title": "Passagem flutuando: passo a passo no jiu-jitsu",
+  "description": "Na passagem flutuando você mantém o peso na parte de cima do corpo do adversário enquanto as suas pernas ficam leves e livres.",
+  "h1": "Passagem flutuando (floating pass)",
+  "lede": "Na passagem flutuando você mantém o peso na parte de cima do corpo do adversário enquanto as suas pernas ficam leves e livres. Você contorna os ganchos e os joelhos dele em vez de forçar por dentro. É muito usada contra a guarda borboleta e outras guardas sentadas.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Comece de perto contra a [guarda borboleta](butterfly-guard) ou outra guarda em que os ganchos dele estejam perto das suas pernas. Pegue um underhook de um lado e o cross-face ou o controle da cabeça do outro, e coloque o peito no peito dele para que ele incline para trás, em direção ao tatame.",
+        "Os seus joelhos saem do tatame e você fica na ponta dos pés. A maior parte do peso vai pelo peito, não pelas pernas, e assim os ganchos dele têm pouco para levantar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Ganhe o underhook com um braço e controle a cabeça ou o ombro de longe dele com o outro.",
+        "Empurre ele para trás até os ombros chegarem perto do tatame e mantenha o peito pesado sobre ele.",
+        "Tire os joelhos do tatame e fique na ponta dos pés, com as pernas abertas para ter equilíbrio.",
+        "Leve as pernas por fora dos ganchos dele para um lado, sempre com o peito em cima dele.",
+        "Quando as suas pernas passarem dos joelhos dele, abaixe o quadril e estabilize nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Tirar o peso do peito dele enquanto se move. Os ganchos levantam você e ele volta a sentar ou te raspa.",
+        "Deixar os joelhos no tatame entre as pernas dele. Ganchos por baixo das coxas são exatamente o que as raspagens da borboleta precisam.",
+        "Mexer as pernas antes de controlar a parte de cima. Ele acompanha o seu quadril e mantém a guarda."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele virar e acompanhar você com os joelhos, mude de direção e flutue para o outro lado. Se ele prender uma perna sua na [meia-guarda](half-guard), mantenha o cross-face e trabalhe o [knee slice](knee-slice-pass). Se ele escapar por baixo do seu peito, prenda de novo com o underhook antes de mexer as pernas."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A passagem flutuando é o mesmo que a passagem de pressão?",
+      "a": "Não exatamente. Ela usa a mesma pressão do peito, mas o seu quadril e as suas pernas ficam leves e em movimento, em vez de prender as pernas dele."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "guard-pass",
+    "pressure-pass",
+    "knee-slice-pass"
+  ]
+}

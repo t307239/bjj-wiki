@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Pulling Guard in BJJ: When and How to Do It Safely",
+  "description": "Pulling guard means you take the match to the ground by sitting into your guard instead of going for a takedown. When to pull, how, and how to stay safe.",
+  "h1": "Pulling Guard",
+  "lede": "Pulling guard means you take the match to the ground by sitting into your guard instead of going for a takedown. Done with grips and control, it is a normal strategy for people who are stronger on their back than on their feet.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Get your grips first. Pulling without a grip lets them step back or start passing as you land.",
+        "Sit down close to them. Landing far away gives them time and space to pass.",
+        "Pull into a guard you know well, such as closed guard, spider guard or sitting guard.",
+        "Under IBJJF rules, pulling guard scores no points for either player. Other rulesets may penalize it, so check yours.",
+        "Jumping guard puts both people at risk. Many gyms and some divisions do not allow it."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "The most common pull in the gi uses a collar and a sleeve. Your right hand grips their collar and your left hand grips their sleeve, you place a foot on their hip, and you sit down close to your other heel while pulling them toward you. Land with your feet already working, for example in [spider guard](spider-guard) or [closed guard](closed-guard).",
+        "The sit-down pull is simpler. Hold a grip, sit straight down near their feet and play [sitting guard](sitting-guard) or butterfly guard. In no-gi, use a wrist grip, a collar tie or an underhook instead of the jacket, and stay close as you sit.",
+        "Pull when your grips are set and they are standing still, not while they are stepping back. If you jump to closed guard, do it only with a partner who agrees and is ready to hold your weight, because a fall backward with you on top can hurt their knees."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pulling with no grips and landing flat on your back while they walk around your legs.",
+        "Pulling from too far away, so you sit alone on the mat and they start passing.",
+        "Jumping guard on a partner who is not ready. Their knees and your back take the risk."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is pulling guard a bad habit?",
+      "a": "No. It is a common strategy for people whose best positions are on the bottom. It does give up the chance to score a takedown, so it fits best when your guard is stronger than your wrestling."
+    },
+    {
+      "q": "Does pulling guard score points?",
+      "a": "Under IBJJF rules, pulling guard gives no points to either player. The top player can score by passing, and you can score by sweeping."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "sitting-guard",
+    "spider-guard",
+    "bjj-takedowns-guide"
+  ]
+}

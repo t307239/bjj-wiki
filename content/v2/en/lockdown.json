@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Lockdown in BJJ: How to Hold It and How to Escape",
+  "description": "The lockdown is a half guard where you lock your legs around your opponent's trapped leg and stretch it straight. How to hold it, attack and escape.",
+  "h1": "Lockdown",
+  "lede": "The lockdown is a half guard where you lock your legs around your opponent's trapped leg and stretch it straight. It stops a heavy passer from flattening you and sets up sweeps and back takes from the bottom. It is seen most in no-gi.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "From the bottom of [half guard](half-guard), both your legs wrap their trapped leg low, near the ankle. One leg hooks around their shin and the other leg locks over it, so your feet are tied together.",
+        "You then push both legs straight and turn your hips to the side. This stretches their leg and takes their weight off you. Your upper body stays close to them, usually with an underhook or a hand around their back."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "The person on top wants to stop the stretch and flatten the bottom player. Keep your trapped knee bent and put your weight on their upper body with a crossface, so they cannot turn onto their side.",
+        "To free the leg, push their legs down with your hand or free foot and pull your leg out while the knee stays bent. Once the legs open, pass with a [knee slice](knee-slice-pass) or a [smash pass](smash-pass)."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "For the bottom player, the lockdown is a holding position. Stretch the leg each time they try to settle, and use that moment to win the [underhook](underhook) and come up on your side.",
+        "From there you can come up to the [dogfight position](bjj-dogfight-position-guide), roll them over the trapped leg, or go under them into [deep half guard](deep-half-guard). The [electric chair](electric-chair) is a common attack here, but it puts strong pressure on the hip and groin, so check your ruleset and release slowly."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "If they free the leg, go back to normal half guard or a knee shield before they settle. If they sit back to defend, come up on a single leg or take the back. If they lean forward to escape, roll them over the trapped side and come up on top."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does the lockdown work in the gi?",
+      "a": "Yes, but it is used more in no-gi. In the gi, the top player can grip your jacket to hold you flat, which makes the stretch harder to use."
+    },
+    {
+      "q": "Why can my opponent pull their leg out of my lockdown?",
+      "a": "Usually the lock is too high on the thigh or your legs stay bent. Lock low near the ankle and push your legs straight."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "deep-half-guard",
+    "electric-chair",
+    "bjj-dogfight-position-guide"
+  ]
+}
