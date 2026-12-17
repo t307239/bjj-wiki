@@ -22,3 +22,17 @@
 
 - `source_sha1` は元にした HTML の指紋。HTML が後から変わると `--check` がずれを出す。
 - 定期の enrich_sections が HTML を直すため、今は CI で止めない。元データを正にする段階で CI に入れる。
+
+## 新しい型の試し描き（白地1列）
+
+- `make preview` … 腕十字など3ページを `build/preview/` に描く（git に入れない、本番は変えない）
+- `make preview PAGES="mount-escape closed-guard"` … ページを選んで描く
+- 型: 白地1列（本文幅 680px）、見出しは短く、絵文字なし、アプリへの案内はページ最後に1つ、関連は4つまで
+- スタイルは `template.css`
+
+## 使い回しの文章（boilerplate.py）
+
+過去の品質スコア用パッチ（`scripts/archive/patch_quality_boost.py`）が、見出しの少ないページに
+型の節（Common Mistakes / Training Tips など）と型の FAQ を足していた。
+トピック名を X に置き換えて数えると英語全体の 28.6%。試し描きではこれを外して描く。
+`python3 scripts/content_source/boilerplate.py` で数を出せる。
