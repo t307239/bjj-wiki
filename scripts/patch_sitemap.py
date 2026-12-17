@@ -62,7 +62,7 @@ def build_sitemap():
 
     # ===== ニュース・選手・ギアの特別ページ（高頻度更新） =====
     special_patterns = [
-        ("news.html",      "daily",  "0.9"),
+        # news.html は 12/17 にトップへ転送にしたので載せない
         ("athletes.html",  "weekly", "0.8"),
     ]
     for pattern, freq, prio in special_patterns:

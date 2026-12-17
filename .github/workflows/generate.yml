@@ -104,10 +104,11 @@ jobs:
             echo "all_done=false" >> $GITHUB_OUTPUT
           fi
 
-      - name: Generate BJJ News page
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scripts/generate_bjj_news.py
+      # 12/17: ニュースのページはトップへ転送にしたので、手動実行でも作り直さない
+      # - name: Generate BJJ News page
+      #   env:
+      #     GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      #   run: python scripts/generate_bjj_news.py
 
       - name: Generate athlete profiles
         env:

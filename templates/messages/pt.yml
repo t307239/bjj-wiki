@@ -14,7 +14,6 @@ nav:
       - { href: "index.html", label: "Início" }
       - { href: "techniques-az.html", label: "Índice A-Z" }
       - { href: "skill-tree.html", label: "Árvore de Habilidades" }
-      - { href: "news.html", label: "Notícias" }
       - { href: "athletes.html", label: "Atletas" }
 
 belt_guide_box:

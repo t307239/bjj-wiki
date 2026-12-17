@@ -6567,6 +6567,11 @@
       "permanent": true
     },
     {
+      "source": "/:lang(en|ja|pt)/news.html",
+      "destination": "/:lang/index.html",
+      "permanent": true
+    },
+    {
       "source": "/:lang(en|ja|pt)/posture.html",
       "destination": "/:lang/guard-retention.html",
       "permanent": true
