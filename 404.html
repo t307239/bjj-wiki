@@ -51,6 +51,7 @@ footer a{color:inherit}
     <a href="/en/index.html" id="lang-en">🇺🇸 EN</a>
     <a href="/ja/index.html" id="lang-ja">🇯🇵 JA</a>
     <a href="/pt/index.html" id="lang-pt">🇧🇷 PT</a>
+    <a href="/es/index.html" id="lang-es">🇪🇸 ES</a>
   </div>
 </nav>
 <div class="container">
@@ -80,10 +81,12 @@ footer a{color:inherit}
   var locale = 'en';
   if (path.indexOf('/ja/') === 0 || path === '/ja') locale = 'ja';
   else if (path.indexOf('/pt/') === 0 || path === '/pt') locale = 'pt';
+  else if (path.indexOf('/es/') === 0 || path === '/es') locale = 'es';
   // Fallback to browser language for root-level 404
   if (locale === 'en' && navigator.language) {
     if (navigator.language.indexOf('ja') === 0) locale = 'ja';
     else if (navigator.language.indexOf('pt') === 0) locale = 'pt';
+    else if (navigator.language.indexOf('es') === 0) locale = 'es';
   }
 
   var i18n = {
@@ -108,6 +111,13 @@ footer a{color:inherit}
       popularTitle: 'Técnicas Populares',
       privacy: 'Política de Privacidade', contact: 'Contato',
     },
+    es: {
+      title: 'Técnica no encontrada',
+      subtitle: 'Parece que esta técnica se escapó de tu guardia.<br>Volvamos al tatami.',
+      btnAll: 'Todas las técnicas', btnHome: 'Inicio',
+      popularTitle: 'Técnicas populares',
+      privacy: 'Política de privacidad', contact: 'Contacto',
+    },
   };
 
   var t = i18n[locale];
@@ -125,16 +135,16 @@ footer a{color:inherit}
   document.getElementById('lang-' + locale).classList.add('active');
 
   var techniques = [
-    { slug: 'armbar', en: 'Armbar', ja: 'アームバー', pt: 'Armbar' },
-    { slug: 'triangle-choke', en: 'Triangle Choke', ja: '三角絞め', pt: 'Triângulo' },
-    { slug: 'rear-naked-choke', en: 'Rear Naked Choke', ja: '裸絞め', pt: 'Mata Leão' },
-    { slug: 'guillotine-choke', en: 'Guillotine', ja: 'ギロチン', pt: 'Guilhotina' },
-    { slug: 'kimura', en: 'Kimura', ja: 'キムラ', pt: 'Kimura' },
-    { slug: 'closed-guard', en: 'Closed Guard', ja: 'クローズドガード', pt: 'Guarda Fechada' },
-    { slug: 'half-guard', en: 'Half Guard', ja: 'ハーフガード', pt: 'Meia Guarda' },
-    { slug: 'berimbolo', en: 'Berimbolo', ja: 'ベリンボロ', pt: 'Berimbolo' },
-    { slug: 'heel-hook', en: 'Heel Hook', ja: 'ヒールフック', pt: 'Heel Hook' },
-    { slug: 'omoplata', en: 'Omoplata', ja: 'オモプラタ', pt: 'Omoplata' },
+    { slug: 'armbar', en: 'Armbar', ja: 'アームバー', pt: 'Armbar', es: 'Llave de brazo' },
+    { slug: 'triangle-choke', en: 'Triangle Choke', ja: '三角絞め', pt: 'Triângulo', es: 'Triángulo' },
+    { slug: 'rear-naked-choke', en: 'Rear Naked Choke', ja: '裸絞め', pt: 'Mata Leão', es: 'Mata león' },
+    { slug: 'guillotine-choke', en: 'Guillotine', ja: 'ギロチン', pt: 'Guilhotina', es: 'Guillotina' },
+    { slug: 'kimura', en: 'Kimura', ja: 'キムラ', pt: 'Kimura', es: 'Kimura' },
+    { slug: 'closed-guard', en: 'Closed Guard', ja: 'クローズドガード', pt: 'Guarda Fechada', es: 'Guardia cerrada' },
+    { slug: 'half-guard', en: 'Half Guard', ja: 'ハーフガード', pt: 'Meia Guarda', es: 'Media guardia' },
+    { slug: 'berimbolo', en: 'Berimbolo', ja: 'ベリンボロ', pt: 'Berimbolo', es: 'Berimbolo' },
+    { slug: 'heel-hook', en: 'Heel Hook', ja: 'ヒールフック', pt: 'Heel Hook', es: 'Heel hook' },
+    { slug: 'omoplata', en: 'Omoplata', ja: 'オモプラタ', pt: 'Omoplata', es: 'Omoplata' },
   ];
   var grid = document.getElementById('popular-grid');
   techniques.forEach(function(tk) {
