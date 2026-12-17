@@ -82,6 +82,26 @@ TECHNIQUES = {
 LANG_NAME_IDX = {"en": 0, "ja": 1, "pt": 2}
 
 # ===== 内部リンク数カウント =====
+
+# Why: 区切りなしで探すと「paramount」の中の「mount」までリンクにしてしまい、
+# 「para<a>Mount</a>」のように単語が割れる。英語・ポルトガル語は単語の切れ目でだけ一致させる。
+# 日本語は単語の間に空白がないので切れ目の判定はしない。
+def term_pattern(name: str, lang: str) -> re.Pattern:
+    body = re.escape(name)
+    if lang != "ja":
+        # 複数形（hooks / passes）はリンクに含める
+        body = r"(?<![0-9A-Za-zÀ-ÿ])" + body + r"(?:e?s)?(?![0-9A-Za-zÀ-ÿ])"
+    # タグの中（属性値など）には一致させない
+    return re.compile(body + r"(?![^<]*>)", re.IGNORECASE)
+
+
+def link_first(pattern: re.Pattern, html: str, url: str) -> str:
+    """最初の一致だけをリンクにする。文字は本文のまま残す（大文字小文字を変えない）"""
+    return pattern.sub(
+        lambda m: f'<a href="{url}" style="color:var(--accent,#7c3aed);text-decoration:underline">{m.group(0)}</a>',
+        html, count=1)
+
+
 def count_internal_links(html: str, lang: str) -> int:
     return len(re.findall(rf'href=["\']\.\./{lang}/[a-z][^"\']+\.html["\']', html))
 
@@ -106,11 +126,10 @@ def insert_internal_links(html: str, current_slug: str, lang: str) -> tuple[str,
             if slug == current_slug or slug in linked_slugs:
                 continue
             display_name = names[idx]
-            pattern = re.compile(re.escape(display_name), re.IGNORECASE)
+            pattern = term_pattern(display_name, lang)
             if pattern.search(p_html):
                 url = f"../{lang}/{slug}.html"
-                replacement = f'<a href="{url}" style="color:var(--accent,#7c3aed);text-decoration:underline">{display_name}</a>'
-                p_html = pattern.sub(replacement, p_html, count=1)
+                p_html = link_first(pattern, p_html, url)
                 linked_slugs.add(slug)
                 count += 1
                 break  # 1段落につき1リンクまで

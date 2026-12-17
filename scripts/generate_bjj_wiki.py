@@ -95,6 +95,9 @@ INTERNAL_LINK_MAP = {
     },
 }
 
+from patch_internal_links import term_pattern, link_first  # noqa: E402  単語の切れ目で一致させる共通処理
+
+
 def add_internal_links(html: str, current_slug: str, lang: str) -> str:
     """<p>タグ内の技名を内部リンクに変換（各技1回のみ）"""
     link_map = INTERNAL_LINK_MAP.get(lang, INTERNAL_LINK_MAP["en"])
@@ -107,12 +110,10 @@ def add_internal_links(html: str, current_slug: str, lang: str) -> str:
         for name, slug in link_map.items():
             if slug == current_slug or slug in linked:
                 continue
-            pat = re.compile(re.escape(name), re.IGNORECASE)
+            pat = term_pattern(name, lang)
             if pat.search(p):
                 url = f"../{lang}/{slug}.html"
-                p = pat.sub(
-                    f'<a href="{url}" style="color:var(--accent,#7c3aed);text-decoration:underline">{name}</a>',
-                    p, count=1)
+                p = link_first(pat, p, url)
                 linked.add(slug)
                 break
         return p
