@@ -128,7 +128,7 @@
 <script>
 (function(){
   if(localStorage.getItem('cta_dismissed')) return;
-  var el=document.getElementById('float-cta');
+  var el=(document.getElementById('float-cta')||{style:{}});
   var shown=false;
   function show(){if(!shown){shown=true;el.style.display='block';}}
   setTimeout(show,30000);

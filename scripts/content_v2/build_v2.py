@@ -177,9 +177,12 @@ def build_main(old_main: str, d: dict, lang: str, slug: str, gone: set[str], glo
                video: str | None, errs: list[str]) -> str:
     h = HEADINGS[lang]
     kind = d["kind"]
-    # 題名の上の「種類・帯」はそのまま残す
-    pre = old_main[: old_main.find("<h1")]
-    pre = pre.replace('<main id="main">', "", 1).replace(MARKER, "").strip() + "\n"
+    # Why: 題名の上には古い型の飾り（空のバッジ・帯の札・2つ目のナビ・閉じていない div や article）と
+    # 書き直す前の長い題名のパンくずが残っていた。目印のコメントだけ残し、パンくずは今の題名から作り直す
+    old_pre = old_main[: old_main.find("<h1")]
+    marks = [c for c in re.findall(r"<!--[\s\S]*?-->", old_pre) if c != MARKER]
+    crumb = f'<div class="breadcrumb"><a href="index.html">BJJ Wiki</a> › {esc(d["h1"])}</div>'
+    pre = "".join(m + "\n" for m in marks) + crumb + "\n"
     parts = [pre, MARKER, f"\n<h1>{esc(d['h1'])}</h1>",
              f'\n<p class="v2-lede">{inline(d["lede"], lang, gone, errs)}</p>']
     if video:

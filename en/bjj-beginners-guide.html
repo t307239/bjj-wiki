@@ -74,7 +74,7 @@
   </header>
   <nav class="site-menu" aria-label="Site menu"><a href="index.html">Home</a><a href="techniques-az.html">A-Z Index</a><a href="skill-tree.html">Skill Tree</a><a href="news.html">News</a><a href="athletes.html">Athletes</a></nav>
 <main id="main">
-<div class="breadcrumb"><a href="index.html">BJJ Wiki</a> › BJJ Beginner's Guide: Everything You …</div>
+<div class="breadcrumb"><a href="index.html">BJJ Wiki</a> › BJJ for Beginners</div>
 <!-- z-content-v2 -->
 <h1>BJJ for Beginners</h1>
 <p class="v2-lede">Your first months of BJJ are about learning to stay safe, survive bad positions and build a habit of showing up. You do not need to be fit or strong to start. You get those from training.</p>
@@ -127,7 +127,7 @@
   function show(){
     if(!shown){
       shown=true;
-      document.getElementById('float-cta').style.display='block';
+      (document.getElementById('float-cta')||{style:{}}).style.display='block';
     }
   }
   // Show after 30 seconds

@@ -196,7 +196,7 @@
   function show(){
     if(!shown){
       shown=true;
-      document.getElementById('float-cta').style.display='block';
+      (document.getElementById('float-cta')||{style:{}}).style.display='block';
     }
   }
   // Show after 30 seconds

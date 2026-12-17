@@ -228,11 +228,11 @@
 (function(){
   var shown = sessionStorage.getItem('floatShown');
   if(shown) return;
-  var t = setTimeout(function(){document.getElementById('float-cta').style.display='block';sessionStorage.setItem('floatShown','1');}, 30000);
+  var t = setTimeout(function(){(document.getElementById('float-cta')||{style:{}}).style.display='block';sessionStorage.setItem('floatShown','1');}, 30000);
   window.addEventListener('scroll', function h(){
     if((window.scrollY/(document.body.scrollHeight-window.innerHeight))>=0.5){
       clearTimeout(t);
-      document.getElementById('float-cta').style.display='block';
+      (document.getElementById('float-cta')||{style:{}}).style.display='block';
       sessionStorage.setItem('floatShown','1');
       window.removeEventListener('scroll',h);
     }

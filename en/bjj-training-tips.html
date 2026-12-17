@@ -59,7 +59,7 @@
   </header>
   <nav class="site-menu" aria-label="Site menu"><a href="index.html">Home</a><a href="techniques-az.html">A-Z Index</a><a href="skill-tree.html">Skill Tree</a><a href="news.html">News</a><a href="athletes.html">Athletes</a></nav>
 <main id="main">
-<div class="breadcrumb"><a href="../en/index.html">BJJ Wiki</a> › BJJ Training Tips: 15 Ways to Improve Faster</div>
+<div class="breadcrumb"><a href="index.html">BJJ Wiki</a> › BJJ Training Tips</div>
 <!-- z-content-v2 -->
 <h1>BJJ Training Tips</h1>
 <p class="v2-lede">You improve in BJJ by training often, drilling with purpose and learning from every round. These habits help you get more out of each class and stay healthy enough to keep coming back.</p>
@@ -112,7 +112,7 @@
   function show(){
     if(!shown){
       shown=true;
-      document.getElementById('float-cta').style.display='block';
+      (document.getElementById('float-cta')||{style:{}}).style.display='block';
     }
   }
   // Show after 30 seconds
