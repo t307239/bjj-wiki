@@ -9,6 +9,9 @@ from __future__ import annotations
 import re
 import sys
 from pathlib import Path
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from locales import LANGS as _LANGS  # noqa: E402  言語の一覧は data/locales.json
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -41,7 +44,7 @@ def check_page(fp: Path) -> str | None:
 
 def main():
     failed = []
-    for lang in ("en", "ja", "pt"):
+    for lang in tuple(_LANGS):
         lang_dir = REPO_ROOT / lang
         if not lang_dir.exists():
             continue

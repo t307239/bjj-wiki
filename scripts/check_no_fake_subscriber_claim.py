@@ -17,8 +17,10 @@ import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-LANGS = ["en", "ja", "pt"]
-
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from locales import LANGS as _LANGS  # noqa: E402  言語の一覧は data/locales.json
+LANGS = list(_LANGS)
 # Match any claim of N,000+ practitioners/subscribers/users (the "+ rounded" pattern is the lying signature)
 SUSPICIOUS = [
     re.compile(r'\b\d,?000\+\s*(?:BJJ\s*)?(?:Practitioners|subscribers|members|users)\b', re.IGNORECASE),

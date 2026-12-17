@@ -61,13 +61,18 @@ HEADINGS: dict[str, dict[str, str]] = {
            "shape": "A posição", "top": "Por cima", "bottom": "Por baixo: como escapar",
            "from_here": "Para onde ir depois", "points": "Pontos-chave", "how": "Como fazer",
            "people": "Atletas", "video": "Vídeo", "faq": "Perguntas frequentes", "related": "Páginas relacionadas"},
+    "es": {"entry": "Cómo llegar", "first": "Primero, protégete", "steps": "Paso a paso",
+           "mistakes": "Errores comunes", "next": "Si se defiende",
+           "shape": "La posición", "top": "Arriba", "bottom": "Abajo: cómo escapar",
+           "from_here": "Hacia dónde ir después", "points": "Puntos clave", "how": "Cómo hacerlo",
+           "people": "Atletas", "video": "Video", "faq": "Preguntas frecuentes", "related": "Páginas relacionadas"},
 }
 # 技の種類ごとに「返されたときの次の一手」の言葉を変える
 NEXT_HEADINGS = {
-    "sweep": {"en": "If they post or base", "ja": "相手が耐えたときの次の一手", "pt": "Se ele fizer base"},
-    "pass": {"en": "If they recover guard", "ja": "ガードを戻されたときの次の一手", "pt": "Se ele repuser a guarda"},
-    "takedown": {"en": "If they sprawl or defend", "ja": "切られたときの次の一手", "pt": "Se ele defender"},
-    "escape": {"en": "If it doesn't work", "ja": "うまくいかないときの次の一手", "pt": "Se não funcionar"},
+    "sweep": {"en": "If they post or base", "ja": "相手が耐えたときの次の一手", "pt": "Se ele fizer base", "es": "Si apoya o hace base"},
+    "pass": {"en": "If they recover guard", "ja": "ガードを戻されたときの次の一手", "pt": "Se ele repuser a guarda", "es": "Si recupera la guardia"},
+    "takedown": {"en": "If they sprawl or defend", "ja": "切られたときの次の一手", "pt": "Se ele defender", "es": "Si hace sprawl o se defiende"},
+    "escape": {"en": "If it doesn't work", "ja": "うまくいかないときの次の一手", "pt": "Se não funcionar", "es": "Si no funciona"},
 }
 LIST_ROLES = {"steps": "ol", "mistakes": "ul", "points": "ul"}
 LINK_RE = re.compile(r"\[([^\]]+)\]\(([a-z0-9-]+)\)")

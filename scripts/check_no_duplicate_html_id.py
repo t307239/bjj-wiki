@@ -18,7 +18,10 @@ from collections import Counter
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-LANGS = ["en", "ja", "pt"]
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from locales import LANGS as _LANGS  # noqa: E402  言語の一覧は data/locales.json
+LANGS = list(_LANGS)
 NOINDEX_RE = re.compile(r'name=["\']robots["\'][^>]*content=["\'][^"\']*noindex')
 ID_RE = re.compile(r'\bid="([^"]+)"')
 

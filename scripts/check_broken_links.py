@@ -27,7 +27,10 @@ from pathlib import Path
 from collections import defaultdict, Counter
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-LANGS = ["en", "ja", "pt"]
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from locales import LANGS as _LANGS  # noqa: E402  言語の一覧は data/locales.json
+LANGS = list(_LANGS)
 DEFAULT_THRESHOLD = 100  # 既知の cross-locale gap (未翻訳 page) を許容するための baseline
 
 

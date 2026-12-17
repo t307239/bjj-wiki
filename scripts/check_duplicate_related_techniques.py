@@ -13,8 +13,10 @@ import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-LANGS = ["en", "ja", "pt"]
-
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from locales import LANGS as _LANGS  # noqa: E402  言語の一覧は data/locales.json
+LANGS = list(_LANGS)
 # Per-locale patterns. We treat each heading TEXT independently — having
 # "Related Techniques" + "Related Guides" on the same page is fine (distinct
 # sections). Only flag when the SAME heading text appears 2+ times.
@@ -33,6 +35,11 @@ PER_TEXT_PATTERNS = {
         re.compile(r'<h2[^>]*>\s*Técnicas Relacionadas\s*</h2>', re.IGNORECASE),
         re.compile(r'<h2[^>]*>\s*Guias Relacionados\s*</h2>', re.IGNORECASE),
         re.compile(r'<h2[^>]*>\s*Artigos Relacionados\s*</h2>', re.IGNORECASE),
+    ],
+    "es": [
+        re.compile(r'<h2[^>]*>\s*Técnicas relacionadas\s*</h2>', re.IGNORECASE),
+        re.compile(r'<h2[^>]*>\s*Páginas relacionadas\s*</h2>', re.IGNORECASE),
+        re.compile(r'<h2[^>]*>\s*Artículos relacionados\s*</h2>', re.IGNORECASE),
     ],
 }
 

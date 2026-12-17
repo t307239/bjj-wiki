@@ -1,6 +1,6 @@
 # 訳の管理と、言語を足すとき
 
-英語（`content/v2/en`）が元で、日本語・ポルトガル語（・訳している途中のスペイン語）はその訳を別ファイルで持っている。
+英語（`content/v2/en`）が元で、日本語・ポルトガル語・スペイン語はその訳を別ファイルで持っている。
 英語を直しても訳は自動では変わらないので、どの英語から訳したかを記録して、ずれたら止める。
 
 ## 何を見ているか
@@ -47,13 +47,18 @@
    - `translations.py --check` は、訳した分の形と古さだけを確かめる。まだ訳していないページは問題にしない。
 2. 技の名前（`data/glossary.csv` の列）と `templates/messages/es.yml` を訳して `--stamp es` で記録する。（スペイン語はここまで済み）
 3. 本文を訳す。確かめやすい大きさ（20〜50ページずつ）に分けて PR にし、訳したら `--stamp es/<slug>` で記録する。
-4. 全部訳したら `"draft": true` を外す。すると `--check` が、スクリプトの中の画面の言葉（`UI`、いま18か所）と訳していないページ（`MISSING`）を出すので、出す PR で埋める。
-5. まだ一覧を読んでいない所（出す PR で一緒に直す）:
-   - **ページの器**: `build_v2.py` は今ある HTML の中身を入れ替えるだけなので、`es/<slug>.html` の器を英語のページから作る手順が要る。
-   - **hreflang**: 各ページの言語の切り替えリンク（`<link rel="alternate" hreflang>`）は HTML に直接書かれていて、作るスクリプトがない。全ページに `es` を足す。
-   - **チェック用のスクリプト**: `scripts/check_*.py` など 50 ほどが言語の一覧（`en|ja|pt`）を中に持っている。`from locales import LANGS` に置き換える。
-   - **simplify_pages.py** の `HEADING_JA` などは古い型のページを直すためのもので、新しい言語には要らない。
-   - sitemap の URL、`vercel.json` の転送、ページ上部の言語の切り替えリンク（`FLAG` に足せば）は一覧から自動で増える。
+4. 全部訳したら `"draft": true` を外す。`--check` が、スクリプトの中の画面の言葉（`UI`）と訳していないページ（`MISSING`）を出すので、出す PR で埋める（見出しは `build_v2.py` の `HEADINGS`、索引とトップは `build_hubs.py`、スキルツリーは `build_tools.py`、メニュー・フッター・旗は `normalize_layout.py`）。
+5. ページを作る（スペイン語は PR #47 でこの順に流した）:
+   1. `python3 scripts/content_v2/new_lang_pages.py --lang es --base pt --apply` — 訳のある slug とトップ・索引・スキルツリーの器を、近い言語のページから写して作る。言語の名前・og:image・計測のラベルと、写し元の言葉で残る所（`LEGACY_TEXT` に足す）を置き換える。
+   2. `python3 scripts/apply_redirects.py --apply` — まとめたページの転送ページを新しい言語にも作る。
+   3. `python3 scripts/content_v2/build_v2.py --apply` を2回 — 2回目で、関連ページの名前が新しい言語の見出しになる。
+   4. `build_hubs.py --apply`・`build_tools.py --apply`・`python3 scripts/normalize_layout.py --apply`
+   5. `python3 scripts/content_v2/sync_alternates.py --apply` — 全ページの hreflang・og:locale:alternate・言語の切り替えを、その slug のページがある言語にそろえる。
+   6. `python3 scripts/patch_sitemap.py`・`python3 scripts/build_vercel_json.py --apply`
+   7. 手で: ルートの `index.html`（言語を選ぶ所・hreflang）、`404.html`（切り替え・言語の判定・言葉）、`about.html`。
+   8. 写し元の言語の言葉が残っていないか、ページを開いて確かめる。
+6. チェック用のスクリプトは `from locales import LANGS` で一覧を読む。言語ごとの言葉を持つもの（`verify_single_pass.py` の `REL_TECH_PATTERNS` など）は新しい言語の分を足す。
+7. スパーリング・シミュレーターは英語・日本語・ポルトガル語だけ（有料への案内があるので広げない）。ないページの言語には hreflang も切り替えも出さない。
 
 ## スペイン語の言葉の決めごと
 

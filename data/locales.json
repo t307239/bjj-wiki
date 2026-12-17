@@ -5,6 +5,6 @@
     {"code": "en", "name": "English", "hreflang": "en", "og_locale": "en_US"},
     {"code": "ja", "name": "日本語", "hreflang": "ja", "og_locale": "ja_JP"},
     {"code": "pt", "name": "Português", "hreflang": "pt", "og_locale": "pt_BR"},
-    {"code": "es", "name": "Español", "hreflang": "es", "og_locale": "es_ES", "draft": true}
+    {"code": "es", "name": "Español", "hreflang": "es", "og_locale": "es_ES"}
   ]
 }

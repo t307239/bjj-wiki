@@ -24,7 +24,10 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SITEMAP = REPO_ROOT / "sitemap.xml"
-LANGS = ["en", "ja", "pt"]
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from locales import LANGS as _LANGS  # noqa: E402  言語の一覧は data/locales.json
+LANGS = list(_LANGS)
 ALLOWED_ORPHANS = {
     # Google Search Console verification — sitemap に載せると逆に駄目
     "google9ef7b9e441cc36f8.html",

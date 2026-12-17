@@ -77,8 +77,10 @@ MENU = {
            ("skill-tree.html", "スキルツリー"), ("athletes.html", "選手")],
     "pt": [("index.html", "Início"), ("techniques-az.html", "Índice A-Z"),
            ("skill-tree.html", "Árvore de Habilidades"), ("athletes.html", "Atletas")],
+    "es": [("index.html", "Inicio"), ("techniques-az.html", "Índice A-Z"),
+           ("skill-tree.html", "Árbol de habilidades"), ("athletes.html", "Atletas")],
 }
-MENU_ARIA = {"en": "Site menu", "ja": "サイトメニュー", "pt": "Menu do site"}
+MENU_ARIA = {"en": "Site menu", "ja": "サイトメニュー", "pt": "Menu do site", "es": "Menú del sitio"}
 
 
 def _load_menu_from_messages() -> None:
@@ -102,12 +104,13 @@ def _load_menu_from_messages() -> None:
 
 
 _load_menu_from_messages()
-SKIP_TEXT = {"en": "Skip to content", "ja": "コンテンツへスキップ", "pt": "Pular para o conteúdo"}
-FLAG = {"en": "🇺🇸 EN", "ja": "🇯🇵 JA", "pt": "🇧🇷 PT"}
+SKIP_TEXT = {"en": "Skip to content", "ja": "コンテンツへスキップ", "pt": "Pular para o conteúdo", "es": "Saltar al contenido"}
+FLAG = {"en": "🇺🇸 EN", "ja": "🇯🇵 JA", "pt": "🇧🇷 PT", "es": "🇪🇸 ES"}
 FOOTER = {
     "en": ("BJJ Wiki — The free BJJ technique encyclopedia", "Privacy Policy"),
     "ja": ("BJJ Wiki — 無料の柔術技術百科事典", "プライバシーポリシー"),
     "pt": ("BJJ Wiki — A enciclopédia gratuita de técnicas de BJJ", "Política de Privacidade"),
+    "es": ("BJJ Wiki: la enciclopedia gratuita de técnicas de BJJ", "Política de privacidad"),
 }
 
 # 末尾ブロックの並び（本文のあと）。アプリの案内は1つだけ、ページのいちばん最後に置く（白地1列の型）
@@ -116,7 +119,7 @@ TAIL_ORDER = ["video", "faq", "related", "crosslinks", "share", "newsletter", "c
 # ─── 題名の下の要約の箱 ───
 # Why: 読者が最初の数行で「このページで何がわかるか」をつかめるように（競合 BJJ More と同じ作り）。
 #      文章は各ページの meta description（検索結果に出る説明文）をそのまま使う。新しく文を作らない。
-SUMMARY_LABEL = {"en": "In short", "ja": "要点", "pt": "Em resumo"}
+SUMMARY_LABEL = {"en": "In short", "ja": "要点", "pt": "Em resumo", "es": "En resumen"}
 SUMMARY_MIN_CHARS = 50       # これより短い説明文は要約として弱いので箱を出さない
 SUMMARY_DUP_PROBE = 50       # 説明文の先頭がこの文字数ぶん本文にすでにあれば、同じ文を2回見せない
 # 検索向けの決まり文句だけの説明文（「〜の完全ガイド。BJJ Wiki で解説」「レベル243向け」等）は
@@ -205,7 +208,7 @@ def ugc_box_ranges(raw: str, n: Node) -> list[tuple[int, int]]:
 VIDEO_HEADINGS = ("related video", "関連動画", "vídeo relacionado", "video relacionado", "video tutorials")
 FAQ_HEADINGS = ("faq", "frequently asked", "more questions", "common bjj problems", "よくある質問",
                 "もっと質問", "よくある悩み", "perguntas frequentes", "mais perguntas",
-                "problemas comuns no bjj")
+                "problemas comuns no bjj", "preguntas frecuentes")
 RELATED_HEADINGS = ("related techniques", "関連テクニック", "técnicas relacionadas", "related guides",
                     "関連ガイド", "guias relacionados", "related articles", "関連記事",
                     "artigos relacionados", "dig deeper", "深掘り", "aprofunde-se",

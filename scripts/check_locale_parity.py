@@ -26,9 +26,12 @@ import re
 import sys
 from collections import defaultdict
 from pathlib import Path
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from locales import LANGS as _LANGS  # noqa: E402  言語の一覧は data/locales.json
 
 ROOT = Path(__file__).resolve().parent.parent
-LANG_DIRS = ["en", "ja", "pt"]
+LANG_DIRS = list(_LANGS)
 
 # z### marker 検出 regex (HTML 内のコメントマーカー)
 MARKER_RE = re.compile(r"<!-- (z\d{3,}-[\w-]+) -->")
