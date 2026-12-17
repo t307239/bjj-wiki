@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Guardia Z en BJJ: la media guardia con escudo de rodilla",
+  "description": "La guardia Z es una media guardia en la que tu rodilla de arriba cruza por delante del pecho o la cadera del oponente como escudo. Cómo usarla y pasarla.",
+  "h1": "Guardia Z",
+  "lede": "La guardia Z es una media guardia en la que tu rodilla de arriba cruza por delante del pecho o la cadera del oponente como escudo. El escudo te quita su peso de encima, así tienes espacio para barrer, recuperar la guardia o levantarte.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu pierna de abajo atrapa una de sus piernas como en la [media guardia](half-guard). Tu pierna de arriba se flexiona para que la rodilla o la espinilla quede sobre su pecho, el hombro cercano o la cadera, y así lo mantiene a distancia.",
+        "Estás de lado, no plano de espaldas. Una mano suele controlar su muñeca o su cuello, y la otra busca el [underhook](underhook) o bloquea su brazo cercano."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quien está arriba quiere superar el escudo de rodilla y volver a cargar peso sobre quien juega la guardia. Aplasta el escudo empujando la rodilla hacia abajo, o rodéalo con la cadera, y mantén la cabeza baja para que no gane el underhook.",
+        "Cuando la rodilla esté abajo, haz cross-face y fija sus hombros antes de liberar tu pierna atrapada. Quedarte erguido frente al escudo le da espacio para trabajar."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Quien juega la guardia usa el escudo para crear espacio. Cuando el rival empuja hacia dentro, toma el underhook y sube a las rodillas, o métete debajo en [media guardia profunda](deep-half-guard). Cuando se echa atrás, siéntate y ataca sus piernas o llega a la guardia mariposa.",
+        "El espacio también abre ataques al brazo como la kimura y el triángulo. Para mantener la guardia, deja la rodilla del escudo apuntando hacia arriba y quédate de lado; si te aplasta la rodilla, pon un marco y haz escape de cadera para rehacerlo."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si pasa el escudo, ve a la media guardia profunda o recupera la guardia completa. Si se pone de pie, cambia a single-leg X o a otra guardia abierta. Si consigues el underhook y te levantas, termina arriba o toma la espalda."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La guardia Z es lo mismo que la media guardia con escudo de rodilla?",
+      "a": "Sí. Guardia Z y escudo de rodilla son dos nombres para la misma media guardia, llamada así por la forma de las piernas."
+    },
+    {
+      "q": "¿Funciona la guardia Z en no-gi?",
+      "a": "Sí. No necesita agarres del gi, así que es habitual tanto en gi como en no-gi."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "deep-half-guard",
+    "underhook",
+    "butterfly-guard"
+  ],
+  "video": "-xQy1shvl7w"
+}

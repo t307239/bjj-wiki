@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Russian tie en BJJ: el control dos contra uno del brazo",
+  "description": "El russian tie es un agarre dos contra uno en el que controlas uno de los brazos de tu oponente con los dos tuyos, con tu pecho contra su hombro.",
+  "h1": "Russian tie",
+  "lede": "El russian tie es un agarre dos contra uno en el que controlas uno de los brazos de tu oponente con los dos tuyos, con tu pecho contra su hombro. Anula ese brazo y prepara derribos a una pierna y tomas de espalda de pie o desde la guardia sentada.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Una mano sujeta su muñeca. Tu otro brazo pasa por encima de la parte alta de su brazo, con tu axila sobre su hombro y la mano agarrando tu propia muñeca o su brazo cerca del codo.",
+        "Tu cadera queda junto a la suya, no delante de él. Su brazo está pegado a tu pecho, y su mano libre no te alcanza con facilidad."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quien hace el agarre, el objetivo es quedarse a su lado y mantener el peso sobre su brazo. Deja caer el pecho sobre el brazo atrapado para que tenga que cargar contigo.",
+        "Desde aquí, baja el nivel y agarra la pierna cercana para un [derribo a una pierna](single-leg-takedown), o suelta la muñeca, pásate por detrás y toma la espalda. También puedes convertirlo en un [arm drag](arm-drag) tirando del brazo hacia el otro lado cuando dé un paso."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quien recibe el agarre, el peligro es quedarse de lado. Gira el pecho para volver a quedar de frente y mantén el codo atrapado pegado a las costillas.",
+        "Da un paso hacia él para ponerte de frente y luego rota la mano atrapada hacia abajo y hacia dentro para liberarla. La mano libre puede empujar su cabeza o bloquear el hombro cercano para que no pueda bajar a tus piernas."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si se pone de frente, toma un [underhook](underhook) o un collar tie (agarre de nuca) y sigue buscando el ángulo. Si tira del brazo hacia atrás con fuerza, síguelo y entra a las piernas. En la guardia sentada, el mismo agarre te permite ponerte de lado e ir a su espalda."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre el russian tie y el arm drag?",
+      "a": "Con el russian tie sujetas el brazo y te quedas a su lado para preparar un ataque. Con el arm drag tiras del brazo cruzándolo por delante de tu cuerpo para superarlo e ir por detrás de él. El russian tie suele llevar al arm drag."
+    },
+    {
+      "q": "¿Sirve el russian tie en gi?",
+      "a": "Sí. Funciona igual con o sin gi. En gi también puedes sujetar la manga en lugar de la muñeca."
+    }
+  ],
+  "related": [
+    "arm-drag",
+    "single-leg-takedown",
+    "underhook",
+    "snap-down"
+  ]
+}

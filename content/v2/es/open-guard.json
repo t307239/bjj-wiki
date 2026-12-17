@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guardia abierta en BJJ: cómo jugarla y cómo pasarla",
+  "description": "La guardia abierta es cualquier guardia en la que tus piernas no están trabadas alrededor de tu oponente y lo controlas con pies, rodillas y agarres.",
+  "h1": "Guardia abierta",
+  "lede": "La guardia abierta es cualquier guardia en la que tus piernas no están trabadas alrededor de tu oponente y lo controlas con pies, rodillas y agarres. Es donde ocurren la mayoría de los barridos, y es la base de guardias como la araña, la De La Riva y la mariposa.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quien juega guardia está de espaldas o sentado, con los pies en contacto con el oponente: en la cadera, los bíceps, las rodillas o enganchados detrás de una pierna. Las manos sujetan mangas, cuello, muñecas o pantalón.",
+        "Hay espacio entre los dos. Ese espacio le da movilidad a quien juega guardia, pero también le da a quien pasa espacio para rodear las piernas."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Para quien pasa, rompe primero los agarres y luego controla las piernas. Empuja las rodillas al tatami, agarra el pantalón a la altura de las rodillas o inmoviliza una espinilla antes de rodearlo.",
+        "Cambia de dirección a menudo. Pases como el [pase torero](torreando-pass) funcionan porque rodean las piernas más rápido de lo que quien juega guardia puede girarse para encararte."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para quien juega guardia, la regla es tener siempre algo entre tú y quien pasa: un pie, una espinilla o una rodilla. Sigue girando sobre la espalda para quedar de frente a él mientras se mueve.",
+        "Usa los agarres y los pies a la vez. Tira con las manos mientras empujas con los pies, y su equilibrio se rompe. Desde ahí puedes barrer, levantarte o pasar a una guardia concreta como la [guardia araña](spider-guard), la [guardia De La Riva](de-la-riva-guard) o la [guardia mariposa](butterfly-guard)."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si se acerca y baja su peso, cambia a ganchos de mariposa o a media guardia. Si se queda erguido y lejos, usa agarres de manga y pies en los bíceps. Cuando un barrido funcione, sube arriba y asiéntate antes de atacar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre la guardia abierta y la guardia cerrada?",
+      "a": "En la guardia cerrada tus tobillos están cruzados detrás de su espalda. En la guardia abierta tus piernas no están trabadas, así que lo controlas con los pies, las rodillas y los agarres. La guardia abierta da más espacio para barrer, pero es más fácil de pasar si dejas de moverte."
+    },
+    {
+      "q": "¿Cuál es la mejor guardia abierta para principiantes?",
+      "a": "Muchos instructores empiezan con la guardia sencilla de pies en la cadera y con la guardia mariposa, porque enseñan distancia y movimiento de cadera sin agarres complicados. La araña y la De La Riva llegan después."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "spider-guard",
+    "de-la-riva-guard",
+    "guard-retention"
+  ]
+}

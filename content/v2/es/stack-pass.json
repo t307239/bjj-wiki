@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Pase apilando en BJJ: cómo pasar apilando la guardia",
+  "description": "El pase apilando pliega al oponente sobre la parte alta de su espalda con un brazo bajo su pierna, para que su cadera no pueda moverse.",
+  "h1": "Pase apilando",
+  "lede": "El pase apilando pliega al oponente sobre la parte alta de su espalda con un brazo bajo su pierna, para que su cadera no pueda moverse. Es un pase de presión básico después de abrir la guardia cerrada, y también funciona contra guardias abiertas en las que se queda plano.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Primero abre la [guardia cerrada](closed-guard) con buena postura. Cuando sus piernas se separen, mete un brazo bajo una de sus piernas antes de que pueda poner un pie en tu cadera."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mete un brazo bajo su pierna para que la parte de atrás de su rodilla descanse sobre tu hombro.",
+        "Con esa mano, cruza y agarra profundo su cuello del lado lejano, con el pulgar dentro.",
+        "Sube a las puntas de los pies y lleva tu peso hacia delante, plegando su rodilla hacia su cara para que su peso pase a la parte alta de su espalda.",
+        "Fija su otra rodilla al tatami con tu mano libre.",
+        "Mantenlo apilado y rodea sus piernas hacia un lado, sacando el hombro de su pierna hasta que tu pecho esté sobre el suyo en [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "No apilar lo suficiente. Si su cadera sigue en el tatami, puede hacer escape de cadera y volver a poner la pierna delante de ti.",
+        "Dejar que el apilado se afloje con la cabeza baja. Con uno de tus brazos bajo una pierna, puede pasar la otra pierna por encima de tu cuello para un [triángulo](triangle-choke).",
+        "Empujar con el cuello en vez de con las piernas. Empuja hacia delante desde los pies y la cadera para que la presión siga siendo fuerte."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si libera la pierna y vuelve a poner un pie en tu cadera, mantén el agarre del cuello, mete el segundo brazo bajo sus piernas y cambia al [pase double under](double-under-pass). Si empieza a rodar hacia atrás por encima del hombro para escapar, retrocede y quédate arriba en vez de seguirlo a un scramble."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Es seguro el pase apilando contra el triángulo?",
+      "a": "Es seguro mientras siga apilado y tu cabeza siga arriba. El peligro llega cuando el apilado se afloja y uno de tus brazos sigue entre sus piernas."
+    },
+    {
+      "q": "¿Cuántos puntos vale un pase de guardia?",
+      "a": "Con las reglas de la IBJJF, pasar la guardia vale 3 puntos si mantienes la posición de arriba tres segundos."
+    }
+  ],
+  "related": [
+    "double-under-pass",
+    "over-under-pass",
+    "closed-guard",
+    "triangle-choke"
+  ]
+}

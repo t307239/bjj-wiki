@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Pase double under en BJJ: guía paso a paso",
+  "description": "El pase double under mete tus dos brazos bajo las piernas del oponente, levanta su cadera y lo apila sobre sus hombros.",
+  "h1": "Pase double under",
+  "lede": "El pase double under mete tus dos brazos bajo las piernas del oponente, levanta su cadera y lo apila sobre sus hombros. Con la cadera plegada no puede hacer el camarón ni recuperar la guardia, y tú rodeas sus piernas hasta el control lateral.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Funciona justo después de abrir la [guardia cerrada](closed-guard), o contra una guardia abierta cuando deja las piernas sueltas y cerca de ti. Mantente bajo y mete los dos brazos antes de que pueda poner los pies en tu cadera."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Desliza los dos brazos bajo sus muslos y sube su cadera sobre tus muslos.",
+        "Junta las manos alrededor de sus piernas o agarra su cinturón.",
+        "Sube a las puntas de los pies y empuja hacia delante para que sus rodillas vayan hacia su cara y su peso quede sobre sus hombros. Mantén la cabeza arriba y el pecho pegado a sus piernas.",
+        "Mantenlo plegado, empuja sus piernas hacia un lado y camina con los pies hacia el otro.",
+        "Baja el pecho sobre el suyo cuando superes las piernas y asiéntate en el control lateral."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dejar su cadera en el tatami. Si no lo levantas y lo apilas, puede hacer escape de cadera y volver a poner un pie en tu cadera.",
+        "Mantener el apilado sin moverte. Cada segundo que esperas le da tiempo para pelear tu agarre, así que empieza a caminar en cuanto su peso esté sobre sus hombros.",
+        "Soltar las piernas antes de que tu pecho llegue al suyo. Puede volver a meter una rodilla delante de ti."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si libera una pierna y hace marco en tu hombro, quédate con la otra pierna y cambia al [pase apilando](stack-pass) o al [pase over-under](over-under-pass). Si se cuadra y vuelve a poner los dos pies en tu cadera, levántate y pasa por fuera con el [pase torero](torreando-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre el pase double under y el pase apilando?",
+      "a": "En el pase double under los dos brazos van bajo las piernas. En el pase apilando un brazo va bajo una pierna y agarra el cuello, y la otra mano fija la otra rodilla. Los dos se basan en plegar la cadera."
+    },
+    {
+      "q": "¿Funciona el pase double under en no-gi?",
+      "a": "Sí. No necesita agarres del gi. Junta las manos alrededor de sus piernas en vez de agarrar el cinturón."
+    }
+  ],
+  "related": [
+    "stack-pass",
+    "over-under-pass",
+    "closed-guard",
+    "side-control"
+  ],
+  "video": "PizdshB63kw"
+}

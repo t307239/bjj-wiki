@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guardia lazo en BJJ: cómo funciona, barridos y cómo pasarla",
+  "description": "La guardia lazo es una guardia abierta de gi en la que sujetas la manga de tu oponente y rodeas ese brazo por fuera con tu pierna. Cómo jugarla y pasarla.",
+  "h1": "Guardia lazo",
+  "lede": "La guardia lazo es una guardia abierta de gi en la que sujetas la manga de tu oponente y rodeas ese brazo por fuera con tu pierna. El lazo inmoviliza el brazo y su postura, lo que la convierte en una guardia fuerte para controlar a quien pasa de pie o de rodillas.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Sujetas una manga, y la pierna del mismo lado rodea ese brazo por fuera, de modo que tu espinilla queda cruzada sobre la parte alta de su brazo y tu pie delante de su hombro o su pecho.",
+        "La otra pierna suele trabajar en su cadera, en su otro bíceps como en la [guardia araña](spider-guard) o en su pierna adelantada como en la [guardia De La Riva](de-la-riva-guard). El lazo mantiene la distancia por un lado mientras la otra pierna lo desequilibra."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "El de arriba quiere romper el agarre de la manga e inmovilizar la pierna del lazo. Mantén el codo pegado al cuerpo para que la pierna no pueda rodearlo a fondo, y empuja la rodilla del lazo hacia el tatami.",
+        "Con la pierna inmovilizada, rodea hacia el lado del lazo y pasa. Alejarte mientras el agarre sigue puesto solo le ayuda, porque el lazo te vuelve a atraer."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Quien juega guardia lo desequilibra con el lazo y la segunda pierna, y luego lo barre hacia un lado o por encima de su cabeza. El brazo rodeado también queda expuesto a la [omoplata](omoplata) y al triángulo.",
+        "Para mantener la guardia, sujeta la manga con fuerza y deja la pierna del lazo pesada sobre su brazo. Si te inmoviliza la pierna, vuelve a rodear el brazo o cambia a guardia araña antes de que se asiente."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si se echa hacia atrás para romper el agarre, siéntate y sube arriba. Si te rodea, pasa la pierna libre a De La Riva. Si se yergue con fuerza, vuelve a bajarlo con la manga y el lazo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Se puede jugar la guardia lazo en no-gi?",
+      "a": "No de la misma forma. Necesita un agarre de manga, así que es una guardia de gi."
+    },
+    {
+      "q": "¿Qué diferencia hay entre la guardia lazo y la guardia araña?",
+      "a": "En la guardia araña alejas la manga con el pie en su bíceps. En la guardia lazo tu pierna rodea el brazo por fuera, lo que lo inmoviliza más, pero es más lento de soltar."
+    }
+  ],
+  "related": [
+    "spider-guard",
+    "de-la-riva-guard",
+    "open-guard",
+    "omoplata"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Overhook en BJJ: agarre, control y ataques",
+  "description": "Un overhook es cuando pasas tu brazo por encima del brazo de tu oponente y lo aprietas contra tu cuerpo. Cómo mantenerlo y atacar desde él.",
+  "h1": "Overhook",
+  "lede": "Un overhook es cuando pasas tu brazo por encima del brazo de tu oponente y lo aprietas contra tu cuerpo. Frena su underhook, rompe su postura en la guardia cerrada y prepara estrangulaciones y llaves de brazo.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu brazo pasa por encima de su brazo y lo rodea por encima del codo. Tu mano sube hacia tu propio pecho, o agarra su cuello o tu otra muñeca, de modo que su codo queda pegado a tu costado.",
+        "Cuando usas el overhook para frenar un underhook o un ataque a las piernas, también se le llama whizzer."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Si te hacen overhook desde la guardia, recupera la postura, lleva el codo de vuelta a las costillas y saca el brazo antes de que suba más las piernas. No te inclines hacia delante con el brazo atrapado, porque eso es lo que necesitan su triángulo y su omoplata.",
+        "Arriba en la media guardia, usa el overhook como whizzer cuando consiga un underhook. Aprieta el brazo, lleva la cadera atrás y carga tu peso sobre su hombro para que no pueda subir."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Desde la [guardia cerrada](closed-guard), haz overhook a un brazo y sujeta su cuello o tu propia muñeca para mantener su postura rota. Tráelo hacia abajo con las piernas para que no pueda incorporarse y liberar el brazo.",
+        "Desde ahí, sube las piernas alto por su espalda y ataca el [triángulo](triangle-choke), la [omoplata](omoplata) o una llave de brazo sobre el brazo del overhook. Mantén el agarre apretado; un overhook flojo le deja sacar el brazo."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si recupera la postura y libera el brazo, vuelve a romperle la postura con las piernas. Si te apila o se pone de frente, cambia a un [underhook](underhook) o abre la guardia y busca un barrido."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es un whizzer?",
+      "a": "Un whizzer es un overhook que se usa para defender un underhook o un ataque a las piernas. Aprietas el brazo y cargas tu peso sobre su hombro para que no pueda avanzar."
+    },
+    {
+      "q": "¿Funciona el overhook en no-gi?",
+      "a": "Sí. Sin cuello que agarrar, sujeta tu propia muñeca para mantener el agarre apretado, y ataca el triángulo, la omoplata y la llave de brazo desde el overhook."
+    }
+  ],
+  "related": [
+    "underhook",
+    "closed-guard",
+    "triangle-choke",
+    "omoplata"
+  ],
+  "video": "bIQUpAGXj6A"
+}

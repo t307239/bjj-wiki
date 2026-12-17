@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Worm guard en BJJ: la guardia de solapa explicada",
+  "description": "La worm guard es una guardia con gi en la que sacas la solapa del oponente, la pasas por detrás de su pierna adelantada y sujetas la punta.",
+  "h1": "Worm guard",
+  "lede": "La worm guard es una guardia con gi en la que sacas la solapa del oponente, la pasas por detrás de su pierna adelantada y sujetas la punta. La solapa te ata esa pierna, así que le cuesta alejarse y pasar.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Quien juega la guardia suele empezar desde la [guardia De La Riva](de-la-riva-guard) o la [De La Riva invertida](reverse-de-la-riva). Saca la solapa del gi, la pasa por detrás de la pierna adelantada y toma la punta con la mano del mismo lado.",
+        "Los pies siguen activos en la cadera y la rodilla. Como la solapa es parte de su propio gi, el agarre es muy difícil de romper una vez colocado."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quien está arriba quiere frenar la solapa antes de que rodee la pierna. Mantén el gi cerrado o la solapa metida en el cinturón, y no dejes quieta la pierna adelantada.",
+        "Si la vuelta ya está puesta, rompe el agarre de la solapa con las dos manos, o lleva atrás la pierna atrapada y gira la rodilla hacia fuera para sacarla. Pasar hacia el lado contrario a la vuelta suele funcionar mejor que empujar contra ella."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Quien juega la guardia usa la vuelta para atraer la pierna y desequilibrar al rival. Los ataques habituales son barridos en los que la pierna atrapada se saca de debajo de él y giros hacia la espalda como el [berimbolo](berimbolo).",
+        "Para mantener la guardia, conserva la solapa tensa y el codo pegado al cuerpo. Si libera la pierna, cambia a otra guardia abierta antes de que pueda pasar."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Cuando caiga, sube arriba sin soltar la solapa. Si se gira de espaldas, toma la espalda. Si se queda alto y pesado, cambia a De La Riva invertida o a un agarre de araña en la manga lejana."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Funciona la worm guard en no-gi?",
+      "a": "No. Depende de la solapa del gi, así que es una guardia solo para gi."
+    },
+    {
+      "q": "¿Cómo evito que alguien me juegue worm guard?",
+      "a": "Mantén la solapa metida en el cinturón o bien sujeta, y mueve la pierna adelantada. Rompe el agarre de la solapa pronto, antes de que rodee tu pierna."
+    }
+  ],
+  "related": [
+    "de-la-riva-guard",
+    "reverse-de-la-riva",
+    "lasso-guard",
+    "spider-guard"
+  ]
+}

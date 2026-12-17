@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Lockdown en BJJ: cómo mantenerlo y cómo escapar",
+  "description": "El lockdown es una media guardia en la que trabas las piernas alrededor de la pierna atrapada de tu oponente y se la estiras. Cómo usarlo y escapar.",
+  "h1": "Lockdown",
+  "lede": "El lockdown es una media guardia en la que trabas las piernas alrededor de la pierna atrapada de tu oponente y se la estiras. Impide que un pasador pesado te aplane y prepara barridos y tomas de espalda desde abajo. Se ve sobre todo en no-gi.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Desde abajo en la [media guardia](half-guard), tus dos piernas rodean su pierna atrapada por abajo, cerca del tobillo. Una pierna engancha su espinilla y la otra se traba por encima, de modo que tus pies quedan atados.",
+        "Luego estiras las dos piernas y giras la cadera hacia un lado. Esto le estira la pierna y te quita su peso de encima. Tu tren superior se mantiene cerca de él, normalmente con un underhook o una mano alrededor de su espalda."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "El de arriba quiere frenar el estiramiento y aplanar al de abajo. Mantén doblada la rodilla atrapada y carga tu peso sobre su tren superior con un cross-face, para que no pueda ponerse de lado.",
+        "Para liberar la pierna, empuja sus piernas hacia abajo con la mano o con el pie libre y saca tu pierna sin estirar la rodilla. Cuando se abran las piernas, pasa con un [pase de rodilla cruzada](knee-slice-pass) o un [pase smash](smash-pass)."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Para el de abajo, el lockdown es una posición de contención. Estira la pierna cada vez que intente asentarse, y aprovecha ese momento para ganar el [underhook](underhook) y ponerte de lado.",
+        "Desde ahí puedes subir a la [posición de dog fight](bjj-dogfight-position-guide), voltearlo por encima de la pierna atrapada o meterte debajo de él en [media guardia profunda](deep-half-guard). La [silla eléctrica](electric-chair) es un ataque habitual aquí, pero hace mucha presión en la cadera y la ingle, así que revisa tu reglamento y suelta despacio."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si libera la pierna, vuelve a la media guardia normal o a un escudo de rodilla antes de que se asiente. Si se sienta atrás para defenderse, sube a una pierna o toma la espalda. Si se inclina hacia delante para escapar, voltéalo por el lado de la pierna atrapada y sube arriba."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Funciona el lockdown en gi?",
+      "a": "Sí, pero se usa más en no-gi. En gi, el de arriba puede agarrarte la chaqueta para mantenerte plano, y eso hace más difícil aprovechar el estiramiento."
+    },
+    {
+      "q": "¿Por qué mi oponente puede sacar la pierna de mi lockdown?",
+      "a": "Normalmente la traba está demasiado alta en el muslo o tus piernas siguen dobladas. Traba abajo, cerca del tobillo, y estira las piernas."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "deep-half-guard",
+    "electric-chair",
+    "bjj-dogfight-position-guide"
+  ]
+}

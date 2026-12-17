@@ -1,0 +1,51 @@
+{
+  "kind": "pass",
+  "title": "Pase log splitter: abre las piernas y fija la cadera",
+  "description": "El log splitter es un pase de presión en el que separas las piernas del oponente, fijas su cadera con tu peso y pasas al control lateral.",
+  "h1": "Pase log splitter",
+  "lede": "El log splitter es un pase de presión en el que separas las piernas del oponente, fijas su cadera con tu peso y pasas al control lateral. La idea es simple: mantener sus piernas separadas para que no pueda volver a poner una guardia delante de ti.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo contra una guardia abierta cuando puedas poner las dos manos en sus rodillas o en el pantalón. Mantente bajo, con la cadera abajo y el peso avanzando hacia él."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra sus dos rodillas o el pantalón a la altura de las rodillas.",
+        "Empuja una rodilla hacia el tatami y fija ese muslo con tu rodilla o tu espinilla.",
+        "Empuja su otra rodilla hacia fuera para que sus piernas queden separadas.",
+        "Baja el pecho y el hombro sobre su cadera y mantén tu cadera baja y pesada.",
+        "Mantén la presión mientras pasas sus piernas y asiéntate en el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Comprometerte a medias con la presión. Un hueco entre tu pecho y su cadera le deja hacer el camarón y recuperar la guardia.",
+        "Perder el agarre de sus piernas. La pierna libre vuelve a ponerse delante de ti.",
+        "Dejar que tu cadera suba. Tu peso deja de fijarlo y puede alejarse."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se pone de rodillas, quédate pesado sobre su espalda y trabaja desde la [tortuga](turtle-position). Si bloquea tu rodilla con su espinilla, cambia al [pase de rodilla cruzada](knee-slice-pass). Si vuelve a poner los pies en tu cadera, retrocede y cambia a un pase alrededor de las piernas como el [pase torero](torreando-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El log splitter es un pase de presión?",
+      "a": "Sí. Depende de mantener tu peso sobre su cadera mientras sus piernas están separadas, como otros [pases de presión](pressure-pass)."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "pressure-pass",
+    "knee-slice-pass",
+    "side-control"
+  ]
+}

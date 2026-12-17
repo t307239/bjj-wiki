@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guardia De La Riva invertida: cómo funciona y qué atacar",
+  "description": "La De La Riva invertida es una guardia abierta en la que tu pierna engancha desde dentro la pierna adelantada de tu oponente. Cómo jugarla y pasarla.",
+  "h1": "Guardia De La Riva invertida",
+  "lede": "La De La Riva invertida es una guardia abierta en la que tu pierna engancha desde dentro la pierna adelantada de tu oponente, al contrario que el gancho de la De La Riva normal. Es una respuesta habitual a los pases que meten la rodilla por el centro.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu pierna de dentro rodea su pierna adelantada pasando entre sus piernas, y tu pie engancha el exterior de esa pierna cerca de la rodilla. Tu rodilla queda delante de la suya y le impide cruzarla.",
+        "Una mano suele sujetar su tobillo o la pernera del pantalón del lado enganchado, y la otra agarra la manga lejana, el cuello o el cinturón. Tu otro pie empuja su cadera o su rodilla lejana para mantener la distancia."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "El de arriba quiere liberar la pierna enganchada y rodearla. Lleva esa pierna atrás, baja la cadera y empuja la rodilla de quien juega guardia hacia el tatami.",
+        "Entrar de frente con un [pase de rodilla cruzada](knee-slice-pass) choca con el gancho. Ir hacia el lado lejano, o inmovilizar las dos piernas juntas, suele funcionar mejor."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Quien juega guardia gira por debajo de él con el gancho para llegar a la espalda, ya sea con el kiss of the dragon o con el [berimbolo](berimbolo). Cuando tira hacia atrás, quien juega guardia puede subir arriba con un barrido o seguir la pierna hasta la [guardia 50/50](50-50-guard).",
+        "Para mantener la guardia, mantén el gancho apretado y la rodilla por dentro de la línea de su rodilla. Si pierdes el gancho, cambia enseguida a la [De La Riva](de-la-riva-guard) normal o a otra guardia abierta."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si se aleja, siéntate y agarra la pierna para subir arriba. Si baja, invierte y toma la espalda. En gi, también puedes pasar su solapa alrededor de la pierna para jugar la worm guard."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre la De La Riva y la De La Riva invertida?",
+      "a": "En la De La Riva tu pierna de fuera engancha su pierna adelantada desde fuera. En la De La Riva invertida tu pierna de dentro engancha esa misma pierna desde dentro."
+    },
+    {
+      "q": "¿Cuándo debo usar la De La Riva invertida?",
+      "a": "Sobre todo cuando quien pasa adelanta la rodilla para cruzar, como en un pase de rodilla cruzada. El gancho de dentro bloquea esa rodilla y te abre un camino por debajo de él."
+    }
+  ],
+  "related": [
+    "de-la-riva-guard",
+    "berimbolo",
+    "worm-guard",
+    "knee-slice-pass"
+  ]
+}

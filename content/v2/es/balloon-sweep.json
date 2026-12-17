@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Barrido globo en BJJ: guía paso a paso",
+  "description": "El barrido globo levanta al oponente por encima de tu cabeza con los dos pies en su cadera, como cuando sueltas un globo.",
+  "h1": "Barrido globo",
+  "lede": "El barrido globo levanta al oponente por encima de tu cabeza con los dos pies en su cadera, como cuando sueltas un globo. Ruedas hacia atrás tras él y caes en la montada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo desde la [guardia abierta](open-guard) cuando está de pie o de rodillas cerca de ti e inclinado hacia delante, por ejemplo mientras intenta pasar. Agarra las dos mangas, o un cuello y una manga."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantén los agarres y pon los dos pies en la parte delantera de su cadera, con las rodillas flexionadas y tu cadera cerca, debajo de él.",
+        "Atráelo hacia delante para que su peso caiga sobre tus pies.",
+        "Lanza las piernas hacia arriba y hacia atrás por encima de tu cabeza mientras llevas los agarres hacia tus hombros. Su cuerpo flota por encima de ti.",
+        "Deja que caiga de espaldas por encima de tu cabeza, sin soltar al menos un agarre.",
+        "Rueda hacia atrás por encima del hombro y sube a la [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pies demasiado bajos, en los muslos. Desde ahí no puedes levantarlo; los pies van en la cadera.",
+        "Estirar las piernas antes de que su peso esté sobre tus pies. Simplemente da un paso atrás.",
+        "Soltar los dos agarres. Puede caer de pie o girarse antes de que subas arriba."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si echa su peso hacia atrás y se queda alto, agarra sus talones y busca el [barrido trípode](tripod-sweep). Si se inclina pero apoya una mano, deja un pie en la cadera, mete el otro por dentro de su muslo y conviértelo en el [barrido por encima de la cabeza](overhead-sweep)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hace falta el gi para el barrido globo?",
+      "a": "Es más fácil con agarres del gi en las mangas o el cuello. En no-gi puedes sujetar sus muñecas, pero los agarres se escapan con más facilidad."
+    },
+    {
+      "q": "¿Dónde caes después de un barrido globo?",
+      "a": "Normalmente en la montada, después de rodar hacia atrás por encima del hombro."
+    }
+  ],
+  "related": [
+    "overhead-sweep",
+    "tripod-sweep",
+    "open-guard",
+    "mount"
+  ]
+}

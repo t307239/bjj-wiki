@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Pase headquarters en BJJ: posición, agarres y finales",
+  "description": "La posición headquarters es una base de pase en la que atrapas una de sus piernas entre tus rodillas y mantienes la cadera baja.",
+  "h1": "Pase headquarters",
+  "lede": "La posición headquarters es una base de pase en la que atrapas una de sus piernas entre tus rodillas y mantienes la cadera baja. Desde ahí puedes hacer el pase de rodilla cruzada, el leg drag o rodear, así que funciona como centro para pasar la guardia abierta.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsala contra guardias abiertas en las que mantiene un pie en tu cadera o engancha tu pierna, como la [guardia De La Riva](de-la-riva-guard). Primero quita el pie de tu cadera y luego baja a la posición antes de que pueda volver a poner el gancho."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra sus dos rodillas o las perneras del pantalón y empuja una rodilla hacia el tatami.",
+        "Mete tu pierna de dentro entre sus piernas y apoya esa rodilla en el tatami. Apoya el pie de fuera abierto, de modo que su pierna quede atrapada entre tus rodillas.",
+        "Mantén la cadera baja y la cabeza por encima de su cadera. Usa las manos para mantener sus rodillas fijadas y que no pueda girarse hacia ti y volver a poner una rodilla delante.",
+        "Para terminar con un [pase de rodilla cruzada](knee-slice-pass), desliza tu rodilla de dentro sobre su muslo atrapado hasta el tatami mientras tomas un cross-face o un underhook.",
+        "Saca la pierna de atrás, lleva tu pecho sobre el suyo y asiéntate en el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Quedarte demasiado erguido. Con la cadera alta, puede apartar tu rodilla y volver a meter la pierna.",
+        "Quedarte demasiado tiempo en la posición. Es un lugar para elegir un pase, no para descansar.",
+        "Atrapar solo con los brazos. Tus rodillas y tu cadera sujetan la pierna; las manos solo mantienen las rodillas abajo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se gira hacia ti y vuelve a poner la rodilla delante, cambia de dirección: agarra la otra pierna y crúzala para el [leg drag](leg-drag-pass). Si bloquea el pase de rodilla cruzada con un marco fuerte en tu hombro, retrocede y rodea sus piernas hacia el otro lado."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Headquarters es un pase o una posición?",
+      "a": "Es una posición desde la que pasas. Mantenerla no puntúa por sí sola; puntúas cuando superas las piernas y mantienes una posición arriba."
+    },
+    {
+      "q": "¿Funciona el pase headquarters en no-gi?",
+      "a": "Sí. Sin gi controlas sus rodillas y su cadera con las manos en vez de agarrar el pantalón, pero la posición y los pases son los mismos."
+    }
+  ],
+  "related": [
+    "knee-slice-pass",
+    "leg-drag-pass",
+    "torreando-pass",
+    "de-la-riva-guard"
+  ],
+  "video": "WFaBuxpRM7U"
+}

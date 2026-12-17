@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Pase de presión en BJJ: pasar la media guardia con peso",
+  "description": "Un pase de presión usa tu peso corporal, no la velocidad, para aplastar al oponente y superar sus piernas.",
+  "h1": "Pase de presión",
+  "lede": "Un pase de presión usa tu peso corporal, no la velocidad, para aplastar al oponente y superar sus piernas. Esta página trata el más común: pasar la media guardia con un cross-face y un underhook, y luego liberar tu pierna atrapada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza arriba en la [media guardia](half-guard) con una de tus piernas atrapada entre las suyas. Antes de intentar liberar la pierna, gana el tren superior: debe estar plano de espaldas, no girado de lado con un underhook."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Baja el pecho sobre el suyo y toma un cross-face: tu antebrazo cruza el lado de su cara y llega por debajo de su hombro lejano, para que su cabeza quede girada lejos de ti.",
+        "Con el otro brazo, toma el underhook para que no pueda conseguir el suyo.",
+        "Mantén la cadera baja y pesada y abre la pierna libre hacia atrás como base, para que tu peso presione sobre él.",
+        "Usa el pie o la rodilla libre para empujar su rodilla de arriba hacia abajo y saca tu pierna atrapada poco a poco.",
+        "Cuando tengas el pie libre, desliza la rodilla hasta la [montada](mount) o asiéntate en el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Intentar liberar la pierna primero. Sin el cross-face y el underhook, se pone de lado y se levanta sobre ti.",
+        "Apoyar tu peso en tus rodillas en vez de sobre él. Mantén la cadera abajo para que cada movimiento le cueste energía.",
+        "Empujar recto hacia delante sin base. Si tu peso está demasiado adelante, puede hacerte rodar por encima."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si gana el underhook y se pone de lado, deja de trabajar la pierna y vuelve a aplastarlo con el cross-face antes de seguir. Si te devuelve a la guardia completa, recupera la postura y ábrela de nuevo, y luego vuelve a la media guardia cuando a ti te convenga."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Es mejor pasar con presión que con velocidad?",
+      "a": "Ninguno es mejor. Pasar con presión es más lento y agotador para quien está abajo; pasar con velocidad funciona mejor contra guardias flexibles que cuesta fijar. La mayoría usa los dos."
+    },
+    {
+      "q": "¿Por qué me barren tanto cuando paso con presión?",
+      "a": "Normalmente tu peso está demasiado adelante o él tiene el underhook. Mantén la pierna libre abierta como base y gana el underhook antes de trabajar tu pierna atrapada."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "smash-pass",
+    "side-control",
+    "mount"
+  ]
+}

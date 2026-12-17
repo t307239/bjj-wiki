@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Rodilla en el abdomen en BJJ: cómo mantenerla y escapar",
+  "description": "La rodilla en el abdomen es la posición de arriba en la que pones una rodilla sobre el estómago de tu oponente y el otro pie apoyado en el tatami.",
+  "h1": "Rodilla en el abdomen",
+  "lede": "La rodilla en el abdomen es la posición de arriba en la que pones una rodilla sobre el estómago de tu oponente y el otro pie apoyado en el tatami. Vale 2 puntos según las reglas de la IBJJF y te permite pasar de un ataque a otro rápidamente.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu espinilla queda cruzada sobre su abdomen, con la rodilla hacia su cadera lejana y el pie cerca de su cadera cercana. La otra pierna está abierta, con el pie en el tatami para tener base. Una mano suele agarrar el cuello lejano y la otra el cinturón, el pantalón o el brazo cercano.",
+        "Tu peso pasa por la rodilla, pero mantienes la postura erguida para poder moverte. Inmoviliza menos que el control lateral, pero permite moverse más."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Empuja la cadera hacia delante y hunde el peso en la rodilla cuando intente moverse. Cuando haga el camarón, síguelo y mantén la rodilla en su sitio.",
+        "Cuando te aparte con el brazo lejano, ese brazo queda expuesto para la [llave de brazo](armbar) del lado lejano. En gi, usa el agarre del cuello para la [estrangulación de bate de béisbol](baseball-choke) o una estrangulación cruzada. Cuando se gire de espaldas a ti, toma la espalda."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Gírate hacia él y mete el codo cercano debajo de su espinilla para quitarte peso del abdomen. Empujar la rodilla hacia arriba en línea recta rara vez funciona.",
+        "Luego haz un escape de cadera para alejarte y mete la rodilla en el espacio para recuperar la guardia. Si se inclina demasiado hacia delante, también puedes girarte hacia él y ponerte de rodillas."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si empuja fuerte, pasa la pierna a la [montada](mount). Si se queda plano y tranquilo, vuelve al [control lateral](side-control). Si se gira de espaldas, síguelo hasta la espalda."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos puntos vale la rodilla en el abdomen?",
+      "a": "Según las reglas de la IBJJF, la rodilla en el abdomen vale 2 puntos si la mantienes durante tres segundos."
+    },
+    {
+      "q": "¿Por qué se me resbala la rodilla?",
+      "a": "Normalmente tu postura es demasiado baja o tu cadera está demasiado atrás. Mantente erguido, lleva la cadera hacia su lado lejano y agarra firme el cuello y el cinturón o el pantalón."
+    }
+  ],
+  "related": [
+    "mount",
+    "side-control",
+    "armbar",
+    "baseball-choke"
+  ],
+  "video": "byEVt1T7YgA"
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Montada en BJJ: cómo mantenerla y cómo escapar",
+  "description": "La montada es la posición de arriba en la que te sientas sobre el torso de tu oponente con una rodilla a cada lado. Cómo mantenerla, atacar y escapar.",
+  "h1": "Montada",
+  "lede": "La montada es la posición de arriba en la que te sientas sobre el torso de tu oponente con una rodilla a cada lado de su cuerpo. Vale 4 puntos según las reglas de la IBJJF y es el camino más directo hacia una finalización.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tus rodillas están en el tatami junto a sus costillas y tu cadera se asienta baja sobre su abdomen. Tu peso baja por la cadera, no por las rodillas ni las manos.",
+        "Mantén el pecho lo justo arriba para ver sus brazos, y las manos libres para apoyarte en el tatami si hace puente."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Primero quédate pesado y luego sube. Avanza con las rodillas hacia sus axilas hasta la montada alta, donde sus brazos ya no pueden empujarte la cadera.",
+        "Controla la cabeza y un brazo con un cross-face o una mano detrás del cuello para que no pueda girarse. Desde ahí ataca la [llave de brazo](armbar), la [americana](americana), la [estrangulación cruzada](cross-collar-choke) o el [triángulo de brazo](arm-triangle-choke)."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Antes que nada, mantén los codos pegados a las costillas y las manos cerca del cuello. La mayoría de las finalizaciones desde la montada empiezan con un brazo que se ha separado del cuerpo.",
+        "Hay dos escapes principales. Con el [puente y giro](bridge-and-roll), atrapas uno de sus brazos y el pie del mismo lado y haces un puente alto por encima de ese hombro. Con el [escape codo-rodilla](elbow-knee-escape), haces un marco en su cadera, haces el camarón y metes la rodilla por dentro para recuperar la media guardia o la guardia cerrada."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si se gira de espaldas para escapar, toma la espalda con los ganchos puestos. Si te empuja la cadera, pasa a la [montada en S](s-mount) y finaliza con la llave de brazo. Si pierdes el equilibrio, baja a [control lateral](side-control) en lugar de dejar que te volteen."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos puntos vale la montada?",
+      "a": "Según las reglas de la IBJJF, la montada vale 4 puntos si la mantienes durante tres segundos."
+    },
+    {
+      "q": "¿Por qué siempre me voltean desde la montada?",
+      "a": "Normalmente tienes un brazo atrapado y el pie de ese lado bloqueado, que es justo lo que necesita el puente. Mantén los brazos libres y las rodillas abiertas, y apoya una mano en el tatami en cuanto haga puente."
+    }
+  ],
+  "related": [
+    "side-control",
+    "back-mount",
+    "s-mount",
+    "knee-on-belly"
+  ]
+}

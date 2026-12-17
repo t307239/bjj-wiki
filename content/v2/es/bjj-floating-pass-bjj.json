@@ -1,0 +1,52 @@
+{
+  "kind": "pass",
+  "title": "Pase flotante: guía de BJJ paso a paso",
+  "description": "En el pase flotante mantienes tu peso sobre el tren superior del oponente mientras tus piernas quedan ligeras y libres. Paso a paso.",
+  "h1": "Pase flotante",
+  "lede": "En el pase flotante mantienes tu peso sobre el tren superior del oponente mientras tus piernas quedan ligeras y libres. Te mueves alrededor de sus ganchos y rodillas en vez de empujar a través de ellos. Se usa a menudo contra la guardia mariposa y otras guardias sentadas.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza pegado contra una [guardia mariposa](butterfly-guard) u otra guardia en la que sus ganchos estén cerca de tus piernas. Consigue un underhook en un lado y un cross-face o control de cabeza en el otro, y pon tu pecho sobre el suyo para que se incline hacia atrás, hacia el tatami.",
+        "Tus rodillas dejan el tatami y te apoyas en las puntas de los pies. La mayor parte de tu peso pasa por el pecho, no por las piernas, así que sus ganchos tienen poco que levantar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Gana un underhook con un brazo y controla su cabeza o su hombro lejano con el otro.",
+        "Empújalo hacia atrás hasta que sus hombros estén cerca del tatami y mantén el pecho pesado sobre él.",
+        "Levanta las rodillas del tatami y sube a las puntas de los pies, con las piernas abiertas para tener equilibrio.",
+        "Lleva las piernas alrededor de sus ganchos hacia un lado, manteniendo el pecho sobre él todo el tiempo.",
+        "Cuando tus piernas hayan pasado sus rodillas, baja la cadera y asiéntate en el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Quitar el peso de su pecho mientras te mueves. Sus ganchos te levantan y vuelve a sentarse o te barre.",
+        "Dejar las rodillas en el tatami entre sus piernas. Ganchos bajo tus muslos son justo lo que necesitan los barridos de mariposa.",
+        "Mover las piernas antes de tener control del tren superior. Sigue tu cadera y mantiene la guardia."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se gira y te sigue con las rodillas, cambia de dirección y flota hacia el otro lado. Si atrapa una de tus piernas en [media guardia](half-guard), mantén el cross-face y trabaja el [pase de rodilla cruzada](knee-slice-pass). Si se escurre de debajo de tu pecho, vuelve a fijarlo con el underhook antes de mover las piernas."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El pase flotante es lo mismo que un pase de presión?",
+      "a": "No exactamente. Usa la misma presión con el pecho, pero tu cadera y tus piernas quedan ligeras y móviles en vez de fijar sus piernas."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "guard-pass",
+    "pressure-pass",
+    "knee-slice-pass"
+  ]
+}

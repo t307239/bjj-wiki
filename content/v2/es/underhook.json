@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Underhook en BJJ: cómo ganarlo y cómo usarlo",
+  "description": "Un underhook es cuando metes el brazo por debajo de la axila de tu oponente y sujetas su espalda. Cómo ganarlo, usarlo y frenarlo.",
+  "h1": "Underhook",
+  "lede": "Un underhook es cuando metes el brazo por debajo de la axila de tu oponente y sujetas su espalda o su hombro. Controla su postura y es uno de los agarres más importantes en la media guardia, en el pase y en la lucha de pie.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu brazo pasa por debajo de su axila, tu mano llega a su espalda o a la parte de arriba de su hombro, y tu codo se mantiene pegado. Tu hombro de ese lado presiona su pecho para que no pueda ponerse de frente.",
+        "El underhook te da la posición interior en ese lado. Cuando los dos pelean por él metiendo los brazos por dentro, el intercambio se llama pummeling."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Cuando pasas, la pelea suele girar en torno a este agarre. Toma tú el underhook, o bloquea el suyo con un cross-face, y mantenlo plano de espaldas.",
+        "Un jugador de abajo que está plano no puede ponerse de lado ni usar bien las piernas. Si consigue un underhook, apriétalo con un [overhook](overhook) y mantén tu peso sobre su hombro."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Desde abajo en la [media guardia](half-guard), el underhook es lo que te permite ponerte de lado y subir a las rodillas. Sin él, normalmente te aplanan y te pasan.",
+        "Una vez arriba, puedes tomar la espalda, ir al [dog fight](bjj-dogfight-position-guide) o subir a una pierna. Si es él quien gana el underhook, haz marcos en su cabeza y su cadera, recupera espacio y pelea por volver a meter tu brazo por dentro."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "De pie, el underhook prepara el [derribo a una pierna](single-leg-takedown), un duck under a la espalda y los derribos con body lock. En el suelo lleva a tomas de espalda desde la media guardia y a pases como el pase de rodilla cruzada."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre un underhook y un overhook?",
+      "a": "Un underhook pasa por debajo del brazo del oponente, con tu brazo por dentro del suyo. Un overhook rodea su brazo por encima desde fuera, normalmente para apretarlo contra tu cuerpo."
+    },
+    {
+      "q": "¿Por qué es tan importante el underhook en la media guardia?",
+      "a": "Decide quién controla el tren superior. Con él, el de abajo puede subir y atacar. Sin él, el de arriba puede aplanarlo y pasar."
+    }
+  ],
+  "related": [
+    "overhook",
+    "half-guard",
+    "bjj-dogfight-position-guide",
+    "single-leg-takedown"
+  ],
+  "video": "uZt4c2yEETc"
+}

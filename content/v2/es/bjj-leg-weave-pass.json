@@ -1,0 +1,51 @@
+{
+  "kind": "pass",
+  "title": "Pase leg weave: guía de BJJ paso a paso",
+  "description": "El pase leg weave mete una de tus piernas entre las piernas del oponente, de modo que su pierna de arriba queda sobre tu muslo. Paso a paso.",
+  "h1": "Pase leg weave",
+  "lede": "El pase leg weave mete una de tus piernas entre las piernas del oponente, de modo que su pierna de arriba queda sobre tu muslo y su pierna de abajo queda fijada bajo tu espinilla. Con sus piernas atadas entre sí, presionas su tren superior y te deslizas hasta el control lateral o la montada.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Se usa contra la [media guardia](half-guard) y las guardias con escudo de rodilla cuando está de lado. Empuja su rodilla de arriba hacia el tatami con la mano para que sus piernas se doblen hacia un lado, y consigue un cross-face o un underhook para que su tren superior quede plano."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Empuja su rodilla de arriba hacia el tatami con la mano, para que sus piernas se doblen hacia un lado.",
+        "Mete una pierna entre las suyas: tu pierna pasa por encima de su pierna de abajo y por debajo de su pierna de arriba.",
+        "Baja la cadera para que su pierna de arriba descanse sobre tu muslo y tu espinilla fije su pierna de abajo al tatami.",
+        "Lleva el pecho sobre su tren superior con un cross-face o un underhook para que no pueda girarse hacia ti.",
+        "Mantén la presión, libera la pierna entrelazada y desliza la cadera más allá de sus rodillas hasta el [control lateral](side-control) o la [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Entrelazar la pierna sin control del tren superior. Se gira hacia ti y vuelve a meter el escudo de rodilla.",
+        "Mantener la cadera alta. Sus piernas encuentran espacio para desenredarse y recuperar la guardia.",
+        "Dejar suelta la pierna entrelazada. Puede atraparla en media guardia mientras intentas pasar."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se cuadra y vuelve a llevar las rodillas hacia ti, cambia al [pase smash](smash-pass) y vuelve a fijar las dos rodillas hacia un lado. Si te cierra la pierna en media guardia, aplástalo con el cross-face y trabaja el [pase de rodilla cruzada](knee-slice-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Funciona el pase leg weave en no-gi?",
+      "a": "Sí. Depende de dónde colocas las piernas y de la presión con el pecho, no de agarres del gi."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "smash-pass",
+    "guard-pass",
+    "knee-slice-pass"
+  ]
+}

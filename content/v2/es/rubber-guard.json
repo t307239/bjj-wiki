@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Rubber guard en BJJ: cómo funciona y qué atacar",
+  "description": "La rubber guard es una guardia cerrada alta en la que subes una pierna cruzándola sobre la parte alta de la espalda de tu oponente. Cómo funciona.",
+  "h1": "Rubber guard",
+  "lede": "La rubber guard es una guardia cerrada alta en la que subes una pierna cruzándola sobre la parte alta de la espalda de tu oponente y la sujetas ahí con el brazo. Mantiene su postura rota para que puedas atacar el brazo y el cuello.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Empiezas desde la [guardia cerrada](closed-guard) con su postura rota hacia abajo. Un brazo pasa por encima de su brazo como overhook, y la pierna de ese mismo lado sube alta por encima de su hombro y la parte alta de su espalda.",
+        "Después sujetas esa espinilla o ese tobillo con la mano para que la pierna quede fija. La primera posición habitual se llama mission control, donde tu pierna y tu brazo trabajan juntos para mantener su cabeza abajo."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "El de arriba quiere recuperar la postura antes de que la pierna suba. Mantén la cabeza arriba, la espalda recta y los codos pegados al cuerpo.",
+        "Si la pierna ya está sobre tu hombro, vuelve a meter el brazo atrapado y aparta su rodilla mientras te incorporas. Apilarlo, llevando su cadera por encima de su cabeza, también le quita el ángulo que necesita."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Quien juega guardia mantiene la cabeza abajo y busca la [omoplata](omoplata) y el [triángulo](triangle-choke) sobre el brazo del overhook. La gogoplata, en la que la espinilla cruza la garganta, es otra opción.",
+        "Para mantener la guardia, no sueltes nunca el overhook. Si recupera la postura, deja bajar la pierna a la guardia cerrada y vuelve a romperle la postura antes de subirla de nuevo."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Cuando defienda el triángulo o la omoplata, vuelve a mission control y cambia al otro ataque. Si se pone de pie, abre la guardia y pasa a una guardia abierta como la mariposa o la De La Riva."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hace falta ser flexible para jugar la rubber guard?",
+      "a": "Necesitas buena movilidad de cadera, porque la pierna tiene que subir alta por su espalda. Desarróllala poco a poco; meter la pierna en posición a la fuerza puede dañar la rodilla y la cadera."
+    },
+    {
+      "q": "¿Se usa la rubber guard en gi?",
+      "a": "Se puede, pero es más común en no-gi y en MMA, donde no hay agarres de cuello ni de manga para mantener abajo la postura del otro."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "omoplata",
+    "triangle-choke",
+    "bjj-pressure-fundamentals"
+  ]
+}

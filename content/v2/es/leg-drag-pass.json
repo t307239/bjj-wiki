@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Pase leg drag: guía de BJJ paso a paso",
+  "description": "El leg drag cruza una de las piernas del oponente sobre su cuerpo para que su cadera quede de lado. Cómo pasar al control lateral o tomar la espalda.",
+  "h1": "Pase leg drag",
+  "lede": "El leg drag cruza una de las piernas del oponente sobre su cuerpo para que su cadera quede de lado y las dos piernas acaben en un mismo lado. Desde ahí fijas su cadera y pasas al control lateral, o tomas la espalda si se gira hacia el otro lado.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo contra la guardia abierta cuando tiene una pierna estirada o un pie en tu cadera. Agarra el pantalón o el tobillo de esa pierna y mantén la postura erguida para que no pueda atraerte."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra la pierna por el tobillo o el pantalón cerca del tobillo, con la otra mano en la rodilla.",
+        "Cruza esa pierna sobre su cuerpo hacia el otro lado, para que su cadera quede de lado.",
+        "Da un paso adelante y atrapa la pierna contra tu cadera y tu muslo, con sus rodillas apuntando lejos de ti.",
+        "Baja el pecho sobre él y agarra su cuello lejano o haz underhook en su brazo lejano.",
+        "Mantén su cadera girada, luego rodéalo y asiéntate en el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Arrastrar la pierna sin dar el paso adelante. Su cadera vuelve a girar y se cuadra otra vez.",
+        "Mantener la cadera alta y lejos. El espacio en la cadera le permite recuperar la guardia.",
+        "Soltar la pierna antes de que tu pecho y tu cadera lo fijen."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se gira de vuelta hacia ti, ve hacia el otro lado con el [pase torero](torreando-pass). Si sigue girándose hasta quedar de rodillas, síguelo y toma la espalda con ganchos. Si recupera la media guardia, cambia al [pase de rodilla cruzada](knee-slice-pass)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Funciona el leg drag en no-gi?",
+      "a": "Sí. Agarra el tobillo o detrás de la rodilla en vez del pantalón. La idea de girar su cadera de lado es la misma."
+    },
+    {
+      "q": "¿Por qué el leg drag suele llevar a la espalda?",
+      "a": "Su cadera ya está girada en dirección contraria a ti. Si sigue girando para escapar, te da la espalda y puedes meter los ganchos."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "torreando-pass",
+    "knee-slice-pass",
+    "back-mount"
+  ],
+  "video": "wH9uD68Stxg"
+}

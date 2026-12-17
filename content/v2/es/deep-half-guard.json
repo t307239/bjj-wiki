@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Media guardia profunda en BJJ: cómo funciona y sus barridos",
+  "description": "La media guardia profunda es una media guardia en la que te deslizas por debajo de tu oponente y abrazas con los dos brazos su pierna atrapada.",
+  "h1": "Media guardia profunda",
+  "lede": "La media guardia profunda es una media guardia en la que te deslizas por debajo de tu oponente y abrazas con los dos brazos su pierna atrapada. Su peso cae sobre su propia pierna en lugar de sobre tu pecho, lo que la convierte en un buen sitio para barrer.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tus piernas siguen atrapando una de sus piernas como en la [media guardia](half-guard), pero tu cabeza y tus hombros están debajo de su cadera y los dos brazos rodean esa misma pierna. Tu cuerpo queda cruzado, no de frente a él.",
+        "Desde este ángulo no puede cargar fácilmente su peso sobre ti, y su base es estrecha porque tienes una de sus piernas pegada a tu pecho."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "El de arriba quiere mantener la base y evitar que lo volteen. Mantén la pierna libre abierta y atrás, la cadera baja, y no bajes los brazos donde te los puedan agarrar.",
+        "Controla su cabeza o su hombro lejano y aplánalo; luego trabaja para liberar la pierna atrapada y pasar. Si dejas que siga debajo de tu cadera, le das todos los barridos."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Quien juega guardia lo levanta y lo vuelca. En el [barrido del camarero](bjj-waiter-sweep-guide), levantas con la mano su pierna libre y lo haces rodar por encima. En el barrido rodando por debajo, giras bajo su cadera y sales arriba de la pierna atrapada. Si se echa hacia atrás, puedes subir por detrás de él.",
+        "Para mantener la guardia, abraza la pierna con fuerza y mantén los hombros debajo de él. Si te aplana, vuelve a la media guardia normal o a la [guardia Z](z-guard) antes de que pase."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Tras un barrido sueles quedar arriba en media guardia o en control lateral. Si se sienta atrás para defenderse, toma la espalda. Muchos combinan la media guardia profunda con el [lockdown](lockdown) para sujetar la pierna mientras preparan el barrido."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Funciona la media guardia profunda en no-gi?",
+      "a": "Sí. No necesita agarres del gi, así que funciona tanto en gi como en no-gi."
+    },
+    {
+      "q": "¿Por qué me aplanan en la media guardia profunda?",
+      "a": "Normalmente tus hombros no están debajo de su cadera o tu abrazo a la pierna está flojo, así que su peso cae sobre tu pecho. Métete más por debajo y sujeta la pierna con fuerza."
+    }
+  ],
+  "related": [
+    "half-guard",
+    "z-guard",
+    "lockdown",
+    "bjj-waiter-sweep-guide"
+  ]
+}

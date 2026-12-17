@@ -1,0 +1,53 @@
+{
+  "kind": "position",
+  "title": "Norte-sur en BJJ: control, ataques y escapes",
+  "description": "El norte-sur es la posición de arriba en la que estás pecho con pecho con tu oponente, pero mirando en sentido contrario. Cómo usarla y escapar.",
+  "h1": "Norte-sur",
+  "lede": "El norte-sur es la posición de arriba en la que estás pecho con pecho con tu oponente, pero mirando en sentido contrario, con tu cabeza sobre su cadera y tu cadera sobre su cabeza. Es una inmovilización pesada que prepara la estrangulación norte-sur y la kimura.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Tu pecho cubre su pecho y tu cadera queda por encima de su cabeza. Tus brazos rodean su tren superior o controlan sus dos brazos cerca de los hombros. Tus rodillas están en el tatami cerca de su cabeza, o tus piernas se estiran atrás en sprawl para cargar peso.",
+        "Normalmente llegas aquí rodeándolo desde el control lateral, o siguiendo a un oponente que se gira hacia ti."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Mantén el pecho pesado y la cadera baja para que no pueda quitarte de encima con un puente. Controla sus brazos cerca de los codos para que no pueda hacer marcos en tu cadera.",
+        "Los dos ataques principales son la [estrangulación norte-sur](north-south-choke), con tu brazo cruzado sobre su cuello, y la [kimura](kimura) sobre un brazo que sube. Cuando empiece a girarse, vuelve al control lateral para mantenerlo plano."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Mantén los codos pegados y haz marcos en su cadera o sus hombros. No dejes que tu brazo quede atrapado alrededor de su espalda, porque eso prepara la estrangulación.",
+        "Para escapar, gírate hacia un lado, haz un marco y aleja la cadera para que tus piernas vuelvan a quedar entre los dos. Si levanta la cadera, también puedes ponerte de rodillas y quedar de frente a él."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Vuelve al [control lateral](side-control) por cualquiera de los dos lados cuando se gire, o pasa a la [montada](mount) cuando tenga los brazos atrapados."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos puntos vale el norte-sur?",
+      "a": "El norte-sur en sí no puntúa según las reglas de la IBJJF. Llegar a él pasando la guardia y mantenerlo tres segundos da 3 puntos por el pase."
+    },
+    {
+      "q": "¿Cómo evito la estrangulación norte-sur?",
+      "a": "Mantén el brazo cercano pegado al cuerpo y una mano cerca del cuello, y escapa antes de que su brazo entre a fondo bajo tu barbilla."
+    }
+  ],
+  "related": [
+    "side-control",
+    "north-south-choke",
+    "kimura",
+    "knee-on-belly"
+  ],
+  "video": "cans383if9Q"
+}

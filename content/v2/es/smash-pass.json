@@ -1,0 +1,56 @@
+{
+  "kind": "pass",
+  "title": "Pase smash en BJJ: fija las piernas y pasa",
+  "description": "El pase smash empuja las dos rodillas del oponente hacia un lado y las fija ahí con tu cadera y tu pecho.",
+  "h1": "Pase smash",
+  "lede": "El pase smash empuja las dos rodillas del oponente hacia un lado y las fija ahí con tu cadera y tu pecho. Con sus piernas bloqueadas, rodeas hacia el otro lado y te asientas en el control lateral.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Funciona bien contra la [guardia mariposa](butterfly-guard) y otras guardias sentadas cuando tiene las rodillas flexionadas y juntas. Primero llévalo al suelo de espaldas para que no pueda sentarse hacia ti."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra sus dos rodillas o las perneras del pantalón y empújalas hacia un lado, para que sus rodillas apunten lejos de donde vas a pasar.",
+        "Baja la cadera sobre sus muslos y lleva el pecho sobre sus piernas, para que sus rodillas queden fijadas juntas.",
+        "Controla el tren superior con un cross-face o un underhook para que no pueda girarse ni cuadrarse.",
+        "Manteniendo tu peso sobre sus piernas, rodea sus piernas con la cadera y desliza tu pecho hasta el suyo.",
+        "Asiéntate en el [control lateral](side-control) con la cadera baja."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Mantener la cadera alta. El control viene del peso de tu cadera; sin él, vuelve a meter las rodillas delante de ti.",
+        "Quitar el pecho de sus piernas demasiado pronto. Gana espacio para volver a meter una rodilla o deslizarse a media guardia.",
+        "Descuidar el tren superior. Con un underhook, puede girarse hacia ti y ponerse de rodillas."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si atrapa una de tus piernas, estás arriba en la [media guardia](half-guard); aplástalo y sigue con un [pase de presión](pressure-pass). Si se gira de espaldas y se pone de rodillas, quédate pesado sobre su espalda y busca tomarla."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre el pase smash y el pase de rodilla cruzada?",
+      "a": "En el pase smash fijas las dos piernas juntas en un lado y las rodeas. En el pase de rodilla cruzada deslizas la rodilla sobre un muslo y cortas por entre las piernas."
+    },
+    {
+      "q": "¿Funciona el pase smash en no-gi?",
+      "a": "Sí. En vez de agarrar el pantalón, sujeta detrás de sus rodillas o sus muslos. El control con la cadera funciona igual."
+    }
+  ],
+  "related": [
+    "pressure-pass",
+    "half-guard",
+    "butterfly-guard",
+    "side-control"
+  ],
+  "video": "eFWoTyqClas"
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "position",
+  "title": "Guardia sentada en BJJ: cómo jugarla y cómo pasarla",
+  "description": "La guardia sentada es una guardia abierta en la que te sientas de frente a tu oponente, con una mano apoyada detrás. Cómo jugarla y cómo pasarla.",
+  "h1": "Guardia sentada",
+  "lede": "La guardia sentada es una guardia abierta en la que te sientas de frente a tu oponente, con una mano apoyada detrás de ti y los pies activos en sus piernas. Te mantiene con movilidad y te deja atacar con barridos, arm drags y levantadas en lugar de esperar de espaldas.",
+  "sections": [
+    {
+      "role": "shape",
+      "paras": [
+        "Estás sentado sobre la cadera de frente a tu oponente, con una mano apoyada en el tatami detrás de ti y la otra libre para agarrar. Tus pies tocan su cadera, sus rodillas o sus tobillos, y tu cabeza se mantiene arriba, sobre la cadera, para poder moverte hacia delante o hacia atrás.",
+        "Se usa a menudo contra un oponente que está de pie o de rodillas. Muchos la usan como enlace entre la guardia cerrada, la guardia mariposa y volver a ponerse de pie."
+      ]
+    },
+    {
+      "role": "top",
+      "paras": [
+        "Quien pasa quiere tumbar de espaldas al que está sentado. La presión sobre la cabeza o los hombros, un empujón al brazo de apoyo o un paso rápido alrededor de las piernas le quitan la postura que necesita esta guardia.",
+        "Mantente fuera del alcance de la mano libre y con la cadera atrás para que no te agarre una pierna. Controla las rodillas o los tobillos, lleva las piernas hacia un lado y pasa mientras tiene la espalda en el tatami."
+      ]
+    },
+    {
+      "role": "bottom",
+      "paras": [
+        "Desde la guardia sentada atacas avanzando. Agarra una muñeca y tírala cruzada para un [arm drag](arm-drag) a la espalda, engancha una pierna con la espinilla para desequilibrarlo o sube con un [derribo a una pierna](single-leg-takedown).",
+        "Para mantener la guardia, mantén los pies conectados a su cadera o sus piernas y la mano de apoyo lista para moverse. Si rodea tus piernas, échate atrás y usa los pies y la cadera para recuperar, o levántate con una [levantada técnica](technical-standup) y vuelve a empezar de pie."
+      ]
+    },
+    {
+      "role": "from_here",
+      "paras": [
+        "Si se inclina hacia ti, mete los pies por dentro de sus muslos para la [guardia mariposa](butterfly-guard) y levántalo. Si da un paso atrás, síguelo con una levantada o un derribo a una pierna. Si te tumba de espaldas, recupera la guardia cerrada o la media guardia antes de que se asiente en control lateral."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La guardia sentada es buena para principiantes?",
+      "a": "Sí. Te enseña a mantener la cabeza arriba y a estar activo en lugar de quedarte plano. Empieza con objetivos sencillos: mantén una mano apoyada y los pies en su cadera, y practica levantarte de forma segura."
+    },
+    {
+      "q": "¿Qué diferencia hay entre la guardia sentada y la guardia mariposa?",
+      "a": "En la guardia mariposa los dos pies enganchan por dentro de los muslos y sueles estar cerca de tu oponente. La guardia sentada es una posición sentada más libre en la que los pies pueden estar en cualquier parte de las piernas y a menudo mantienes más distancia."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "arm-drag",
+    "technical-standup",
+    "open-guard"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "pass",
+  "title": "Pase en X en BJJ: pase de pie contra la guardia abierta",
+  "description": "El pase en X es un pase de pie contra la guardia abierta en el que empujas una rodilla hacia abajo y das un paso profundo más allá de su cadera.",
+  "h1": "Pase en X",
+  "lede": "El pase en X es un pase de pie contra la guardia abierta en el que empujas una rodilla hacia abajo y das un paso profundo más allá de su cadera para caer en control lateral. Es rápido y funciona bien contra la guardia mariposa y las guardias sentadas que todavía no tienen agarres sobre ti.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Ponte de pie frente a una guardia sentada o una [guardia mariposa](butterfly-guard). Primero quita o rompe cualquier agarre en tus mangas, porque el pase necesita que te muevas con libertad."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra su rodilla con una mano y su cuello o su manga con la otra.",
+        "Empuja esa rodilla hacia abajo y hacia el otro lado, para que sus piernas queden giradas lejos de ti.",
+        "Lleva el pie del mismo lado que tu agarre de rodilla en un paso profundo más allá de su cadera, por fuera de sus piernas.",
+        "Baja la cadera y lleva tu pecho hacia el suyo mientras la rodilla sigue fijada.",
+        "Mete la otra rodilla pegada a su cadera y asiéntate en el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dar un paso corto. Si tu pie cae delante de su cadera, puede girarse hacia ti y volver a meter un gancho.",
+        "Soltar la rodilla demasiado pronto. La rodilla vuelve a subir y te bloquea.",
+        "Inclinarte sobre una guardia sentada antes de dar el paso. Puede agarrarte y barrerte."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se gira hacia ti y atrapa tu pierna al dar el paso, cambia de dirección y pasa hacia el otro lado, o cambia al [pase torero](torreando-pass). Si acaba atrapando una de tus piernas, mantente bajo y trabaja para liberarla como lo harías en la [media guardia](half-guard)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Funciona el pase en X en no-gi?",
+      "a": "Sí. Sin agarres en el pantalón, empuja la rodilla con la mano encima de ella y controla su muñeca o su hombro con la otra mano."
+    },
+    {
+      "q": "¿Cuándo uso el pase en X en vez del pase torero?",
+      "a": "El pase en X funciona mejor cuando sus rodillas están arriba y cerca de ti, como en la guardia mariposa. El pase torero suele ser más fácil cuando sus piernas están estiradas o sus pies están en tu cadera."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "torreando-pass",
+    "knee-slice-pass",
+    "open-guard"
+  ]
+}

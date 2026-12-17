@@ -1,0 +1,57 @@
+{
+  "kind": "pass",
+  "title": "Pase body lock: guía de BJJ paso a paso",
+  "description": "El pase body lock rodea con los dos brazos la cintura del oponente para que su cadera no se mueva mientras rodeas sus piernas. Paso a paso.",
+  "h1": "Pase body lock",
+  "lede": "El pase body lock rodea con los dos brazos la cintura del oponente para que su cadera no se mueva mientras rodeas sus piernas. Funciona contra la guardia cerrada, la guardia mariposa y la media guardia, con o sin gi.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Acércate a su cadera y cierra las manos alrededor de su espalda baja. Sirve tanto el agarre palma con palma como agarrarte tu propia muñeca. Mantén la cabeza pegada a su pecho y la cadera baja para que no pueda alejarte.",
+        "Contra la [guardia cerrada](closed-guard), primero abre la guardia y luego cierra las manos cuando bajen sus piernas."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Cierra las manos alrededor de su espalda baja y atrae su cadera hacia ti.",
+        "Baja la cadera e inclina el peso hacia delante para que su espalda siga en el tatami y sus piernas no tengan espacio para empujar.",
+        "Lleva tu cadera hacia un lado y fija una de sus piernas al tatami bajo tu cadera.",
+        "Pasa la otra pierna por encima de esa pierna fijada. Si te atrapa el pie, estás en su [media guardia](half-guard) con el cierre todavía puesto.",
+        "Libera el pie empujando su rodilla hacia abajo con tu otro pie y luego desliza la rodilla al tatami.",
+        "Suelta el cierre solo cuando estés asentado en el [control lateral](side-control) o la [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dejar espacio entre tu cadera y la suya. Hace el camarón y mete una rodilla delante de ti.",
+        "Cerrar las manos alto, en sus costillas. Su cadera queda libre para girar y escapar.",
+        "Lanzarte con el cuello expuesto. Mantén la cabeza pegada a su pecho o a un lado para que no pueda cerrarte una [guillotina](guillotine-choke)."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si consigue un gancho de mariposa o una rodilla delante, vuelve a aplastarlo con tu peso antes de rodearlo. Si se pone de lado para bloquear, cambia al [pase de rodilla cruzada](knee-slice-pass). Si se pone de rodillas, síguelo y ataca desde la [tortuga](turtle-position)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Funciona el pase body lock en no-gi?",
+      "a": "Sí. No necesita agarres en la ropa, así que funciona igual en gi y en no-gi."
+    },
+    {
+      "q": "¿Por qué se me escapa haciendo el camarón cuando hago el body lock?",
+      "a": "Normalmente tu cadera está demasiado lejos de la suya. Mantén la cadera cerca, tu peso sobre su cadera y las manos cerradas abajo en su espalda."
+    }
+  ],
+  "related": [
+    "guard-pass",
+    "half-guard",
+    "knee-slice-pass",
+    "smash-pass"
+  ]
+}
