@@ -44,6 +44,48 @@
 <link rel="apple-touch-icon" sizes="180x180" href="https://wiki.bjj-app.net/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/wiki-v2.css">
+<!-- skill-tree-ui -->
+<style>
+/* 技の地図：余白を広くとり、色は帯の印と進み具合だけに使う */
+.overall-progress{display:flex;align-items:center;gap:12px;margin:24px 0 32px}
+.overall-label{font-size:.85rem;color:#6e6e73;white-space:nowrap}
+.overall-count,.belt-count{font-size:.85rem;color:#6e6e73;white-space:nowrap;font-variant-numeric:tabular-nums}
+.st-track{flex:1;height:6px;background:#e8e8ed;border-radius:3px;overflow:hidden}
+.st-fill{height:100%;width:0;background:#1d1d1f;border-radius:3px;transition:width .3s ease}
+.belt-section{margin:0 0 40px}
+.belt-header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.belt-badge{font-size:.8rem;font-weight:600;padding:3px 10px;border-radius:999px;background:#f5f5f7;color:#1d1d1f}
+.belt-title{font-weight:600;color:#1d1d1f;flex:1}
+.belt-section>.st-track{margin-bottom:16px}
+.tech-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.tech-card{display:flex;align-items:flex-start;gap:12px;padding:14px;border:1px solid #e8e8ed;border-radius:12px;background:#fff;cursor:pointer;transition:border-color .2s}
+.tech-card:hover{border-color:#c7c7cc}
+.tech-card.learned{border-color:#1d1d1f}
+.tech-card.locked{cursor:default;opacity:.5}
+.check-circle{flex:0 0 22px;height:22px;border:1.5px solid #c7c7cc;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.check-icon{font-size:.75rem;color:#fff;visibility:hidden}
+.tech-card.learned .check-circle{background:#1d1d1f;border-color:#1d1d1f}
+.tech-card.learned .check-icon{visibility:visible}
+.tech-info{min-width:0;flex:1}
+.tech-name{font-weight:600;color:#1d1d1f;font-size:.95rem}
+.tech-cat{font-size:.8rem;color:#6e6e73;margin-top:2px}
+.tech-link{display:inline-block;font-size:.8rem;margin-top:6px}
+.lock-icon{font-size:.85rem}
+.gate-banner{text-align:center;padding:32px 20px;border:1px solid #e8e8ed;border-radius:14px;background:#f5f5f7;margin-bottom:16px}
+.gate-banner h2{font-size:1.15rem;margin:0 0 8px}
+.gate-banner p{color:#6e6e73;margin:0 0 16px}
+.gate-btn,.modal-submit{border:0;border-radius:999px;background:#1d1d1f;color:#fff;font-weight:600;padding:10px 20px;cursor:pointer;font-size:.95rem}
+.gate-already,.modal-skip{display:block;margin-top:12px;font-size:.85rem;color:#6e6e73;cursor:pointer}
+.reset-btn{border:1px solid #e8e8ed;background:#fff;border-radius:999px;padding:6px 14px;font-size:.85rem;color:#6e6e73;cursor:pointer}
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:9999;align-items:center;justify-content:center;padding:20px}
+.modal-overlay.active{display:flex}
+.modal{position:relative;background:#fff;border-radius:16px;padding:28px 24px;max-width:400px;width:100%;text-align:center}
+.modal h2{font-size:1.15rem;margin:0 0 8px}
+.modal p{color:#6e6e73}
+.modal-close{position:absolute;top:10px;right:14px;border:0;background:none;font-size:1rem;color:#6e6e73;cursor:pointer}
+.modal-input{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #c7c7cc;border-radius:10px;font-size:1rem;margin:8px 0 12px}
+.modal-success{display:none}
+</style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7LM8L3TRZM"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-7LM8L3TRZM');</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5529701443220352" crossorigin="anonymous"></script>
@@ -150,7 +192,7 @@
   <!-- Overall progress bar -->
   <div class="overall-progress">
     <span class="overall-label">総合進捗</span>
-    
+    <div class="st-track"><div class="st-fill" id="overall-bar"></div></div>
     <span class="overall-count" id="overall-count">0 / 0</span>
   </div>
 
@@ -162,7 +204,9 @@
       
       <span class="belt-count" id="count-white">0 / 15</span>
     </div>
-    
+    <div class="st-track"><div class="st-fill" id="bar-white"></div></div>
+    <div class="tech-grid" id="grid-white"></div>
+  
   </div>
 
   <!-- ===== BLUE BELT ===== -->
@@ -173,7 +217,9 @@
       
       <span class="belt-count" id="count-blue">0 / 20</span>
     </div>
-    
+    <div class="st-track"><div class="st-fill" id="bar-blue"></div></div>
+    <div class="tech-grid" id="grid-blue"></div>
+  
   </div>
 
   <!-- ===== PURPLE BELT (GATED) ===== -->
@@ -184,6 +230,7 @@
       
       <span class="belt-count" id="count-purple">🔒 ロック中</span>
     </div>
+    <div class="st-track"><div class="st-fill" id="bar-purple"></div></div>
     <div id="purple-gate">
       <div class="gate-banner">
         <div style="font-size:2rem;margin-bottom:8px">🔐</div>
@@ -193,7 +240,8 @@
         <div class="gate-already" onclick="unlockAdvanced('skip')">購読済みの方はこちら →</div>
       </div>
     </div>
-    
+    <div class="tech-grid" id="grid-purple" style="display:none"></div>
+  
   </div>
 
   <!-- ===== BROWN BELT (GATED) ===== -->
@@ -204,7 +252,9 @@
       
       <span class="belt-count" id="count-brown">0 / 10</span>
     </div>
-    
+    <div class="st-track"><div class="st-fill" id="bar-brown"></div></div>
+    <div class="tech-grid" id="grid-brown"></div>
+  
   </div>
 
   <!-- ===== BLACK BELT (GATED) ===== -->
@@ -215,7 +265,9 @@
       
       <span class="belt-count" id="count-black">0 / 10</span>
     </div>
-    
+    <div class="st-track"><div class="st-fill" id="bar-black"></div></div>
+    <div class="tech-grid" id="grid-black"></div>
+  
   </div>
 
   <div style="background:#f5f5f7;border:1px solid #3b2d6e;border-radius:14px;padding:24px;margin-top:40px;text-align:center">
@@ -233,10 +285,6 @@
     <button type="button" class="modal-close" onclick="closeModal()">✕</button>
     <div id="modal-form">
       <div style="font-size:2rem;margin-bottom:12px">🥋</div>
-        <div id="toc" class="toc">
-    <div class="toc-title">目次</div>
-    <ul class="toc-list" id="toc-list"></ul>
-  </div>
 <h2>紫帯以上を解放</h2>
       <p>ヒールフック・ベリンボロ等の上級技を解放。BJJ Wikiニュースレターで毎週テクニック解説をお届け。</p>
       <input class="modal-input" type="email" id="modal-email" placeholder="your@email.com" autocomplete="email">
