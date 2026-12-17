@@ -68,7 +68,12 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-adcc-rules-complete.html",
-      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "destination": "/:lang/adcc-rules.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-adcc-rules-strategy.html",
+      "destination": "/:lang/adcc-rules.html",
       "permanent": true
     },
     {
@@ -1608,17 +1613,22 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-drilling-guide.html",
-      "destination": "/:lang/bjj-drilling-methodology.html",
+      "destination": "/:lang/bjj-drilling-vs-rolling.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|ja|pt)/bjj-drilling-methodology.html",
+      "destination": "/:lang/bjj-drilling-vs-rolling.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-drilling-partner-guide.html",
-      "destination": "/:lang/bjj-drilling-methodology.html",
+      "destination": "/:lang/bjj-drilling-vs-rolling.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-drilling-routines-bjj.html",
-      "destination": "/:lang/bjj-drilling-methodology.html",
+      "destination": "/:lang/bjj-drilling-vs-rolling.html",
       "permanent": true
     },
     {
@@ -1628,12 +1638,12 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-ebi-overtime-rules.html",
-      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "destination": "/:lang/adcc-rules.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-ebi-rules-strategy.html",
-      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "destination": "/:lang/adcc-rules.html",
       "permanent": true
     },
     {
@@ -3623,7 +3633,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-naga-rules-guide.html",
-      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "destination": "/:lang/adcc-rules.html",
       "permanent": true
     },
     {
@@ -4013,7 +4023,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-partner-drills.html",
-      "destination": "/:lang/bjj-drilling-methodology.html",
+      "destination": "/:lang/bjj-drilling-vs-rolling.html",
       "permanent": true
     },
     {
@@ -4203,7 +4213,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-polaris-rules-strategy.html",
-      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "destination": "/:lang/adcc-rules.html",
       "permanent": true
     },
     {
@@ -4228,12 +4238,12 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-positional-drilling.html",
-      "destination": "/:lang/bjj-drilling-methodology.html",
+      "destination": "/:lang/bjj-drilling-vs-rolling.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-positional-drilling-system.html",
-      "destination": "/:lang/bjj-drilling-methodology.html",
+      "destination": "/:lang/bjj-drilling-vs-rolling.html",
       "permanent": true
     },
     {
@@ -5328,7 +5338,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-submission-flow-drill.html",
-      "destination": "/:lang/bjj-drilling-methodology.html",
+      "destination": "/:lang/bjj-drilling-vs-rolling.html",
       "permanent": true
     },
     {
@@ -5363,22 +5373,22 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-submission-only-competition.html",
-      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "destination": "/:lang/adcc-rules.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-submission-only-rules.html",
-      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "destination": "/:lang/adcc-rules.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-submission-only-rules-guide.html",
-      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "destination": "/:lang/adcc-rules.html",
       "permanent": true
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-submission-only-strategy.html",
-      "destination": "/:lang/bjj-adcc-rules-strategy.html",
+      "destination": "/:lang/adcc-rules.html",
       "permanent": true
     },
     {
@@ -5728,7 +5738,7 @@
     },
     {
       "source": "/:lang(en|ja|pt)/bjj-training-partners-guide.html",
-      "destination": "/:lang/bjj-drilling-methodology.html",
+      "destination": "/:lang/bjj-drilling-vs-rolling.html",
       "permanent": true
     },
     {

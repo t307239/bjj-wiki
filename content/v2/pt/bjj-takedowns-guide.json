@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Quedas no Jiu-Jitsu: quais aprender primeiro",
+  "description": "Toda luta começa em pé, então algumas quedas confiáveis ajudam você a decidir onde a luta acontece. Quais aprender primeiro e como treinar.",
+  "h1": "Quedas no Jiu-Jitsu",
+  "lede": "Toda luta começa em pé, então algumas quedas confiáveis ajudam você a decidir onde a luta acontece. Pelas regras da IBJJF, uma queda limpa vale 2 pontos. Você não precisa de muitas: duas ou três quedas em que confia, mais uma boa defesa, já fazem muita diferença.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Comece pelo [double leg](double-leg-takedown), pelo [single leg](single-leg-takedown) e pelo [ankle pick](ankle-pick). Funcionam com e sem kimono.",
+        "O [arm drag](arm-drag) e o [snap down](snap-down) são boas opções com a parte de cima do corpo. Levam às costas ou à gravata pela frente.",
+        "No kimono, quedas do judô como o [o-soto-gari](osoto-gari) e o [ippon seoi nage](ippon-seoi-nage) funcionam bem a partir da pegada na gola e na manga.",
+        "A defesa importa tanto quanto o ataque. O [sprawl](sprawl) é a resposta básica a uma entrada nas pernas."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Primeiro, monte uma boa base: joelhos flexionados, costas retas, cabeça erguida e mãos à frente. Ande com passos curtos e não cruze os pés. A maioria das quedas começa com a troca de nível, baixando o quadril, e não só a cabeça.",
+        "Prepare a entrada antes de ir. Disputa de pegada, empurrar ou puxar, ou um arm drag fazem ele reagir, e essa reação abre a perna ou a queda. Termine em uma boa posição, como os cem quilos, em vez de só derrubar.",
+        "Aprenda a cair (ukemi) antes de treinar quedas e treine com um parceiro que saiba cair com segurança. Comece devagar e só aumente a velocidade quando os dois estiverem confortáveis."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Entrar de muito longe e sem preparação. O parceiro percebe e dá o sprawl.",
+        "Entrar com a cabeça baixa. Fica difícil empurrar para frente e você oferece o pescoço para a guilhotina.",
+        "Parar assim que ele cai. Se você não segue para uma posição, ele repõe a guarda ou levanta."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Preciso aprender quedas no Jiu-Jitsu?",
+      "a": "Se você compete, sim. Mesmo quem puxa para a guarda ganha ao saber quedas e como defendê-las, porque pode escolher como a luta começa."
+    },
+    {
+      "q": "Qual é a queda mais fácil de aprender?",
+      "a": "O ankle pick e o arm drag costumam ser os mais fáceis para começar. Exigem menos força e funcionam bem contra quem joga o peso para frente."
+    },
+    {
+      "q": "Judô ou wrestling: qual ajuda mais no Jiu-Jitsu?",
+      "a": "Os dois ajudam. As entradas nas pernas do wrestling funcionam com e sem kimono. As quedas do judô rendem mais no kimono, onde há pegada na gola e na manga."
+    }
+  ],
+  "related": [
+    "double-leg-takedown",
+    "single-leg-takedown",
+    "ankle-pick",
+    "sprawl"
+  ]
+}

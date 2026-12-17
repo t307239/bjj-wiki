@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Fundamentals: Base, Posture, Frames and Position",
+  "description": "BJJ fundamentals are the few ideas that make every technique work: base, posture, frames, grips and position. What they are and how to train them.",
+  "h1": "BJJ Fundamentals",
+  "lede": "BJJ fundamentals are the few ideas that make every technique work: base, posture, frames, grips and position. They are not only for beginners. Advanced players keep coming back to them because every move depends on them.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Base: a wide, low, balanced stance that is hard to push over or sweep.",
+        "Posture: a straight back and head up, so you are harder to choke, pull down or break apart.",
+        "[Frames](frame): use bones, not muscle, to hold distance. A straight arm or a knee in the right place holds a heavier person off.",
+        "Grips: control a sleeve, collar, wrist or head before you attack. Good grips save energy.",
+        "Position before submission: move toward the better positions, such as [mount](mount) and back control, and keep them before you go for a finish."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Pick one idea per week and watch for it in every drill and roll. If the week is about posture, notice each time your head gets pulled down and fix it right away.",
+        "Positional sparring helps a lot. Start in one position, such as side control, with one goal for each person: escape, or hold. Short rounds give you many repetitions of the same problem.",
+        "On the bottom, move with your hips and legs, not your arms. Bridging and the [hip escape](hip-escape) create space so your arms do not burn out."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Using strength instead of leverage. Your arms get tired fast and the technique gets sloppy.",
+        "Chasing a submission from a weak position. If it fails, you often lose the position too.",
+        "Moving between positions slowly and loosely. Space during a transition is where most escapes happen."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do my arms get so tired when I escape from the bottom?",
+      "a": "Most people push with tense arms. Use your arms as frames to hold space, and let your hips and legs do the moving with bridges and hip escapes."
+    },
+    {
+      "q": "Which positions are better than others?",
+      "a": "Back control and mount are usually seen as the strongest, followed by knee on belly and side control. Being stuck under any of them is the worst place to be. Work up toward them and keep what you have."
+    }
+  ],
+  "related": [
+    "frame",
+    "hip-escape",
+    "mount",
+    "bjj-grip-fighting"
+  ]
+}

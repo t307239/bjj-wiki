@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ Training Tips: How to Improve Faster",
+  "description": "You improve in BJJ by training often, drilling with purpose and learning from every round. Simple habits for steady progress and fewer injuries.",
+  "h1": "BJJ Training Tips",
+  "lede": "You improve in BJJ by training often, drilling with purpose and learning from every round. These habits help you get more out of each class and stay healthy enough to keep coming back.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Consistency beats intensity. A few classes every week does more than one big week followed by nothing.",
+        "Learn positions before submissions: escaping, holding and passing come first.",
+        "Drill, then roll. Spend part of each session on one or two techniques against light resistance.",
+        "Keep a short training journal and read it before class.",
+        "Tap early and take rest days seriously."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Choose one focus for a week or two, such as one guard pass or one escape. Drill it before class or at open mat, then try it in rolls, even if it fails at first. Positional sparring, where each round starts from the same position, gives you many tries at the same problem.",
+        "After class, write down what worked, where you got stuck and one question for your instructor. Videos of competitions or instructionals help most when you pick one technique and drill it that week, rather than watching many.",
+        "Roll with different partners: higher belts show you your mistakes, and newer students give you room to try new things. Sleep enough, eat well and rest. If something hurts, take time off and see a doctor rather than training through it."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rolling hard every round and never drilling.",
+        "Trying to learn many new techniques at once instead of a few basics well.",
+        "Holding out against a submission instead of tapping. An injury costs far more mat time than a tap."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many days a week should I train?",
+      "a": "Many people progress well with three or four classes a week. Beginners can start with two or three and add more as the body adapts. Training every day without rest raises the risk of injury."
+    },
+    {
+      "q": "Should I drill more or roll more?",
+      "a": "Both. Drilling builds clean technique without fatigue, and rolling tests it against resistance. Beginners usually gain from more drilling than they expect."
+    }
+  ],
+  "related": [
+    "bjj-drilling-vs-rolling",
+    "bjj-beginners-guide",
+    "bjj-injury-prevention",
+    "bjj-strength-program"
+  ]
+}

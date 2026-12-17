@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Dicas de treino de Jiu-Jitsu: como evoluir mais rápido",
+  "description": "Você evolui no Jiu-Jitsu treinando com frequência, drilando com objetivo e aprendendo com cada rola. Hábitos simples para progredir e se machucar menos.",
+  "h1": "Dicas de treino de Jiu-Jitsu",
+  "lede": "Você evolui no Jiu-Jitsu treinando com frequência, drilando com objetivo e aprendendo com cada rola. Estes hábitos ajudam a aproveitar melhor cada aula e a continuar inteiro para voltar no dia seguinte.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Constância vale mais que intensidade. Algumas aulas toda semana rendem mais que uma semana puxada seguida de nada.",
+        "Aprenda posições antes de finalizações: escapar, estabilizar e passar vêm primeiro.",
+        "Drile, depois role. Separe parte de cada treino para uma ou duas técnicas com pouca resistência.",
+        "Mantenha um caderno de treino curto e leia antes da aula.",
+        "Bata cedo e leve os dias de descanso a sério."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Escolha um foco para uma ou duas semanas, como uma passagem ou uma saída. Drile antes da aula ou no open mat e depois tente no rola, mesmo que não saia no começo. O treino de posição, em que cada rodada começa da mesma posição, dá muitas tentativas no mesmo problema.",
+        "Depois da aula, anote o que funcionou, onde você travou e uma pergunta para o professor. Vídeos de campeonato ou instrucionais ajudam mais quando você escolhe uma técnica e drila naquela semana, em vez de assistir a muitos.",
+        "Role com parceiros diferentes: faixas mais graduadas mostram seus erros, e alunos mais novos dão espaço para testar coisas novas. Durma bem, coma bem e descanse. Se algo doer, pare um tempo e procure um médico em vez de treinar machucado."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rolar forte em toda rodada e nunca drilar.",
+        "Tentar aprender muitas técnicas novas de uma vez em vez de poucas básicas bem feitas.",
+        "Segurar uma finalização em vez de bater. Uma lesão custa muito mais tempo de tatame que uma batida."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quantos dias por semana devo treinar?",
+      "a": "Muita gente evolui bem com três ou quatro aulas por semana. Iniciantes podem começar com duas ou três e aumentar conforme o corpo se adapta. Treinar todo dia sem descanso aumenta o risco de lesão."
+    },
+    {
+      "q": "Devo drilar mais ou rolar mais?",
+      "a": "Os dois. O drill constrói técnica limpa sem cansaço, e o rola testa essa técnica contra resistência. Iniciantes costumam ganhar com mais drill do que imaginam."
+    }
+  ],
+  "related": [
+    "bjj-drilling-vs-rolling",
+    "bjj-beginners-guide",
+    "bjj-injury-prevention",
+    "bjj-strength-program"
+  ]
+}

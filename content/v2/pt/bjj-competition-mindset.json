@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Mentalidade de competição no Jiu-Jitsu: nervosismo e foco",
+  "description": "Ficar nervoso antes de uma luta de Jiu-Jitsu é normal. O objetivo não é acabar com o nervosismo, e sim usá-lo. Hábitos para antes, durante e depois.",
+  "h1": "Mentalidade de competição",
+  "lede": "Ficar nervoso antes de uma luta de Jiu-Jitsu é normal. O objetivo não é acabar com o nervosismo, e sim usá-lo. Como qualquer técnica, manter a calma sob pressão é algo que se treina.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Conte com o nervosismo. Coração acelerado e mãos tremendo são o corpo se preparando, não sinal de que algo está errado.",
+        "Respire devagar. Puxe o ar pelo nariz e solte por mais tempo do que levou para puxar.",
+        "Faça sempre a mesma rotina curta antes de cada luta, para ter menos decisões no dia.",
+        "Pense no próximo movimento, não no resultado. Uma pegada, uma posição de cada vez."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Nas semanas antes do campeonato, imagine suas técnicas principais em detalhe: as pegadas, o peso do parceiro, o movimento. Imagine também os momentos ruins, como levar uma queda ou entrar num estrangulamento, e o que você vai fazer em seguida.",
+        "No dia, repita o mesmo aquecimento e os mesmos poucos passos que treinou: movimente o corpo, respire, faça um ou dois drills leves. Escolha uma palavra curta para trazer o foco de volta.",
+        "Depois da luta, ganhando ou perdendo, faça três perguntas. O que aconteceu? O que funcionou? O que vou treinar agora? Veja cada campeonato como informação para o treino, não como um julgamento sobre você."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Tentar não sentir nervosismo nenhum. Brigar com a sensação costuma deixá-la mais forte.",
+        "Desistir por dentro depois de uma posição ruim. A luta pode virar rápido, então vá direto para o próximo passo.",
+        "Se cobrar duramente depois de uma derrota em vez de procurar o que treinar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "E se eu travar e esquecer tudo?",
+      "a": "Confie num jogo pequeno que você treinou muitas vezes. O treino de posição a partir das suas posições de sempre deixa as reações automáticas, e você pensa menos sob pressão."
+    },
+    {
+      "q": "Como manter a calma quando um adversário maior está me esmagando?",
+      "a": "Solte o ar devagar, proteja o pescoço e os braços e foque num objetivo pequeno, como colocar um enquadramento ou virar de lado. Passos pequenos são mais fáceis de pensar do que escapar de uma vez."
+    }
+  ],
+  "related": [
+    "bjj-competition-guide",
+    "bjj-breath-control-bjj",
+    "bjj-warm-up-routine",
+    "bjj-drilling-vs-rolling"
+  ]
+}

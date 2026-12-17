@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "BJJ Takedowns: Which Throws to Learn First",
+  "description": "Every match starts standing, so a few reliable takedowns help you decide where the fight goes. Which ones to learn first and how to train them.",
+  "h1": "Takedowns for BJJ",
+  "lede": "Every match starts standing, so a few reliable takedowns help you decide where the fight goes. Under IBJJF rules a clean takedown scores 2 points. You do not need many throws: two or three you trust, plus good defense, go a long way.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Start with the [double leg](double-leg-takedown), the [single leg](single-leg-takedown) and the [ankle pick](ankle-pick). They work in both gi and no-gi.",
+        "The [arm drag](arm-drag) and the [snap down](snap-down) are useful upper-body options. They lead to the back or a front headlock.",
+        "In the gi, judo throws such as [osoto gari](osoto-gari) and [ippon seoi nage](ippon-seoi-nage) work well from collar and sleeve grips.",
+        "Defense matters as much as attack. The [sprawl](sprawl) is the basic answer to a leg shot."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Build a good stance first: knees bent, back straight, head up, hands ready. Move with small steps and do not cross your feet. Most takedowns start with a level change, dropping your hips, not just your head.",
+        "Set up the shot before you go. Grip fighting, a push or pull, or an arm drag makes them react, and that reaction opens the leg or the throw. Finish into a good position, such as side control, rather than just getting them down.",
+        "Learn to breakfall before you practice throws, and drill with a partner who can fall safely. Start slow, and only add speed when both of you are comfortable."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Shooting from too far away with no setup. Your partner sees it coming and sprawls.",
+        "Shooting with your head down. It is hard to drive forward, and it offers your neck for a guillotine.",
+        "Stopping once they hit the mat. If you do not follow up to a position, they can recover guard or stand up."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need takedowns for BJJ?",
+      "a": "If you compete, yes. Even if you pull guard, knowing takedowns and how to defend them lets you choose how the match starts."
+    },
+    {
+      "q": "What is the easiest takedown to learn?",
+      "a": "The ankle pick and the arm drag are often easiest to start with. They need less strength and work well against people who lean forward."
+    },
+    {
+      "q": "Is judo or wrestling better for BJJ?",
+      "a": "Both help. Wrestling-style leg attacks work in gi and no-gi. Judo throws are strong in the gi, where you have collar and sleeve grips."
+    }
+  ],
+  "related": [
+    "double-leg-takedown",
+    "single-leg-takedown",
+    "ankle-pick",
+    "sprawl"
+  ]
+}

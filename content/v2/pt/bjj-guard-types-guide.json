@@ -1,0 +1,55 @@
+{
+  "kind": "idea",
+  "title": "Tipos de guarda no Jiu-Jitsu: qual aprender primeiro",
+  "description": "A guarda é como você controla e ataca quando está por baixo. Veja os principais tipos de guarda e como escolher as primeiras para aprender.",
+  "h1": "Tipos de guarda no Jiu-Jitsu",
+  "lede": "A guarda é como você controla e ataca quando está por baixo. Veja os principais tipos de guarda e como escolher as primeiras para aprender. A maioria das pessoas se sai melhor dominando uma guarda fechada e uma guarda aberta antes de somar outras.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "[Guarda fechada](closed-guard): suas pernas se cruzam na cintura dele. É o melhor ponto de partida e ensina a quebrar a postura, criar ângulos e mexer o quadril.",
+        "[Meia-guarda](half-guard): você prende uma perna dele. É comum cair nela quando estão passando sua guarda, e ela tem muitas raspagens.",
+        "Guardas abertas como a [borboleta](butterfly-guard), a [De La Riva](de-la-riva-guard), a [aranha](spider-guard) e o [laço](lasso-guard) usam os pés e as pegadas para controlar a distância e desequilibrar.",
+        "Guardas avançadas como a [X-guard](x-guard) e a [50/50](50-50-guard) são fortes para raspagens e ataques de perna, mas levam mais tempo para aprender.",
+        "A aranha e o laço dependem da pegada na manga, então só funcionam com kimono. A borboleta e a meia-guarda com underhook funcionam com e sem kimono."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Comece pela guarda fechada. Aprenda a quebrar a postura dele e depois some dois ou três ataques, como o [armlock](armbar), o [triângulo](triangle-choke) e a [raspagem de quadril](hip-bump-sweep).",
+        "Depois, escolha uma guarda aberta que combine com você. Pernas longas combinam com aranha, laço e triângulo. Se você gosta de scramble, experimente a borboleta ou a De La Riva. Se treina mais sem kimono, escolha guardas com underhook e controle de pernas em vez de pegadas no pano.",
+        "Em qualquer guarda, os mesmos hábitos mantêm você seguro: joelhos e pés entre você e ele, braços fazendo frame e o quadril sempre em movimento. Treine a [retenção de guarda](guard-retention) como uma habilidade própria."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Querer aprender muitas guardas de uma vez. Poucas guardas bem treinadas valem mais que dez pela metade.",
+        "Ficar deitado sem pegadas nem frames. Assim ele contorna suas pernas com facilidade.",
+        "Usar pegadas de kimono no sem kimono. Guardas que dependem de manga e gola precisam ser adaptadas."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual é a melhor guarda para iniciantes?",
+      "a": "A guarda fechada. Ela dá controle, perdoa erros e ensina ideias que você vai usar em todas as outras guardas."
+    },
+    {
+      "q": "Qual a diferença entre guarda aberta e guarda fechada?",
+      "a": "Na guarda fechada as pernas ficam cruzadas na cintura dele. Na guarda aberta as pernas ficam soltas, e você usa pés, joelhos e pegadas para controlar a distância e criar ângulos."
+    },
+    {
+      "q": "Dá para usar a guarda aranha sem kimono?",
+      "a": "Do jeito tradicional não, porque ela depende da pegada na manga. Mas as ideias continuam valendo: empurrar com as pernas, quebrar a postura e segurar punhos ou bíceps."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "half-guard",
+    "open-guard",
+    "guard-retention"
+  ]
+}

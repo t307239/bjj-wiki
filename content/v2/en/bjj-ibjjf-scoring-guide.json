@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "IBJJF Scoring: Points, Advantages and Penalties",
+  "description": "In IBJJF matches you score points by reaching and holding dominant positions. Point values, the 3-second rule and how ties are broken.",
+  "h1": "IBJJF Scoring",
+  "lede": "In IBJJF matches you score points by reaching and holding dominant positions. A submission ends the match at any time, no matter the score. If no one taps, the higher score wins.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Takedown, sweep and knee on belly are worth 2 points each.",
+        "A guard pass is worth 3 points.",
+        "[Mount](mount) and [back control](back-mount) are worth 4 points each.",
+        "A position only scores after you hold it for 3 seconds.",
+        "If points are tied, advantages decide, then penalties, then the referee."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Think of the scores as a path. You take them down or sweep them for 2, pass the guard for 3, then climb to mount or the back for 4. Each step builds on the last one.",
+        "When you reach a scoring position, settle your weight and count to three before you move on. If you almost reach a position or almost finish a submission, the referee may give you an advantage instead of points.",
+        "Stay active, even when you are ahead. Stalling can bring penalties, and penalties count against you in a tie."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Moving on before 3 seconds. You get an advantage at best, not the points.",
+        "Stalling with a small lead. A penalty can cost you the match if the score evens out.",
+        "Playing only for points and forgetting submissions. A tap ends the match whatever the score."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does pulling guard give my opponent points?",
+      "a": "No. Under IBJJF rules, pulling guard does not give your opponent takedown points. They still need to pass your guard to score."
+    },
+    {
+      "q": "What is an advantage?",
+      "a": "A mark the referee gives for a near score, such as a pass or sweep that was not held for 3 seconds, or a submission that came close. Advantages only matter when points are tied."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "guard-pass",
+    "adcc-rules",
+    "bjj-competition-guide"
+  ]
+}

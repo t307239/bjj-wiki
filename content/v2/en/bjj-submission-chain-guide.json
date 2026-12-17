@@ -1,0 +1,54 @@
+{
+  "kind": "idea",
+  "title": "Submission Chains in BJJ: Link One Attack to the Next",
+  "description": "A submission chain links attacks so that your partner's defense to one opens the next. How to build short chains from guard, mount and the kimura grip.",
+  "h1": "Submission Chains",
+  "lede": "A submission chain links attacks so that your partner's defense to one opens the next. Instead of letting go and resetting when an attack fails, you move straight into the follow-up.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Every defense leaves something open. If they posture up against a triangle, the arm is often there for an armbar.",
+        "Position before submission. Chains work from stable control, not from scrambles.",
+        "Isolate first: separate an arm or the head from their body before you attack.",
+        "Start with two attacks that share the same grips. Add a third only when the first two flow."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Pick the submission you finish most often and ask what partners usually do to stop it. That defense is the entry to your second attack. Drill attack, defense and follow-up as one slow movement with a cooperative partner.",
+        "From [closed guard](closed-guard), go from the [triangle](triangle-choke) to the [armbar](armbar) when they grab their own hands or collar, and from the armbar back to the triangle when they pull the arm out. If they posture up and turn out of the triangle, the [omoplata](omoplata) is often next. With a [kimura](kimura) grip, if they straighten the arm, switch to the armbar; if they roll to escape, follow them to the back.",
+        "Keep transitions slow in training and tap early when you are the one being attacked. Moving fast between joint locks can hurt a partner before they have time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "One and done: they defend, you let go and go back to neutral.",
+        "Chasing the next submission while giving up position. If the chain breaks, land in guard or keep top control.",
+        "Learning long chains before each single submission works on its own."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many submissions should I chain together?",
+      "a": "Two or three. A short chain you can do well is worth more than a long one you do loosely."
+    },
+    {
+      "q": "What is a good first chain for beginners?",
+      "a": "Triangle, armbar and omoplata from closed guard. They use similar grips and hip movement, and each one answers a common defense to another."
+    },
+    {
+      "q": "Should I learn single submissions or chains first?",
+      "a": "Single submissions first. Once a few of them work for you, start connecting them."
+    }
+  ],
+  "related": [
+    "triangle-choke",
+    "armbar",
+    "omoplata",
+    "kimura"
+  ]
+}

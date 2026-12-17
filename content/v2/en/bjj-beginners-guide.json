@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "BJJ for Beginners: Your First Months on the Mat",
+  "description": "Your first months of BJJ are about learning to stay safe, survive bad positions and build a habit of showing up. What to focus on and what to skip.",
+  "h1": "BJJ for Beginners",
+  "lede": "Your first months of BJJ are about learning to stay safe, survive bad positions and build a habit of showing up. You do not need to be fit or strong to start. You get those from training.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Tap early and often. Tapping is how you learn, not how you lose.",
+        "Learn positions before submissions: [closed guard](closed-guard), [mount](mount), [side control](side-control) and the back.",
+        "Practice escapes such as the [shrimp](shrimp-escape) every class.",
+        "Two or three classes a week is a steady start for most people.",
+        "Bring a clean gi, a mouthguard and short nails."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "In each class, try to remember one detail and use it once in rolling. Small details add up faster than long lists of moves.",
+        "When you are stuck on the bottom, slow down and breathe. Protect your neck and arms, keep your elbows close, and work one escape at a time.",
+        "Roll at a pace your partner can match. Ask higher belts what went wrong after a round. Most are glad to help."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Using all your strength. You get tired fast and learn little.",
+        "Holding your breath or waiting too long to tap. This is how injuries happen.",
+        "Training through pain. Rest, and see a doctor if an injury does not get better."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need to get in shape before I start?",
+      "a": "No. Most people get fitter by training. Start slow, rest between rounds when you need to, and tell your coach about any old injuries."
+    },
+    {
+      "q": "Should I start with gi or no-gi?",
+      "a": "Either is fine. Pick the classes your gym runs at times you can keep coming to. The basics carry over between the two."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "shrimp-escape",
+    "bjj-belt-system",
+    "bjj-gi-culture-etiquette"
+  ]
+}
