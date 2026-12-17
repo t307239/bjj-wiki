@@ -1,0 +1,57 @@
+{
+  "kind": "submission",
+  "title": "Estrangulamento Paper Cutter do 100 quilos (com kimono)",
+  "description": "O paper cutter é um estrangulamento com kimono do 100 quilos: uma mão funda na gola de lá e o outro antebraço no pescoço como lâmina.",
+  "h1": "Estrangulamento Paper Cutter",
+  "lede": "O paper cutter é um estrangulamento com kimono do 100 quilos. Uma mão segura fundo na gola do lado de lá e o outro antebraço desce sobre o pescoço como uma lâmina. A gola aperta um lado do pescoço e o antebraço aperta o outro.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Estabilize um [100 quilos](side-control) pesado, com o peito no dele e o quadril baixo. Abra a gola do lado de lá para conseguir enfiar a mão bem fundo.",
+        "Precisa de kimono porque a gola faz metade do trabalho. Mantenha ele deitado durante a montagem; se ele virar para você, a gola afrouxa."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Enfie uma mão bem fundo na gola do lado de lá, com o polegar para dentro, o mais perto possível da nuca.",
+        "Passe o outro antebraço por cima do pescoço dele, com a borda óssea do antebraço contra o lado de cá do pescoço.",
+        "Desça esse cotovelo em direção ao chão, do outro lado da cabeça dele, como a lâmina de um cortador de papel.",
+        "Mantenha o peito pesado e o quadril baixo para ele não fazer a ponte nem virar para você.",
+        "Feche os cotovelos devagar até ele bater. No treino, dê tempo para o parceiro bater."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Pegada rasa na gola, perto do queixo. Não há pressão no lado do pescoço.",
+        "Levantar o peito para abrir espaço para os braços. Ele vira para você e o estrangulamento desmancha.",
+        "Apertar a garganta ou o queixo em vez dos lados do pescoço. Dói, mas não estrangula."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele encolher o queixo e empurrar o seu antebraço com as duas mãos, os braços dele estão ocupados. Mantenha a gola e passe para a [montada](mount), ou use a mesma pegada no [estrangulamento baseball](baseball-choke).",
+        "Se ele virar para você, ande para o [norte-sul](north-south) e procure o [estrangulamento norte-sul](north-south-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Dá para fazer o paper cutter sem kimono?",
+      "a": "Esta versão não. A pressão do lado de lá vem da gola, então sem kimono você precisa de outro estrangulamento, como o norte-sul."
+    },
+    {
+      "q": "Qual a diferença para o estrangulamento cruzado?",
+      "a": "O estrangulamento cruzado usa as duas mãos na gola, normalmente da guarda ou da montada. O paper cutter usa uma pegada na gola e o outro antebraço como lâmina, do 100 quilos."
+    }
+  ],
+  "related": [
+    "side-control",
+    "cross-collar-choke",
+    "baseball-choke",
+    "north-south-choke"
+  ]
+}

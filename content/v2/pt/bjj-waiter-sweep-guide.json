@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Waiter sweep: raspagem por baixo na meia-guarda profunda",
+  "description": "O waiter sweep é uma raspagem feita por baixo do adversário na meia-guarda ou na meia-guarda profunda: você levanta a perna livre dele com a mão.",
+  "h1": "Waiter sweep (raspagem do garçom)",
+  "lede": "O waiter sweep é uma raspagem feita por baixo do adversário na meia-guarda ou na meia-guarda profunda: você levanta a perna livre dele com a mão, como um garçom segurando uma bandeja, e derruba ele. É uma das principais raspagens da deep half.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Ele é feito por baixo. Da [meia-guarda](half-guard), passe a cabeça e os ombros por baixo do quadril dele para a [meia-guarda profunda](deep-half-guard) e abrace a perna presa. Funciona melhor quando ele está apoiado na perna livre e o peso dele está sobre você."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Na deep half, abrace forte a perna presa com as pernas e um braço, com os ombros por baixo do quadril dele.",
+        "Passe a mão livre por baixo da perna livre dele, perto do joelho ou da canela, com a palma para cima, como quem segura uma bandeja.",
+        "Levante essa perna por cima de você enquanto estica as pernas e empurra a perna presa para longe.",
+        "Sem conseguir apoiar nenhuma das pernas, ele cai de costas.",
+        "Suba por cima segurando uma das pernas dele e se estabilize na meia-guarda por cima ou nos [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Levantar só com o braço. Empurre com as pernas ao mesmo tempo, ou a perna livre dele continua plantada.",
+        "Ficar de costas no chão fora do quadril dele. Se seus ombros não estão por baixo dele, ele faz o crossface, te achata e passa.",
+        "Soltar a perna presa cedo demais. Ele recua e recupera a base."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele afastar a perna livre para trás e ela sair do seu alcance, mantenha a perna presa e suba por trás dele para pegar as costas. Se ele te achatar com o peso, volte para a meia-guarda normal ou para a [guarda Z](z-guard) antes que ele passe."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Preciso da deep half para o waiter sweep?",
+      "a": "É mais fácil da deep half, onde seus ombros já estão por baixo do quadril dele. Da meia-guarda normal, normalmente você precisa entrar por baixo primeiro."
+    },
+    {
+      "q": "O waiter sweep funciona no sem kimono?",
+      "a": "Sim. As pegadas são nas pernas, não no kimono, então funciona igual no sem kimono."
+    }
+  ],
+  "related": [
+    "deep-half-guard",
+    "half-guard",
+    "z-guard",
+    "side-control"
+  ]
+}

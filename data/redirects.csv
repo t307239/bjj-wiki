@@ -500,7 +500,7 @@ bjj-single-leg-x-entries,x-guard,1
 bjj-single-leg-x-guard,x-guard,1
 bjj-single-leg-x-system,x-guard,1
 bjj-sit-up-guard-guide,bjj-guard-pull-system,1
-bjj-sit-up-sweep-details,bjj-sit-up-sweep-guide,1
+bjj-sit-up-sweep-details,hip-bump-sweep,1
 bjj-smash-pass-guide,smash-pass,1
 bjj-smash-passing-details,guard-pass,1
 bjj-smash-passing-guide,guard-pass,1
@@ -1290,3 +1290,6 @@ bjj-dogfight-from-half,bjj-dogfight-position-guide,3
 best-bjj-guards,bjj-guard-types-guide,3
 bjj-high-percentage-attacks,bjj-submission-chain-guide,3
 bjj-flow-rolling-advanced,bjj-drilling-vs-rolling,3
+bjj-bicep-cutter-guard,bicep-slicer,3
+bjj-trap-and-roll-escape,bridge-and-roll,3
+bjj-sit-up-sweep-guide,hip-bump-sweep,3

@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Raspagem de força no BJJ: raspando com o quadril",
+  "description": "A raspagem de força é uma raspagem da guarda em que você levanta ou empurra o adversário com o quadril e as pernas, e não com ângulos pequenos.",
+  "h1": "Raspagem de força (power sweep)",
+  "lede": "A raspagem de força é uma raspagem da guarda em que você levanta ou empurra o adversário com o quadril e as pernas, e não com ângulos pequenos. O nome é usado de forma solta para várias raspagens, e a [raspagem de quadril](hip-bump-sweep) da guarda fechada é um exemplo comum.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Ela funciona quando o peso dele vem na sua direção ou a base dele está estreita, por exemplo quando ele se inclina para a frente na sua [guarda fechada](closed-guard) ou se endireita com as mãos no seu quadril. Pegue firme antes, na manga, na faixa ou na calça, para ele não conseguir apoiar a mão quando você empurrar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Faça suas pegadas e quebre a postura dele para trazer o peso dele sobre você.",
+        "Vire de lado ou sente para criar um ângulo, com o quadril perto dele.",
+        "Apoie os pés ou uma mão no tatame para ter de onde empurrar.",
+        "Empurre o quadril para a frente e para cima, tudo de uma vez. A força vem do quadril e das pernas, não dos braços.",
+        "Mantenha a pegada que impede ele de apoiar a mão e acompanhe até a [montada](mount) ou os [100 quilos](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Hesitar. Um empurrão pela metade dá tempo para ele recompor a base.",
+        "Empurrar para trás em vez de para a frente e para cima. Você fica de costas no chão e ele te empilha.",
+        "Usar só a força dos braços. Os braços seguram as pegadas; o quadril move o peso."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele apoiar a mão para parar o giro, a [raspagem de quadril](hip-bump-sweep) vira uma [kimura](kimura) nesse braço. Se ele deixa o peso para trás e não vem para cima de você, abra a guarda e use raspagens com as pernas, como a [raspagem de tesoura](scissor-sweep) ou os levantamentos da [guarda borboleta](butterfly-guard)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A raspagem de força é uma técnica específica?",
+      "a": "Não. Cada academia usa o nome para raspagens diferentes. O que elas têm em comum é um empurrão forte de quadril e compromisso total, em vez de um desequilíbrio lento."
+    },
+    {
+      "q": "Como evitar ser empilhado na raspagem de força?",
+      "a": "Mantenha o quadril baixo e perto dele, empurre para a frente e para cima em vez de para trás, e use as pegadas para manter a postura dele baixa."
+    }
+  ],
+  "related": [
+    "hip-bump-sweep",
+    "closed-guard",
+    "scissor-sweep",
+    "butterfly-guard"
+  ]
+}

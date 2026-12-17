@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Brabo Choke from Side Control: BJJ Step by Step",
+  "description": "The brabo choke traps the head and one arm by threading your arm under their arm and across the front of the neck.",
+  "h1": "Brabo Choke",
+  "lede": "The brabo choke traps the head and one arm by threading your arm under their arm and across the front of the neck. It is the same head-and-arm choke many no-gi players call the [D'Arce choke](darce-choke); this page shows it from side control.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Hold heavy [side control](side-control). The chance comes when they turn into you and lift their near arm to frame or dig for an underhook. Now their head and that arm sit close together, and there is a gap under the arm.",
+        "Keep your hips low and your chest on them while you look for it, so they cannot turn all the way to their knees or recover guard."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Thread your arm under their near arm, in front of their neck, and out past the far side, palm up and as deep as you can.",
+        "Grab your other biceps with the threading hand.",
+        "Put your free hand behind their head or on their back.",
+        "Sprawl your hips down, bring your chest onto their shoulder and squeeze your elbows together.",
+        "If it is not tight yet, walk your hips toward their head and keep squeezing. Apply it slowly in training so your partner has time to tap."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Threading the arm only halfway. Your hand must come out past the far side of their neck.",
+        "Leaving space between your chest and their shoulder. They pull the head out.",
+        "Lifting your hips while you set it up. They bridge or turn to their knees and escape."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "If they straighten the arm and pull it out, you still have the head and the near shoulder: switch to the [arm-triangle choke](arm-triangle-choke) or settle back into side control. If they turn to their knees, the [anaconda choke](anaconda-choke) uses the same arm position."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the brabo choke the same as the D'Arce choke?",
+      "a": "They are names for the same head-and-arm choke with the arm threaded under their armpit. Gi players often say brabo, and no-gi players often say D'Arce."
+    },
+    {
+      "q": "Does the brabo choke need a gi?",
+      "a": "No. The basic version uses only your arms. In the gi there are also lapel versions, where their own lapel helps you lock the choke."
+    }
+  ],
+  "related": [
+    "darce-choke",
+    "side-control",
+    "arm-triangle-choke",
+    "anaconda-choke"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "submission",
+  "title": "Estrangulamento Von Flue: contra a guilhotina",
+  "description": "O Von Flue é um contra-ataque à guilhotina com braço. Você passa para o 100 quilos e crava o ombro no pescoço dele enquanto ele ainda segura a guilhotina.",
+  "h1": "Estrangulamento Von Flue",
+  "lede": "O Von Flue é um contra-ataque à guilhotina com braço. Você passa para o 100 quilos e crava o ombro no pescoço dele enquanto ele ainda segura a guilhotina. O próprio braço dele em volta da sua cabeça o deixa preso no estrangulamento.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Começa quando ele pega uma [guilhotina](guillotine-choke) com braço enquanto você passa a guarda: a sua cabeça e um braço ficam dentro da pegada dele. Com o seu braço dentro, a guilhotina é difícil de finalizar, e isso te dá tempo.",
+        "Se o estrangulamento já estiver apertado, bata. O contra-ataque é para uma guilhotina em que você ainda consegue respirar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantenha a cabeça e o braço preso bem juntos e não tente tirar a cabeça.",
+        "Passe as pernas dele e estabilize no [100 quilos](side-control), com a cabeça ainda dentro da pegada.",
+        "Ande com as pernas para longe da cabeça dele e baixe o quadril no chão.",
+        "Crave o ombro no lado do pescoço dele. Apoie a mão livre no chão para ter equilíbrio.",
+        "Coloque peso devagar até ele bater. Se ele soltar a guilhotina antes, você já está no 100 quilos."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Tentar contra uma guilhotina sem braço dentro. Essa versão pode te finalizar, então defenda primeiro.",
+        "Ficar dentro da guarda dele. O contra-ataque só funciona depois de passar as pernas e ficar de lado.",
+        "Deixar o quadril alto. Sem o peso jogado para baixo, não há pressão no pescoço."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Se ele soltar a guilhotina para escapar, você já passou a guarda. Estabilize o 100 quilos e ataque dali, por exemplo com o [katagatame](arm-triangle-choke). Se ele te mantiver na guarda, defenda a guilhotina e [passe a guarda](guard-pass) antes de tentar o contra-ataque."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Por que se chama Von Flue?",
+      "a": "O nome vem de Jason Von Flue, que finalizou um adversário com ele no UFC depois de ser pego numa guilhotina."
+    },
+    {
+      "q": "O Von Flue funciona contra qualquer guilhotina?",
+      "a": "Não. Funciona contra a guilhotina com braço, em que um dos seus braços fica dentro da pegada. Contra a guilhotina sem braço, defenda o estrangulamento primeiro."
+    }
+  ],
+  "related": [
+    "guillotine-choke",
+    "side-control",
+    "guard-pass",
+    "arm-triangle-choke"
+  ]
+}
