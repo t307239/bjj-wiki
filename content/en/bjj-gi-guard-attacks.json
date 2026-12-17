@@ -40,39 +40,9 @@
    "blocks": [
     "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Gi Guard Attacks",
-   "id": null,
-   "blocks": [
-    "<h3>Losing Hip <strong>Position</strong></h3>",
-    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
-    "<h3>Neglecting <strong>Grip</strong> Fighting</h3>",
-    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any <strong>technique</strong> begins.</p>",
-    "<h3>Telegraphing Attacks</h3>",
-    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
-    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
-    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Gi Guard Attacks?",
-   "a": "Most practitioners develop functional competency with Gi Guard Attacks within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Gi Guard Attacks effective for beginners?",
-   "a": "Yes. Gi Guard Attacks is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Gi Guard Attacks?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Gi Guard Attacks?",
-   "a": "BJJ is a linked system. Gi Guard Attacks flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "I'm struggling to get my opponent to fall over when I try to sweep from closed guard using the gi, what am I doing wrong with my body mechanics?",
    "a": "You're likely not creating enough off-balancing pressure. Ensure your hips are driving forward into your opponent's hips while simultaneously pulling their collar down and away with your gi grips, using your legs to hook their ankles and extend their base."
@@ -110,5 +80,5 @@
   "bjj-50-50-guard-guide"
  ],
  "notes": {},
- "source_sha1": "1c2a5fdd082d38454501515434a9668a02c23b48"
+ "source_sha1": "8db1d6ae791cf94bacd4e26423e0a665bd3dbd5b"
 }

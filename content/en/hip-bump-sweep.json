@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Attempting to 'push' the opponent over with your hands while your hips remain flat: This puts excessive strain on the shoulder joint and rotator cuff, risking tears. The correct movement involves lifting and rotating the hips.</li><li>Arching the lower back excessively to generate power: This can lead to lumbar disc compression or strains. Maintain a flat back and drive with your hips and legs.</li><li>Letting your legs go slack during the hip drive: This negates the leg extension's leverage and can cause your opponent to regain balance or pass your guard. Keep your legs engaged and actively pushing into their hips.</li></ul>"
@@ -73,10 +73,8 @@
   "flower-sweep",
   "pendulum-sweep",
   "tripod-sweep",
-  "elevator-sweep",
-  "closed-guard",
-  "guard-pass"
+  "elevator-sweep"
  ],
  "notes": {},
- "source_sha1": "a0a523f91d95aca78914253d4419ef96f81f5eb8"
+ "source_sha1": "ee8ab4dc8ceeee4005d1847a88b44e7d03069aeb"
 }

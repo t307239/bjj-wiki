@@ -45,39 +45,9 @@
     "<ul><li>Trying too hard too soon (progress at your level)</li><li>Not drilling fundamentals enough</li><li>Expecting instant mastery</li><li>Not asking for feedback from experienced partners</li></ul>",
     "<p>Master this technique through dedication and consistent practice. Your BJJ will improve dramatically.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Training Philosophy",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Training Philosophy?",
-   "a": "Most practitioners develop functional competency with Training Philosophy within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Training Philosophy effective for beginners?",
-   "a": "Yes. Training Philosophy is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Training Philosophy?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Training Philosophy?",
-   "a": "BJJ is a linked system. Training Philosophy flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What is the most important thing to focus on when I'm a beginner in BJJ?",
    "a": "As a beginner, prioritize understanding fundamental concepts like base, posture, and leverage. Focus on learning the basic positions and transitions before attempting complex techniques."
@@ -109,14 +79,8 @@
   "bjj-drilling-methodology",
   "bjj-drilling-vs-rolling",
   "bjj-flow-state-training",
-  "bjj-injury-prevention-training",
-  "bjj-philosophy",
-  "bjj-travel-training",
-  "bjj-transfer-of-training",
-  "bjj-training-with-beginners",
-  "bjj-training-with-advanced",
-  "bjj-training-tips"
+  "bjj-injury-prevention-training"
  ],
  "notes": {},
- "source_sha1": "84960b587339a49e7e3b22e012aab36ecb952868"
+ "source_sha1": "40797d016750ce8a470cf9cc12f467af7b486c3e"
 }

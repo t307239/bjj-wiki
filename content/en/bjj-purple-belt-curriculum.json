@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Purple Belt Curriculum?",
-   "a": "Most practitioners develop functional competency with Purple Belt Curriculum within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Purple Belt Curriculum effective for beginners?",
-   "a": "Yes. Purple Belt Curriculum is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Purple Belt Curriculum?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Purple Belt Curriculum?",
-   "a": "BJJ is a linked system. Purple Belt Curriculum flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What are the fundamental concepts a purple belt should understand for this curriculum?",
    "a": "At the purple belt level, students should have a solid grasp of fundamental positions and transitions. They are expected to understand the strategic implications of control, submission chains, and defensive postures, moving beyond just memorizing techniques."
   },
@@ -112,14 +96,8 @@
   "bjj-belt-promotion-tips",
   "bjj-black-belt-guide",
   "bjj-black-belt-mindset",
-  "bjj-blue-belt-game",
-  "purple-belt-bjj-guide",
-  "bjj-purple-belt-guide",
-  "bjj-white-belt-curriculum",
-  "bjj-purple-belt-requirements",
-  "bjj-purple-belt-refinement",
-  "bjj-blue-belt-curriculum"
+  "bjj-blue-belt-game"
  ],
  "notes": {},
- "source_sha1": "c14765e23dd1b8e3f7e2a7d87f13bd37f92a8f88"
+ "source_sha1": "109fe78347e20c103bb4d11370e459035c9f0b86"
 }

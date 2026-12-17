@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Dogfight From Half?",
-   "a": "Most practitioners develop functional competency with Dogfight From Half within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Dogfight From Half effective for beginners?",
-   "a": "Yes. Dogfight From Half is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Dogfight From Half?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Dogfight From Half?",
-   "a": "BJJ is a linked system. Dogfight From Half flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Why does my opponent's arm always escape when I try to get the underhook in Dogfight from Half Guard?",
    "a": "Your opponent is likely keeping their elbow tucked tightly to their ribs, creating a strong frame. To counter this, drive your shoulder into their bicep and use your hips to create a slight angle, allowing your forearm to snake underneath their armpit."
   },
@@ -112,13 +96,8 @@
   "closed-guard-vs-half-guard",
   "bjj-deep-half-guard-mastery",
   "bjj-deep-half-guard-entries",
-  "bjj-half-guard-mastery",
-  "half-guard",
-  "bjj-half-guard-guide",
-  "bjj-dogfight-position-guide",
-  "deep-half-guard",
-  "bjj-whizzer-half-guard"
+  "bjj-half-guard-mastery"
  ],
  "notes": {},
- "source_sha1": "707bafb320c1d1a68615c7b37a73741ce56b6512"
+ "source_sha1": "8a20f35f197780570c35b4b5659c94a07e28acbe"
 }

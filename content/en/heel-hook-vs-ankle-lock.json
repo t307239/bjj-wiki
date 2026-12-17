@@ -14,7 +14,7 @@
  },
  "sections": [
   {
-   "heading": "📊 Comparison",
+   "heading": "Comparison",
    "id": null,
    "blocks": [
     "<table><tr><th>Aspect</th><th>🦵 Heel Hook</th><th>🦶 Ankle Lock</th></tr><tr><td>Danger Level</td><td>⚠️ Very high — can cause ACL/MCL tears</td><td>✅ Lower — mainly tests Achilles tendon</td></tr><tr><td>Legal at White Belt</td><td>No (IBJJF)</td><td>Yes — straight ankle lock allowed</td></tr><tr><td>Legal at Blue Belt</td><td>No (IBJJF)</td><td>Yes</td></tr><tr><td>Legal at Purple+</td><td>Outside heel hook: No / Inside: rules vary</td><td>Yes</td></tr><tr><td>Target Joint</td><td>Knee (rotational)</td><td>Ankle (compression)</td></tr><tr><td>Tap Speed Required</td><td>Immediate — damage comes suddenly</td><td>More warning before injury</td></tr><tr><td>No-Gi Relevance</td><td>Very high — elite competition standard</td><td>High — widely used</td></tr><tr><td>Best Entry</td><td>50/50, outside sankaku, reap</td><td>Single leg X, outside heel hook defense</td></tr></table>"
@@ -109,5 +109,5 @@
   "bjj-straight-ankle-lock-guide"
  ],
  "notes": {},
- "source_sha1": "cc147f143800ed7cee13f398a0d7fd6315f9adce"
+ "source_sha1": "db3a8dd0b532a29f5dc38957ba64c28d529e2e01"
 }

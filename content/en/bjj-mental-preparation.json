@@ -59,22 +59,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Mental Preparation?",
-   "a": "Most practitioners develop functional competency with Mental Preparation within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Mental Preparation effective for beginners?",
-   "a": "Yes. Mental Preparation is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Mental Preparation?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Mental Preparation?",
-   "a": "BJJ is a linked system. Mental Preparation flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "How do I stop feeling nervous before a BJJ class or sparring?",
    "a": "Acknowledge your nerves as a sign you care about your progress. Practice deep breathing exercises before you step on the mats, and focus on one small goal for your training session, like executing a specific sweep or maintaining good posture."
   },
@@ -107,11 +91,8 @@
   "bjj-beginners-guide",
   "bjj-fundamentals-guide",
   "bjj-beginner-mind-bjj",
-  "bjj-for-beginners-guide",
-  "bjj-tournament-preparation",
-  "bjj-mental-performance",
-  "bjj-mental-game"
+  "bjj-for-beginners-guide"
  ],
  "notes": {},
- "source_sha1": "e04cf2f0e8b6165b7cf3070a964b151e99f89f9a"
+ "source_sha1": "0a10ed891a019cc367a20dfa63c144945deed934"
 }

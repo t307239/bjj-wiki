@@ -40,39 +40,9 @@
    "blocks": [
     "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in No Gi Submissions Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping <strong>Drilling</strong></h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn No Gi Submissions Guide?",
-   "a": "Most practitioners develop functional competency with No Gi Submissions Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is No Gi Submissions Guide effective for beginners?",
-   "a": "Yes. No Gi Submissions Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill No Gi Submissions Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to No Gi Submissions Guide?",
-   "a": "BJJ is a linked system. No Gi Submissions Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What are the most common no-gi submissions from side control?",
    "a": "From side control in no-gi, common submissions include the americana, kimura, and armbar. The lack of grips means you'll rely more on body positioning and leverage to secure these attacks."
@@ -110,5 +80,5 @@
   "bjj-side-control-submissions"
  ],
  "notes": {},
- "source_sha1": "a6596fa4a8943ebcf5bef45372cdac710e5a913e"
+ "source_sha1": "3cc3aecc05116c1bc833f8f2307fee13947aa797"
 }

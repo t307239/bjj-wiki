@@ -45,39 +45,9 @@
     "<ul><li>Trying too hard too soon (progress at your level)</li><li>Not drilling fundamentals enough</li><li>Expecting instant mastery</li><li>Not asking for feedback from experienced partners</li></ul>",
     "<p>Master this technique through dedication and consistent practice. Your BJJ will improve dramatically.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Athletic Game",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Athletic Game?",
-   "a": "Most practitioners develop functional competency with Athletic Game within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Athletic Game effective for beginners?",
-   "a": "Yes. Athletic Game is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Athletic Game?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Athletic Game?",
-   "a": "BJJ is a linked system. Athletic Game flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "How can I improve my explosiveness in BJJ without getting tired too quickly as a beginner?",
    "a": "Focus on generating power from your hips and core, not just your limbs. Engage your glutes and abs to drive movements like hip escapes and bridging, utilizing your larger muscle groups for efficient power transfer and minimizing reliance on smaller, fatigable muscles."
@@ -111,13 +81,8 @@
   "bjj-game-planning-guide",
   "bjj-game-theory-bjj",
   "bjj-pressure-pressure-game-guide",
-  "bjj-bottom-game-guide",
-  "bjj-top-game-guide",
-  "bjj-technical-bjj-game",
-  "bjj-mental-game",
-  "bjj-long-game-bjj",
-  "bjj-grinding-bjj-game"
+  "bjj-bottom-game-guide"
  ],
  "notes": {},
- "source_sha1": "cb224c066998cb46ec06c5ca1fafabf0c700e905"
+ "source_sha1": "074e307ff96e85ab5e68918a20396633a72553f7"
 }

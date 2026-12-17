@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Arching your back excessively to create distance: This puts extreme stress on the lumbar spine, potentially causing disc herniation.</li><li>Correct: Maintain a neutral spine and use hip movement and frames to create space.</li><li>Grabbing the opponent's wrists and pulling them directly towards you: This can lead to wrist hyperextension and ligament tears.</li><li>Correct: Use collar and sleeve grips to control posture and angle, and forearm frames to create space.</li><li>Extending your legs straight out to push the opponent away: This can hyperextend your knees, risking ACL or meniscus tears.</li><li>Correct: Keep a slight bend in your knees and use your hips and frames to push, not your straight legs.</li></ul>"
@@ -72,11 +72,8 @@
   "hip-escape",
   "frame",
   "sprawl",
-  "back-defense",
-  "closed-guard",
-  "guard-pass",
-  "half-guard"
+  "back-defense"
  ],
  "notes": {},
- "source_sha1": "b4218eb56963e5034eccc24473333c22fdff28b1"
+ "source_sha1": "f4d992df73f9f31f1e7b51fad87d27a946fbcf5d"
 }

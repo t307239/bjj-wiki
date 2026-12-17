@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Incorrect Movement:</strong> Bending knees excessively and collapsing hips inward instead of driving them down and back.</li><li><strong>Injury Risk:</strong> This can lead to knee valgus stress, potentially damaging the MCL (medial collateral ligament) and ACL (anterior cruciate ligament) due to internal rotation and valgus force.</li><li><strong>Correct Alternative:</strong> Drive hips straight down and slightly back, then extend legs, maintaining a wide base.</li><li><strong>Incorrect Movement:</strong> Attempting to sprawl by simply jumping backward without sinking the hips.</li><li><strong>Injury Risk:</strong> This places excessive shear force on the lumbar spine, potentially leading to disc compression or facet joint injury.</li><li><strong>Correct Alternative:</strong> Sink hips low and drive forward with chest weight.</li><li><strong>Incorrect Movement:</strong> Leaving arms loose and not establishing a frame against the opponent's upper body.</li><li><strong>Injury Risk:</strong> This allows the opponent to easily drive through your defense, potentially causing shoulder dislocation or neck strain as you are pulled forward uncontrolled.</li><li><strong>Correct Alternative:</strong> Establish a strong forearm frame on the opponent's shoulders or upper back.</li></ul>"
@@ -72,11 +72,8 @@
   "guard-retention",
   "hip-escape",
   "frame",
-  "back-defense",
-  "double-leg-takedown",
-  "single-leg-takedown",
-  "guard-pass"
+  "back-defense"
  ],
  "notes": {},
- "source_sha1": "45e7b72b512cc0c19186c0b0fa09200bb9dec672"
+ "source_sha1": "ad4c6d55b6127080128d95069f6e950de3ebb91b"
 }

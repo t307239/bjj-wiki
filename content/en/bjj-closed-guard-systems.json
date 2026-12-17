@@ -51,22 +51,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Closed Guard Systems?",
-   "a": "Most practitioners develop functional competency with Closed Guard Systems within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Closed Guard Systems effective for beginners?",
-   "a": "Yes. Closed Guard Systems is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Closed Guard Systems?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Closed Guard Systems?",
-   "a": "BJJ is a linked system. Closed Guard Systems flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Why do my hips feel stuck and I can't generate any power when I try to hip escape from the BJJ closed guard?",
    "a": "Your hips are likely stuck because your knees are too far forward, preventing your glutes from engaging. To generate power, focus on driving your knees towards your chest and simultaneously pushing your hips away from your opponent, utilizing the leverage created by your hamstrings and gluteal muscles."
   },
@@ -100,11 +84,8 @@
   "best-bjj-guards",
   "best-bjj-mouthguard",
   "best-bjj-rash-guard",
-  "bjj-50-50-guard-guide",
-  "bjj-guard-fundamentals-closed",
-  "bjj-guard-sweeps-masterclass",
-  "bjj-armbar-setup-guide"
+  "bjj-50-50-guard-guide"
  ],
  "notes": {},
- "source_sha1": "d3076ecae5447cfb0ce166f6bd69800945584302"
+ "source_sha1": "fac5c117157ae4952136db0b4ab0c0d5bc1c56d4"
 }

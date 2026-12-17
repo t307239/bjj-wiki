@@ -51,39 +51,9 @@
     "<p>Avoid these common errors when learning and applying this technique.</p>",
     "<ul><li>Poor timing</li><li>Incorrect positioning</li><li>Insufficient <strong>pressure</strong></li><li>Lack of follow-up</li></ul>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Base Balance Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Base Balance Guide?",
-   "a": "Most practitioners develop functional competency with Base Balance Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Base Balance Guide effective for beginners?",
-   "a": "Yes. Base Balance Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Base Balance Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Base Balance Guide?",
-   "a": "BJJ is a linked system. Base Balance Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why do I keep getting swept easily when I'm on my back in BJJ, and how can I improve my base and balance to prevent it?",
    "a": "To maintain a strong base on your back, focus on creating a wide, stable platform by keeping your hips low and spread, and your knees bent and tucked towards your chest. Actively use your feet and ankles to 'grip' the mat or your opponent's hips, providing points of leverage to resist their movements and maintain your center of gravity over your base."
@@ -117,9 +87,8 @@
   "bjj-balance-training-bjj",
   "bjj-balance-in-bjj",
   "bjj-combat-base-guide",
-  "bjj-base-in-bjj",
-  "stand-in-base"
+  "bjj-base-in-bjj"
  ],
  "notes": {},
- "source_sha1": "6b47a7c3f0f86b0a1a79492c3bf70b3402df7b9d"
+ "source_sha1": "1b91c7223ed931bab64cf870be60e6e1442c0818"
 }

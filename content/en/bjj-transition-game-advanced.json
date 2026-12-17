@@ -84,22 +84,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Transition Game Advanced?",
-   "a": "Most practitioners develop functional competency with Transition Game Advanced within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Transition Game Advanced effective for beginners?",
-   "a": "Yes. Transition Game Advanced is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Transition Game Advanced?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Transition Game Advanced?",
-   "a": "BJJ is a linked system. Transition Game Advanced flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What is the core principle behind advanced BJJ transition games?",
    "a": "The core principle is to continuously flow from one dominant position or submission attempt to another, exploiting subtle shifts in your opponent's weight and posture. It's about creating a chain reaction of attacks and positional advancements rather than isolated techniques."
   },
@@ -132,14 +116,8 @@
   "bjj-flow-rolling-advanced",
   "bjj-back-attacks-advanced",
   "bjj-advanced-transitions-guide",
-  "bjj-black-belt-guide",
-  "bjj-advanced-game-plan",
-  "bjj-training-with-advanced",
-  "bjj-top-game-guide",
-  "bjj-technical-bjj-game",
-  "bjj-pressure-pressure-game-guide",
-  "bjj-position-transition-guide"
+  "bjj-black-belt-guide"
  ],
  "notes": {},
- "source_sha1": "367752486297f70cbd3ff733cd08fe8fa709e21c"
+ "source_sha1": "c76b38c8b7e56ace8eff90afea63ee99f3585f90"
 }

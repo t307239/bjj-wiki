@@ -21,7 +21,7 @@
    ]
   },
   {
-   "heading": "🇺🇸 Top US/International Brands",
+   "heading": "Top US/International Brands",
    "id": null,
    "blocks": [
     "<h4><strong>Fuji Sports All Around BJJ Gi</strong>🏆 Best Seller</h4>",
@@ -42,7 +42,7 @@
    ]
   },
   {
-   "heading": "💰 Budget Picks",
+   "heading": "Budget Picks",
    "id": null,
    "blocks": [
     "<h4><strong>Venum Contender BJJ Gi</strong>🔵 Popular</h4>",
@@ -50,7 +50,7 @@
    ]
   },
   {
-   "heading": "🩳 No-Gi Gear",
+   "heading": "No-Gi Gear",
    "id": null,
    "blocks": [
     "<h4><strong>Sanabul Submission No-Gi Shorts</strong></h4>",
@@ -58,14 +58,14 @@
    ]
   },
   {
-   "heading": "📊 Quick Comparison",
+   "heading": "Quick Comparison",
    "id": null,
    "blocks": [
     "<table><tr><th>Brand</th><th>Price</th><th>Weave</th><th>IBJJF</th><th>Rating</th></tr><tr><td>Fuji All Around</td><td>$140–165</td><td>Gold</td><td>IBJJF ✓</td><td>★★★★★</td></tr><tr><td>Sanabul Essential</td><td>$80–100</td><td>Pearl</td><td>IBJJF ✓</td><td>★★★★☆</td></tr><tr><td>Hayabusa Pearl</td><td>$130–160</td><td>Pearl</td><td>IBJJF ✓</td><td>★★★★☆</td></tr><tr><td>Origin American</td><td>$180–220</td><td>Rip-stop</td><td>IBJJF ✓</td><td>★★★★★</td></tr><tr><td>Tatami Estilo</td><td>$160–200</td><td>Ultra-light</td><td>IBJJF ✓</td><td>★★★★★</td></tr></table>"
    ]
   },
   {
-   "heading": "📐 Sizing & Care Tips",
+   "heading": "Sizing & Care Tips",
    "id": null,
    "blocks": [
     "<h4><strong>Sizing</strong></h4>",
@@ -84,35 +84,35 @@
    "blocks": []
   },
   {
-   "heading": "🇺🇸 USA",
+   "heading": "USA",
    "id": null,
    "blocks": [
     "<p><a href=\"https://www.bjjhq.com\">BJJHQ</a><a href=\"https://www.scramblestuff.com\">Scramble</a><a href=\"https://www.tatamifightwear.com\">Tatami Fightwear</a><a href=\"https://www.hyperfly.com\">Hyperfly</a><a href=\"https://www.originmaine.com\">Origin</a></p>"
    ]
   },
   {
-   "heading": "🇧🇷 Brazil",
+   "heading": "Brazil",
    "id": null,
    "blocks": [
     "<p><a href=\"https://www.keikoraca.com.br\">Keiko Raca</a><a href=\"https://www.vulkanfc.com\">Vulkan</a><a href=\"https://www.ossclothing.com.br\">Oss Clothing</a></p>"
    ]
   },
   {
-   "heading": "🇬🇧 UK / Europe",
+   "heading": "UK / Europe",
    "id": null,
    "blocks": [
     "<p><a href=\"https://www.tatamifightwear.com\">Tatami Fightwear UK</a><a href=\"https://www.scramblestuff.com\">Scramble UK</a><a href=\"https://www.kingz.com\">Kingz Kimonos</a></p>"
    ]
   },
   {
-   "heading": "🇯🇵 Japan",
+   "heading": "Japan",
    "id": null,
    "blocks": [
     "<p><a href=\"https://www.isami.co.jp\">Isami</a><a href=\"https://www.bullterrier.co.jp\">Bull Terrier</a><a href=\"https://www.alma-fight.com\">Alma</a></p>"
    ]
   },
   {
-   "heading": "🇦🇺 Australia",
+   "heading": "Australia",
    "id": null,
    "blocks": [
     "<p><a href=\"https://www.kingz.com.au\">Kingz Australia</a><a href=\"https://www.progressjj.com\">Progress Jiu Jitsu</a></p>"
@@ -120,22 +120,6 @@
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Gi Brands Guide?",
-   "a": "Most practitioners develop functional competency with Gi Brands Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Gi Brands Guide effective for beginners?",
-   "a": "Yes. Gi Brands Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Gi Brands Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Gi Brands Guide?",
-   "a": "BJJ is a linked system. Gi Brands Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "As a brand new white belt, I'm overwhelmed by all the different BJJ gi brands advertised for 2026. Which ones are actually worth checking out for someone just starting out and what makes them good for beginners?",
    "a": "For beginners in 2026, focus on brands like Fuji, Hayabusa, and Tatami. These brands generally offer durable, comfortable gis with a good balance of weave weight, making them forgiving for new practitioners while still holding up to regular training. Look for single or lightweight pearl weaves for ease of movement and less restriction."
@@ -169,12 +153,8 @@
   "gi-vs-nogi-bjj",
   "bjj-gi-care-guide",
   "bjj-no-gi-wrestling",
-  "bjj-gi-etiquette",
-  "best-bjj-gi-guide",
-  "bjj-no-gi-guide",
-  "bjj-gi-grips-guide",
-  "bjj-gi-chokes-guide"
+  "bjj-gi-etiquette"
  ],
  "notes": {},
- "source_sha1": "1f5f9099868fa97c188d43c75180633d541d3bbd"
+ "source_sha1": "2aea9520689b81712883942ac105914820c9ef01"
 }

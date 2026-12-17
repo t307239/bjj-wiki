@@ -2,7 +2,7 @@
 <html lang="pt" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="theme-color" content="#0f172a">
+<meta name="theme-color" content="#ffffff">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="max-image-preview:large, index, follow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -83,19 +83,12 @@
   <span class="diff-label">Iniciante</span>
 </div>
 <p>Árvore interativa de técnicas — clique em qualquer posição para explorar finalizações, escapadas e transições.</p>
-<div class="inline-cta">
-  <div class="inline-cta-text">
-    <p class="inline-cta-title">📱 Acompanhe cada treino como os profissionais</p>
-    <p class="inline-cta-body">Grátis para sempre — mapa de calor, progresso técnico, sequências.</p>
-  </div>
-  <a class="inline-cta-btn" href="https://bjj-app.net/login?ref=wiki&page=bjj-position-map-inline" target="_blank" rel="noopener noreferrer" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'inline',lang:'pt'})">Testar Grátis →</a>
-</div>
 <div class="legend">
-  <div class="legend-item"><div class="legend-dot" style="background:#e65100"></div> Em Pé / Derrubada</div>
-  <div class="legend-item"><div class="legend-dot" style="background:#1565c0"></div> Guarda (Baixo)</div>
-  <div class="legend-item"><div class="legend-dot" style="background:#1b5e20"></div> Posição de Cima</div>
-  <div class="legend-item"><div class="legend-dot" style="background:#4a148c"></div> Controle de Costas</div>
-  <div class="legend-item"><div class="legend-dot" style="background:#b71c1c"></div> Finalização</div>
+  <div class="legend-item"><div class="legend-dot"></div> Em Pé / Derrubada</div>
+  <div class="legend-item"><div class="legend-dot"></div> Guarda (Baixo)</div>
+  <div class="legend-item"><div class="legend-dot"></div> Posição de Cima</div>
+  <div class="legend-item"><div class="legend-dot"></div> Controle de Costas</div>
+  <div class="legend-item"><div class="legend-dot"></div> Finalização</div>
 </div>
 <div class="instructions">👆 Clique em qualquer posição para ver as técnicas disponíveis</div>
 <div class="map-wrap">
@@ -111,90 +104,90 @@
 </svg>
 
 <!-- Em Pé -->
-<div class="node node-standing" id="n-standing" style="left:440px;top:20px;" onclick="openPanel('standing')">
+<div class="node node-standing" id="n-standing" onclick="openPanel('standing')">
   <span class="node-icon">🤼</span>
   <div class="node-label">Em Pé</div>
   <div class="node-sub">Derrubadas / Quedas</div>
 </div>
 
 <!-- Guardas -->
-<div class="node node-guard" id="n-closed-guard" style="left:180px;top:200px;" onclick="openPanel('closed-guard')">
+<div class="node node-guard" id="n-closed-guard" onclick="openPanel('closed-guard')">
   <span class="node-icon">🛡️</span>
   <div class="node-label">Guarda Fechada</div>
   <div class="node-sub">Embaixo</div>
 </div>
 
-<div class="node node-guard" id="n-half-guard" style="left:380px;top:280px;" onclick="openPanel('half-guard')">
+<div class="node node-guard" id="n-half-guard" onclick="openPanel('half-guard')">
   <span class="node-icon">🌓</span>
   <div class="node-label">Meia Guarda</div>
   <div class="node-sub">Embaixo</div>
 </div>
 
-<div class="node node-guard" id="n-open-guard" style="left:30px;top:340px;" onclick="openPanel('open-guard')">
+<div class="node node-guard" id="n-open-guard" onclick="openPanel('open-guard')">
   <span class="node-icon">🌀</span>
   <div class="node-label">Guarda Aberta</div>
   <div class="node-sub">DLR / Spider / X</div>
 </div>
 
-<div class="node node-guard" id="n-butterfly" style="left:210px;top:380px;" onclick="openPanel('butterfly')">
+<div class="node node-guard" id="n-butterfly" onclick="openPanel('butterfly')">
   <span class="node-icon">🦋</span>
   <div class="node-label">Guarda Borboleta</div>
   <div class="node-sub">Embaixo</div>
 </div>
 
-<div class="node node-guard" id="n-rubber-guard" style="left:30px;top:480px;" onclick="openPanel('rubber-guard')">
+<div class="node node-guard" id="n-rubber-guard" onclick="openPanel('rubber-guard')">
   <span class="node-icon">🕸️</span>
   <div class="node-label">Rubber <strong>Guard</strong></div>
   <div class="node-sub">Embaixo (<strong>No-Gi</strong>)</div>
 </div>
 
 <!-- Posições de Cima -->
-<div class="node node-top" id="n-mount" style="left:640px;top:200px;" onclick="openPanel('mount')">
+<div class="node node-top" id="n-mount" onclick="openPanel('mount')">
   <span class="node-icon">🏔️</span>
   <div class="node-label">Monte</div>
   <div class="node-sub">Cima</div>
 </div>
 
-<div class="node node-top" id="n-side-control" style="left:590px;top:310px;" onclick="openPanel('side-control')">
+<div class="node node-top" id="n-side-control" onclick="openPanel('side-control')">
   <span class="node-icon">⬛</span>
   <div class="node-label">Cem Quilos</div>
   <div class="node-sub">Cima</div>
 </div>
 
-<div class="node node-top" id="n-knee-belly" style="left:760px;top:330px;" onclick="openPanel('knee-belly')">
+<div class="node node-top" id="n-knee-belly" onclick="openPanel('knee-belly')">
   <span class="node-icon">🦵</span>
   <div class="node-label">Joelho na Barriga</div>
   <div class="node-sub">Cima</div>
 </div>
 
-<div class="node node-top" id="n-north-south" style="left:700px;top:460px;" onclick="openPanel('north-south')">
+<div class="node node-top" id="n-north-south" onclick="openPanel('north-south')">
   <span class="node-icon">🧭</span>
   <div class="node-label">Norte-Sul</div>
   <div class="node-sub">Cima</div>
 </div>
 
-<div class="node node-top" id="n-turtle-top" style="left:870px;top:240px;" onclick="openPanel('turtle-top')">
+<div class="node node-top" id="n-turtle-top" onclick="openPanel('turtle-top')">
   <span class="node-icon">🐢</span>
   <div class="node-label">Tartaruga (Cima)</div>
   <div class="node-sub">Cima</div>
 </div>
 
 <!-- Controle de Costas -->
-<div class="node node-back" id="n-back-control" style="left:870px;top:380px;" onclick="openPanel('back-control')">
+<div class="node node-back" id="n-back-control" onclick="openPanel('back-control')">
   <span class="node-icon">🎯</span>
   <div class="node-label">Controle de Costas</div>
   <div class="node-sub">Ganchos / Cinto</div>
 </div>
 
 <!-- Chaves de Perna -->
-<div class="node node-sub" id="n-leg-entangle" style="left:400px;top:490px;" onclick="openPanel('leg-entangle')">
+<div class="node node-sub" id="n-leg-entangle" onclick="openPanel('leg-entangle')">
   <span class="node-icon">🔗</span>
   <div class="node-label">Entrelaç. de Pernas</div>
   <div class="node-sub">Ashi / Saddle / 50/50</div>
 </div>
 
 <!-- Tartaruga Baixo -->
-<div class="node node-guard" id="n-turtle-bot" style="left:600px;top:490px;" onclick="openPanel('turtle-bot')">
+<div class="node node-guard" id="n-turtle-bot" onclick="openPanel('turtle-bot')">
   <span class="node-icon">🐢</span>
   <div class="node-label">Tartaruga (Baixo)</div>
   <div class="node-sub">Defensivo</div>
@@ -228,39 +221,30 @@
       </iframe>
     </div>
   </div>
-<div class="cta-banner"><a href="https://bjj-app.net/login?ref=wiki&page=bjj-position-map">🥋 Registre seu treino de BJJ grátis — Experimente o BJJ App →</a></div>
-<section class="faq-section">
+<section class="faq-section wb-faq">
   <h2>Mais Perguntas</h2>
     <details><summary>O que é o mapa de posições no Jiu Jitsu?</summary><p>O mapa de posições é uma representação visual ou mental das diferentes posições que você pode estar em uma luta de Jiu Jitsu, tanto atacando quanto defendendo. Ele ajuda a entender o fluxo da luta e as transições entre as posições.</p></details>
     <details><summary>Por que é importante aprender o mapa de posições no Jiu Jitsu?</summary><p>Compreender o mapa de posições é fundamental para desenvolver uma boa noção de jogo e para saber o que fazer em cada situação. Ele permite que você identifique oportunidades de ataque, defenda-se de forma eficaz e transicione para posições mais vantajosas.</p></details>
     <details><summary>Como posso começar a visualizar o mapa de posições durante o treino?</summary><p>Comece focando em aprender os nomes e as características das posições básicas, como montada, guarda fechada, meia guarda e costas. Com o tempo e a prática, você começará a conectar essas posições e a entender as transições lógicas entre elas.</p></details>
 </section>
-<section style="background:var(--card,#18181b);border-top:1px solid var(--border,rgba(255,255,255,0.10));padding:32px 0;margin-top:32px">
-  <h2 style="color:var(--text,#e2e8f0);font-size:1.3rem;margin-bottom:20px">Perguntas Frequentes</h2>
-  <div class="faq" style="background:var(--card,#18181b);border:1px solid var(--border,rgba(255,255,255,0.10));border-radius:12px;padding:20px;margin-bottom:16px"><div class="faq-q" style="font-weight:700;color:var(--accent,#7c3aed);margin-bottom:8px">Q: Por que meu pescoço dói quando tento manter a guarda fechada no Mapa de Posições do BJJ, mesmo quando meu oponente não está se movendo muito?</div><p style="color:#c2c2d9;margin:0">A dor no pescoço geralmente ocorre por excesso de tensão na nuca, tentando &#x27;abraçar&#x27; a cabeça do oponente. Em vez disso, concentre-se em fechar a guarda usando a força das suas pernas e quadris, mantendo a coluna neutra e o pescoço relaxado, apenas controlando a linha de visão.</p></div>
-  <div class="faq" style="background:var(--card,#18181b);border:1px solid var(--border,rgba(255,255,255,0.10));border-radius:12px;padding:20px;margin-bottom:16px"><div class="faq-q" style="font-weight:700;color:var(--accent,#7c3aed);margin-bottom:8px">Q: Como posso evitar que meu oponente abra minha guarda fechada no Mapa de Posições do BJJ quando ele tenta passar meus joelhos com os braços?</div><p style="color:#c2c2d9;margin:0">Para evitar a passagem de guarda, mantenha seus joelhos firmemente contra o peito do oponente e seus quadris ativos, criando uma <strong>base</strong> forte. Ao sentir a pressão nos joelhos, use seus tornozelos para &#x27;enganchar&#x27; as pernas dele e seus braços para puxar a cabeça dele para baixo, mantendo a estrutura fechada.</p></div>
+<section class="wb-faq">
+  <h2>Perguntas Frequentes</h2>
+  <div class="faq"><div class="faq-q">Q: Por que meu pescoço dói quando tento manter a guarda fechada no Mapa de Posições do BJJ, mesmo quando meu oponente não está se movendo muito?</div><p>A dor no pescoço geralmente ocorre por excesso de tensão na nuca, tentando &#x27;abraçar&#x27; a cabeça do oponente. Em vez disso, concentre-se em fechar a guarda usando a força das suas pernas e quadris, mantendo a coluna neutra e o pescoço relaxado, apenas controlando a linha de visão.</p></div>
+  <div class="faq"><div class="faq-q">Q: Como posso evitar que meu oponente abra minha guarda fechada no Mapa de Posições do BJJ quando ele tenta passar meus joelhos com os braços?</div><p>Para evitar a passagem de guarda, mantenha seus joelhos firmemente contra o peito do oponente e seus quadris ativos, criando uma <strong>base</strong> forte. Ao sentir a pressão nos joelhos, use seus tornozelos para &#x27;enganchar&#x27; as pernas dele e seus braços para puxar a cabeça dele para baixo, mantendo a estrutura fechada.</p></div>
 </section>
-<div style="margin:32px 0 16px;padding:20px;background:#0c1220;border:1px solid #1e293b;border-radius:16px">
-  <h2 style="color:#a5b4fc;font-size:1rem;margin:0 0 12px;font-weight:700">Técnicas Relacionadas</h2>
-  <div style="display:flex;flex-wrap:wrap;gap:0">
-    <a href="../pt/bjj-411-position-guide.html" style="display:inline-block;margin:4px;padding:6px 14px;background:#141926;border:1px solid #1e293b;border-radius:20px;color:#a5b4fc;text-decoration:none;font-size:.85rem;transition:border-color .2s">4/11 Position Guide</a>
-    <a href="../pt/bjj-bad-position-survival.html" style="display:inline-block;margin:4px;padding:6px 14px;background:#141926;border:1px solid #1e293b;border-radius:20px;color:#a5b4fc;text-decoration:none;font-size:.85rem;transition:border-color .2s">Bad Position Survival Guide</a>
-    <a href="../pt/bjj-crossbody-position.html" style="display:inline-block;margin:4px;padding:6px 14px;background:#141926;border:1px solid #1e293b;border-radius:20px;color:#a5b4fc;text-decoration:none;font-size:.85rem;transition:border-color .2s">Crossbody Position Guide</a>
-    <a href="../pt/bjj-crucifix-position-system.html" style="display:inline-block;margin:4px;padding:6px 14px;background:#141926;border:1px solid #1e293b;border-radius:20px;color:#a5b4fc;text-decoration:none;font-size:.85rem;transition:border-color .2s">BJJ <strong>Crucifix</strong> Position System</a>
-    <a href="../pt/bjj-crucifix-position.html" style="display:inline-block;margin:4px;padding:6px 14px;background:#141926;border:1px solid #1e293b;border-radius:20px;color:#a5b4fc;text-decoration:none;font-size:.85rem;transition:border-color .2s">✝️ BJJ Crucifix Position</a>
-    <a href="../pt/bjj-dog-bar-position.html" style="display:inline-block;margin:4px;padding:6px 14px;background:#141926;border:1px solid #1e293b;border-radius:20px;color:#a5b4fc;text-decoration:none;font-size:.85rem;transition:border-color .2s">Dog Bar Position</a>
+<div class="wb-related">
+  <h2>Técnicas Relacionadas</h2>
+  <div>
+    <a href="../pt/bjj-411-position-guide.html">4/11 Position Guide</a>
+    <a href="../pt/bjj-bad-position-survival.html">Bad Position Survival Guide</a>
+    <a href="../pt/bjj-crossbody-position.html">Crossbody Position Guide</a>
+    <a href="../pt/bjj-crucifix-position-system.html">BJJ <strong>Crucifix</strong> Position System</a>
+    <a href="../pt/bjj-crucifix-position.html">✝️ BJJ Crucifix Position</a>
+    <a href="../pt/bjj-dog-bar-position.html">Dog Bar Position</a>
   </div>
 </div>
-<div class="share-bar">
-<span style="color:var(--muted);font-size:.85rem">Compartilhar:</span>
-<a href="https://twitter.com/intent/tweet?url=https://wiki.bjj-app.net/pt/bjj-position-map.html&text=Mapa de Posições do BJJ — Árvore Interativa de Técnicas | BJJ Wiki" target="_blank" rel="noopener noreferrer">𝕏 Post</a>
-<a href="https://www.reddit.com/submit?url=https://wiki.bjj-app.net/pt/bjj-position-map.html&title=Mapa de Posições do BJJ — Árvore Interativa de Técnicas | BJJ Wiki" target="_blank" rel="noopener noreferrer">Reddit</a>
-</div>
-<div class="beehiiv-wrap"><h2>📬 Newsletter BJJ Grátis</h2>
-<p>Receba o Guia Gratuito do Brás Branco + análises de técnicas semanais, dicas de treino e conteúdo exclusivo. Sem spam. Desinscrever a qualquer momento.</p>
-<a class="beehiiv-btn" href="https://bjj-wiki.beehiiv.com/subscribe" target="_blank" rel="noopener noreferrer">Obter Acesso Gratuito →</a></div>
 <!-- z243-bottom-cta -->
-<div class="z243-bottom-cta" style="margin:2rem 0;padding:24px 24px;background:linear-gradient(135deg,#0d2010 0%,#0a1a0d 100%);border:2px solid #2e7d32;border-radius:14px;text-align:center"><div style="font-weight:700;color:#a5d6a7;font-size:1.1rem;margin-bottom:6px">📱 Veja seu treino como um mapa de calor</div><div style="font-size:.9rem;color:#c8e6c9;margin-bottom:16px">Mapeie posições fracas. Acompanhe domínio de técnicas. Grátis.</div><a href="https://bjj-app.net/login?ref=wiki&page=bottom" style="display:inline-block;background:#10B981;color:#fff;padding:12px 28px;border-radius:10px;text-decoration:none;font-weight:700;font-size:1rem" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'bottom',lang:'pt'})">Abrir BJJ App — Grátis →</a></div>
+<div class="z243-bottom-cta wb-cta"><div>Veja seu treino como um mapa de calor</div><div>Mapeie posições fracas. Acompanhe domínio de técnicas. Grátis.</div><a href="https://bjj-app.net/login?ref=wiki&page=bottom" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'bottom',lang:'pt'})">Abrir BJJ App — Grátis →</a></div>
 </main>
 <footer>
     <p>BJJ Wiki — A enciclopédia gratuita de técnicas de BJJ</p>

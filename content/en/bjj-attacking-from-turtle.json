@@ -44,39 +44,9 @@
    "blocks": [
     "<p>Granby roll variations, back take from turtle, arm trap transitions, wrestling underhook entry</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Attacking From Turtle",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Attacking From Turtle?",
-   "a": "Most practitioners develop functional competency with Attacking From Turtle within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Attacking From Turtle effective for beginners?",
-   "a": "Yes. Attacking From Turtle is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Attacking From Turtle?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Attacking From Turtle?",
-   "a": "BJJ is a linked system. Attacking From Turtle flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why do I feel like I'm getting squashed and can't move when my opponent is in turtle and I'm trying to attack?",
    "a": "This often happens because your base is too high, allowing your opponent to drive their hips into yours and establish a heavy top pressure. To counter, lower your hips to the mat, creating a more stable base and preventing them from bridging effectively, while simultaneously using your shoulder to frame against their hips to create space and inhibit their drive."
@@ -114,5 +84,5 @@
   "bjj-turtle-system-overview"
  ],
  "notes": {},
- "source_sha1": "2168bcec29e1bd8e3871a8c6bae8e874a004d8da"
+ "source_sha1": "370621a74492ce3d146b671e4c97f918fee67536"
 }

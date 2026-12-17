@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Incorrectly applying pressure before the arm is fully isolated: This can cause a **torn UCL (ulnar collateral ligament)** in the elbow due to premature valgus stress, especially if the opponent resists by bending their arm.</li><li>Squeezing legs too early or too wide: This allows the opponent to pull their arm out or create space, leading to a **shoulder dislocation** as you may pull their arm across their body at an unnatural angle.</li><li>Lifting hips without proper leg control: If your legs are not securely trapping the arm, the opponent can escape, and you might hyperextend your own elbow or shoulder trying to force the lock, risking **ligamentous strain**.</li></ul>"
@@ -75,10 +75,8 @@
   "kimura",
   "americana",
   "omoplata",
-  "wrist-lock",
-  "closed-guard",
-  "bjj-white-belt-curriculum"
+  "wrist-lock"
  ],
  "notes": {},
- "source_sha1": "c3a181a4be8c917972ab8a109cbbd48a47615ac4"
+ "source_sha1": "ed9d16a00cf9814ceb36d6fcc684ba49faf7982a"
 }

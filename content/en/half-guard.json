@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Allowing the opponent to flatten you out by not maintaining hip angle: This can lead to knee ligament damage (ACL/MCL) due to hyperextension or twisting under pressure. Maintain a 45-degree hip angle and keep your outside knee up.</li><li>Overextending your arm for a grip: This can cause shoulder impingement or rotator cuff tears. Keep your elbows tucked and use your body to create leverage, not just arm strength.</li><li>Trying to \"muscle\" your way out of bad positions: This leads to fatigue and potential muscle strains. Focus on precise body mechanics and hip movement to create space, rather than brute force.</li></ul>"
@@ -71,10 +71,8 @@
   "open-guard",
   "spider-guard",
   "de-la-riva-guard",
-  "berimbolo",
-  "guard-pass",
-  "butterfly-guard"
+  "berimbolo"
  ],
  "notes": {},
- "source_sha1": "5645b5e6f29afa423513cc4616780c20f32f49f3"
+ "source_sha1": "435e085577a006ce1ddcaaa67bb3decd5dd1e6d7"
 }

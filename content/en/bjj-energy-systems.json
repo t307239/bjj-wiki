@@ -47,39 +47,9 @@
    "blocks": [
     "<p>Avoid rushing through the learning process. The most common mistake is attempting advanced variations before mastering fundamental mechanics. Build a strong foundation first.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Energy Systems",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Energy Systems?",
-   "a": "Most practitioners develop functional competency with Energy Systems within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Energy Systems effective for beginners?",
-   "a": "Yes. Energy Systems is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Energy Systems?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Energy Systems?",
-   "a": "BJJ is a linked system. Energy Systems flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why do I get so exhausted so quickly in BJJ rolling, even when I'm not actively trying to attack or escape?",
    "a": "This is often due to inefficient energy expenditure through isometric muscle contractions. Holding tension unnecessarily in your limbs and core, especially when bracing against an opponent's pressure, depletes your anaerobic reserves rapidly. Focus on relaxing your muscles when not actively resisting or attacking, and maintain a slight, dynamic tension rather than a rigid hold."
@@ -113,12 +83,8 @@
   "bjj-gi-choke-systems",
   "bjj-scramble-systems",
   "bjj-guard-systems-advanced",
-  "bjj-back-take-systems",
-  "bjj-takedown-entry-systems",
-  "bjj-submission-defense-systems",
-  "bjj-passing-systems-complete",
-  "bjj-nogi-guard-systems"
+  "bjj-back-take-systems"
  ],
  "notes": {},
- "source_sha1": "31e9edfb0f56f1dfd85fcee9a35e8ab4afe35cd8"
+ "source_sha1": "d966e3f32f7b80492524e7d68a99060bd0977bbb"
 }

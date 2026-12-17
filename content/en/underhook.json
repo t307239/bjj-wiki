@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Attempting to \"muscle\" the underhook by arching your back and pulling with your arms: This places extreme, uncontrolled stress on the lumbar spine ligaments, risking strains or disc herniation. Instead, drive with your shoulder and hips, maintaining a neutral spine.</li><li>Overextending your elbow on the framing arm while the opponent is postured: This can lead to hyperextension injuries of the elbow joint, potentially damaging the ulnar collateral ligament. Instead, maintain a slight bend in your elbow and use your shoulder for the primary frame.</li><li>Rotating your hips too aggressively without proper base, leading to a loss of connection: This can cause your hips to become exposed, risking sweeps or positional disadvantages. Instead, ensure your hips are always connected and driving into the opponent's base before rotating.</li></ul>"
@@ -73,11 +73,8 @@
   "back-mount",
   "side-control",
   "north-south",
-  "knee-on-belly",
-  "closed-guard",
-  "guard-pass",
-  "hip-bump-sweep"
+  "knee-on-belly"
  ],
  "notes": {},
- "source_sha1": "babefe999525f8dd276652987ba120fdff2ad21e"
+ "source_sha1": "331ebc767272059f19f74c455bdbf258a8892908"
 }

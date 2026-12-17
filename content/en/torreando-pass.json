@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Knee hyperextension:</strong> Trying to \"force\" the pass by driving forward with a straightened knee can cause hyperextension, damaging the ACL and PCL. Always maintain a slight bend in your lead knee.</li><li><strong>Ankle sprain:</strong> Stepping with your foot flat and turning your ankle inward while your hips are not yet clear can lead to a severe ankle sprain. Keep your foot slightly dorsiflexed and rotate from the hip.</li><li><strong>Lower back strain:</strong> Arching your back excessively to try and create space or lift your opponent can strain your lumbar spine. Maintain a neutral spine and use your hips and shoulders for leverage.</li></ul>"
@@ -73,10 +73,8 @@
   "knee-slice-pass",
   "leg-drag-pass",
   "headquarters-pass",
-  "stack-pass",
-  "closed-guard",
-  "pressure-pass"
+  "stack-pass"
  ],
  "notes": {},
- "source_sha1": "cc54e0015229aba8c059a4c4ae6971cc012471cd"
+ "source_sha1": "208d1c84942dd41664c7898ba241e1fc7c77218b"
 }

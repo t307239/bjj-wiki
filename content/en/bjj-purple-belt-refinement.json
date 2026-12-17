@@ -59,22 +59,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Purple Belt Refinement?",
-   "a": "Most practitioners develop functional competency with Purple Belt Refinement within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Purple Belt Refinement effective for beginners?",
-   "a": "Yes. Purple Belt Refinement is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Purple Belt Refinement?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Purple Belt Refinement?",
-   "a": "BJJ is a linked system. Purple Belt Refinement flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What's the main goal of BJJ Purple Belt Refinement?",
    "a": "The primary aim is to solidify and enhance the fundamental techniques learned at the blue belt level. This involves adding layers of detail, understanding common counters, and developing a more intuitive application of established positions and submissions."
   },
@@ -107,14 +91,8 @@
   "bjj-belt-promotion-tips",
   "bjj-black-belt-guide",
   "bjj-black-belt-mindset",
-  "bjj-blue-belt-game",
-  "purple-belt-bjj-guide",
-  "bjj-purple-belt-guide",
-  "bjj-purple-belt-requirements",
-  "bjj-purple-belt-curriculum",
-  "white-belt-bjj-guide",
-  "blue-belt-bjj-guide"
+  "bjj-blue-belt-game"
  ],
  "notes": {},
- "source_sha1": "5fbe387538e864c07baee5eac98e47f8f36e6cb7"
+ "source_sha1": "301770e356f7beaa5efcf59d36a1e7b9dd5e7e95"
 }

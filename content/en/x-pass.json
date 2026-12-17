@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Attempting to force the pass by pushing straight forward with your chest instead of driving your shoulder into the hip. This can lead to knee hyperextension or ligament tears (ACL/MCL) if the opponent shifts their weight unexpectedly.</li><li>Gripping too high on the pants (e.g., the thigh) and trying to yank the leg. This compromises your base and can cause shoulder impingement or rotator cuff strain from the awkward pulling motion.</li><li>Not maintaining a tight frame with your arms and hips, allowing the opponent to create space and re-guard. This can lead to lower back strain as you overextend your spine trying to compensate.</li></ul>"
@@ -75,10 +75,8 @@
   "torreando-pass",
   "knee-slice-pass",
   "leg-drag-pass",
-  "headquarters-pass",
-  "closed-guard",
-  "half-guard"
+  "headquarters-pass"
  ],
  "notes": {},
- "source_sha1": "91cdba774574b6db29f978dd2f492caa91d9df16"
+ "source_sha1": "01c7863db4acb79d970f21c0d69477c7e4d3254e"
 }

@@ -107,8 +107,8 @@ FOOTER = {
     "pt": ("BJJ Wiki — A enciclopédia gratuita de técnicas de BJJ", "Política de Privacidade"),
 }
 
-# 末尾ブロックの並び（本文のあと）。シミュレーター等の案内は「読み終えた直後」に置く
-TAIL_ORDER = ["video", "cta", "faq", "related", "crosslinks", "share", "newsletter", "bottom"]
+# 末尾ブロックの並び（本文のあと）。アプリの案内は1つだけ、ページのいちばん最後に置く（白地1列の型）
+TAIL_ORDER = ["video", "faq", "related", "crosslinks", "share", "newsletter", "cta", "bottom"]
 
 # ─── 題名の下の要約の箱 ───
 # Why: 読者が最初の数行で「このページで何がわかるか」をつかめるように（競合 BJJ More と同じ作り）。
@@ -637,7 +637,8 @@ def normalize_once(html: str, lang: str, slug: str) -> tuple[str, dict]:
         stats["drop_log"].append((label, c))
         stats["dropped_chars"] += c
     seen_content = False
-    is_sim = lang == "en" and SIM_PAGE_PROBE in raw
+    # simplify_pages.py が題名の下のボタン（wiki_in_）を外したあとも局面ページとして扱う
+    is_sim = lang == "en" and (SIM_PAGE_PROBE in raw or SIM_OPTOUT_MARKER in raw)
 
     for n in flat:
         if n.kind == "comment":

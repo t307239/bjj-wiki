@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Error:</strong> Grasping the collar with fingers outside the gi, leading to a weak grip. **Injury Risk:** Ligamentous strain in the wrist and fingers due to lack of structural support. **Correct Action:** Ensure thumbs are inside the collar, creating a strong, supportive grip.</li><li><strong>Error:</strong> Arching your back excessively to create pressure, leading to spinal hyperextension. **Injury Risk:** Lumbar spine strain or disc compression. **Correct Action:** Drive pressure through your hips and legs, keeping your core engaged and spine neutral.</li><li><strong>Error:</strong> Allowing your hips to rise as you drive forward, creating a \"hollow\" back. **Injury Risk:** Sacroiliac joint dysfunction or lower back pain. **Correct Action:** Keep your hips low and drive them forward, maintaining a stable, grounded base.</li></ul>"
@@ -73,10 +73,8 @@
   "torreando-pass",
   "knee-slice-pass",
   "leg-drag-pass",
-  "headquarters-pass",
-  "closed-guard",
-  "stack-pass"
+  "headquarters-pass"
  ],
  "notes": {},
- "source_sha1": "4b3451c9935a9767567ebb89abc63f95499a611d"
+ "source_sha1": "f87779d603ade85cdd925015a0658c773e673ea8"
 }

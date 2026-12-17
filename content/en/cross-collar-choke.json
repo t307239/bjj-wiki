@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Grasping the lapel too shallowly with your thumb outside: This allows the opponent to easily pull their collar free and offers no choking pressure, potentially leading to a strained wrist if you pull hard.</li><li>Tensing your arms and neck excessively: This can cause neck strain and shoulder impingement as you fight against the opponent's resistance, rather than using body mechanics.</li><li>Letting your hips fall back: This relinquishes your closed guard and allows the opponent to escape or pass, negating the choke attempt and potentially exposing your knees to injury.</li></ul>"
@@ -73,10 +73,8 @@
   "triangle-choke",
   "guillotine-choke",
   "bow-and-arrow-choke",
-  "ezekiel-choke",
-  "closed-guard",
-  "lapel-choke"
+  "ezekiel-choke"
  ],
  "notes": {},
- "source_sha1": "2ccd7ea677d1fa2d652afdf6256132983fdccd7e"
+ "source_sha1": "e9382a25171a41fec13b54daf65f489bc7a61cf2"
 }

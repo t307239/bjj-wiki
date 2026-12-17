@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Shrimping Details?",
-   "a": "Most practitioners develop functional competency with Shrimping Details within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Shrimping Details effective for beginners?",
-   "a": "Yes. Shrimping Details is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Shrimping Details?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Shrimping Details?",
-   "a": "BJJ is a linked system. Shrimping Details flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Why is shrimping important in BJJ?",
    "a": "Shrimping is a fundamental movement that creates space between you and your opponent. This space is crucial for escaping bad positions, setting up sweeps, and transitioning to more dominant positions."
   },
@@ -110,9 +94,8 @@
   "bjj-omoplata-details",
   "bjj-bridging-details",
   "bjj-guillotine-details",
-  "bjj-kimura-details-bjj",
-  "bjj-underhook-half-details"
+  "bjj-kimura-details-bjj"
  ],
  "notes": {},
- "source_sha1": "eda7b1ffd20f53179a78b38fca5dc251697b06d4"
+ "source_sha1": "55d1dde8650db71043890f41aaf832278acf86cd"
 }

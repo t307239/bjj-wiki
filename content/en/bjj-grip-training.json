@@ -51,20 +51,6 @@
    "blocks": [
     "<p>The best grip training is consistent BJJ training. Focus on using collar and sleeve grips (not fist grips) in drilling to develop the specific hand positions used in competition.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Grip Training",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -101,12 +87,8 @@
   "bjj-grip-strength-training",
   "bjj-grip-strength-bjj",
   "bjj-grip-strength",
-  "bjj-adaptation-bjj",
-  "bjj-travel-training",
-  "bjj-transfer-of-training",
-  "bjj-training-with-beginners",
-  "bjj-training-with-advanced"
+  "bjj-adaptation-bjj"
  ],
  "notes": {},
- "source_sha1": "4da9aaa5f1b2aa0e3003189ea6d351aa4c4f0c21"
+ "source_sha1": "c7c2ff9b61746019564a647c25df75b9257edabb"
 }

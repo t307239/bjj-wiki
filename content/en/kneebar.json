@@ -67,7 +67,7 @@
    "id": null,
    "blocks": [
     "<p>The primary defense against a kneebar is <em>preventing the entry</em> — keeping your legs away from dangerous positions and avoiding the leg being isolated in the first place. Once the kneebar is locked in, options narrow significantly. Possible escapes include rolling over the trapped leg before the finish is applied, or framing against the hip to buy time. Tapping early is strongly recommended — knee ligament injuries from kneebars are serious and slow to heal.</p>",
-    "<h3>⚡ Quick Training Tips</h3>",
+    "<h3>Quick Training Tips</h3>",
     "<ul><li>Always tap early — knee injuries from leg locks heal slowly and can end your BJJ career prematurely.</li><li>The hip placement (their knee over your hip bone, not your thigh) is the single most important technical detail.</li><li>Learn the kneebar alongside heel hooks to understand the full leg lock system — they share many entries and complement each other.</li><li>Film your drilling from the side to check knee alignment across your hip.</li></ul>"
    ]
   },
@@ -104,14 +104,8 @@
   "bjj-straight-ankle-lock-finish",
   "bjj-calf-slicer-guide",
   "bjj-inside-heel-hook-guide",
-  "bjj-knee-bar-guide",
-  "bjj-kneebar-guide",
-  "bjj-kneebar",
-  "bjj-rolling-kneebar-guide",
-  "bjj-kneebar-system",
-  "bjj-kneebar-finish-guide",
-  "bjj-heel-hook-to-kneebar-flow"
+  "bjj-knee-bar-guide"
  ],
  "notes": {},
- "source_sha1": "3b4ef1de5dfcfe08c6a588d2f947571c3527adec"
+ "source_sha1": "93a9d2669f3a651b781efd9307ce1597c26d5523"
 }

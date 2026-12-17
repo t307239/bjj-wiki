@@ -21,7 +21,7 @@
    ]
   },
   {
-   "heading": "📅 Q1 2026 — Jan–Apr",
+   "heading": "Q1 2026 — Jan–Apr",
    "id": null,
    "blocks": [
     "<h4><strong>IBJJF European Open</strong>Jan 22–26</h4>",
@@ -36,7 +36,7 @@
    ]
   },
   {
-   "heading": "📅 Q2 2026 — May–Jun",
+   "heading": "Q2 2026 — May–Jun",
    "id": null,
    "blocks": [
     "<h4><strong>IBJJF World Championship</strong>Jun 2026</h4>",
@@ -48,7 +48,7 @@
    ]
   },
   {
-   "heading": "📅 Q3–Q4 2026 — Jul–Dec",
+   "heading": "Q3–Q4 2026 — Jul–Dec",
    "id": null,
    "blocks": [
     "<h4><strong>IBJJF World Masters</strong>Aug 2026</h4>",
@@ -64,7 +64,7 @@
    ]
   },
   {
-   "heading": "❓ FAQ",
+   "heading": "FAQ",
    "id": null,
    "blocks": [
     "<p>What is the biggest BJJ competition?</p>",
@@ -76,7 +76,7 @@
    ]
   },
   {
-   "heading": "🎯 Competition Techniques to Master",
+   "heading": "Competition Techniques to Master",
    "id": null,
    "blocks": [
     "<p>These are the highest-percentage techniques seen at ADCC, WNO, and IBJJF events:</p>",
@@ -84,20 +84,6 @@
     "<p>🥗 BJJ Nutrition</p>",
     "<p>Fuel your training with the right diet:</p>",
     "<p><a href=\"bjj-diet-nutrition.html\">🥗 Nutrition Guide →</a></p>"
-   ]
-  },
-  {
-   "heading": "Common Mistakes in Competition Calendar 2026",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
    ]
   }
  ],
@@ -123,14 +109,8 @@
   "adcc-rules",
   "bjj-competition-anxiety-guide",
   "bjj-belt-system",
-  "bjj-bottom-game-mastery",
-  "bjj-competition-anxiety",
-  "bjj-competition-day-nutrition",
-  "bjj-competition-diet-guide",
-  "bjj-competition-game-planning",
-  "bjj-competition-guide",
-  "bjj-competition-mindset"
+  "bjj-bottom-game-mastery"
  ],
  "notes": {},
- "source_sha1": "f6c49b7870e78f7d29e8f8c66f1ee6a67244fce7"
+ "source_sha1": "ee3f856a910d77cdae283ddbe3007d8a7dd0f789"
 }

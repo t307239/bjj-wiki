@@ -47,39 +47,9 @@
    "blocks": [
     "<p>Avoid rushing through the learning process. The most common mistake is attempting advanced variations before mastering fundamental mechanics. Build a strong foundation first.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Periodization Program",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Periodization Program?",
-   "a": "Most practitioners develop functional competency with Periodization Program within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Periodization Program effective for beginners?",
-   "a": "Yes. Periodization Program is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Periodization Program?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Periodization Program?",
-   "a": "BJJ is a linked system. Periodization Program flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What is BJJ periodization and why is it important for high-level practitioners?",
    "a": "BJJ periodization is a structured training approach that divides your training year into distinct phases, each with specific goals and intensity. It's crucial for advanced practitioners to prevent burnout, optimize skill development, and peak performance for competitions by managing training load and recovery."
@@ -113,9 +83,8 @@
   "bjj-periodization-guide",
   "bjj-periodization-training",
   "bjj-strength-program",
-  "bjj-periodization-bjj",
-  "bjj-periodization"
+  "bjj-periodization-bjj"
  ],
  "notes": {},
- "source_sha1": "17f575fa5cbf5dbe7e8b9fae95ecb286458e972b"
+ "source_sha1": "259556c32f0bb862a915f2ee4354de4ed8dc937b"
 }

@@ -74,22 +74,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Inversion Mechanics Guide?",
-   "a": "Most practitioners develop functional competency with Inversion Mechanics Guide within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Inversion Mechanics Guide effective for beginners?",
-   "a": "Yes. Inversion Mechanics Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Inversion Mechanics Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Inversion Mechanics Guide?",
-   "a": "BJJ is a linked system. Inversion Mechanics Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What are the primary benefits of mastering inversion mechanics in BJJ?",
    "a": "Mastering inversion mechanics unlocks dynamic movement, allowing you to escape bad positions, create offensive opportunities, and transition between submissions. It's crucial for developing a sophisticated guard and improving your overall agility on the mats."
   },
@@ -122,12 +106,8 @@
   "bjj-inversion-system",
   "bjj-berimbolo-guide",
   "bjj-dlr-berimbolo-guide",
-  "bjj-inversion-guide-bjj",
-  "bjj-sweep-mechanics-guide",
-  "bjj-frame-mechanics-guide",
-  "bjj-choke-mechanics",
-  "bjj-joint-lock-mechanics"
+  "bjj-inversion-guide-bjj"
  ],
  "notes": {},
- "source_sha1": "262337785580704f9864b313d218c98ad1ae7f70"
+ "source_sha1": "69677803b728ee12b2b4da17ea900449066536b8"
 }

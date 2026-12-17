@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Dlr Vs Combat Base?",
-   "a": "Most practitioners develop functional competency with Dlr Vs Combat Base within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Dlr Vs Combat Base effective for beginners?",
-   "a": "Yes. Dlr Vs Combat Base is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Dlr Vs Combat Base?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Dlr Vs Combat Base?",
-   "a": "BJJ is a linked system. Dlr Vs Combat Base flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "When I try to transition from De La Riva guard to Combat Base, why does my opponent often end up on top of me instead of me sweeping them?",
    "a": "This commonly happens when you prematurely lift your hips and extend your legs to initiate the sweep before securing your opponent's base. To avoid this, ensure your DLR hook is deep and your free leg is actively pushing their hip away, creating leverage before you attempt to hip escape and drive through."
   },
@@ -112,12 +96,8 @@
   "bjj-base-balance-guide",
   "bjj-base-and-balance",
   "bjj-base-step-movements",
-  "bjj-dlr-to-back-guide",
-  "bjj-base-in-bjj",
-  "stand-in-base",
-  "bjj-dlr-sweeps-guide",
-  "bjj-dlr-submissions-guide"
+  "bjj-dlr-to-back-guide"
  ],
  "notes": {},
- "source_sha1": "d6ac225fb37553b7216d9a22a6087d7da4b36a67"
+ "source_sha1": "d882853f440e4fed62a3ffc2fe8d8f1f91033158"
 }

@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Incorrectly arching your lower back: This hyperextends the lumbar spine, risking disc injury or muscle strain.</li><li>Correct: Maintain a neutral or slightly \"concave\" spine, engaging your core.</li><li>Allowing opponent to \"stack\" your hips: If your hips are not posted back, the opponent can drive forward, compressing your pelvis and potentially injuring your hips or knees.</li><li>Correct: Actively drive your glutes backward and downward to create a stable base.</li><li>Overextending your arms: Keeping your elbows locked when framing can expose your joints to armbars or kimuras and strain your shoulder capsules.</li><li>Correct: Maintain bent elbows in your forearm frames, creating a \"spring\" effect.</li></ul>"
@@ -75,9 +75,8 @@
   "open-guard",
   "half-guard",
   "spider-guard",
-  "de-la-riva-guard",
-  "guard-pass"
+  "de-la-riva-guard"
  ],
  "notes": {},
- "source_sha1": "e4f91d98d9e57020d6a6bdf0e44e5d8e4a706504"
+ "source_sha1": "6987e75cf40646b1606ee3de2ddaee484ea0b4fb"
 }

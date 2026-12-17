@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Base Step Movements?",
-   "a": "Most practitioners develop functional competency with Base Step Movements within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Base Step Movements effective for beginners?",
-   "a": "Yes. Base Step Movements is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Base Step Movements?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Base Step Movements?",
-   "a": "BJJ is a linked system. Base Step Movements flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Why do I feel like I'm going to fall over backwards when I try to move my hips during Base Step Movements in BJJ?",
    "a": "This often happens when your weight distribution is too far forward, causing your center of gravity to be behind your base. To correct this, ensure your hips are tucked slightly underneath you and your weight is distributed evenly across both feet, creating a stable tripod."
   },
@@ -112,12 +96,8 @@
   "bjj-base-and-balance",
   "bjj-long-step-pass-guide",
   "bjj-back-step-pass",
-  "bjj-combat-base-guide",
-  "bjj-base-in-bjj",
-  "stand-in-base",
-  "bjj-penetration-step-guide",
-  "bjj-inside-step-bjj"
+  "bjj-combat-base-guide"
  ],
  "notes": {},
- "source_sha1": "82ca322d2ebc28b0d47641c54d4917f492969e47"
+ "source_sha1": "7a723dadc67769be875a8d4e22b9b1713a2dfad7"
 }

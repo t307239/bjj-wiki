@@ -59,22 +59,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Blue Belt Game?",
-   "a": "Most practitioners develop functional competency with Blue Belt Game within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Blue Belt Game effective for beginners?",
-   "a": "Yes. Blue Belt Game is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Blue Belt Game?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Blue Belt Game?",
-   "a": "BJJ is a linked system. Blue Belt Game flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "As a new white belt, I'm struggling to maintain top control in side control during BJJ blue belt game development, what specific body mechanics can I use to stop my opponent from escaping?",
    "a": "To maintain top control, focus on pinning your opponent's hips with your own hips, creating a strong base by driving your weight down through your hips and shoulders. Keep your chest tight to their chest, and use your forearm on their far hip to prevent them from bridging or shrimping away, while your other arm controls their head or shoulder."
   },
@@ -107,13 +91,8 @@
   "bjj-belt-promotion-tips",
   "bjj-black-belt-guide",
   "bjj-black-belt-mindset",
-  "bjj-blue-belt-guide",
-  "blue-belt-bjj-guide",
-  "bjj-blue-belt-requirements",
-  "bjj-blue-belt-curriculum",
-  "white-belt-bjj-guide",
-  "purple-belt-bjj-guide"
+  "bjj-blue-belt-guide"
  ],
  "notes": {},
- "source_sha1": "b2b74d275cf03ad5c65becf4d3f793b1935f77ef"
+ "source_sha1": "d252c283c3f5956aff2390eec3ebfbe9ad1a144d"
 }

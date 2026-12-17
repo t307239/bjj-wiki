@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Attempting to \"pull\" the opponent's head down with your arms while your legs are not properly positioned can strain your shoulders and neck ligaments due to excessive torque.</li><li>Forcing the choke by squeezing your knees too wide before locking the figure-four can hyperextend your knee joint, risking ACL or MCL tears.</li><li>Not driving your hips forward sufficiently can lead to an \"armbar\" situation where the opponent can escape or counter by stacking you, risking spinal compression.</li><li>Gripping your own shin too loosely allows the opponent to break your leg structure, potentially leading to knee or hip joint injuries from their escape attempts.</li></ul>"
@@ -75,10 +75,8 @@
   "guillotine-choke",
   "bow-and-arrow-choke",
   "ezekiel-choke",
-  "darce-choke",
-  "closed-guard",
-  "armbar"
+  "darce-choke"
  ],
  "notes": {},
- "source_sha1": "e7219a39acf4e7da058d9e3ac4a1593ef16a8c79"
+ "source_sha1": "e042bc3f16a3f5b5a8b7f8d2313792c38e85342c"
 }

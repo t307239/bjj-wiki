@@ -66,22 +66,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Scramble Systems?",
-   "a": "Most practitioners develop functional competency with Scramble Systems within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Scramble Systems effective for beginners?",
-   "a": "Yes. Scramble Systems is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Scramble Systems?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Scramble Systems?",
-   "a": "BJJ is a linked system. Scramble Systems flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What is a BJJ scramble and why is it important?",
    "a": "A scramble is a dynamic, chaotic exchange of positions that occurs when both practitioners are in transition and neither has a dominant control. Mastering scrambles is crucial because it allows you to capitalize on your opponent's mistakes and create opportunities for submissions or sweeps even when the situation seems lost."
   },
@@ -112,10 +96,8 @@
   "bjj-energy-systems",
   "bjj-gi-choke-systems",
   "bjj-scramble-survival-guide",
-  "bjj-scramble-concepts",
-  "bjj-takedown-entry-systems",
-  "bjj-submission-defense-systems"
+  "bjj-scramble-concepts"
  ],
  "notes": {},
- "source_sha1": "ec839073baa502cc3835da39c43981ea84dba8d5"
+ "source_sha1": "0dcbb38d24c1d7849fee976280610c4e395ee3f4"
 }

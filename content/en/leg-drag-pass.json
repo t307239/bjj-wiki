@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Attempting to 'muscle' the leg over without breaking posture: This can strain your lower back ligaments (lumbar spine) as you hyperextend. Instead, use your collar grip to pull their head down and their sleeve grip to guide the leg.</li><li>Letting your hips square up too early before the leg is controlled: This exposes your knees to potential hyperextension if your opponent attempts a sweep. Keep your hips angled towards your opponent's hips until the leg is secured.</li><li>Not establishing a strong base with your post leg: This leads to a loss of balance and can result in your knee buckling inward, risking ACL (Anterior Cruciate Ligament) injury. Plant your post leg firmly and keep your knee aligned with your hip.</li></ul>"
@@ -71,10 +71,8 @@
   "torreando-pass",
   "knee-slice-pass",
   "headquarters-pass",
-  "stack-pass",
-  "half-guard",
-  "pressure-pass"
+  "stack-pass"
  ],
  "notes": {},
- "source_sha1": "4b16e287ec5511c960178630ba2c283f8b8cd857"
+ "source_sha1": "752a1b280f60be476a9d502a9d2e04c6a06f5ff2"
 }

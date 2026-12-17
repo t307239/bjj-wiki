@@ -63,20 +63,6 @@
     "<p><strong>What's the difference between a toe hold and a heel hook?</strong></p>",
     "<p>A toe hold uses a figure-4 grip on the foot to create rotation and joint stress. A heel hook uses the heel as a lever for torsional knee attacks. Both attack the knee but through different mechanical pathways.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Toe Hold Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -99,14 +85,8 @@
   "bjj-straight-ankle-lock-finish",
   "bjj-calf-slicer-guide",
   "bjj-inside-heel-hook-guide",
-  "bjj-knee-bar-guide",
-  "toe-hold",
-  "bjj-timing-reactions-guide",
-  "bjj-tomoe-nage-bjj",
-  "bjj-timing-in-bjj",
-  "bjj-top-game-concepts",
-  "bjj-timing-and-reactions"
+  "bjj-knee-bar-guide"
  ],
  "notes": {},
- "source_sha1": "2ecb4b2d7c3cba65fa95992655826fbb28e9cca5"
+ "source_sha1": "3e1e80ca2e26494d851f42493018cd14dfd7c4c9"
 }

@@ -45,39 +45,9 @@
     "<ul><li>Trying too hard too soon (progress at your level)</li><li>Not drilling fundamentals enough</li><li>Expecting instant mastery</li><li>Not asking for feedback from experienced partners</li></ul>",
     "<p>Master this technique through dedication and consistent practice. Your BJJ will improve dramatically.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Ibjjf Scoring Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Ibjjf Scoring Guide?",
-   "a": "Most practitioners develop functional competency with Ibjjf Scoring Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Ibjjf Scoring Guide effective for beginners?",
-   "a": "Yes. Ibjjf Scoring Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Ibjjf Scoring Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Ibjjf Scoring Guide?",
-   "a": "BJJ is a linked system. Ibjjf Scoring Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "As a beginner in BJJ, how do I ensure I'm actually scoring points in a match according to the IBJJF rules and not just holding my opponent?",
    "a": "To score points, you need to achieve a dominant position and maintain it for at least three seconds. For example, a 'Takedown' is scored when you bring your opponent to the mat and establish control, meaning your hips are lower than theirs and you have significant upper body pressure. A 'Sweep' is scored when you reverse position from the bottom to the top, again maintaining control for three seconds."
@@ -111,14 +81,8 @@
   "adcc-rules",
   "bjj-competition-anxiety-guide",
   "bjj-belt-system",
-  "bjj-bottom-game-mastery",
-  "ibjjf-rules",
-  "bjj-team-scoring-bjj",
-  "bjj-scoring-system",
-  "bjj-points-scoring-guide",
-  "bjj-points-scoring-strategy",
-  "bjj-ibjjf-rules-complete-guide"
+  "bjj-bottom-game-mastery"
  ],
  "notes": {},
- "source_sha1": "aa2b63d3d7fbc7f099ed2f8fa4e8922ee76de825"
+ "source_sha1": "e983e028dc7195572fbe08a69bdae04b8f07795e"
 }

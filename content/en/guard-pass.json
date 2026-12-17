@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li><strong>Knee hyperextension:</strong> Applying forward pressure without a stable base, causing the knee to buckle and hyperextend, potentially tearing the ACL or PCL.</li><li><strong>Correct:</strong> Maintain a slight bend in your knees and a wide base, ensuring your weight is distributed evenly.</li><li><strong>Lumbar spine flexion under load:</strong> Trying to 'hunch' over your opponent to pass, excessively rounding the lower back, which can lead to disc compression and injury.</li><li><strong>Correct:</strong> Keep your chest up and back straight, driving with your hips and legs, not your upper back.</li><li><strong>Wrist sprains from gripping:</strong> Gripping too tightly with the wrist bent backward or forward while the opponent resists, leading to ligamentous damage.</li><li><strong>Correct:</strong> Maintain a neutral wrist position, engaging your forearm muscles for grip strength.</li></ul>"
@@ -75,10 +75,8 @@
   "knee-slice-pass",
   "leg-drag-pass",
   "headquarters-pass",
-  "stack-pass",
-  "closed-guard",
-  "half-guard"
+  "stack-pass"
  ],
  "notes": {},
- "source_sha1": "25b1ae74f1229d196259ba45a78895dfc1e3dbda"
+ "source_sha1": "a8a5677d5d26352eda99b0b7a6ab625e6193a3e9"
 }

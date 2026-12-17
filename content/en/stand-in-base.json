@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Lumbar Spine Hyperextension: Attempting to stand by arching your back excessively without hip drive can lead to lumbar disc compression and facet joint sprains. The correct movement involves hinging at the hips and driving knees forward, not just lifting the torso.</li><li>Wrist Sprains/Fractures: Placing weight directly onto wrists at an acute angle without proper hand placement (fingers spread, weight distributed evenly) can cause hyperextension injuries. Always ensure your hands are flat on the mat, fingers pointing forward or slightly outward, with weight distributed across the entire palm.</li><li>Knee Valgus Collapse: Standing too quickly with legs extended or knees caving inward (valgus stress) can damage the ACL and MCL ligaments. Maintain a bent knee position (90 degrees) and ensure your knees track over your toes, not inward.</li></ul>"
@@ -62,11 +62,8 @@
   "arm-drag",
   "granby-roll",
   "backtake",
-  "technical-standup",
-  "closed-guard",
-  "guard-pass",
-  "hip-bump-sweep"
+  "technical-standup"
  ],
  "notes": {},
- "source_sha1": "67219ce1abf1bacf0ea12a21dce9a17d75197776"
+ "source_sha1": "ac7b4ed99bb174f9107edd04478c60874bebe7d8"
 }

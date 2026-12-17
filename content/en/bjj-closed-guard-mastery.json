@@ -40,39 +40,9 @@
    "blocks": [
     "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Closed Guard Mastery",
-   "id": null,
-   "blocks": [
-    "<h3>Losing Hip <strong>Position</strong></h3>",
-    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
-    "<h3>Neglecting <strong>Grip</strong> Fighting</h3>",
-    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any <strong>technique</strong> begins.</p>",
-    "<h3>Telegraphing Attacks</h3>",
-    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
-    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
-    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Closed Guard Mastery?",
-   "a": "Most practitioners develop functional competency with Closed Guard Mastery within 3–6 months of consistent <strong>drilling</strong>. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Closed Guard Mastery effective for beginners?",
-   "a": "Yes. Closed Guard Mastery is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Closed Guard Mastery?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Closed Guard Mastery?",
-   "a": "BJJ is a linked system. Closed Guard Mastery flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why do my hips feel stuck and unable to move effectively when I'm trying to set up submissions from my closed guard?",
    "a": "Your hips are likely too flat against your opponent's, preventing the necessary hip escape and angle creation. To fix this, actively drive your hips upwards and forward, creating a slight wedge between your pelvis and theirs, allowing for independent hip movement and better angles for attacks."
@@ -110,5 +80,5 @@
   "bjj-50-50-guard-guide"
  ],
  "notes": {},
- "source_sha1": "b364b7feedb1c71a4990fc7658fc83d213914966"
+ "source_sha1": "7b3bbeb70504deb2a42ab827da76703d2c87212d"
 }

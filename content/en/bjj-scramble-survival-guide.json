@@ -61,39 +61,9 @@
     "<h3>Pressure Management</h3>",
     "<p>Use scrambles strategically to reset positions and manage pressure. If opponent has superior top pressure, scramble creates temporary separation. Use this reset to initiate guard retention techniques or explosive reversals.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Scramble Survival Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Scramble Survival Guide?",
-   "a": "Most practitioners develop functional competency with Scramble Survival Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Scramble Survival Guide effective for beginners?",
-   "a": "Yes. Scramble Survival Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Scramble Survival Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Scramble Survival Guide?",
-   "a": "BJJ is a linked system. Scramble Survival Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What is a BJJ scramble and why is it so important to survive it?",
    "a": "A BJJ scramble is a chaotic, fast-paced exchange of positions where control is lost and both practitioners are actively trying to regain dominance. Surviving a scramble is crucial because it prevents you from being submitted or ending up in a disadvantageous position when control is fluid."
@@ -125,9 +95,8 @@
   "bjj-guard-survival-guide",
   "bjj-survival-position-bjj",
   "bjj-turtle-survival-guide",
-  "bjj-scramble-concepts",
-  "bjj-white-belt-survival"
+  "bjj-scramble-concepts"
  ],
  "notes": {},
- "source_sha1": "5b254d29d5f09061a1628382c3cca600556982cf"
+ "source_sha1": "60171b03694cc3f9d1a70c961d61b370990e7213"
 }

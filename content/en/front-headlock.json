@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Attempting to \"pull\" the opponent's head down with your S-grip without driving your hips forward: This can hyperextend the opponent's neck, causing cervical strain, or lead to your own shoulder being wrenched if they resist strongly. The correct movement is to drive your hips forward, using your grip as a steering mechanism.</li><li>Allowing your opponent to turn into your \"empty\" side: If your non-gripping arm is not secured around their far shoulder or armpit, they can create space and turn into you, negating your control. This can lead to a knee injury for you if they manage to trap your leg. Always secure their far shoulder with your free arm.</li><li>Over-extending your neck or arching your back excessively: Trying to force the position without proper hip drive can strain your own neck and back. Focus on driving your hips forward and keeping your spine neutral.</li></ul>"
@@ -73,10 +73,8 @@
   "back-mount",
   "side-control",
   "north-south",
-  "knee-on-belly",
-  "guard-pass",
-  "snap-down"
+  "knee-on-belly"
  ],
  "notes": {},
- "source_sha1": "04891fd5776ec07a03f22a725b1ead592b72c544"
+ "source_sha1": "aec417c5634ea8c949a75f2c54db8614d67d274d"
 }

@@ -45,39 +45,9 @@
     "<ul><li>Trying too hard too soon (progress at your level)</li><li>Not drilling fundamentals enough</li><li>Expecting instant mastery</li><li>Not asking for feedback from experienced partners</li></ul>",
     "<p>Master this technique through dedication and consistent practice. Your BJJ will improve dramatically.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Ebi Overtime Rules",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Ebi Overtime Rules?",
-   "a": "Most practitioners develop functional competency with Ebi Overtime Rules within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Ebi Overtime Rules effective for beginners?",
-   "a": "Yes. Ebi Overtime Rules is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Ebi Overtime Rules?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Ebi Overtime Rules?",
-   "a": "BJJ is a linked system. Ebi Overtime Rules flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What is the most effective way to escape a submission attempt during EBI overtime rules if I'm caught in a bad position?",
    "a": "To escape a submission attempt, focus on creating space by driving your hips away from the opponent's pressure, and simultaneously using your shoulder to create a wedge between their body and yours. This biomechanical separation allows you to rotate your body and create an opportunity to relieve the pressure or break the grip."
@@ -111,14 +81,8 @@
   "bjj-adcc-rules-complete",
   "adcc-rules",
   "bjj-adcc-rules-strategy",
-  "bjj-competition-rules-complete",
-  "ibjjf-rules",
-  "bjj-stalling-rules-bjj",
-  "bjj-rules-for-beginners",
-  "bjj-referee-rules-guide",
-  "bjj-reaping-rules-bjj",
-  "bjj-overtime-strategy-bjj"
+  "bjj-competition-rules-complete"
  ],
  "notes": {},
- "source_sha1": "5ff408c250027c7577996d99b41203605e74bab7"
+ "source_sha1": "e7d6858bb0364d1e4fde76a8b77faba8acbca673"
 }

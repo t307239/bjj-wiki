@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Competition Day Nutrition?",
-   "a": "Most practitioners develop functional competency with Competition Day Nutrition within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Competition Day Nutrition effective for beginners?",
-   "a": "Yes. Competition Day Nutrition is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Competition Day Nutrition?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Competition Day Nutrition?",
-   "a": "BJJ is a linked system. Competition Day Nutrition flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What should I eat the morning of a BJJ competition if I'm a beginner white belt and get nervous?",
    "a": "Focus on easily digestible carbohydrates like oatmeal or a banana to provide sustained energy without upsetting your stomach. Avoid heavy proteins or fats that take longer to digest, which can lead to sluggishness and discomfort during matches. Small, frequent sips of water are also crucial to stay hydrated without feeling bloated."
   },
@@ -112,14 +96,8 @@
   "adcc-rules",
   "bjj-competition-anxiety-guide",
   "bjj-belt-system",
-  "bjj-bottom-game-mastery",
-  "bjj-nutrition-guide",
-  "bjj-nutrition-timing",
-  "bjj-nutrition-science",
-  "bjj-diet-nutrition",
-  "bjj-pre-training-nutrition",
-  "bjj-post-training-nutrition"
+  "bjj-bottom-game-mastery"
  ],
  "notes": {},
- "source_sha1": "ffb68429671a47f94d9245f76e30cf065499f352"
+ "source_sha1": "0d3155455a687098a1ea9d7e73c15104d6c4dda1"
 }

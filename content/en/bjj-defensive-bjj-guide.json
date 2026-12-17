@@ -47,39 +47,9 @@
    "blocks": [
     "<p>Defense isn't passive. Active defense means constantly adjusting, fighting for better position, and looking for counter-attacks. Never accept a position without fighting.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Defensive Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Losing Hip Position</h3>",
-    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates frames and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
-    "<h3>Neglecting Grip Fighting</h3>",
-    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
-    "<h3>Telegraphing Attacks</h3>",
-    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
-    "<h3>Ignoring Posture Breaking</h3>",
-    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Defensive Guide?",
-   "a": "Most practitioners develop functional competency with Defensive Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Defensive Guide effective for beginners?",
-   "a": "Yes. Defensive Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Defensive Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Defensive Guide?",
-   "a": "BJJ is a linked system. Defensive Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why do I feel like I can't breathe when my opponent is in side control during Defensive BJJ, and how can I fix it?",
    "a": "When your opponent is in side control, they are likely using their chest and shoulder to apply pressure directly onto your diaphragm, restricting your ability to inhale deeply. To counter this, focus on creating space by shrugging your shoulders upwards towards your ears, creating a small gap, and simultaneously driving your hips into their chest to off-balance them and relieve the direct pressure."
@@ -115,5 +85,5 @@
   "bjj-defensive-guard-play"
  ],
  "notes": {},
- "source_sha1": "105859e4ce7785cbc7703964a832c72da7f0592e"
+ "source_sha1": "41b0577ecb9e565b94d4cffe9434c907fbaac501"
 }

@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Incorrectly arching your back while in Turtle exposes your spine and creates a \"hump\" that an opponent can grip for a rear-naked choke, potentially leading to ligament strain in the thoracic spine.</li><li>Failing to tuck your chin allows an opponent to secure a head and arm choke (like a Darce or Anaconda), risking cervical spine hyperextension or injury to the brachial plexus.</li><li>Spreading your knees wide apart while on your hands and knees creates a large target for leg attacks and compromises your base, making you vulnerable to knee-barring or ankle locks by allowing the opponent to isolate a leg.</li></ul>"
@@ -75,9 +75,8 @@
   "back-mount",
   "side-control",
   "north-south",
-  "knee-on-belly",
-  "guard-pass"
+  "knee-on-belly"
  ],
  "notes": {},
- "source_sha1": "64651d00342e4aa6e385566061bb270073f865f9"
+ "source_sha1": "ab7bd619d98e320cbe845582cf946657cde8dadc"
 }

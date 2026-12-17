@@ -45,39 +45,9 @@
     "<ul><li>Trying too hard too soon (progress at your level)</li><li>Not drilling fundamentals enough</li><li>Expecting instant mastery</li><li>Not asking for feedback from experienced partners</li></ul>",
     "<p>Master this technique through dedication and consistent practice. Your BJJ will improve dramatically.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Gift Wrapping Bjj",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Gift Wrapping Bjj?",
-   "a": "Most practitioners develop functional competency with Gift Wrapping Bjj within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Gift Wrapping Bjj effective for beginners?",
-   "a": "Yes. Gift Wrapping Bjj is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Gift Wrapping Bjj?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Gift Wrapping Bjj?",
-   "a": "BJJ is a linked system. Gift Wrapping Bjj flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why does my opponent keep escaping my Gift Wrap from back control, even when I think I have their arm trapped?",
    "a": "Often, the arm escapes because your grip on their bicep is too loose, allowing them to pull their elbow free. Ensure your forearm is pressing firmly into their bicep and your other hand is cupping their elbow, creating a tight, non-yielding connection that limits their range of motion."
@@ -111,14 +81,8 @@
   "bjj-back-control-body-triangle",
   "bjj-back-control-mastery",
   "bjj-back-control-pressure",
-  "bjj-back-control-hooks",
-  "bjj-gift-wrap-attacks",
-  "bjj-gift-wrap-attack",
-  "bjj-gogoplata-guide",
-  "bjj-gordon-ryan-leg-locks",
-  "bjj-gi-vs-nogi-comparison",
-  "bjj-gordon-ryan-system-guide"
+  "bjj-back-control-hooks"
  ],
  "notes": {},
- "source_sha1": "0548167c912b6248285e01b39179884fbeb29d58"
+ "source_sha1": "95dd3069564208a32e9b55b3ca508b7ac8c4e558"
 }

@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Blue Belt Curriculum?",
-   "a": "Most practitioners develop functional competency with Blue Belt Curriculum within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Blue Belt Curriculum effective for beginners?",
-   "a": "Yes. Blue Belt Curriculum is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Blue Belt Curriculum?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Blue Belt Curriculum?",
-   "a": "BJJ is a linked system. Blue Belt Curriculum flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "I'm having trouble maintaining a stable base when I try to execute the basic armbar from guard, and I feel like my opponent can easily escape. What specific body mechanics should I focus on to prevent this during my blue belt curriculum training?",
    "a": "To maintain a stable base for your armbar, ensure your hips are elevated and your shoulder is firmly pressed into your opponent's bicep, creating a strong connection. Drive your hips towards your opponent's head while keeping your legs tight around their torso, preventing them from posturing up or bridging effectively."
   },
@@ -112,13 +96,8 @@
   "bjj-belt-promotion-tips",
   "bjj-black-belt-guide",
   "bjj-black-belt-mindset",
-  "bjj-blue-belt-game",
-  "blue-belt-bjj-guide",
-  "bjj-blue-belt-guide",
-  "bjj-white-belt-curriculum",
-  "bjj-purple-belt-curriculum",
-  "bjj-blue-belt-requirements"
+  "bjj-blue-belt-game"
  ],
  "notes": {},
- "source_sha1": "f2e4507a83ab9207e8ecc789a2e4020029f2d4ad"
+ "source_sha1": "29f7158a9d5fe4b4b552a258bc456e1a3c18a15c"
 }

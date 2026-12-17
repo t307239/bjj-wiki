@@ -47,20 +47,6 @@
    "blocks": [
     "<p>The biggest mistake: returning to full training too early. Use the RICE protocol (Rest, Ice, Compression, Elevation) for acute injuries. For mild sprains, return to drilling before <strong>sparring</strong>. For serious injuries, get professional evaluation. Protect training partners by tapping early and communicating limitations before <strong>rolling</strong>.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Recovery Methods",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -97,11 +83,8 @@
   "bjj-recovery-optimization-guide",
   "bjj-recovery-protocols",
   "bjj-recovery-science",
-  "bjj-guard-recovery-no-gi",
-  "bjj-sleep-recovery",
-  "bjj-recovery-protocols-bjj",
-  "bjj-recovery-protocol-bjj"
+  "bjj-guard-recovery-no-gi"
  ],
  "notes": {},
- "source_sha1": "ee0bf435013bdc8286d32ae9b13c02d70cbff914"
+ "source_sha1": "7e30a924d96c68762852335b7b732a5edf4e40a5"
 }

@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Attempting to pull the opponent's arm across your body with only arm strength: This can strain the shoulder joint (rotator cuff impingement) and elbow (tendonitis) due to uncontrolled rotation. Instead, use your hips to drive forward and create the angle.</li><li>Letting your hips fall back while securing the Overhook: This creates a gap, allowing the opponent to escape and potentially leading to knee hyperextension if they drive forward. Keep your hips driving forward and your knees tight.</li><li>Overextending your elbow on the trapped arm: This can lead to ligamentous sprains in the elbow joint. Keep a slight bend in your elbow and use your forearm and bicep to control their arm.</li></ul>"
@@ -73,11 +73,8 @@
   "back-mount",
   "side-control",
   "north-south",
-  "knee-on-belly",
-  "closed-guard",
-  "half-guard",
-  "guard-pass"
+  "knee-on-belly"
  ],
  "notes": {},
- "source_sha1": "d3375ea7a3838c5eaa8836ebc6f60c4abc05c3e9"
+ "source_sha1": "1b92e50b8d501b8e4cbb6388d18a7945d4432380"
 }

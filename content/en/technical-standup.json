@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Trying to stand too quickly by \"jumping\" your legs: This can hyperextend the knee joint, potentially tearing the ACL or MCL due to uncontrolled valgus stress.</li><li>Arching your back excessively to create space: This can lead to lumbar strain or disc injury by placing undue pressure on the spinal erector muscles.</li><li>Neglecting to create a stable base with the free hand and foot: This results in a loss of balance, exposing the neck to chokes or the arms to joint locks as you fall.</li></ul>"
@@ -70,11 +70,8 @@
   "arm-drag",
   "granby-roll",
   "backtake",
-  "stand-in-base",
-  "closed-guard",
-  "guard-pass",
-  "double-leg-takedown"
+  "stand-in-base"
  ],
  "notes": {},
- "source_sha1": "70f99914f041472b5665cb160181e5ff547f13ef"
+ "source_sha1": "dbae211874b55a9a012c3933c939ace1c56f2f4c"
 }

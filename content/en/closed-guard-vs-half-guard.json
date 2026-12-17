@@ -24,7 +24,7 @@
    ]
   },
   {
-   "heading": "📊 Head-to-Head",
+   "heading": "Head-to-Head",
    "id": null,
    "blocks": [
     "<table><tr><th>Aspect</th><th>🛡️ Closed Guard</th><th>🔒 Half Guard</th></tr><tr><td>Control Type</td><td>Full leg wrap — very tight control</td><td>One leg trapped — partial control</td></tr><tr><td>Opponent Movement</td><td>Heavily restricted</td><td>Opponent can move more freely</td></tr><tr><td><strong>Submission</strong> Options</td><td><strong>Armbar</strong>, <strong>triangle</strong>, <strong>guillotine</strong>, <strong>kimura</strong></td><td>Kimura, D'Arce, electric chair, leg lock</td></tr><tr><td><strong>Sweep</strong> Options</td><td>Hip bump, scissor, flower</td><td>Dog fight, deep half, roll under</td></tr><tr><td>Guard <strong>Pass</strong> Risk</td><td>Lower — <strong>position</strong> is maintained well</td><td>Higher — opponent can <strong>pressure</strong> pass</td></tr><tr><td>Transition Options</td><td>Limited — very controlled</td><td>High — deep half, lockdown, leg locks</td></tr><tr><td>Best Against</td><td>Passive top players</td><td>Heavy pressure passers</td></tr><tr><td>Recommended For</td><td>White/Blue <strong>belt</strong> beginners</td><td>Blue/Purple belt and above</td></tr></table>",
@@ -33,7 +33,7 @@
    ]
   },
   {
-   "heading": "❓ FAQ",
+   "heading": "FAQ",
    "id": null,
    "blocks": [
     "<p>Should I learn closed guard or half guard first?</p>",
@@ -42,41 +42,6 @@
     "<p>Both work no-gi but closed guard is slightly harder to maintain without grips. Half guard, particularly the lockdown variation, can be very effective in no-gi despite <strong>grip</strong> limitations.</p>",
     "<h4>🎬 Go Deeper</h4>",
     "<p>Master both techniques.</p>"
-   ]
-  },
-  {
-   "heading": "Common Mistakes in Closed Guard Vs Half Guard",
-   "id": null,
-   "blocks": [
-    "<h3>Losing Hip Position</h3>",
-    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
-    "<h3>Neglecting Grip Fighting</h3>",
-    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
-    "<h3>Telegraphing Attacks</h3>",
-    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
-    "<h3>Ignoring Posture Breaking</h3>",
-    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
-   ]
-  },
-  {
-   "heading": "Training Tips for Closed Guard Vs Half Guard",
-   "id": null,
-   "blocks": [
-    "<h3>Build Active Hip Movement</h3>",
-    "<p>Hip mobility is the engine of guard play. Drill hip escapes, bridges, and granby rolls daily — 50+ reps per session — to develop the automatic responses needed in live <strong>rolling</strong>.</p>",
-    "<h3>Drill Combinations, Not Isolates</h3>",
-    "<p>Guard attacks rarely work in isolation. Chain sweeps and submissions: if the armbar is defended, flow to the triangle; if blocked, transition to the omoplata.</p>",
-    "<h3>Study Your Escapes</h3>",
-    "<p>Understanding how opponents <strong>escape</strong> strengthens your guard. Deliberately practice the top position to identify and close the holes in your game.</p>",
-    "<h3>Train Both Sides Equally</h3>",
-    "<p>Developing guard attacks from both sides doubles your options and prevents opponents from predicting your go-to moves.</p>"
-   ]
-  },
-  {
-   "heading": "Learning Progression for Closed Guard Vs Half Guard",
-   "id": null,
-   "blocks": [
-    "<ol><li>Start with controlled <strong>drilling</strong> of the core mechanics at 30% resistance.</li><li>Progress to positional <strong>sparring</strong>: your partner starts in the relevant position and you practice Closed Guard Vs Half Guard with moderate resistance.</li><li>Integrate into flow rolling — actively hunt for Closed Guard Vs Half Guard opportunities without forcing.</li><li>Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li>Record and review footage to identify timing gaps and mechanical errors.</li></ol>"
    ]
   }
  ],
@@ -104,5 +69,5 @@
   "bjj-50-50-guard-guide"
  ],
  "notes": {},
- "source_sha1": "a24a005741d17ab11e7834a4eaff78305dbb9f63"
+ "source_sha1": "8e9d7ca69031a50ba9c4bbc83345fe8df91fd17b"
 }

@@ -21,20 +21,6 @@
    ]
   },
   {
-   "heading": "Common Mistakes in Modern Guard Systems",
-   "id": null,
-   "blocks": [
-    "<h3>Losing Hip <strong>Position</strong></h3>",
-    "<p>One of the most common errors is allowing the hips to flatten to the mat, which eliminates <strong>frames</strong> and makes sweeps ineffective. Keep active hip engagement at all times.</p>",
-    "<h3>Neglecting <strong>Grip</strong> Fighting</h3>",
-    "<p>Grips are the foundation of guard work. Failing to break or establish grips early puts you at a structural disadvantage before any technique begins.</p>",
-    "<h3>Telegraphing Attacks</h3>",
-    "<p>Pausing before initiating sweeps or submissions signals your opponent. Combine setups and attacks in smooth, continuous motion.</p>",
-    "<h3>Ignoring <strong>Posture</strong> Breaking</h3>",
-    "<p>Allowing your partner to establish a strong, upright posture neutralizes most guard attacks. Prioritize posture disruption with collar, sleeve, or wrist control.</p>"
-   ]
-  },
-  {
    "heading": "Training Tips for Modern Guard Systems",
    "id": null,
    "blocks": [
@@ -47,39 +33,9 @@
     "<h3>Train Both Sides Equally</h3>",
     "<p>Developing guard attacks from both sides doubles your options and prevents opponents from predicting your go-to moves.</p>"
    ]
-  },
-  {
-   "heading": "Learning Progression for Modern Guard Systems",
-   "id": null,
-   "blocks": [
-    "<ol><li>Start with controlled <strong>drilling</strong> of the core mechanics at 30% resistance.</li><li>Progress to positional <strong>sparring</strong>: your partner starts in the relevant position and you practice Modern Guard Systems with moderate resistance.</li><li>Integrate into flow rolling — actively hunt for Modern Guard Systems opportunities without forcing.</li><li>Add to live sparring with full resistance. Focus on recognizing setups, not just finishing.</li><li>Record and review footage to identify timing gaps and mechanical errors.</li></ol>"
-   ]
-  },
-  {
-   "heading": "Recommended Drills for Modern Guard Systems",
-   "id": null,
-   "blocks": [
-    "<ul><li><strong>Isolated Entry Drill</strong> — With a cooperative partner, repeat the entry sequence for Modern Guard Systems 20 times each side. Focus on timing and body positioning.</li><li><strong>Reaction Drill</strong> — Partner resists at 40–60%. Practice recognizing when the Modern Guard Systems window opens and executing within 1–2 seconds.</li><li><strong>Chain Drill</strong> — Link Modern Guard Systems with 2 follow-up attacks. If the primary is defended, flow immediately into the backup without pausing.</li><li><strong>Timed Round</strong> — 3-minute positional round: start in the setup position and apply Modern Guard Systems as many times as possible. Track completions per session.</li></ul>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Modern Guard Systems?",
-   "a": "Most practitioners develop functional competency with Modern Guard Systems within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Modern Guard Systems effective for beginners?",
-   "a": "Yes. Modern Guard Systems is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Modern Guard Systems?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Modern Guard Systems?",
-   "a": "BJJ is a linked system. Modern Guard Systems flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What's the difference between traditional guards and modern guard systems in BJJ?",
    "a": "Traditional guards often focus on static positions and simpler grips. Modern guard systems, however, emphasize dynamic movement, intricate grip fighting, and a wider array of offensive and defensive options, often incorporating elements from various martial arts."
@@ -117,5 +73,5 @@
   "bjj-50-50-guard-guide"
  ],
  "notes": {},
- "source_sha1": "28bc0476b4cf8fe804ea084565fd723ad7d85606"
+ "source_sha1": "b4855764e4727066d54f991a253db8803f7ec58f"
 }

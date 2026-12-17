@@ -32,13 +32,13 @@
    "heading": "Core Submission Chains",
    "id": null,
    "blocks": [
-    "<h3>🔺 The Triangle Family (Closed Guard)</h3>",
+    "<h3>The Triangle Family (Closed Guard)</h3>",
     "<table><tr><th>Attack #1</th><th>Defense</th><th>Attack #2</th></tr><tr><td>Triangle choke</td><td>They stack / posture up</td><td>Omoplata (swing leg back)</td></tr><tr><td>Triangle choke</td><td>They grab their own collar</td><td>Armbar (extend hip, push arm)</td></tr><tr><td>Armbar (guard)</td><td>They pull arm out</td><td>Triangle (re-enter with leg)</td></tr><tr><td>Omoplata</td><td>They roll through</td><td>Triangle / guillotine entry</td></tr></table>",
-    "<h3>🦵 The Armbar Family (Mount / Guard)</h3>",
+    "<h3>The Armbar Family (Mount / Guard)</h3>",
     "<table><tr><th>Attack #1</th><th>Defense</th><th>Attack #2</th></tr><tr><td>Armbar (mount)</td><td>They stack / grip hands</td><td>Triangle (swing leg over)</td></tr><tr><td>Armbar (mount)</td><td>They posture hard</td><td>Kimura (overhook wrist, figure-4)</td></tr><tr><td>Kimura</td><td>They straighten arm</td><td>Armbar (keep grip, extend)</td></tr><tr><td>Kimura</td><td>They roll forward</td><td>Back take / RNC</td></tr></table>",
-    "<h3>🔒 The Kimura System (Half Guard / Top)</h3>",
+    "<h3>The Kimura System (Half Guard / Top)</h3>",
     "<table><tr><th>Sequence</th><th>Notes</th></tr><tr><td>Kimura grip → Kimura</td><td>If they resist rotation, use for back take</td></tr><tr><td>Kimura grip → Back take</td><td>Use kimura grip to rotate to back</td></tr><tr><td>Kimura grip → Guillotine entry</td><td>Release and shoot guillotine as they defend</td></tr></table>",
-    "<h3>🦶 Leg Lock Chains (No-Gi / Ashi Garami)</h3>",
+    "<h3>Leg Lock Chains (No-Gi / Ashi Garami)</h3>",
     "<table><tr><th>Attack #1</th><th>Defense</th><th>Attack #2</th></tr><tr><td>Inside heel hook</td><td>They straighten knee</td><td>Toe hold / kneebar</td></tr><tr><td>Outside heel hook</td><td>They shell (hide heel)</td><td>Knee reap / calf slicer</td></tr><tr><td>Straight foot lock</td><td>They pull knee in</td><td>Heel hook entry (reposition to ashi)</td></tr></table>"
    ]
   },
@@ -94,5 +94,5 @@
   "bjj-position-before-submission"
  ],
  "notes": {},
- "source_sha1": "eed103b956de013f611ced28d911099557a54345"
+ "source_sha1": "ee075b04b9757c61d35f7408f5f807829f4ddd90"
 }

@@ -63,22 +63,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Whizzer Counter?",
-   "a": "Most practitioners develop functional competency with Whizzer Counter within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Whizzer Counter effective for beginners?",
-   "a": "Yes. Whizzer Counter is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Whizzer Counter?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Whizzer Counter?",
-   "a": "BJJ is a linked system. Whizzer Counter flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What is a whizzer in BJJ and why is it important to counter it?",
    "a": "A whizzer is a powerful overhook grip used primarily in wrestling and BJJ to control an opponent's posture and prevent them from posturing up or escaping. Countering it is crucial because a strong whizzer can lead to sweeps, takedowns, or submission opportunities for your opponent."
   },
@@ -111,11 +95,8 @@
   "bjj-whizzer-guide",
   "bjj-counter-attack-system",
   "bjj-back-escape-counter-guide",
-  "bjj-weight-advantage-counter",
-  "bjj-whizzer-half-guard",
-  "bjj-single-leg-counter-bjj",
-  "bjj-dlr-passing-counter"
+  "bjj-weight-advantage-counter"
  ],
  "notes": {},
- "source_sha1": "3f4f3f722461044ecf23c324e4a057aa7c835935"
+ "source_sha1": "1ba792b04a96be56d5a6abcfd47aca639c35ccc0"
 }

@@ -47,39 +47,9 @@
    "blocks": [
     "<p>Incorporate this material into your weekly training plan. Set specific goals for each session and track your progress over 4-6 week blocks to measure genuine improvement.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Darce Anaconda System",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Darce Anaconda System?",
-   "a": "Most practitioners develop functional competency with Darce Anaconda System within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Darce Anaconda System effective for beginners?",
-   "a": "Yes. Darce Anaconda System is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Darce Anaconda System?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Darce Anaconda System?",
-   "a": "BJJ is a linked system. Darce Anaconda System flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "Why does my neck feel sore and my arm get numb when I try to finish the D'Arce choke in Brazilian Jiu-Jitsu?",
    "a": "Neck soreness often comes from over-extending your neck backward, which puts undue pressure on your cervical spine instead of the carotid artery. Arm numbness usually indicates you're squeezing with your bicep and forearm muscles, which compresses the radial nerve, rather than using your body weight and shoulder to drive into the opponent's neck."
@@ -113,14 +83,8 @@
   "bjj-arm-triangle-details",
   "bjj-bow-arrow-details",
   "bjj-bow-arrow-from-back",
-  "bjj-d-arce-choke-details",
-  "darce-choke",
-  "bjj-underhook-system-bjj",
-  "bjj-twister-system",
-  "bjj-stripes-system-bjj",
-  "bjj-sprawl-system-guide",
-  "bjj-scoring-system"
+  "bjj-d-arce-choke-details"
  ],
  "notes": {},
- "source_sha1": "58100b3c41c26d9c5364918256b964c95d84c4cd"
+ "source_sha1": "a798eb86ee818eba3c8d8eeec588ac264c1f1121"
 }

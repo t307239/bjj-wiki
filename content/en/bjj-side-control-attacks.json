@@ -51,20 +51,6 @@
    "blocks": [
     "<table><tr><th>Transition</th><th>When to Use</th><th>Method</th></tr><tr><td>→ Mount</td><td>They stop framing, legs stop moving</td><td>Knee slide over their near leg</td></tr><tr><td>→ North-South</td><td>Arm triangle entry / north-south choke</td><td>Walk around their head while maintaining control</td></tr><tr><td>→ Back</td><td>They turn away / turtle</td><td>Throw near leg over, seat belt</td></tr><tr><td>→ Knee-on-belly</td><td>Create pressure, reaction game</td><td>Pop knee up on belly, post far hand</td></tr></table>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Side Control Attacks",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -103,5 +89,5 @@
   "bjj-collar-and-elbow-control"
  ],
  "notes": {},
- "source_sha1": "145f159b3e08cf4b8ababdb9cb83daf022279f62"
+ "source_sha1": "532da8d4b16b4d32c6c1396689ba29cde959ce3b"
 }

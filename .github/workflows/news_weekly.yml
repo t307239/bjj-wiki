@@ -31,6 +31,10 @@ jobs:
       - name: Regenerate news pages
         run: python3 scripts/generate_news_page.py
 
+      # 生成し直したニュースのページも白地の型の色にそろえる（make verify の simplify_pages.py --check が見る）
+      - name: Simplify pages (white one-column template)
+        run: python3 scripts/simplify_pages.py --apply
+
       - name: Regenerate RSS feeds
         run: python3 scripts/generate_news_rss.py
 

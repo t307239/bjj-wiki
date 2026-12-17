@@ -47,20 +47,6 @@
    "blocks": [
     "<p>You will get submitted constantly. This is correct. You will forget every technique the moment sparring starts. Also correct. You will feel completely lost. Also correct. The learning curve in BJJ is steeper than almost any other activity. Show up anyway. The curve flattens faster than you expect.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in White Belt Survival",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -95,14 +81,8 @@
   "bjj-beginners-guide",
   "bjj-fundamentals-guide",
   "bjj-beginner-mind-bjj",
-  "bjj-for-beginners-guide",
-  "white-belt-bjj-guide",
-  "bjj-white-belt-curriculum",
-  "purple-belt-bjj-guide",
-  "blue-belt-bjj-guide",
-  "bjj-turtle-survival-guide",
-  "bjj-survival-position-bjj"
+  "bjj-for-beginners-guide"
  ],
  "notes": {},
- "source_sha1": "e32e263aba6181d42979fac47df878d872a2e6db"
+ "source_sha1": "4b77141e69055bd1ea1608711e9c7d9742263d09"
 }

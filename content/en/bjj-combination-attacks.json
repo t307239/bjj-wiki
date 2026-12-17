@@ -67,22 +67,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Combination Attacks?",
-   "a": "Most practitioners develop functional competency with Combination Attacks within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Combination Attacks effective for beginners?",
-   "a": "Yes. Combination Attacks is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Combination Attacks?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Combination Attacks?",
-   "a": "BJJ is a linked system. Combination Attacks flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "I'm having trouble transitioning smoothly between different attacks when my opponent defends in BJJ Combination Attacks: Offense from Multiple Angles, what am I doing wrong?",
    "a": "Often, this is due to a lack of coordinated hip and shoulder movement; ensure your hips are driving to create space for the next attack while your shoulders rotate to maintain pressure and control of your opponent's structure. Think of it like a chain reaction: the hip drive opens the door, and the shoulder rotation allows you to step through with the next offensive option."
   },
@@ -115,12 +99,8 @@
   "bjj-chain-attacks-guide",
   "bjj-s-mount-attacks",
   "bjj-de-la-riva-attacks",
-  "bjj-gi-guard-attacks",
-  "bjj-turtle-attacks-guide",
-  "bjj-turtle-attacks",
-  "bjj-probing-attacks-bjj",
-  "bjj-mount-attacks"
+  "bjj-gi-guard-attacks"
  ],
  "notes": {},
- "source_sha1": "3f08336a5eeaba536a1f9c989ad490a8c7c054cd"
+ "source_sha1": "4bbb01572b0aeb6176c49556024e7dd27f4317f9"
 }

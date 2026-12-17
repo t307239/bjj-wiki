@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Adaptation Bjj?",
-   "a": "Most practitioners develop functional competency with Adaptation Bjj within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Adaptation Bjj effective for beginners?",
-   "a": "Yes. Adaptation Bjj is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Adaptation Bjj?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Adaptation Bjj?",
-   "a": "BJJ is a linked system. Adaptation Bjj flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "I'm struggling to maintain my posture when my training partner tries to break it down during guard passing drills in BJJ, what specific body mechanics can help me adapt?",
    "a": "To adapt and maintain posture, drive your hips down and forward, creating a strong base by keeping your knees bent and feet flat on the mat, while simultaneously using your lats to pull your opponent's upper body into your chest and keeping your head up and looking forward."
   },
@@ -112,14 +96,8 @@
   "bjj-drilling-vs-rolling",
   "bjj-flow-state-training",
   "bjj-injury-prevention-training",
-  "bjj-injury-prevention-guide",
-  "bjj-active-recovery-bjj",
-  "bjj-adcc-rules-complete",
-  "bjj-academy-startup-guide",
-  "bjj-advanced-concepts-guide",
-  "bjj-academy-selection",
-  "bjj-advanced-game-plan"
+  "bjj-injury-prevention-guide"
  ],
  "notes": {},
- "source_sha1": "a28fe3f4582b32a514e3af6090d6df70eda88caa"
+ "source_sha1": "b2cf7a1c59c526fab3ef8dc67196b7210687baaa"
 }

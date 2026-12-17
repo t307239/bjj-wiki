@@ -75,22 +75,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Takedown Entry Systems?",
-   "a": "Most practitioners develop functional competency with Takedown Entry Systems within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Takedown Entry Systems effective for beginners?",
-   "a": "Yes. Takedown Entry Systems is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Takedown Entry Systems?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Takedown Entry Systems?",
-   "a": "BJJ is a linked system. Takedown Entry Systems flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What are the most common BJJ takedown entry systems?",
    "a": "Common systems include the 'level change and penetration step' for single and double leg takedowns, and 'collar and elbow' grips for trips and throws. Understanding these foundational entries allows you to transition smoothly into various takedown attempts."
   },
@@ -122,11 +106,8 @@
   "bjj-collar-tie-takedowns",
   "bjj-double-leg-takedown-system",
   "bjj-double-leg-takedown",
-  "bjj-high-crotch-takedown",
-  "bjj-clinch-work-guide",
-  "bjj-wrestling-integration",
-  "bjj-foot-sweeps-bjj"
+  "bjj-high-crotch-takedown"
  ],
  "notes": {},
- "source_sha1": "4aa37a44780bcef0050c1d0abe956a761cc6505d"
+ "source_sha1": "f9be8c266d52a63539f40bc6f421112345e8f5a3"
 }

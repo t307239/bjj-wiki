@@ -58,22 +58,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Competition Prep Advanced?",
-   "a": "Most practitioners develop functional competency with Competition Prep Advanced within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live <strong>rolling</strong> against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Competition Prep Advanced effective for beginners?",
-   "a": "Yes. Competition Prep Advanced is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Competition Prep Advanced?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Competition Prep Advanced?",
-   "a": "BJJ is a linked system. Competition Prep Advanced flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "How can I improve my posture and base to prevent getting swept when I'm in a dominant position during advanced BJJ competition preparation?",
    "a": "To improve posture and base, focus on keeping your hips low and connected to the mat, creating a solid foundation. Actively engage your core by drawing your navel towards your spine, which stabilizes your torso and resists forward or backward pressure from your opponent."
   },
@@ -106,13 +90,8 @@
   "bjj-adcc-rules-complete",
   "adcc-rules",
   "bjj-back-system-advanced",
-  "bjj-flow-rolling-advanced",
-  "bjj-training-with-advanced",
-  "bjj-competition-prep-checklist",
-  "bjj-advanced-transitions-guide",
-  "bjj-advanced-concepts-guide",
-  "bjj-transition-game-advanced"
+  "bjj-flow-rolling-advanced"
  ],
  "notes": {},
- "source_sha1": "7db8f57a92df9c61b13ace13cbdc9256823eec36"
+ "source_sha1": "f235dcc597faa299aac0a534d282b7b02ff91f9d"
 }

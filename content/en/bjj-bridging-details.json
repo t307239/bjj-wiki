@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Bridging Details?",
-   "a": "Most practitioners develop functional competency with Bridging Details within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Bridging Details effective for beginners?",
-   "a": "Yes. Bridging Details is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Bridging Details?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Bridging Details?",
-   "a": "BJJ is a linked system. Bridging Details flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Why does my neck hurt when I try to bridge to escape side control in Brazilian Jiu-Jitsu?",
    "a": "Neck pain during a bridge often stems from hyperextending your cervical spine, meaning your head is pushed too far back. Instead, focus on driving your hips up by engaging your glutes and contracting your core, while keeping your chin tucked to your chest to protect your neck and create a stable base."
   },
@@ -112,9 +96,8 @@
   "bjj-omoplata-details",
   "bjj-guillotine-details",
   "bjj-kimura-details-bjj",
-  "bjj-shrimping-details",
-  "bjj-underhook-half-details"
+  "bjj-shrimping-details"
  ],
  "notes": {},
- "source_sha1": "379ffa50e1739544941aedae2bb142c0fab0bd31"
+ "source_sha1": "c54512aca0d9098c23660ef47bf732fee2b7d134"
 }

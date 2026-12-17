@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Masters Tips?",
-   "a": "Most practitioners develop functional competency with Masters Tips within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Masters Tips effective for beginners?",
-   "a": "Yes. Masters Tips is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Masters Tips?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Masters Tips?",
-   "a": "BJJ is a linked system. Masters Tips flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "As a Masters division competitor, what are the most common physical limitations I should be aware of?",
    "a": "Masters competitors often face decreased recovery time and potential joint stiffness. Prioritize mobility work and listen to your body to avoid overtraining and injury. Focus on techniques that are less reliant on explosive power and more on leverage and timing."
   },
@@ -110,9 +94,8 @@
   "bjj-training-tips",
   "bjj-masters-competition-guide",
   "bjj-coaching-tips",
-  "bjj-rolling-tips",
-  "bjj-belt-promotion-tips"
+  "bjj-rolling-tips"
  ],
  "notes": {},
- "source_sha1": "89df17e6a33da831041aa620c119c4b8c4d306f3"
+ "source_sha1": "4b41fe496236bc1a76059f93055788cb78774820"
 }

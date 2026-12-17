@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Pushing with straight arms: This overloads the elbow joint, risking hyperextension and UCL (ulnar collateral ligament) tears, especially when the opponent resists with their legs. Instead, keep elbows slightly bent and drive with your hips.</li><li>Standing too upright: This creates a large target for sweeps and makes it difficult to generate forward pressure, potentially leading to a fall and knee hyperextension if the opponent pulls your leg. Maintain a low, stable base.</li><li>Gripping too high on the sleeve: This allows the opponent to easily pull their arm out or use it to frame, negating your control and potentially causing wrist sprains from sudden pulling forces. Grip lower on the forearm or wrist area.</li></ul>"
@@ -73,10 +73,8 @@
   "torreando-pass",
   "knee-slice-pass",
   "leg-drag-pass",
-  "stack-pass",
-  "closed-guard",
-  "pressure-pass"
+  "stack-pass"
  ],
  "notes": {},
- "source_sha1": "b7ee02ad70b38b3d639ac338b8793da5ecdf21bf"
+ "source_sha1": "4675aa3ddf336f55833238d2886cee25a349f10e"
 }

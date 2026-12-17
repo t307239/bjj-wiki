@@ -29,39 +29,9 @@
    "blocks": [
     "<p><strong>💡 Pro Tip:</strong> Master the fundamentals first before attempting advanced variations.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Butterfly Submissions",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Butterfly Submissions?",
-   "a": "Most practitioners develop functional competency with Butterfly Submissions within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Butterfly Submissions effective for beginners?",
-   "a": "Yes. Butterfly Submissions is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Butterfly Submissions?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Butterfly Submissions?",
-   "a": "BJJ is a linked system. Butterfly Submissions flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "How can I effectively finish a triangle choke from butterfly guard without my opponent just stacking me and escaping?",
    "a": "To prevent the stack, once you have the triangle locked, keep your hips low and drive your shoulder into their carotid artery while simultaneously pulling their head towards your chest. This hip pressure and head control prevents them from posturing up and breaking the choke."
@@ -99,5 +69,5 @@
   "bjj-side-control-submissions"
  ],
  "notes": {},
- "source_sha1": "e40d05cbc34293c0063a2cc87fb3835f40f7d319"
+ "source_sha1": "513fe243231e76c2e10e73b87e9f8f30ea1880a0"
 }

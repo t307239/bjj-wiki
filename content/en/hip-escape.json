@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Lifting hips too high off the mat: This hyperextends the lumbar spine, risking a lower back strain or disc injury. The correct movement keeps the hips low and drives laterally.</li><li>Pushing off opponent's hips with feet: This can lead to knee valgus (knees collapsing inward), stressing the ACL and MCL ligaments. The correct movement uses the mat as the primary driving surface.</li><li>Extending legs too early: This leaves the hips exposed and can result in a leg entanglement or sweep. The correct movement prioritizes hip clearance before leg extension.</li></ul>"
@@ -74,11 +74,8 @@
   "guard-retention",
   "frame",
   "sprawl",
-  "back-defense",
-  "closed-guard",
-  "half-guard",
-  "guard-pass"
+  "back-defense"
  ],
  "notes": {},
- "source_sha1": "fdd01e3e92581505c49fd497d975045c9188dba3"
+ "source_sha1": "8cef1495d81a62866231cd90da71d2bdafc91455"
 }

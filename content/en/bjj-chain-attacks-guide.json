@@ -68,22 +68,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Chain Attacks Guide?",
-   "a": "Most practitioners develop functional competency with Chain Attacks Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Chain Attacks Guide effective for beginners?",
-   "a": "Yes. Chain Attacks Guide is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Chain Attacks Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Chain Attacks Guide?",
-   "a": "BJJ is a linked system. Chain Attacks Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "When I try to chain attacks in BJJ, like going from an armbar to a triangle, why does my opponent often escape by just turning their hips away from me?",
    "a": "When your opponent turns their hips away, they are often creating space by extending their hips and reducing the angle you have on their arm or leg. This hip movement disengages the pressure points of your submission and allows them to create a gap to relieve the joint lock or choke."
   },
@@ -116,13 +100,8 @@
   "bjj-submission-finish-details",
   "bjj-submission-flow-guide",
   "bjj-submission-matrix",
-  "bjj-submission-pressure-guide",
-  "bjj-leg-lock-chain-attacks",
-  "bjj-turtle-attacks-guide",
-  "bjj-turtle-attacks",
-  "bjj-submission-chain-guide",
-  "bjj-s-mount-attacks"
+  "bjj-submission-pressure-guide"
  ],
  "notes": {},
- "source_sha1": "8ddcc1405c397d345055821c9b5aa5c9708e8c83"
+ "source_sha1": "bf45a320aba80293ea14dc3caf765eef5387f19e"
 }

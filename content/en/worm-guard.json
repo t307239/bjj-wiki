@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Placing your shin across the opponent's hip bone instead of the crease: This can cause a hyperextension of the opponent's knee if they drive forward, potentially tearing the ACL or MCL.</li><li>Gripping the opponent's ankle instead of the pant leg: This provides less control over their leg's angle and can lead to your own ankle being easily attacked or your grip being broken, risking a knee bar.</li><li>Extending your supporting leg too aggressively while the opponent is postured up: This can result in a \"banana back\" situation where your spine is overextended, leading to lower back strain or disc injury.</li><li>Keeping your hips square to the opponent: This limits your ability to create angles and leverage, making you susceptible to guard passes and potentially straining your hip flexors.</li></ul>"
@@ -75,9 +75,8 @@
   "open-guard",
   "half-guard",
   "spider-guard",
-  "de-la-riva-guard",
-  "x-guard"
+  "de-la-riva-guard"
  ],
  "notes": {},
- "source_sha1": "cab22928f6e3b9dd8f6aea26703b99cdcf13727b"
+ "source_sha1": "137b9dfd3a7035549b5d08826097d6e3728e3a8b"
 }

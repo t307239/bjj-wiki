@@ -47,20 +47,6 @@
    "blocks": [
     "<p>Rest between rounds is <strong>technique</strong>, not weakness. 2-3 minutes between hard rounds is optimal. During rest: controlled breathing (4 counts in, 6 counts out), walk slowly, mentally review what just happened. Don't hold your breath during rolls — regular breathing is the single best fatigue management technique.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Rolling Tips",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -97,10 +83,8 @@
   "bjj-sparring-tips",
   "bjj-training-tips",
   "bjj-foam-rolling-bjj",
-  "bjj-masters-bjj-tips",
-  "bjj-rolling-kneebar-guide",
-  "bjj-flow-rolling"
+  "bjj-masters-bjj-tips"
  ],
  "notes": {},
- "source_sha1": "7de64b808c70eafaa501fd8020df6c977c60252b"
+ "source_sha1": "79bad15c101027d12d6a10b06f00c5e90621b703"
 }

@@ -30,7 +30,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Grabbing the sleeve too high (bicep area) allows the opponent to easily defend by tucking their elbow, potentially leading to a shoulder impingement as you try to force the choke.</li><li>Incorrect leg placement (too close to the head, foot not flat) prevents the creation of a stable base and fulcrum, risking a knee hyperextension or ankle sprain.</li><li>Applying pressure with the hands without proper body positioning allows the opponent to escape easily, potentially leading to a strained neck or shoulder if you force the movement.</li></ul>"
@@ -71,11 +71,8 @@
   "triangle-choke",
   "guillotine-choke",
   "ezekiel-choke",
-  "darce-choke",
-  "closed-guard",
-  "side-control",
-  "lapel-choke"
+  "darce-choke"
  ],
  "notes": {},
- "source_sha1": "3f805b4aad1b88ce5be44ae415d99b704ba0aa42"
+ "source_sha1": "84474eca4b91774a4574dcb6e82e1263ebd99b61"
 }

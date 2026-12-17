@@ -47,20 +47,6 @@
    "blocks": [
     "<p>Older practitioners often develop exceptional technique because they can't rely on athleticism to compensate for bad positions. This produces very clean, efficient BJJ. Many high-level grapplers report their technique improved significantly after 35-40 when physical compensations became unavailable.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in For Older Adults",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping <strong>Drilling</strong></h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -97,14 +83,8 @@
   "bjj-drilling-methodology",
   "bjj-drilling-vs-rolling",
   "bjj-flow-state-training",
-  "bjj-injury-prevention-training",
-  "bjj-older-athlete-bjj",
-  "bjj-bjj-for-adults",
-  "bjj-for-beginners-guide",
-  "bjj-for-grapplers",
-  "bjj-for-kids",
-  "bjj-for-life-guide"
+  "bjj-injury-prevention-training"
  ],
  "notes": {},
- "source_sha1": "8293461ad40c858d60b3a0192b49b870e860d89a"
+ "source_sha1": "813f934a3727699225e0f13c477904960c661a2d"
 }

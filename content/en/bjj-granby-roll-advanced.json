@@ -61,22 +61,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Granby Roll Advanced?",
-   "a": "Most practitioners develop functional competency with Granby Roll Advanced within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Granby Roll Advanced effective for beginners?",
-   "a": "Yes. Granby Roll Advanced is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Granby Roll Advanced?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Granby Roll Advanced?",
-   "a": "BJJ is a linked system. Granby Roll Advanced flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "Why does my neck and shoulder get jammed when I try to Granby Roll Advanced: Superior Roll Mechanics from guard?",
    "a": "This typically happens when your head drives directly into the mat instead of tucking your chin to your shoulder and initiating the roll from your scapula. Ensure your opposite arm is posturing up and creating a fulcrum, allowing your body to pivot around your shoulder joint rather than collapsing your neck."
   },
@@ -109,14 +93,8 @@
   "bjj-flow-rolling-advanced",
   "bjj-transition-game-advanced",
   "bjj-back-attacks-advanced",
-  "bjj-advanced-transitions-guide",
-  "granby-roll",
-  "bjj-granby-roll-guide",
-  "imanari-roll",
-  "bridge-and-roll",
-  "bjj-training-with-advanced",
-  "bjj-imanari-roll-guide"
+  "bjj-advanced-transitions-guide"
  ],
  "notes": {},
- "source_sha1": "d0b6dd672c7eb69f199b0eaaf581c4a6bff8aa30"
+ "source_sha1": "0a7cae92ef3e70d2c1d5f73be3620086937363d9"
 }

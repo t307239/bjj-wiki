@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Attempting to 'pull hard' with your arms without proper hip rotation can strain your shoulder joint (glenohumeral joint), leading to rotator cuff impingement or tears. Instead, focus on driving your hips forward.</li><li>Stepping too close or too far with your lead leg can compromise your base. If too close, you risk being swept; if too far, your reaping leg won't connect effectively, potentially leading to a knee hyperextension if you twist awkwardly.</li><li>Reaping with a bent knee instead of a straight, controlled sweep can strain your knee ligaments (ACL/MCL). Ensure your sweeping leg is mostly straight and moves in a clean arc.</li></ul>"
@@ -73,9 +73,8 @@
   "single-leg-takedown",
   "ankle-pick",
   "harai-goshi",
-  "ippon-seoi-nage",
-  "snap-down"
+  "ippon-seoi-nage"
  ],
  "notes": {},
- "source_sha1": "649d908a1bbdec4bb30e6adbb44a3aacb11e6de3"
+ "source_sha1": "50cd84e685065934e1a46cdf8104c0829501c0c8"
 }

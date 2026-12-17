@@ -48,20 +48,6 @@
    "blocks": [
     "<table><tr><th>Days Out</th><th>Strategy</th></tr><tr><td>14 days</td><td>Reduce carbs to get to within 2kg of limit</td></tr><tr><td>3-5 days</td><td>Reduce sodium to reduce water retention</td></tr><tr><td>1-2 days</td><td>Mild water reduction only if needed</td></tr><tr><td>Day of</td><td>Rehydrate with electrolytes between matches</td></tr></table>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Competition Weight Classes",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize position before submission.</p>",
-    "<h3>Using Strength Over Technique</h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on leverage and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under pressure.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
@@ -98,14 +84,8 @@
   "adcc-rules",
   "bjj-competition-anxiety-guide",
   "bjj-belt-system",
-  "bjj-bottom-game-mastery",
-  "bjj-weight-classes-guide",
-  "bjj-weight-distribution-guide",
-  "bjj-weight-cutting",
-  "bjj-weight-class-bjj",
-  "bjj-weight-advantage-bjj",
-  "bjj-cutting-weight-bjj"
+  "bjj-bottom-game-mastery"
  ],
  "notes": {},
- "source_sha1": "d27e464b87b760f5d739d1a955da240e6f95b7f1"
+ "source_sha1": "aa0412d29a995834d811f13e771493915062133c"
 }

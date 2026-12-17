@@ -64,22 +64,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take to learn Post Training Nutrition?",
-   "a": "Most practitioners develop functional competency with Post Training Nutrition within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Post Training Nutrition effective for beginners?",
-   "a": "Yes. Post Training Nutrition is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Post Training Nutrition?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Post Training Nutrition?",
-   "a": "BJJ is a linked system. Post Training Nutrition flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
-  {
    "q": "What's the best thing to eat right after BJJ training?",
    "a": "Focus on a combination of protein and carbohydrates within 30-60 minutes post-training. This helps repair muscle tissue and replenish glycogen stores, crucial for recovery and performance in your next session."
   },
@@ -110,14 +94,8 @@
   "bjj-drilling-methodology",
   "bjj-drilling-vs-rolling",
   "bjj-flow-state-training",
-  "bjj-injury-prevention-training",
-  "bjj-pre-training-nutrition",
-  "bjj-nutrition-guide",
-  "bjj-travel-training",
-  "bjj-transfer-of-training",
-  "bjj-training-with-beginners",
-  "bjj-training-with-advanced"
+  "bjj-injury-prevention-training"
  ],
  "notes": {},
- "source_sha1": "61a653028fa49fb1bf9d43d82e8d48aa4c0a2a46"
+ "source_sha1": "d0a15eea31a61751431093a1b0eff86caf08dba9"
 }

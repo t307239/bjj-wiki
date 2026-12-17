@@ -47,39 +47,9 @@
    "blocks": [
     "<p>Avoid rushing through the learning process. The most common mistake is attempting advanced variations before mastering fundamental mechanics. Build a strong foundation first.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in Rickson Gracie System",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping Drilling</h3>",
-    "<p>Techniques only become available in live rolling after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn Rickson Gracie System?",
-   "a": "Most practitioners develop functional competency with Rickson Gracie System within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is Rickson Gracie System effective for beginners?",
-   "a": "Yes. Rickson Gracie System is part of the core BJJ curriculum and taught at all belt levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill Rickson Gracie System?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to Rickson Gracie System?",
-   "a": "BJJ is a linked system. Rickson Gracie System flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What is the fundamental philosophy behind the Rickson Gracie BJJ system?",
    "a": "The Rickson Gracie BJJ system emphasizes efficiency, leverage, and control over brute strength. It focuses on understanding body mechanics and timing to neutralize opponents and achieve dominant positions with minimal effort."
@@ -111,11 +81,8 @@
   "bjj-roger-gracie-system",
   "bjj-roger-gracie-system-guide",
   "bjj-back-system-advanced",
-  "bjj-andre-galvao-system",
-  "bjj-underhook-system-bjj",
-  "bjj-twister-system",
-  "bjj-stripes-system-bjj"
+  "bjj-andre-galvao-system"
  ],
  "notes": {},
- "source_sha1": "ed4b208305352b51f1bf006ab274a130945fbd80"
+ "source_sha1": "35c1293bc2b320b9fadd156e1902b3b8ed4ad02c"
 }

@@ -40,39 +40,9 @@
    "blocks": [
     "<p>Explore related topics in the BJJ Wiki A-Z Index for comprehensive coverage of all techniques.</p>"
    ]
-  },
-  {
-   "heading": "Common Mistakes in No Gi Passing Guide",
-   "id": null,
-   "blocks": [
-    "<h3>Rushing the Setup</h3>",
-    "<p>Attempting to finish before proper mechanics are in place results in failed attempts and positional loss. Prioritize <strong>position</strong> before <strong>submission</strong>.</p>",
-    "<h3>Using Strength Over <strong>Technique</strong></h3>",
-    "<p>Muscling through setups creates bad habits and fails against stronger or more skilled opponents. Focus on <strong>leverage</strong> and angles.</p>",
-    "<h3>Skipping <strong>Drilling</strong></h3>",
-    "<p>Techniques only become available in live <strong>rolling</strong> after extensive drilling. Regular repetition builds the muscle memory needed for execution under <strong>pressure</strong>.</p>",
-    "<h3>Ignoring Defensive Reactions</h3>",
-    "<p>Every technique has common counters. Learn the most frequent defensive reactions and have follow-up attacks ready.</p>"
-   ]
   }
  ],
  "faq": [
-  {
-   "q": "How long does it take to learn No Gi Passing Guide?",
-   "a": "Most practitioners develop functional competency with No Gi Passing Guide within 3–6 months of consistent drilling. Mastery — the ability to execute reliably in live rolling against resisting opponents — typically takes 1–2 years."
-  },
-  {
-   "q": "Is No Gi Passing Guide effective for beginners?",
-   "a": "Yes. No Gi Passing Guide is part of the core BJJ curriculum and taught at all <strong>belt</strong> levels. Beginners should focus on the fundamental mechanics and concepts before refining advanced entries."
-  },
-  {
-   "q": "How often should I drill No Gi Passing Guide?",
-   "a": "3–5 times per week is ideal for rapid skill acquisition. Even 10 focused repetitions per session compounds over time — consistency matters more than volume."
-  },
-  {
-   "q": "What positions connect to No Gi Passing Guide?",
-   "a": "BJJ is a linked system. No Gi Passing Guide flows naturally to and from related positions. Study transitions in both directions to build a complete positional game."
-  },
   {
    "q": "What's the most important principle for successful no-gi passing?",
    "a": "The most crucial principle is maintaining a strong, dominant base and connection with your opponent. This means keeping your hips low, your weight distributed effectively, and your grips or pressure points consistently applied to prevent them from establishing their own guard or recovering."
@@ -110,5 +80,5 @@
   "bjj-counter-pressure-pass"
  ],
  "notes": {},
- "source_sha1": "33f747399be5322632f1dd12396fa23e01a20c6a"
+ "source_sha1": "a03ea96fa151a476197aae8e4968ca683e4f4930"
 }

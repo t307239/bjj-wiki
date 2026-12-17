@@ -32,7 +32,7 @@
    ]
   },
   {
-   "heading": "⚠️ White Belt Warnings",
+   "heading": "White Belt Warnings",
    "id": null,
    "blocks": [
     "<ul><li>Incorrectly extending both legs simultaneously: This can hyperextend the knees, risking ACL/PCL tears, especially if the opponent is much heavier. The correct movement involves a sequential extension and retraction, with one leg initiating the lift.</li><li>Gripping too loosely on the collar and sleeve: This leads to a loss of control and allows the opponent to posture up, risking shoulder impingement from their uncontrolled movement. Always maintain a firm, deep grip.</li><li>Trying to lift the opponent with arm strength alone: This strains the shoulders and elbows, risking rotator cuff tears or bicep tendonitis. The power should come from hip extension and leg drive, not just pulling.</li></ul>"
@@ -75,9 +75,8 @@
   "hip-bump-sweep",
   "pendulum-sweep",
   "tripod-sweep",
-  "elevator-sweep",
-  "closed-guard"
+  "elevator-sweep"
  ],
  "notes": {},
- "source_sha1": "2b5776806f070cc804f7082cc8e2b3c0bb1ff103"
+ "source_sha1": "d07e540a294e04276b8edb828d8644ac5786fd8f"
 }
