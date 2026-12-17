@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Barrido del camarero: levantar la pierna libre desde abajo",
+  "description": "El barrido del camarero es un barrido desde abajo en media guardia o media guardia profunda: levantas su pierna libre con la mano y lo volteas.",
+  "h1": "Barrido del camarero",
+  "lede": "El barrido del camarero es un barrido desde abajo en media guardia o media guardia profunda: levantas su pierna libre con la mano, como un camarero que sostiene una bandeja, y lo volteas. Es uno de los barridos principales desde la media guardia profunda.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Se hace desde abajo. Desde la [media guardia](half-guard), mete la cabeza y los hombros bajo su cadera hasta la [media guardia profunda](deep-half-guard) y abraza su pierna atrapada. Funciona mejor cuando está de pie sobre su pierna libre y su peso está encima de ti."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "En la media guardia profunda, abraza fuerte su pierna atrapada con tus piernas y un brazo, con los hombros bajo su cadera.",
+        "Mete tu mano libre bajo su pierna libre, cerca de la rodilla o la espinilla, con la palma hacia arriba como un camarero que sostiene una bandeja.",
+        "Levanta esa pierna por encima de ti mientras estiras las piernas y empujas su pierna atrapada hacia fuera.",
+        "Sin ninguna pierna para apoyarse, cae de espaldas.",
+        "Sube arriba sujetando una de sus piernas y asiéntate en media guardia por arriba o en [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Levantar solo con el brazo. Empuja con las piernas al mismo tiempo, o su pierna libre se queda plantada.",
+        "Quedarte de espaldas fuera de su cadera. Si tus hombros no están debajo de él, te hace cross-face y pasa.",
+        "Soltar la pierna atrapada demasiado pronto. Da un paso atrás y recupera la base."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si lleva su pierna libre muy atrás, fuera de tu alcance, mantén la pierna atrapada y sube por detrás para tomar la espalda. Si te aplasta con su peso, vuelve a la media guardia normal o a la [guardia Z](z-guard) antes de que pase."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito la media guardia profunda para el barrido del camarero?",
+      "a": "Es más fácil desde la media guardia profunda, donde tus hombros ya están bajo su cadera. Desde la media guardia normal, por lo general primero tienes que meterte debajo."
+    },
+    {
+      "q": "¿El barrido del camarero funciona en no-gi?",
+      "a": "Sí. Agarras las piernas, no el gi, así que funciona igual en no-gi."
+    }
+  ],
+  "related": [
+    "deep-half-guard",
+    "half-guard",
+    "z-guard",
+    "side-control"
+  ]
+}

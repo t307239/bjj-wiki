@@ -1,0 +1,144 @@
+{
+  "kind": "people",
+  "title": "Atletas de BJJ: 25 campeones y entrenadores",
+  "description": "Perfiles breves de 25 atletas y entrenadores conocidos de BJJ: de dónde son, sus principales títulos y las técnicas por las que se les conoce.",
+  "h1": "Atletas de BJJ",
+  "lede": "Perfiles breves de 25 atletas y entrenadores conocidos de BJJ: de dónde son, sus principales títulos y las técnicas por las que se les conoce. Los títulos se comprobaron con resultados públicos en diciembre de 2026.",
+  "sections": [
+    {
+      "role": "people",
+      "items": [
+        {
+          "id": "andre-galvao",
+          "name": "Andre Galvao",
+          "line": "Brasil. Campeón de ADCC en absoluto y en 88 kg en 2011, y cofundador de Atos Jiu-Jitsu. Conocido por el pase de guardia."
+        },
+        {
+          "id": "bernardo-faria",
+          "name": "Bernardo Faria",
+          "line": "Brasil. Campeón mundial IBJJF en cinturón negro en varias ocasiones y cofundador de BJJ Fanatics. Conocido por la [media guardia](half-guard) y la [media guardia profunda](deep-half-guard)."
+        },
+        {
+          "id": "bia-mesquita",
+          "name": "Bia Mesquita",
+          "line": "Brasil. Campeona de ADCC femenino en 60 kg en 2017 y campeona mundial IBJJF en cinturón negro en varias ocasiones. Conocida por la [guardia cerrada](closed-guard) y el pase de guardia."
+        },
+        {
+          "id": "buchecha",
+          "name": "Marcus \"Buchecha\" Almeida",
+          "line": "Brasil. Campeón de ADCC en +99 kg en 2013 y campeón mundial IBJJF de la categoría absoluta en varias ocasiones. Conocido por el [derribo a dos piernas](double-leg-takedown) y el [toe hold](toe-hold)."
+        },
+        {
+          "id": "caio-terra",
+          "name": "Caio Terra",
+          "line": "Brasil. Campeón mundial IBJJF en cinturón negro en gi y en no-gi, y fundador de la Caio Terra Association. Conocido por la [guardia abierta](open-guard)."
+        },
+        {
+          "id": "claudio-calasans",
+          "name": "Claudio Calasans",
+          "line": "Brasil. Campeón de ADCC en absoluto en 2015. Conocido por la [guardia 50/50](50-50-guard), la [llave de brazo](armbar) y la [guillotina](guillotine-choke)."
+        },
+        {
+          "id": "craig-jones",
+          "name": "Craig Jones",
+          "line": "Australia. Medallista de plata en ADCC en 2019 y 2022, y cofundador de B-Team. Conocido por los [heel hooks](heel-hook) y las llaves de pierna."
+        },
+        {
+          "id": "ffion-davies",
+          "name": "Ffion Davies",
+          "line": "Reino Unido. Campeona de ADCC femenino en 60 kg en 2022 y campeona mundial IBJJF en cinturón negro. Conocida por la [llave de brazo](armbar) y las [tomas de espalda](backtake)."
+        },
+        {
+          "id": "garry-tonon",
+          "name": "Garry Tonon",
+          "line": "Estados Unidos. Campeón de EBI en varias ocasiones y medallista de bronce en ADCC en 2019. Conocido por los [heel hooks](heel-hook) y las llaves de pierna."
+        },
+        {
+          "id": "gianni-grippo",
+          "name": "Gianni Grippo",
+          "line": "Estados Unidos. Campeón mundial IBJJF no-gi en cinturón negro, con el cinturón negro otorgado por Marcelo Garcia. Conocido por el [berimbolo](berimbolo) y el leg drag."
+        },
+        {
+          "id": "gordon-ryan",
+          "name": "Gordon Ryan",
+          "line": "Estados Unidos. Campeón de ADCC en absoluto en 2019 y campeón de ADCC por categoría de peso en 2017, 2019 y 2022. Conocido por las llaves de pierna y las [tomas de espalda](backtake)."
+        },
+        {
+          "id": "john-danaher",
+          "name": "John Danaher",
+          "line": "Nueva Zelanda. Entrenador conocido por su enfoque sistemático. Entrenó a Gordon Ryan, Garry Tonon y Craig Jones. Conocido por las llaves de pierna y los ataques desde la espalda."
+        },
+        {
+          "id": "keenan-cornelius",
+          "name": "Keenan Cornelius",
+          "line": "Estados Unidos. Medallista de plata en ADCC en 88 kg en 2017 y fundador de Legion Jiu-Jitsu. Conocido por la [worm guard](worm-guard) y la [guardia araña](spider-guard)."
+        },
+        {
+          "id": "lachlan-giles",
+          "name": "Lachlan Giles",
+          "line": "Australia. Medallista de bronce en ADCC en absoluto en 2019. Conocido por los [heel hooks](heel-hook) y las llaves de pierna."
+        },
+        {
+          "id": "leandro-lo",
+          "name": "Leandro Lo",
+          "line": "Brasil, fallecido en 2022. Campeón mundial IBJJF en cinturón negro en varias ocasiones y en cinco categorías de peso. Conocido por la [guardia araña](spider-guard) y el [pase torero](torreando-pass)."
+        },
+        {
+          "id": "mackenzie-dern",
+          "name": "Mackenzie Dern",
+          "line": "Estados Unidos. Campeona de ADCC y campeona mundial IBJJF en cinturón negro en 2015. Conocida por el [toe hold](toe-hold) y la [llave de brazo](armbar)."
+        },
+        {
+          "id": "marcelo-garcia",
+          "name": "Marcelo Garcia",
+          "line": "Brasil. Cuatro veces campeón de ADCC. Conocido por la [guardia X](x-guard), el [arm drag](arm-drag) y la [guillotina](guillotine-choke)."
+        },
+        {
+          "id": "mikey-musumeci",
+          "name": "Mikey Musumeci",
+          "line": "Estados Unidos. Campeón mundial IBJJF en cinturón negro en gi en varias ocasiones. Conocido por el [berimbolo](berimbolo) y el crab ride."
+        },
+        {
+          "id": "nicky-ryan",
+          "name": "Nicky Ryan",
+          "line": "Estados Unidos. Compitió en el Campeonato Mundial de ADCC de 2017 con 16 años, y es cofundador de B-Team. Conocido por las llaves de pierna y los [heel hooks](heel-hook)."
+        },
+        {
+          "id": "rafael-lovato-jr",
+          "name": "Rafael Lovato Jr.",
+          "line": "Estados Unidos. Campeón mundial IBJJF en cinturón negro en 2007 y excampeón de peso medio de Bellator MMA. Conocido por la [llave de brazo](armbar) y la [kimura](kimura)."
+        },
+        {
+          "id": "rafael-mendes",
+          "name": "Rafael Mendes",
+          "line": "Brasil. Seis veces campeón mundial IBJJF en cinturón negro y cofundador de Art of Jiu Jitsu. Conocido por el [berimbolo](berimbolo) y el leg drag."
+        },
+        {
+          "id": "romulo-barral",
+          "name": "Romulo Barral",
+          "line": "Brasil. Campeón de ADCC en 88 kg en 2013 y campeón mundial IBJJF en cinturón negro en varias ocasiones. Conocido por la [guardia araña](spider-guard) y el [triángulo](triangle-choke)."
+        },
+        {
+          "id": "cobrinha",
+          "name": "Rubens \"Cobrinha\" Charles",
+          "line": "Brasil. Campeón de ADCC en 66 kg en 2013, 2015 y 2017. Conocido por la [guardia De La Riva](de-la-riva-guard) y las [tomas de espalda](backtake)."
+        },
+        {
+          "id": "saulo-ribeiro",
+          "name": "Saulo Ribeiro",
+          "line": "Brasil. Campeón de ADCC en 88 kg en 2000 y 2003. Conocido por la [montada](mount)."
+        },
+        {
+          "id": "xande-ribeiro",
+          "name": "Xande Ribeiro",
+          "line": "Brasil. Campeón de ADCC en 99 kg en 2007 y 2009, y campeón mundial IBJJF en cinturón negro en varias ocasiones. Conocido por el pase de guardia y la [retención de guardia](guard-retention)."
+        }
+      ]
+    }
+  ],
+  "related": [
+    "adcc-rules",
+    "ibjjf-rules",
+    "bjj-competition-guide"
+  ]
+}

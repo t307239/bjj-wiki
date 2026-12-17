@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Barrido de cadera desde guardia cerrada: guía de BJJ",
+  "description": "El barrido de cadera es un barrido desde la guardia cerrada para cuando tu oponente se sienta erguido: te sientas con él y empujas con la cadera.",
+  "h1": "Barrido de cadera",
+  "lede": "El barrido de cadera es un barrido desde la guardia cerrada para cuando tu oponente se sienta erguido: te sientas con él, pasas el brazo por encima de un hombro y empujas tu cadera contra él para hacerlo girar. Se encadena de forma natural con la kimura y la guillotina.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo desde la [guardia cerrada](closed-guard) cuando se endereza con las manos en tu cinturón o tu cadera. Su peso está atrás y sus manos no están apoyadas, que es cuando el barrido funciona mejor."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Cuando se sienta erguido, abre la guardia y siéntate con él, apoyando una mano en el tatami detrás de ti.",
+        "Pasa tu otro brazo por encima de su hombro y envuelve su brazo de ese lado, para que no pueda apoyarlo.",
+        "Apóyate en la mano y en el pie del mismo lado, y empuja la cadera hacia arriba y contra su pecho.",
+        "Gira hacia el brazo atrapado. Cae hacia ese lado y tú terminas en la [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sentarte tarde. Si lo ve venir, se inclina hacia delante o se apoya, y el empuje no tiene nada que mover.",
+        "Empujar con los brazos en lugar de la cadera. La cadera hace el trabajo; el brazo solo atrapa.",
+        "Quedarte de espaldas. Tienes que subir sobre la mano y la cadera."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si apoya la mano en el tatami para frenar el giro, agarra esa muñeca y ve a la [kimura](kimura) sobre el brazo apoyado. Si se inclina hacia ti, rodea su cuello para la [guillotina](guillotine-choke). El barrido, la kimura y la guillotina forman juntos una cadena de ataques sencilla desde la guardia cerrada."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué siempre me frenan el barrido de cadera?",
+      "a": "Normalmente apoya una mano en el tatami, o te sentaste cuando su peso ya había ido hacia delante. Una mano apoyada es el momento para la kimura sobre ese brazo."
+    },
+    {
+      "q": "¿El barrido de cadera funciona en no-gi?",
+      "a": "Sí. No necesita agarres en el gi, así que funciona igual en no-gi."
+    }
+  ],
+  "related": [
+    "kimura",
+    "guillotine-choke",
+    "closed-guard",
+    "scissor-sweep"
+  ],
+  "video": "86eSdQYSjxA"
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "idea",
+  "title": "Cómo elegir una bolsa de BJJ: tamaño, diseño y cuidado",
+  "description": "Una buena bolsa de BJJ lleva tu gi, tu cinturón y tu equipo a clase, y mantiene la ropa sudada lejos de la limpia.",
+  "h1": "Cómo elegir una bolsa de BJJ",
+  "lede": "Una buena bolsa de BJJ lleva tu gi, tu cinturón y tu equipo a clase, y mantiene la ropa sudada lejos de la limpia. Lo más útil es un bolsillo separado y ventilado para el equipo mojado.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Elige el tamaño según lo que llevas: un gi doblado o la ropa de no-gi, el cinturón, una toalla, una botella de agua y unas chanclas. Si sueles llevar dos gis, elige una talla más.",
+        "Busca un compartimento separado para el equipo mojado, idealmente con malla o rejillas para que respire.",
+        "Un bolsillo o un hueco para las chanclas evita que la suciedad del suelo llegue a tu gi.",
+        "Una bolsa de deporte tipo petate es amplia y fácil de llenar. Una mochila es más cómoda de llevar si vas a clase andando, en bicicleta o en tren.",
+        "Revisa cremalleras, costuras y correas. Son lo primero que se desgasta, y una correa acolchada ayuda si llevas la bolsa lejos."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Piensa en cómo vas a clase y en qué llevas cada vez, y elige la forma y el tamaño que encajen con esa rutina. Una bolsa demasiado pequeña te obliga a meter la ropa mojada a presión; una demasiado grande cansa al llevarla.",
+        "Guarda el equipo limpio en el compartimento principal, las chanclas en su propio bolsillo, y el gi y la rash guard mojados en el bolsillo para ropa mojada o en una bolsa lavable aparte. Eso es solo para el viaje de vuelta a casa.",
+        "Vacía la bolsa en cuanto llegues a casa. Cuelga el equipo para que se seque, deja la bolsa abierta para que se ventile y limpia o lava el interior con regularidad. Deja que se seque del todo antes de volver a llenarla."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Dejar un gi mojado en la bolsa toda la noche. Empieza a oler y puede salir moho en el gi y en la bolsa.",
+        "Meter las chanclas o los zapatos junto al gi limpio. La suciedad del suelo acaba en los tatamis.",
+        "Elegir una bolsa sin bolsillo separado, de modo que el equipo mojado y el seco acaban mezclados."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo evito que mi bolsa de BJJ huela mal?",
+      "a": "No guardes equipo mojado en ella. Vacíala después de cada sesión, déjala abierta para que se seque y lava o limpia el interior a menudo. Una bolsa lavable aparte para la ropa mojada lo hace más fácil."
+    },
+    {
+      "q": "¿Mejor mochila o bolsa de deporte?",
+      "a": "Una bolsa de deporte cabe más y es más fácil de llenar. Una mochila es mejor si la llevas lejos. Algunas bolsas se pueden llevar de las dos formas."
+    }
+  ],
+  "related": [
+    "best-bjj-gi-guide",
+    "best-bjj-knee-pads",
+    "best-bjj-rash-guard",
+    "bjj-gi-culture-etiquette"
+  ]
+}

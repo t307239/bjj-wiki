@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Barrido desde la guardia X: guía paso a paso de BJJ",
+  "description": "El barrido básico desde la guardia X estira la pierna de tu oponente con tus ganchos hasta que cae; luego te levantas y tomas la posición de arriba.",
+  "h1": "Barrido desde la guardia X",
+  "lede": "El barrido básico desde la guardia X estira la pierna de tu oponente con tus ganchos hasta que cae; luego te levantas y tomas la posición de arriba. Es el primer barrido que aprende la mayoría desde la guardia X.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza en la [guardia X](x-guard) debajo de un oponente de pie. Abraza una de sus piernas sobre tu hombro. Tus piernas forman una X sobre su otra pierna: tu pie de abajo detrás de su rodilla y tu pie de arriba en el pliegue de su cadera."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Sujeta fuerte con los dos brazos la pierna que tienes sobre el hombro para que no pueda sacarla.",
+        "Estira las dos piernas para empujar su otra pierna hacia fuera. Queda abierto en un split amplio y a menudo apoya una mano.",
+        "Saca tu pie de abajo de detrás de su rodilla y empuja la rodilla para estirarlo más.",
+        "Apoya tu mano libre y un pie en el tatami y levántate con una [levantada técnica](technical-standup), manteniendo su pierna sobre tu hombro.",
+        "Empuja contra él o camina hacia atrás con la pierna hasta que caiga, y luego pasa sus piernas para quedar arriba."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Sujetar flojo la pierna abrazada. La libera y pasa por encima de ti.",
+        "Empujar con las piernas con la cadera lejos de él. Quédate bajo su cadera para que los ganchos puedan estirarlo.",
+        "Levantarte sin apoyar una mano. Te empuja directo de vuelta al suelo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se agacha y cierra las piernas para frenar el estiramiento, baja tu pie de abajo hasta su tobillo y empuja su cadera con tu pie de arriba; con el tobillo bloqueado, se sienta. Si se pone pesado y cae sobre ti, vuelve a la [guardia mariposa](butterfly-guard) y busca otro barrido."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se llega a la guardia X?",
+      "a": "La mayoría entra desde la guardia mariposa o la guardia De La Riva cuando el oponente se pone de pie. Te metes debajo de él, abrazas una pierna y pones tus ganchos en la otra."
+    },
+    {
+      "q": "¿La guardia X es lo mismo que la single leg X?",
+      "a": "No. En la guardia X abrazas una pierna y tus piernas se cruzan sobre su otra pierna. En la single leg X, tus dos piernas controlan la misma pierna."
+    }
+  ],
+  "related": [
+    "x-guard",
+    "butterfly-guard",
+    "technical-standup",
+    "de-la-riva-guard"
+  ],
+  "video": "Kng3k1eWkyQ"
+}

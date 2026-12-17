@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Barrido trípode desde guardia abierta: paso a paso",
+  "description": "El barrido trípode es un barrido desde la guardia abierta contra un oponente de pie: sujetas sus talones y empujas su cadera para que caiga de espaldas.",
+  "h1": "Barrido trípode",
+  "lede": "El barrido trípode es un barrido desde la guardia abierta contra un oponente de pie: sujetas sus talones, enganchas un pie detrás de un tobillo y empujas su cadera con el otro pie, para que caiga recto hacia atrás. Suele enseñarse junto con el barrido de hoz.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo desde la [guardia abierta](open-guard) cuando se pone de pie delante de ti, por ejemplo después de levantarse para abrir tu guardia cerrada. Sus pies tienen que estar lo bastante cerca para que alcances los dos talones."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Siéntate de espaldas con los pies delante de sus piernas y agarra por detrás sus dos talones.",
+        "Pon un pie en su cadera. Engancha tu otro pie detrás del talón de su otra pierna, de modo que tus piernas formen una diagonal sobre su cuerpo.",
+        "Tira de los dos talones hacia ti para que no pueda dar un paso atrás.",
+        "Empuja la cadera hacia fuera con la pierna estirada mientras el gancho mantiene el talón en su sitio. Con los dos pies atrapados, cae recto hacia atrás.",
+        "Sigue sujetando una pierna, siéntate cuando caiga y sube para tomar la posición de arriba."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empujar sin sujetar los talones. Simplemente da un paso atrás y mantiene el equilibrio.",
+        "Poner el pie en su muslo o su rodilla en lugar de la cadera. El empuje tiene menos palanca y fuerza su rodilla.",
+        "Quedarte de espaldas después de que caiga. Sube enseguida, o se vuelve a poner de pie."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si deja caer su peso hacia delante sobre el pie de la cadera, cambia al [barrido de hoz](sickle-sweep): mantén un talón y quítale la otra pierna desde atrás. Si da un paso muy atrás, fuera de tu alcance, rehaz tu guardia y espera a que vuelva a acercarse."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre el barrido trípode y el barrido de hoz?",
+      "a": "Los dos empiezan con los mismos agarres de talón. En el barrido trípode empujas su cadera y bloqueas el otro tobillo con un gancho. En el barrido de hoz le quitas la pierna libre desde atrás con tu pierna."
+    },
+    {
+      "q": "¿Cuántos puntos vale un barrido?",
+      "a": "Según las reglas de la IBJJF, un barrido vale 2 puntos cuando empiezas desde la guardia, terminas arriba y mantienes la posición durante tres segundos."
+    }
+  ],
+  "related": [
+    "sickle-sweep",
+    "open-guard",
+    "balloon-sweep",
+    "de-la-riva-guard"
+  ]
+}

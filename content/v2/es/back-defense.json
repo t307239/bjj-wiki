@@ -1,0 +1,56 @@
+{
+  "kind": "escape",
+  "title": "Defensa de espalda en BJJ: cómo escapar del control",
+  "description": "La defensa de espalda es cómo sobrevives y escapas cuando tu oponente está detrás de ti con los ganchos puestos. Primero protege el cuello.",
+  "h1": "Defensa de espalda",
+  "lede": "La defensa de espalda es cómo sobrevives y escapas cuando tu oponente está detrás de ti con los ganchos puestos. Lo primero es proteger el cuello; el escape viene cuando tu cuello ya está a salvo.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Sube las dos manos al cuello y mete la barbilla. La mayoría de las finalizaciones desde la espalda son estrangulaciones como el [mata león](rear-naked-choke), así que el cuello va antes que todo lo demás.",
+        "Vigila el [agarre de cinturón de seguridad](seat-belt-control). El brazo que pasa por encima de tu hombro es el brazo que estrangula, y ese es el brazo que tienes que controlar."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra con las dos manos la muñeca del brazo que estrangula y mantenlo lejos de tu cuello.",
+        "Desliza la cadera hacia delante y la cabeza hacia abajo, hacia el lado de su brazo que estrangula.",
+        "Lleva los hombros y la parte alta de la espalda al tatami de ese lado, junto a su cuerpo y no encima de él.",
+        "Quita de tu muslo su gancho de ese lado con la mano o con tu otro pie, y pasa tu pierna por encima.",
+        "Gira para quedar de frente a él y sube arriba, normalmente dentro de su guardia o media guardia."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Bajar las manos para pelear primero con los ganchos. La estrangulación entra mientras tienes las manos abajo.",
+        "Girar hacia él cuando tu espalda todavía está sobre su pecho. Tu espalda tiene que llegar primero al tatami, o sigue tu giro.",
+        "Llevar la mano atrás para agarrar su cabeza. El brazo que levantas deja tu cuello abierto y es fácil de atrapar."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si te impide llegar al tatami, mantén las dos manos en el brazo que estrangula y baja en pasos pequeños. Si cambia el agarre al otro lado, cambia también la dirección de tu escape. Si giras hasta quedar de rodillas, estás en [tortuga](turtle-position): mantén los codos pegados a las rodillas y vuelve a la guardia."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hacia qué lado debo escapar del control de espalda?",
+      "a": "La mayoría de los instructores enseña a escapar hacia el lado del brazo que estrangula, el que pasa por encima de tu hombro. Llevar los hombros al tatami de ese lado te permite quitar ese gancho y girar hacia dentro."
+    },
+    {
+      "q": "¿Cuántos puntos vale el control de espalda?",
+      "a": "Según las reglas de la IBJJF, el control de espalda con los dos ganchos puestos vale 4 puntos una vez que se mantiene durante tres segundos."
+    }
+  ],
+  "related": [
+    "back-mount",
+    "rear-naked-choke",
+    "seat-belt-control",
+    "turtle-position"
+  ]
+}

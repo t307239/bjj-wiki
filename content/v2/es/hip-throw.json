@@ -1,0 +1,57 @@
+{
+  "kind": "takedown",
+  "title": "O-goshi (proyección de cadera): cómo hacerlo en BJJ",
+  "description": "La proyección de cadera, o-goshi en judo, levanta a tu oponente por encima de tu cadera y lo deja de espaldas. Cómo hacerla, acabar arriba y practicarla.",
+  "h1": "Proyección de cadera (o-goshi)",
+  "lede": "La proyección de cadera, o-goshi en judo, levanta a tu oponente por encima de tu cadera y lo deja de espaldas. Es una de las primeras proyecciones que aprende casi todo el mundo y funciona en gi y en no-gi.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "En gi, tu mano izquierda agarra su manga derecha y tu brazo derecho rodea la parte baja de su espalda o agarra su cinturón. En no-gi, controla su brazo derecho con tu brazo izquierdo y rodea su cintura con tu brazo derecho con un [underhook](underhook).",
+        "La proyección funciona mejor cuando da un paso hacia ti o te empuja, porque su peso ya viene hacia delante. Practica en buenos tatamis con un compañero que sepa caer (ukemi)."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Tira de su brazo derecho hacia delante y hacia arriba para que su peso pase a las puntas de los pies.",
+        "Pon tu pie derecho delante de su pie derecho, luego pivota y lleva tu pie izquierdo hacia atrás para quedar de espaldas a su pecho.",
+        "Dobla las rodillas para que tu cadera quede más baja que la suya y desliza tu cadera por delante de la suya sin dejar hueco.",
+        "Estira las piernas, sigue tirando del brazo y gira la cabeza y los hombros a tu izquierda para que ruede por encima de tu cadera.",
+        "No sueltes el brazo o la manga cuando caiga, para que la caída sea controlada, y luego acompáñalo al suelo hasta el control lateral."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Girar antes de tirar. Acabas empujando a alguien que está erguido y equilibrado.",
+        "Tener la cadera más alta que la suya, o dejar hueco entre las caderas. Se queda de pie y puede rodearte o tomar tu espalda.",
+        "Soltar la manga o caer encima de tu compañero. Quédate de pie y sujeta la manga para que pueda caer con seguridad."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si echa la cadera atrás y empuja tu cadera, cambia a una proyección hacia atrás, como el [osoto-gari](osoto-gari). Si rodea tu cadera para evitarla, el [harai-goshi](harai-goshi) usa los mismos agarres y añade un barrido de la pierna.",
+        "Si la proyección falla y quedas de espaldas a él, gírate enseguida para quedar de frente y que no pueda tomar tu espalda. Con las reglas de la IBJJF, una proyección que te deja arriba vale 2 puntos cuando mantienes la posición durante tres segundos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se practica la proyección de cadera con seguridad?",
+      "a": "Aprende primero a caer: mete la barbilla y golpea el tatami con el brazo al caer de lado. Cuando proyectes, sujeta la manga de tu compañero para que caiga de lado y de espaldas, no de cabeza, y no caigas encima de él. Empieza despacio y sobre tatamis gruesos."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre o-goshi y harai-goshi?",
+      "a": "En el o-goshi lo levantas por encima de tu cadera con los dos pies en el tatami. En el harai-goshi lo cargas en tu cadera de la misma forma y además barres su muslo con tu pierna."
+    }
+  ],
+  "related": [
+    "harai-goshi",
+    "osoto-gari",
+    "ippon-seoi-nage",
+    "bjj-takedowns-guide"
+  ]
+}

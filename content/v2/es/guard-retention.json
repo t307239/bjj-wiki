@@ -1,0 +1,57 @@
+{
+  "kind": "escape",
+  "title": "Retención de guardia en BJJ: cómo mantener tu guardia",
+  "description": "La retención de guardia es cómo impides que un pasador supere tus piernas. Cómo usar marcos, movimiento de cadera y piernas para mantener la guardia.",
+  "h1": "Retención de guardia",
+  "lede": "La retención de guardia es cómo impides que un pasador supere tus piernas. Usa marcos, movimiento de cadera y tus piernas para mantenerte de frente a él hasta que el pase se deshace.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Antes de moverte, protege el espacio delante de ti. Mantén las rodillas y los codos cerca, los pies activos y un antebrazo listo para hacer un [marco](frame) en su hombro, su cadera o su cabeza.",
+        "El pasador quiere superar tus rodillas y aplastarte. Mientras estés de lado, de frente a él, con las piernas entre ustedes, todavía tienes guardia."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mantén los pies en su cadera o sus rodillas y empuja para controlar la distancia.",
+        "Cuando se mueva alrededor de tus piernas, gira de lado y usa un [escape de cadera](hip-escape) para volver a quedar de frente.",
+        "Haz un marco con el antebrazo en su hombro o su cuello para que no cierre el espacio.",
+        "Vuelve a meter tu rodilla de abajo entre ustedes y luego pon otra vez los pies en su cadera.",
+        "Cuando vuelvas a estar de frente, agarra y ataca para que tenga que defenderse en lugar de pasar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Quedarte de espaldas. Gira de lado para que tu cadera pueda moverse.",
+        "Estirar los brazos. Los brazos largos son fáciles de apartar y de atacar; mantén los codos cerca.",
+        "Esperar a que haya superado tus rodillas. Empieza a moverte en cuanto empiece a pasar."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si supera tus rodillas, atrapa una pierna y recupera la [media guardia](half-guard). Si te inmoviliza de espaldas, deja de intentar mantener la guardia y pasa a escapar de la inmovilización."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre retención de guardia y recuperación de guardia?",
+      "a": "La retención frena al pasador antes de que supere tus piernas. La recuperación es volver a tener la guardia después de que la haya pasado en parte."
+    },
+    {
+      "q": "¿Cómo mejoro mi retención de guardia?",
+      "a": "Practica en drill escapes de cadera y marcos, y luego haz rondas en las que tu compañero solo pasa y tú solo mantienes la guardia. La repetición contra resistencia desarrolla el timing."
+    }
+  ],
+  "related": [
+    "hip-escape",
+    "frame",
+    "open-guard",
+    "half-guard"
+  ],
+  "video": "ce_0XT1BBQA"
+}

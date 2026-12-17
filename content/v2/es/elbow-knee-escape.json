@@ -1,0 +1,55 @@
+{
+  "kind": "escape",
+  "title": "Escape codo-rodilla de la montada: paso a paso",
+  "description": "El escape codo-rodilla usa un marco y un camarón para volver a meter tu rodilla entre las piernas de tu oponente. Cómo salir de la montada.",
+  "h1": "Escape codo-rodilla",
+  "lede": "El escape codo-rodilla usa un marco y un camarón para volver a meter tu rodilla entre las piernas de tu oponente. Te lleva de estar debajo de la montada a la media guardia, y luego a la guardia completa.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Codos dentro, manos cerca del cuello, barbilla abajo. No empujes su pecho con los brazos estirados; eso le regala la [llave de brazo](armbar)."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Haz un marco con las dos manos en su cadera o su muslo de un lado, con los codos cerca del cuerpo.",
+        "Gira de lado hacia ese marco y haz [camarón](shrimp-escape) con la cadera hacia fuera, para que su rodilla baje hacia tu cadera.",
+        "Junta el codo y la rodilla y mete tu rodilla de abajo por dentro, bajo su pierna.",
+        "Engancha su pierna con tus dos piernas para mantener la media guardia.",
+        "Vuelve a hacer el marco, haz camarón hacia el otro lado y mete tu otra rodilla para recuperar la guardia completa."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Quedarte de espaldas mientras empujas. Sin girar de lado, tu cadera no se puede mover lo suficiente.",
+        "Dejar hueco entre el codo y la rodilla. Su rodilla vuelve a subir y mantiene la montada.",
+        "Estirar los brazos hacia arriba en lugar de hacer el marco en la cadera. Tu brazo se convierte en su objetivo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si bloquea tu rodilla, ve al otro lado, o usa el [puente y giro](bridge-and-roll): el puente hace que se apoye o se levante, y ahí es cuando entra la rodilla. Si solo consigues media guardia, sigue siendo un buen resultado. Consigue un underhook y trabaja desde la [media guardia](half-guard)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El escape codo-rodilla es lo mismo que el escape de cadera?",
+      "a": "Es la versión del escape de cadera para la montada. También se le llama escape rodilla-codo o escape de camarón desde la montada."
+    },
+    {
+      "q": "Puente y giro o codo-rodilla: ¿cuál es mejor desde la montada?",
+      "a": "Funcionan juntos. El puente hace que se apoye o se levante, y eso abre el espacio que necesita el escape codo-rodilla. Aprende los dos y alterna entre ellos."
+    }
+  ],
+  "related": [
+    "mount",
+    "bridge-and-roll",
+    "shrimp-escape",
+    "half-guard"
+  ]
+}

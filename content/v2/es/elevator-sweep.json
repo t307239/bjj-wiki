@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Barrido elevador desde guardia mariposa: paso a paso",
+  "description": "El barrido elevador es el barrido básico desde la guardia mariposa: caes hacia un lado y levantas con tu gancho para que él gire.",
+  "h1": "Barrido elevador",
+  "lede": "El barrido elevador es el barrido básico desde la guardia mariposa: caes hacia un lado y levantas su pierna con tu gancho de mariposa, para que gire por encima de ti. Muchas academias lo llaman barrido de mariposa o barrido de gancho.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo desde la [guardia mariposa](butterfly-guard) cuando estés sentado cerca de él con los dos ganchos por dentro de sus muslos. Necesitas un [underhook](underhook) de un lado y control de su otro brazo en la manga o el codo."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Siéntate erguido con el pecho cerca del suyo. Consigue un underhook de un lado y sujeta su otro brazo por la manga o el codo.",
+        "Tira de él hacia delante para que su peso caiga sobre tus ganchos.",
+        "Cae hacia el lado del brazo que sujetas, sobre tu hombro, con el pecho pegado a él.",
+        "Mientras caes, levanta con el gancho del lado del underhook. Su pierna sube como un elevador y gira hacia el lado al que caíste.",
+        "Mantén el underhook, acompáñalo y sube arriba en control lateral o montada."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "No controlar el brazo del lado al que caes. Apoya esa mano en el tatami y frena el barrido.",
+        "Caer de espaldas. Cae sobre el costado y el hombro, o el gancho solo lo levanta recto hacia arriba.",
+        "Sentarte lejos de él. Sin contacto pecho con pecho, puede llevar la cadera atrás y tu gancho pierde su peso."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si abre una pierna para apoyarse del lado al que caes, deja tu gancho debajo de él y pasa a la [guardia X](x-guard) sobre esa pierna. Si se pone de pie para escapar del levantamiento, métete debajo de él hasta la guardia X de la misma forma."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El barrido elevador es lo mismo que el barrido de mariposa?",
+      "a": "Por lo general sí. Los nombres cambian de una academia a otra, pero la mayoría se refiere a este barrido: caer de lado y levantar con un gancho de mariposa."
+    },
+    {
+      "q": "¿El barrido elevador funciona en no-gi?",
+      "a": "Sí. Usa un underhook de un lado y un overhook o control de muñeca del otro en lugar del agarre de manga."
+    }
+  ],
+  "related": [
+    "butterfly-guard",
+    "x-guard",
+    "underhook",
+    "x-guard-sweep"
+  ]
+}

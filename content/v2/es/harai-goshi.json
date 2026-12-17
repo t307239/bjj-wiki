@@ -1,0 +1,59 @@
+{
+  "kind": "takedown",
+  "title": "Harai-goshi: la proyección de cadera con barrido para BJJ",
+  "description": "El harai-goshi es una proyección de cadera de judo: cargas a tu oponente sobre tu cadera y barres su muslo con tu pierna. Cómo hacerlo y terminar arriba.",
+  "h1": "Harai-goshi",
+  "lede": "El harai-goshi es una proyección de cadera de judo: cargas a tu oponente sobre tu cadera y barres su muslo con tu pierna. En BJJ es un buen derribo en gi cuando se inclina hacia delante o se dobla hacia ti.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Empieza con un agarre al cuello y otro a la manga del otro brazo. También puedes pasar el brazo por encima de su espalda si se dobla hacia delante.",
+        "Tira de la manga y levanta con la mano del cuello para que su peso pase hacia delante, sobre la pierna del lado de la manga que sujetas. Si da un paso adelante o te empuja, te resulta más fácil."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Tira de él hacia delante y hacia arriba con ambas manos para desequilibrarlo hacia su esquina delantera.",
+        "Cruza un paso por delante de él y pivota para quedar de espaldas a su pecho.",
+        "Lleva tu cadera bien pegada por delante de sus caderas, con tu pecho cerca del suyo.",
+        "Lanza hacia atrás la pierna del mismo lado que la mano del cuello contra la parte exterior de su muslo del lado de la manga, con la pierna recta.",
+        "Gira la cabeza y los hombros hacia la mano de la manga y sigue tirando de la manga mientras pasa por encima.",
+        "Sujeta la manga cuando caiga y acompáñalo al suelo hasta el control lateral."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Barrer antes de romper su equilibrio. Sin el tirón, simplemente se queda de pie sobre la pierna barrida.",
+        "Dejar espacio entre tu cadera y la suya. La proyección se convierte entonces en una patada floja a la pierna.",
+        "Soltar la manga. Puede apoyar esa mano y pierdes el control de dónde cae."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si echa la cadera atrás para bloquear, cambia a una proyección hacia atrás, como el [osoto-gari](osoto-gari). Si se dobla hacia delante y se queda pesado, entra más a fondo para un [o-goshi](hip-throw) sencillo en vez de barrer.",
+        "Si la proyección falla y quedas de rodillas, gírate enseguida para quedar de frente y que no pueda tomar tu espalda. Cuando caiga, asienta el [control lateral](side-control) antes de atacar."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre harai-goshi y uchi-mata?",
+      "a": "En el harai-goshi tu pierna barre la parte exterior de su muslo mientras tu cadera está delante de él. En el uchi-mata tu pierna levanta desde entre sus piernas, contra la parte interior de su muslo."
+    },
+    {
+      "q": "¿Se puede usar el harai-goshi en no-gi?",
+      "a": "Sí, pero es más difícil. Sin agarres de cuello y manga necesitas un overhook, un underhook o un agarre alrededor de la espalda para cargarlo sobre tu cadera."
+    }
+  ],
+  "related": [
+    "hip-throw",
+    "osoto-gari",
+    "bjj-takedowns-guide",
+    "ippon-seoi-nage"
+  ],
+  "video": "rxATDyLJDCQ"
+}

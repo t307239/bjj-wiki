@@ -1,0 +1,55 @@
+{
+  "kind": "escape",
+  "title": "Escape hitchhiker: cómo salir rodando de la llave de brazo",
+  "description": "El escape hitchhiker te saca de una llave de brazo girando el pulgar hacia fuera y rodando hacia ese lado, para quitar la presión del codo.",
+  "h1": "Escape hitchhiker",
+  "lede": "El escape hitchhiker te saca de una llave de brazo girando el pulgar hacia fuera y rodando hacia ese lado, para quitar la presión del codo. Caminas con los pies alrededor de su cabeza y subes arriba. Funciona cuando ataca el brazo desde la montada o el control lateral, y solo mientras tu codo sigue doblado.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Mantén el codo doblado y las manos cerca del cuerpo todo lo que puedas. Agarra tus propias manos o el cuello de tu gi para frenarlo. Quédate cerca de su cadera en lugar de alejarte, y da el tap si el brazo se estira y duele."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Cuando empiece a echarse hacia atrás, gira tu brazo atrapado para que el pulgar apunte hacia fuera, hacia su cabeza, como el pulgar de alguien que hace autostop.",
+        "Gira el cuerpo hacia el mismo lado, de costado, para que tu codo se doble hacia un lado y no por encima de su cadera.",
+        "Camina con los pies alrededor de su cabeza en pasos pequeños, manteniendo el brazo y el hombro pegados a él.",
+        "Ponte de rodillas mirando hacia sus piernas, cerca y pesado.",
+        "Lleva el codo de vuelta a tu cuerpo, libera el brazo y asiéntate en una posición de arriba."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empezar demasiado tarde. Con el brazo ya estirado, el escape es arriesgado para tu codo; da el tap.",
+        "Girar solo el brazo. Tu cuerpo tiene que seguir a tu pulgar alrededor de su cabeza, o el codo sigue en peligro.",
+        "Alejarte de él. El espacio le permite echarse atrás y finalizar; mantén tu hombro cerca de su cadera."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si te sigue y mantiene el brazo, vuelve a esconder el codo. Mantén tus agarres, dobla el brazo y pon tu peso sobre sus hombros para que no pueda echarse hacia atrás. Si terminas de rodillas y todavía sujeta el brazo, endereza la postura y mantén el codo pegado antes de liberarlo.",
+        "Aprende también el ataque desde el otro lado. La página de la [llave de brazo](armbar) muestra lo que necesita para finalizar, y eso te dice qué tienes que quitarle."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué se llama escape hitchhiker?",
+      "a": "Hitchhiker significa autostopista: tu pulgar apunta hacia fuera como el de alguien que pide que lo lleven. Te recuerda hacia dónde girar el brazo y hacia dónde rodar."
+    },
+    {
+      "q": "¿Es seguro practicarlo en drill?",
+      "a": "Practícalo despacio con un compañero que use poca presión. Da el tap pronto si el brazo se estira, y consulta a un médico si te duele el codo después del entrenamiento."
+    }
+  ],
+  "related": [
+    "armbar",
+    "mount",
+    "side-control"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "kind": "takedown",
+  "title": "Derribo a dos piernas en BJJ: guía paso a paso",
+  "description": "El derribo a dos piernas atrapa las dos piernas de tu oponente y lo lleva al tatami empujando. Cómo prepararlo y terminarlo, paso a paso.",
+  "h1": "Derribo a dos piernas",
+  "lede": "El derribo a dos piernas atrapa las dos piernas de tu oponente y lo lleva al tatami empujando. Es uno de los derribos de lucha más comunes y funciona tanto en gi como en no-gi.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Entra cuando tenga los pies paralelos y el peso arriba, por ejemplo justo después de dar un paso adelante, de buscar un agarre o de erguirse. En gi, primero suelta sus agarres o mueve su cabeza para no entrar contra brazos rígidos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Cambia de nivel: dobla las rodillas y baja la cadera, con la espalda recta y la cabeza arriba.",
+        "Da un paso profundo entre sus pies y apoya en el tatami la rodilla adelantada, cerca de él.",
+        "Pon la cabeza contra el costado de su cuerpo, con la oreja en sus costillas, y rodea con ambos brazos la parte de atrás de sus rodillas.",
+        "Adelanta el pie de atrás y sigue empujando hacia delante con las piernas.",
+        "Empuja con la cabeza y tira de sus rodillas hacia ti, girando en ángulo para que caiga de espaldas.",
+        "Cae con el pecho sobre él y pasa directamente al [control lateral](side-control) antes de que pueda cerrar la guardia."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Estirar los brazos sin bajar de nivel. Lo ve venir y hace sprawl.",
+        "Mirar al tatami con la cabeza baja. Dejas el cuello expuesto a una [guillotina](guillotine-choke).",
+        "Detenerte tras el primer empuje. Sigue moviendo los pies hasta que esté en el suelo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si hace [sprawl](sprawl) y saca la cadera hacia atrás, quédate con una pierna y cambia al [derribo a una pierna](single-leg-takedown). Si te aplasta contra el suelo, vuelve a ponerte de rodillas y trabaja para levantarte o recuperar la guardia en vez de quedarte tumbado."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos puntos vale un derribo en BJJ?",
+      "a": "Con las reglas de la IBJJF, un derribo vale 2 puntos cuando lo llevas al suelo y mantienes la posición de arriba durante tres segundos."
+    },
+    {
+      "q": "¿El derribo a dos piernas funciona en gi?",
+      "a": "Sí, pero los agarres del gi hacen más difícil llegar a las piernas. Suelta o evita primero sus agarres y entra cuando se mueva hacia ti."
+    }
+  ],
+  "related": [
+    "single-leg-takedown",
+    "sprawl",
+    "ankle-pick",
+    "side-control"
+  ],
+  "video": "Zdac3bXYo2U"
+}

@@ -1,0 +1,61 @@
+{
+  "kind": "escape",
+  "title": "Escape del headlock lateral en BJJ: paso a paso",
+  "description": "Para escapar de un headlock lateral en el suelo, gira hacia tu oponente, haz un marco contra su cuello y crea espacio con la cadera. Y libera la cabeza.",
+  "h1": "Escape del headlock lateral",
+  "lede": "Para escapar de un headlock lateral en el suelo, gira hacia tu oponente, haz un marco contra su cuello y crea espacio con la cadera. Este es el headlock desde el kesa-gatame, donde está sentado a tu lado con un brazo alrededor de tu cabeza y tu brazo cercano atrapado bajo su axila.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Gira de lado de cara a él y mantén la barbilla metida, para que el brazo alrededor de tu cabeza no pueda apretarte el cuello y la mandíbula. No te quedes de espaldas tirando de su brazo; eso gasta fuerza y te mantiene inmovilizado. Pon tu mano libre delante de su cuello para tener listo un marco."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Gira de lado hacia él, con las rodillas dobladas y los pies en el tatami.",
+        "Pon el antebrazo de tu brazo libre delante de su cuello o bajo su mandíbula como [marco](frame).",
+        "Empuja con el marco y haz [camarón](shrimp-escape) con la cadera alejándote de él para abrir espacio entre tu cadera y la suya.",
+        "Mete tu rodilla cercana en ese espacio y luego pasa tu pierna por encima de su cabeza.",
+        "Usa esa pierna para empujar su cabeza y su cuerpo hasta que tu cabeza quede libre.",
+        "Siéntate o ponte de rodillas y toma una posición de arriba, o recupera la guardia."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Quedarte de espaldas tirando del brazo que rodea tu cabeza. El apretón se vuelve más fuerte y te cansas rápido.",
+        "Empujar su cabeza con el brazo estirado. Puede atrapar ese brazo y hacerle una llave.",
+        "Esperar antes de moverte. Gira y haz el marco en cuanto entra el headlock, antes de que asiente su peso."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se queda cerca y pesado y no puedes hacer el marco, cambia al giro. Mete tu cadera bajo la suya, abraza su cintura con tu brazo libre, haz un puente alto contra él y hazlo girar por encima de tu cuerpo hacia tu otro lado. Es la misma idea que el [puente y giro](bridge-and-roll) desde la montada.",
+        "Si abre mucho las piernas para frenar el giro, vuelve al marco y al camarón. Cada escape hace más fácil el otro."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Un headlock lateral es lo mismo que el kesa-gatame?",
+      "a": "El kesa-gatame es la versión clásica: está sentado a tu lado, sujeta tu cabeza y atrapa tu brazo cercano. Otros headlocks laterales funcionan igual, así que sirven los mismos escapes."
+    },
+    {
+      "q": "¿Esto funciona contra la guillotina?",
+      "a": "No. La guillotina es una estrangulación de frente con su propia defensa. Mete la barbilla, protege el cuello y aprende esa defensa por separado."
+    },
+    {
+      "q": "¿Y si el headlock me hace daño en el cuello?",
+      "a": "Mete la barbilla y gira hacia él pronto. Si la presión en el cuello o la mandíbula se vuelve aguda, da el tap, y consulta a un médico si el dolor sigue después del entrenamiento."
+    }
+  ],
+  "related": [
+    "frame",
+    "shrimp-escape",
+    "bridge-and-roll",
+    "guillotine-choke"
+  ]
+}

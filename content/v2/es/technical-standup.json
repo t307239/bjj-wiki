@@ -1,0 +1,58 @@
+{
+  "kind": "escape",
+  "title": "Levantada técnica en BJJ: cómo levantarte con seguridad",
+  "description": "La levantada técnica es una forma de levantarte desde sentado sin dejar de protegerte. Paso a paso, errores comunes y cuándo usarla.",
+  "h1": "Levantada técnica",
+  "lede": "La levantada técnica es una forma de levantarte desde sentado sin dejar de protegerte, con una mano y un pie en el tatami y el otro brazo arriba para bloquear. Mantiene tu cabeza lejos de tu oponente y te deja en una postura equilibrada.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Levántate solo cuando haya algo de distancia entre ustedes. Si está lo bastante cerca para caer sobre ti, quédate abajo y usa los pies.",
+        "Siéntate sobre una cadera, mantén el antebrazo libre delante de la cara y mira su cadera en lugar de sus manos."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Siéntate sobre una cadera, apoya la mano de ese lado en el tatami detrás de ti y planta el pie contrario en el tatami cerca de la cadera.",
+        "Sube el antebrazo libre delante de la cara, o pon esa mano en su pierna para mantener la distancia.",
+        "Empuja con la mano apoyada y el pie plantado para despegar la cadera del tatami.",
+        "Pasa la pierna libre hacia atrás por debajo de ti, entre la mano apoyada y el pie plantado, y apóyala detrás de ti.",
+        "Sube a una postura con un pie adelantado y las manos arriba, y luego da un paso atrás para ganar distancia o acércate para agarrar."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Levantarte recto con las dos manos fuera del tatami. Tu cabeza va hacia delante, cerca de sus manos y sus rodillas.",
+        "Pasar la pierna por delante en lugar de hacia atrás por debajo de ti. Terminas cerca de él y sin equilibrio.",
+        "Levantarte cuando ya está cerca. Quédate en guardia hasta que tengas espacio."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si se lanza hacia ti mientras te levantas, siéntate otra vez en [guardia sentada](sitting-guard) y pon los pies en su cadera. Si agarra tu pierna, mantén la cadera atrás, o vuelve al suelo y usa un [escape de cadera](hip-escape) para crear espacio.",
+        "En defensa personal se enseña el mismo movimiento como [levantarse en base](bjj-fundamentals-guide)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La levantada técnica es lo mismo que levantarse en base?",
+      "a": "Sí. Es el mismo movimiento con otro nombre, y es una de las primeras cosas que se enseñan en muchos programas de defensa personal."
+    },
+    {
+      "q": "¿Cuándo debo usar la levantada técnica en BJJ?",
+      "a": "Cuando estás sentado y tu oponente está de pie a distancia, y quieres volver a ponerte de pie en lugar de jugar guardia. No la uses cuando está lo bastante cerca para caer sobre ti."
+    }
+  ],
+  "related": [
+    "bjj-fundamentals-guide",
+    "sitting-guard",
+    "granby-roll",
+    "hip-escape"
+  ],
+  "video": "WVmPijtk9sw"
+}

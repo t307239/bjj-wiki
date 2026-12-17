@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Barrido de tijera desde guardia cerrada: paso a paso",
+  "description": "El barrido de tijera es un barrido básico desde la guardia cerrada: una espinilla cruza su abdomen y la otra pierna corta su rodilla.",
+  "h1": "Barrido de tijera",
+  "lede": "El barrido de tijera es un barrido básico desde la guardia cerrada: una espinilla cruza su abdomen y la otra pierna corta su rodilla, y cae hacia el lado donde sujetas la manga. Es uno de los primeros barridos que aprende la mayoría.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo desde la [guardia cerrada](closed-guard) cuando está de rodillas con el peso atrás, o justo después de romper su postura cuando intenta volver a sentarse erguido."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Agarra la manga de uno de sus brazos. Con tu otra mano, agarra el cuello de su gi del mismo lado, bien arriba, pegado a su cuello.",
+        "Abre la guardia, haz un poco de camarón con la cadera y gira de lado, hacia el lado de la manga.",
+        "Pasa la espinilla de tu pierna de arriba por delante de su abdomen, y pon tu pierna de abajo plana en el tatami detrás de su rodilla del lado de la manga.",
+        "Tira de él hacia delante con los dos agarres para que su peso caiga sobre tu espinilla.",
+        "Corta con tu pierna de abajo hacia atrás contra su rodilla mientras pateas con la pierna de arriba. Cae hacia el lado de la manga, donde no puede apoyarse.",
+        "Acompáñalo y sube a la [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "No cargar su peso. Si se queda sentado atrás, el corte no tiene nada que mover.",
+        "Soltar la manga. Su mano libre se apoya en el tatami y frena el barrido.",
+        "Quedarte de espaldas. Gira de lado para que tus piernas puedan hacer la tijera."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si abre la base separando la rodilla del lado de la manga, vuelve a cerrar la guardia y espera a que se siente erguido, luego ve al [barrido de cadera](hip-bump-sweep). Si mantiene el peso atrás y no puedes cargarlo, primero rompe su postura y vuelve a intentarlo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos puntos vale un barrido?",
+      "a": "Según las reglas de la IBJJF, un barrido vale 2 puntos cuando empiezas desde la guardia, terminas arriba y mantienes la posición durante tres segundos."
+    },
+    {
+      "q": "¿El barrido de tijera funciona en no-gi?",
+      "a": "Sí. Sin cuello ni manga que agarrar, controla su muñeca del lado hacia el que barres y agarra detrás de su cuello con la otra mano."
+    }
+  ],
+  "related": [
+    "closed-guard",
+    "hip-bump-sweep",
+    "flower-sweep",
+    "mount"
+  ]
+}

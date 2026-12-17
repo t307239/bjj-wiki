@@ -1,0 +1,56 @@
+{
+  "kind": "escape",
+  "title": "Sprawl en BJJ: cómo frenar un derribo",
+  "description": "El sprawl es la defensa básica contra los derribos a las piernas: lanzas las piernas hacia atrás y dejas caer la cadera sobre tu oponente.",
+  "h1": "Sprawl",
+  "lede": "El sprawl es la defensa básica contra los derribos a las piernas: lanzas las piernas hacia atrás y dejas caer la cadera sobre tu oponente para que no pueda alcanzar ni levantar tus piernas. A menudo lleva directamente a un control frontal de cabeza.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Primero viene tu postura. Mantén la cadera atrás, las manos delante y las rodillas dobladas, para ver venir una entrada y reaccionar. Un sprawl que empieza desde una postura erguida y de frente suele llegar tarde."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Cuando entre, pon las manos en su cabeza o sus hombros y empújalo hacia abajo para que no llegue.",
+        "Lanza las dos piernas hacia atrás y abiertas, apoyándote en la parte delantera de los pies con la cadera baja.",
+        "Deja caer la cadera sobre sus hombros y la parte alta de su espalda para que tu peso lo clave al tatami.",
+        "Si todavía sujeta una pierna, mantén la cadera pesada y saca esa pierna de su agarre hacia atrás.",
+        "Rodea hacia su costado o su espalda, o mantén un [control frontal de cabeza](front-headlock) y ataca desde ahí."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Hacer el sprawl de rodillas. Tu cadera sube y puede empujar a través de ti para el [derribo a dos piernas](double-leg-takedown).",
+        "Mantener las piernas juntas. Las piernas juntas son fáciles de recoger; las piernas abiertas te dan equilibrio.",
+        "Quedarte quieto encima después del sprawl. Muévete a su costado o al control frontal de cabeza antes de que se vuelva a poner de pie."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si agarró un [derribo a una pierna](single-leg-takedown) antes de que tu cadera llegara atrás, mantén el peso bajo, empuja su cabeza hacia abajo y hacia fuera, y libera la pierna en lugar de saltar en el sitio. Desde un buen sprawl, su cabeza suele quedar bajo tu brazo, lo que prepara la [guillotina](guillotine-choke)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El sprawl sirve en BJJ o solo en la lucha libre?",
+      "a": "Sirve en los dos. En los combates que empiezan de pie, el sprawl frena los derribos a las piernas más comunes y a menudo te da la posición de arriba o un control frontal de cabeza."
+    },
+    {
+      "q": "¿Qué hago después de un sprawl?",
+      "a": "No te quedes quieto sobre su cabeza. Rodea hacia su costado o su espalda, o mantén el control frontal de cabeza y ataca la guillotina."
+    }
+  ],
+  "related": [
+    "front-headlock",
+    "double-leg-takedown",
+    "single-leg-takedown",
+    "guillotine-choke"
+  ],
+  "video": "22ZU_GCW6ik"
+}

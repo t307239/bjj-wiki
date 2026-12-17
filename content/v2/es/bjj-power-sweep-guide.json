@@ -1,0 +1,55 @@
+{
+  "kind": "sweep",
+  "title": "Barrido de potencia en BJJ: barrer con empuje de cadera",
+  "description": "Un barrido de potencia es un barrido desde la guardia en el que levantas o empujas a tu oponente con la cadera y las piernas, no con ángulos pequeños.",
+  "h1": "Barrido de potencia",
+  "lede": "Un barrido de potencia es un barrido desde la guardia en el que levantas o empujas a tu oponente con la cadera y las piernas, no con ángulos pequeños. El nombre se usa de forma amplia para varios barridos, y el [barrido de cadera](hip-bump-sweep) desde la guardia cerrada es un ejemplo común.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Los barridos de potencia funcionan cuando su peso viene hacia ti o su base es estrecha, por ejemplo cuando se inclina hacia delante en tu [guardia cerrada](closed-guard) o se sienta erguido con las manos en tu cadera. Primero consigue un agarre firme, en la manga, el cinturón o el pantalón, para que no pueda apoyar una mano cuando empujes."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Toma tus agarres y rompe su postura para que su peso quede sobre ti.",
+        "Gira de lado o siéntate para crear un ángulo, con la cadera cerca de él.",
+        "Apoya los pies o una mano en el tatami para tener desde dónde empujar.",
+        "Empuja la cadera hacia delante y hacia arriba contra él, todo de una vez. La potencia sale de la cadera y las piernas, no de los brazos.",
+        "Mantén el agarre que le impide apoyarse y acompáñalo hasta la [montada](mount) o el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Quedarte a medias. Un empuje de cadera sin compromiso le da tiempo para recuperar la base.",
+        "Empujar recto hacia atrás en lugar de hacia delante y hacia arriba. Terminas de espaldas y te puede apilar.",
+        "Usar solo la fuerza de los brazos. Los brazos sostienen los agarres; la cadera mueve el peso."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si apoya una mano para frenar el giro, el [barrido de cadera](hip-bump-sweep) se convierte en una [kimura](kimura) sobre ese brazo. Si mantiene el peso atrás y no viene hacia ti, abre la guardia y usa barridos con las piernas, como el [barrido de tijera](scissor-sweep) o los levantamientos desde la [guardia mariposa](butterfly-guard)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El barrido de potencia es una técnica concreta?",
+      "a": "No. Cada academia usa el nombre para barridos distintos. Lo que tienen en común es un empuje fuerte de cadera y compromiso total, en lugar de un desequilibrio lento."
+    },
+    {
+      "q": "¿Cómo evito que me apilen durante un barrido de potencia?",
+      "a": "Mantén la cadera baja y cerca de él, empuja hacia delante y hacia arriba en lugar de hacia atrás, y usa tus agarres para mantener su postura abajo."
+    }
+  ],
+  "related": [
+    "hip-bump-sweep",
+    "closed-guard",
+    "scissor-sweep",
+    "butterfly-guard"
+  ]
+}

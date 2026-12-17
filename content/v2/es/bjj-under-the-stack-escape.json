@@ -1,0 +1,56 @@
+{
+  "kind": "escape",
+  "title": "Escapar cuando te apilan en BJJ: recupera tu guardia",
+  "description": "Cuando un pasador te apila, dobla tus piernas hacia tu cara y pone su peso sobre tus hombros y tu cuello. Cómo girar y recuperar la guardia.",
+  "h1": "Escapar cuando te apilan",
+  "lede": "Cuando un pasador te apila, dobla tus piernas hacia tu cara y pone su peso sobre tus hombros y tu cuello. Primero quita el peso de tu cuello, luego gira hacia un lado y vuelve a poner las rodillas delante. Esto funciona desde la guardia cerrada, la guardia abierta y la media guardia.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Mete la barbilla y gira un poco la cabeza y la cadera hacia un lado, para que el peso caiga sobre un hombro y no directamente sobre el cuello. Pon las manos o los antebrazos en su cadera para aguantar parte del peso. Si tu cuello está muy doblado y no puedes girar, da el tap."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Mete la barbilla y gira sobre un hombro para no quedar justo debajo de su peso.",
+        "Haz un [marco](frame) en su cadera con las manos o los antebrazos para que no siga avanzando.",
+        "Haz un [escape de cadera](hip-escape) para crear un ángulo, de modo que su peso pase a tu lado en lugar de caer sobre ti.",
+        "Cuando se abra espacio, vuelve a meter las rodillas entre tú y él.",
+        "Pon los pies en su cadera o una espinilla cruzada sobre su cuerpo y rehaz tu guardia."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Empujar recto hacia arriba contra su peso. En esa línea es donde tiene más fuerza; gira hacia un lado.",
+        "Mantener la cabeza recta debajo de él. Entonces todo el peso cae sobre tu cuello.",
+        "Abrir los brazos. Te los inmoviliza y rodea tus piernas hasta el [control lateral](side-control)."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si sigue empujando y no puedes ponerte de frente, rueda hacia atrás sobre un hombro, nunca sobre la cabeza, y sube a [tortuga](turtle-position) o de rodillas. El [granby roll](granby-roll) usa el mismo rodamiento sobre el hombro.",
+        "Si te apila mientras atacas un [triángulo](triangle-choke) desde la guardia cerrada, sal en ángulo en lugar de aguantar la posición bajo mucha presión. Conocer el [pase apilando](stack-pass) desde arriba te ayuda a ver su siguiente paso."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué me duele el cuello cuando me apilan?",
+      "a": "Con la cabeza recta, tu peso y el suyo caen sobre tu cuello. Mete la barbilla y gira sobre un hombro pronto. Da el tap si duele, y consulta a un médico si el dolor de cuello sigue después del entrenamiento."
+    },
+    {
+      "q": "¿Cómo evito que me apilen?",
+      "a": "Mantén los pies en su cadera o las rodillas delante de su pecho, para que no pueda meterse bajo tus piernas y levantar tu cadera. Una buena [retención de guardia](guard-retention) frena el apilamiento antes de que empiece."
+    }
+  ],
+  "related": [
+    "stack-pass",
+    "guard-retention",
+    "granby-roll",
+    "hip-escape"
+  ]
+}

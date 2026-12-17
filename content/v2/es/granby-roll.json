@@ -1,0 +1,58 @@
+{
+  "kind": "escape",
+  "title": "Granby roll: rodar sobre el hombro para recuperar la guardia",
+  "description": "El granby roll es un rodamiento sobre el hombro que te da la vuelta para que vuelvas a quedar de frente a tu oponente. Cómo hacerlo con seguridad.",
+  "h1": "Granby roll",
+  "lede": "El granby roll es un rodamiento sobre el hombro que te da la vuelta para que vuelvas a quedar de frente a tu oponente, con las piernas entre ustedes. Se usa sobre todo para recuperar la guardia desde la tortuga o cuando alguien está a punto de pasar.",
+  "sections": [
+    {
+      "role": "first",
+      "paras": [
+        "Antes de rodar, protege el cuello. Mantén la barbilla metida y los codos cerca de las rodillas para que no pueda alcanzar una estrangulación o un brazo mientras te mueves.",
+        "El rodamiento va sobre el hombro y la parte alta de la espalda, nunca recto por encima de la cabeza."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Desde la tortuga o de lado, acerca los pies para que la cadera quede alta.",
+        "Mete la barbilla y apoya la parte alta de un hombro en el tatami, mirando por debajo de tu propio cuerpo.",
+        "Empuja con los pies y rueda en diagonal sobre ese hombro, con las rodillas pegadas al pecho.",
+        "Cuando caigas de espaldas, lleva las piernas hacia tu oponente y pon los pies o las rodillas en su cadera.",
+        "Haz marcos con las manos y vuelve a asentarte en la guardia."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Rodar por encima de la cabeza. Eso carga el cuello; rueda sobre el hombro y practícalo despacio antes de usarlo en sparring.",
+        "Abrir las rodillas y los codos durante el rodamiento, lo que le da espacio para tomar la espalda.",
+        "Rodar demasiado tarde, cuando su pecho ya está sobre ti. Rueda mientras todavía se mueve a tu alrededor."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si sigue el rodamiento y se queda arriba, mantén los marcos y usa [escapes de cadera](hip-escape) para rehacer la guardia, o vuelve a la [tortuga](turtle-position) y protege el cuello.",
+        "Si da un paso atrás y te deja espacio, levántate con una [levantada técnica](technical-standup). El rodamiento es una parte de la [retención de guardia](guard-retention), no todo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El granby roll es seguro para el cuello?",
+      "a": "Lo es cuando ruedas sobre el hombro y mantienes la barbilla metida. Rodar recto por encima de la cabeza pone peso sobre el cuello. Apréndelo como ejercicio en solitario antes de usarlo contra un compañero."
+    },
+    {
+      "q": "¿Cuándo debo usar el granby roll?",
+      "a": "Cuando estás en tortuga o aplastado de lado y tu oponente se mueve a tu alrededor para pasar o tomar la espalda. Funciona mejor temprano, antes de que su peso se asiente sobre ti."
+    }
+  ],
+  "related": [
+    "turtle-position",
+    "guard-retention",
+    "hip-escape",
+    "technical-standup"
+  ],
+  "video": "exkwjkM0P7U"
+}

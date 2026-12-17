@@ -1,0 +1,56 @@
+{
+  "kind": "sweep",
+  "title": "Barrido de flor desde guardia cerrada: guía paso a paso",
+  "description": "El barrido de flor es un barrido desde la guardia cerrada: atrapas uno de sus brazos, sujetas su pierna contraria y balanceas tu pierna hacia arriba.",
+  "h1": "Barrido de flor",
+  "lede": "El barrido de flor es un barrido desde la guardia cerrada: atrapas uno de sus brazos, sujetas su pierna contraria y balanceas tu pierna hacia arriba para hacerlo girar hacia el lado atrapado. Muchas academias llaman a este mismo barrido barrido de péndulo.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Úsalo desde la [guardia cerrada](closed-guard) cuando su postura está rota o su peso va hacia delante. Combina bien con la [llave de brazo](armbar): cuando defiende el brazo inclinándose hacia ti, el barrido suele estar ahí."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Controla uno de sus brazos por la manga o la muñeca y mantenlo pegado a tu cuerpo, para que no pueda apoyarlo.",
+        "Pasa tu otro brazo por debajo de su pierna contraria y sujétala por la rodilla o el pantalón.",
+        "Abre la guardia y mueve un poco la cadera hacia la pierna que sujetas, para conseguir un ángulo.",
+        "Balancea la pierna de ese lado bien alto por encima de su espalda, como un péndulo. Al mismo tiempo, corta con tu otra pierna contra su rodilla del lado del brazo atrapado.",
+        "Levanta la pierna que sujetas. Gira hacia el brazo que atrapaste. Acompáñalo y sube a la [montada](mount)."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Soltar el brazo atrapado. Apoya esa mano en el tatami y frena el giro.",
+        "Balancear la pierna baja o con la rodilla doblada. Un balanceo alto y largo le da la potencia al barrido.",
+        "Quedarte de frente debajo de él. Sin el ángulo, pesa demasiado para levantarlo."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si abre la base con su pierna libre, mantén el brazo y ve a la llave de brazo sobre ese brazo, o cierra la guardia y vuelve a prepararlo. Si se queda pesado y se sienta atrás, cambia al barrido de tijera mientras su peso está atrás."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El barrido de flor es lo mismo que el barrido de péndulo?",
+      "a": "Sí. En la mayoría de las academias los dos nombres se refieren al mismo barrido desde la guardia cerrada: atrapar un brazo, sujetar la pierna contraria y balancear una pierna para hacerlo girar. Mira la página del [barrido de péndulo](pendulum-sweep) para otra explicación."
+    },
+    {
+      "q": "¿Cuántos puntos vale el barrido de flor?",
+      "a": "Según las reglas de la IBJJF, un barrido vale 2 puntos cuando terminas arriba y mantienes la posición durante tres segundos."
+    }
+  ],
+  "related": [
+    "pendulum-sweep",
+    "closed-guard",
+    "scissor-sweep",
+    "armbar"
+  ],
+  "video": "RYq3p88IcE8"
+}

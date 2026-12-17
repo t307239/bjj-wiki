@@ -1,0 +1,59 @@
+{
+  "kind": "takedown",
+  "title": "Ippon-seoi-nage: proyección por el hombro a un brazo",
+  "description": "El ippon-seoi-nage es una proyección de judo: atrapas un brazo de tu oponente con el codo y lo proyectas por encima del hombro. Cómo funciona en BJJ.",
+  "h1": "Ippon-seoi-nage",
+  "lede": "El ippon-seoi-nage es una proyección de judo: atrapas un brazo de tu oponente con el codo y lo proyectas por encima del hombro. Funciona bien cuando te empuja o da un paso adelante, pero un intento fallido puede regalar tu espalda.",
+  "sections": [
+    {
+      "role": "entry",
+      "paras": [
+        "Agarra su manga con una mano. La otra mano queda libre o sujeta la solapa sin apretar, lista para entrar por debajo de su brazo.",
+        "El mejor momento es cuando da un paso hacia ti o te empuja. Su peso ya va hacia delante, así que solo tienes que sumarte a ese movimiento."
+      ]
+    },
+    {
+      "role": "steps",
+      "items": [
+        "Tira de la manga hacia delante y hacia arriba para llevar su peso a las puntas de los pies.",
+        "Entra y pivota para quedar con la espalda contra su pecho y los pies por dentro de los suyos.",
+        "Mete tu brazo libre bajo la axila del brazo del que tiras y atrapa la parte alta de su brazo en el pliegue de tu codo.",
+        "Dobla las rodillas para que tu cadera quede más baja que la suya y mantente pegado a él.",
+        "Estira las piernas, inclínate hacia delante y sigue tirando de la manga para que ruede por encima de tu hombro.",
+        "No sueltes el brazo cuando caiga y quédate arriba en control lateral."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Girar con la cadera más alta que la suya. No puedes levantarlo y cae sobre tu espalda.",
+        "Controlar el brazo sin firmeza. Si su brazo se escapa de tu codo, puede rodearte y la proyección se detiene.",
+        "Quedarte de rodillas después de una proyección fallida. Puede meter los ganchos y tomar tu espalda."
+      ]
+    },
+    {
+      "role": "next",
+      "paras": [
+        "Si echa la cadera atrás para bloquear, cambia de dirección y ataca sus piernas por detrás con [osoto-gari](osoto-gari). Si mantiene los dos brazos doblados y pegados, usa el [morote-seoi-nage](morote-seoi-nage) con un agarre a la solapa.",
+        "Si la proyección falla, levántate y ponte de frente enseguida. Si caes de rodillas, mantén los codos pegados para que no pueda llegar a tu [espalda](back-mount)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre ippon-seoi-nage y morote-seoi-nage?",
+      "a": "En el ippon-seoi-nage enganchas tu brazo bajo su axila y atrapas la parte alta de su brazo. En el morote-seoi-nage mantienes las dos manos en el gi, una en la manga y otra en la solapa, y metes ese codo bajo su axila."
+    },
+    {
+      "q": "¿Es arriesgado el ippon-seoi-nage en BJJ?",
+      "a": "Puede serlo. Le das la espalda, así que si la proyección no se completa, puede tomar tu espalda. Practícalo primero con un compañero y termina arriba, no de rodillas."
+    }
+  ],
+  "related": [
+    "morote-seoi-nage",
+    "harai-goshi",
+    "hip-throw",
+    "osoto-gari"
+  ],
+  "video": "ey3VCTdxBYU"
+}

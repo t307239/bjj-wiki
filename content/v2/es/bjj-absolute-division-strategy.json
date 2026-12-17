@@ -1,0 +1,47 @@
+{
+  "kind": "idea",
+  "title": "División absoluta en BJJ: cómo competir sin límite de peso",
+  "description": "La división absoluta está abierta a todos los pesos: puede tocarte alguien mucho más grande o pequeño. Cómo planear agarres, guardia, ritmo y energía.",
+  "h1": "Estrategia para la división absoluta",
+  "lede": "La división absoluta está abierta a todos los pesos, así que puedes enfrentarte a alguien mucho más grande o más pequeño. El tamaño cambia lo que funciona, por eso el plan importa más que en tu propia categoría de peso. El objetivo es quedarte en posiciones donde el peso te ayude, o al menos no te perjudique.",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "Revisa primero las reglas del evento. Quién puede inscribirse en el absoluto y cuándo se disputa cambia de un evento a otro.",
+        "Si eres más pequeño, evita quedar de espaldas en el suelo bajo un oponente más pesado. Mantén tus marcos, sigue moviéndote y trabaja desde ángulos.",
+        "Si eres más grande, baja el ritmo del combate. Cierra el espacio, usa una presión constante y evita los scrambles locos con un oponente más rápido.",
+        "Gana la lucha de agarres antes de comprometerte. Un mal agarre contra alguien más grande es difícil de romper después.",
+        "Ahorra energía. El absoluto suele venir después de tus combates de categoría."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Decide antes del evento cómo quieres empezar cada combate. A un competidor más pequeño a menudo le va mejor tirar a una guardia en la que confíe, como la [mariposa](butterfly-guard) o la guardia abierta, que luchar por un derribo contra alguien más pesado. A un competidor más grande a menudo le va mejor tomar la posición de arriba y pasar con presión.",
+        "Desde abajo, la [retención de guardia](guard-retention) es el trabajo principal. Mantén las rodillas entre tú y él, usa [marcos](frame) en la cadera y los hombros, y haz el escape de cadera antes de que asiente su peso. Desde arriba contra alguien más pequeño, mantente pegado y no le des espacio para escaparse por detrás o levantarse con una pierna.",
+        "Entre combates, come un poco, bebe agua y mantén el cuerpo caliente. Mantén tu juego sencillo y usa las técnicas en las que más confías."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Intentar igualar la fuerza de un oponente mucho más grande en vez de usar ángulos y timing.",
+        "Forzar un plan que no encaja con quien tienes delante. Ajústalo después del primer intercambio.",
+        "Agotarte en el primer combate y no tener nada para el siguiente."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Un competidor ligero debería inscribirse en el absoluto?",
+      "a": "Puede ser una buena prueba y una buena experiencia. Entra con un plan claro, una guardia sólida y dispuesto a dar el tap pronto si te atrapan. Tu seguridad importa más que el resultado."
+    }
+  ],
+  "related": [
+    "bjj-competition-guide",
+    "ibjjf-rules",
+    "guard-retention",
+    "frame"
+  ]
+}

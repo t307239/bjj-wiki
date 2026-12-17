@@ -1,0 +1,50 @@
+{
+  "kind": "idea",
+  "title": "Reglas ADCC: cómo se puntúa el submission grappling",
+  "description": "Las reglas ADCC premian las finalizaciones por encima de mantener posiciones. Es no-gi, se permiten muchas llaves de pierna y se castiga la pasividad.",
+  "h1": "Reglas ADCC",
+  "lede": "Las reglas ADCC premian las finalizaciones por encima de mantener posiciones. Los combates son en no-gi, y un tap termina el combate en cualquier momento. Hay puntos, pero pesan menos que en los combates [IBJJF](ibjjf-rules).",
+  "sections": [
+    {
+      "role": "points",
+      "items": [
+        "En las reglas principales de ADCC, los puntos no cuentan en la primera mitad del combate.",
+        "Los [heel hooks](heel-hook) y el reaping de rodilla están permitidos en el evento principal.",
+        "Sentarse en guardia (pull guard) y el juego pasivo se penalizan.",
+        "Los valores de los puntos son distintos de los de la IBJJF, así que lee el reglamento del evento en el que te inscribas."
+      ]
+    },
+    {
+      "role": "how",
+      "paras": [
+        "Planea atacar desde el principio. Sin puntos al inicio, mantener una posición solo sirve si lleva a una finalización.",
+        "Entrena la defensa de llaves de pierna además de los ataques. Muchos combates pasan a enredos de piernas, y tienes que saber cuándo dar el tap o girar para salir.",
+        "Quédate de pie y lucha en vez de sentarte en guardia. Hacerlo te puede costar, mientras que un derribo prepara tus ataques."
+      ]
+    },
+    {
+      "role": "mistakes",
+      "items": [
+        "Esperar a que empiece el periodo de puntos para ponerte a trabajar. La pasividad al inicio puede traer penalizaciones.",
+        "Ignorar la defensa del heel hook. Lesiona muy rápido, así que en el entrenamiento da el tap pronto y suelta despacio.",
+        "Dar por hecho que todos los eventos usan las mismas reglas. Los trials y los eventos locales tipo ADCC pueden variar según la división."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿En qué se diferencia ADCC de los eventos solo de finalización?",
+      "a": "ADCC sigue usando puntos y penalizaciones para decidir los combates que terminan sin tap. Los eventos solo de finalización no tienen puntos y a menudo usan rondas de tiempo extra desde posiciones fijas."
+    },
+    {
+      "q": "¿Se usa el gi en ADCC?",
+      "a": "No. ADCC es un formato no-gi, así que los agarres son al cuerpo, la cabeza y las extremidades."
+    }
+  ],
+  "related": [
+    "ibjjf-rules",
+    "bjj-ibjjf-scoring-guide",
+    "heel-hook",
+    "bjj-competition-guide"
+  ]
+}
