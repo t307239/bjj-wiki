@@ -56,10 +56,14 @@ PER_PAGE_GENERATED_MARKERS = {
 LOCALE_EXEMPT_MARKERS = {
     "z262-redirect",  # fix_index_404_redirects.py: EN 向け redirect stub のみ (ja/pt は不要)
     "z243-sim-optout",  # normalize_layout.py: EN の局面ページだけ帯・追従ボタンを外した目印
+    "z243-float-optout",  # content_v2/build_v2.py: 技のページ（技マップのある言語）だけ追従ボタンを外した目印
 }
 # z243-sim-optout があるページは、帯（bottom）と追従ボタン（float）を意図して外している。
 # 数の比較では「あるもの」として数え、目印も帯も無いページ（入れ忘れ）だけを差として出す。
 SIM_OPTOUT_COVERS = ("z243-bottom-cta", "z243-float-cta")
+# z243-float-optout があるページ（技のページ。案内を「復習に入れる」と下の帯だけにした）は、
+# 追従ボタンを意図して外している。数の比較では「あるもの」として数える。
+FLOAT_OPTOUT_COVERS = ("z243-float-cta",)
 # 検索に出さないページ（noindex。転送ページや古い重複）は数えない。
 # Why: 絞り込みで検索に出すページが減ると、noindex の古いページ数件の差だけで 1% を超えてしまう。
 #      帯や追従ボタンの入れ忘れが問題になるのは検索から来る人が見るページだけ。
@@ -85,10 +89,13 @@ def count_markers_per_lang() -> dict[str, dict[str, int]]:
             found = {m.group(1) for m in MARKER_RE.finditer(c)}
             for m in MARKER_RE.finditer(c):
                 out[lang][m.group(1)] += 1
+            covered = set()
             if "z243-sim-optout" in found:
-                for mk in SIM_OPTOUT_COVERS:
-                    if mk not in found:
-                        out[lang][mk] += 1
+                covered.update(SIM_OPTOUT_COVERS)
+            if "z243-float-optout" in found:
+                covered.update(FLOAT_OPTOUT_COVERS)
+            for mk in covered - found:
+                out[lang][mk] += 1
     return out
 
 

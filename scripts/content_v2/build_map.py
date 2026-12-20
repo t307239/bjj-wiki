@@ -33,8 +33,36 @@ ASSETS = REPO / "assets" / SLUG
 SITE = "https://wiki.bjj-app.net"
 # 技マップの「技」にあたるページの種類（ポジションや考え方のページは対応させない）
 TECH_KINDS = {"submission", "pass", "sweep", "escape", "takedown"}
-# 技マップに同じ技がないときの「どこから」の初期値（本人があとで選び直せる）
+# 技マップに同じ技がなく、ページからも決められないときの「どこから」の初期値（本人があとで選び直せる）
 KIND_FROM = {"submission": "cg.b", "sweep": "cg.b", "pass": "og.t", "escape": "sc.b", "takedown": "stand.a"}
+# Wiki のポジションのページ → 技マップのポジション。技のページの related に最初に出るポジションを
+# 「どこから」にする。Why: 腕十字のページはマウントからの説明なのに、種類ごとの決め打ちだと
+# クローズドガードが出て、読んだ直後に違う形が出ると信用を落とすため（Fable 12/21）。
+# 技マップにない形（X ガード・50/50 など）は載せず、名前の一致か KIND_FROM に任せる。
+POS_PAGE = {
+    "closed-guard": "cg", "rubber-guard": "cg",
+    "open-guard": "og", "sitting-guard": "og",
+    "half-guard": "hg", "deep-half-guard": "hg", "quarter-guard": "hg", "lockdown": "hg", "z-guard": "hg",
+    "butterfly-guard": "bf", "de-la-riva-guard": "dlr", "reverse-de-la-riva": "dlr",
+    "spider-guard": "sp", "lasso-guard": "sp", "bjj-k-guard-guide": "kg",
+    "side-control": "sc", "knee-on-belly": "kob", "mount": "m", "s-mount": "m", "modified-mount": "m",
+    "north-south": "ns", "back-mount": "bk", "body-triangle": "bk", "seat-belt-control": "bk",
+    "turtle-position": "tu", "front-headlock": "tu",
+}
+# ポジションの型ごとに、技の種類からどちら側の技かを決める。ガードでは極め・スイープ・
+# エスケープ（ガードを保つ）は下、パスは上。押さえ込み・背中・亀では極めは上、エスケープは下。
+GUARDS = {"cg", "og", "hg", "bf", "dlr", "sp", "kg", "slx"}
+SIDE_GUARD = {"submission": "b", "sweep": "b", "pass": "t", "escape": "b"}
+SIDE_TOP = {"submission": "t", "escape": "b"}
+# パスとスイープの related には行き着く先（サイド・バックなど）も並ぶので、始まりになるガードだけを見る。
+# 投げは立ちから始まるので、ページのポジション（投げたあとの形）は使わない。
+FROM_GUARD_ONLY = {"pass", "sweep"}
+# related では決まらない技だけ、ページの説明に合わせて決める（足関節は足の絡みから、
+# バックテイクは亀から、スプロールは立ちで受ける形）
+FROM_OVERRIDE = {
+    "inside-heel-hook": "ag.t", "outside-heel-hook": "ag.t", "toe-hold": "ag.t", "knee-bar": "ag.t",
+    "estima-lock": "ag.t", "backtake": "tu.t", "sprawl": "stand.a",
+}
 
 TEXT = {
     "en": {
@@ -47,7 +75,7 @@ TEXT = {
         "search": "Search techniques or positions", "gi": ("Gi and no-gi", "Gi", "No-gi"), "giLabel": "Gi or no-gi",
         "onlyMine": "Only my map", "toMap": "See all techniques and the flow map →", "see3d": "See it in 3D",
         "export": "Export my notes", "copy": "Copy", "import": "Import notes", "importGo": "Import",
-        "how": ("How it works", ("After class, write down the technique and its key points in your own words.", "A day later, the map asks you to recall it before it shows your notes. The gaps then grow to 3, 6, 14, 30 and 60 days.", "Open any position to see its techniques from top and bottom, with the counter to each one.", "Your notes stay in this browser. Export them to move to another phone or computer.")),
+        "how": ("How it works", ("After class, write down the technique and its key points in your own words.", "You recall it once the same day and again a day later, before the map shows your notes. The gaps then grow to 3, 6, 14, 30 and 60 days.", "Open any position to see its techniques from top and bottom, with the counter to each one.", "Your notes stay in this browser. Export them to move to another phone or computer.")),
         "close": "Close", "noscript": "This map needs JavaScript. Turn it on in your browser settings to use it.",
         "canvas": "3D view of positions and how techniques connect", "exported": "Exported notes",
     },
@@ -61,7 +89,7 @@ TEXT = {
         "search": "技やポジションを探す", "gi": ("道着あり・ノーギ両方", "道着あり", "ノーギ"), "giLabel": "道着の有無",
         "onlyMine": "自分の地図だけ", "toMap": "技の一覧と流れ図を見る →", "see3d": "立体で見る",
         "export": "記録を書き出す", "copy": "コピー", "import": "記録を読み込む", "importGo": "読み込む",
-        "how": ("使い方", ("授業のあと、習った技と大事な点を自分の言葉で書きます。", "翌日、メモを見る前にまず思い出します。そのあとは 3日、6日、14日、30日、60日と間をあけていきます。", "ポジションを開くと、上と下の両方から使える技と、それぞれへの返しが見られます。", "記録はこのブラウザに残ります。別のスマホやパソコンに移すときは書き出してください。")),
+        "how": ("使い方", ("授業のあと、習った技と大事な点を自分の言葉で書きます。", "書いた日に一度、翌日にもう一度、メモを見る前に思い出します。そのあとは3日、6日、14日、30日、60日と間をあけていきます。", "ポジションを開くと、上と下の両方から使える技と、それぞれへの返しが見られます。", "記録はこのブラウザに残ります。別のスマホやパソコンに移すときは書き出してください。")),
         "close": "閉じる", "noscript": "技マップを使うには、ブラウザの設定で JavaScript をオンにしてください。",
         "canvas": "ポジションと技のつながりを立体で表した図", "exported": "書き出した記録",
     },
@@ -76,7 +104,7 @@ TEXT = {
         "giLabel": "Com ou sem kimono",
         "onlyMine": "Só o meu mapa", "toMap": "Ver todas as técnicas e o mapa →", "see3d": "Ver em 3D",
         "export": "Exportar anotações", "copy": "Copiar", "import": "Importar anotações", "importGo": "Importar",
-        "how": ("Como funciona", ("Depois da aula, anote a técnica e os detalhes principais com as suas palavras.", "No dia seguinte, o mapa pede que você relembre antes de mostrar a anotação. Depois o intervalo cresce para 3, 6, 14, 30 e 60 dias.", "Abra uma posição para ver as técnicas por cima e por baixo, com a resposta para cada uma.", "Suas anotações ficam neste navegador. Exporte para levar a outro celular ou computador.")),
+        "how": ("Como funciona", ("Depois da aula, anote a técnica e os detalhes principais com as suas palavras.", "Você relembra no mesmo dia e de novo no dia seguinte, antes de o mapa mostrar a anotação. Depois o intervalo cresce para 3, 6, 14, 30 e 60 dias.", "Abra uma posição para ver as técnicas por cima e por baixo, com a resposta para cada uma.", "Suas anotações ficam neste navegador. Exporte para levar a outro celular ou computador.")),
         "close": "Fechar", "noscript": "Este mapa precisa de JavaScript. Ative-o nas configurações do navegador.",
         "canvas": "Visão em 3D das posições e de como as técnicas se ligam", "exported": "Anotações exportadas",
     },
@@ -109,10 +137,37 @@ def map_techs() -> list[tuple[str, str, str]]:
     return out
 
 
+def page_from(en: dict) -> str | None:
+    """技のページの related で最初に出るポジションと技の種類から「ポジション.側」を決める"""
+    if en["kind"] == "takedown":
+        return None
+    for slug in en.get("related", []):
+        pos = POS_PAGE.get(slug)
+        if not pos or (en["kind"] in FROM_GUARD_ONLY and pos not in GUARDS):
+            continue
+        side = (SIDE_GUARD if pos in GUARDS else SIDE_TOP).get(en["kind"])
+        return f"{pos}.{side}" if side else None
+    return None
+
+
+def default_from(en: dict, hits: list[tuple[str, str]], known: set[str]) -> str:
+    """「どこから」の初期値。順に：ページのポジションと同じ所にある同名の技／ページのポジション
+    （技マップにその側の技があるときだけ）／同名の技の最初／種類ごとの決め打ち"""
+    want = page_from(en)
+    if want:
+        same = [ps for ps, _ in hits if ps.split(".")[0] == want.split(".")[0]]
+        if same:
+            return same[0]
+        if want in known:
+            return want
+    return hits[0][0] if hits else KIND_FROM[en["kind"]]
+
+
 def wiki_table(lang: str) -> dict:
     """Wiki の技のページと技マップの技の対応。pages は ?add=slug で使う名前と出だし、
     byKey は技マップの技（b:ポジション.側.日本語名）から Wiki のページを引く"""
     techs = map_techs()
+    known = {ps for ps, _, _ in techs}
     by_norm: dict[str, list[tuple[str, str]]] = {}
     for ps, ja, en in techs:
         by_norm.setdefault(norm(en), []).append((ps, ja))
@@ -126,7 +181,7 @@ def wiki_table(lang: str) -> dict:
             continue
         h1 = json.loads(lp.read_text(encoding="utf-8"))["h1"]
         hits = by_norm.get(norm(en["h1"]), [])
-        pages[fp.stem] = {"n": h1, "f": hits[0][0] if hits else KIND_FROM[en["kind"]]}
+        pages[fp.stem] = {"n": h1, "f": FROM_OVERRIDE.get(fp.stem) or default_from(en, hits, known)}
         for ps, ja in hits:
             by_key[f"b:{ps}.{ja}"] = fp.stem
     return {"pages": pages, "byKey": by_key}

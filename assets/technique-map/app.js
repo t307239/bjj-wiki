@@ -496,7 +496,8 @@ function grade(g){
   /* 出てこなかった技は、この回の最後にもう一度出す（すぐ覚え直す） */
   if(g==='again'&&!RV.re.has(key)){RV.re.add(key);RV.q.push(key)}
   RV.i++;RV.show=false;renderRv();
-  if(RV.i>=RV.q.length)ga('review_done',{count:RV.q.length});
+  recallCheck();
+  if(RV.i>=RV.q.length)ga('review_done',Object.assign({count:RV.q.length},daysParam()));
   const b=$('rvShow')||document.querySelector('[data-rvclose]')||$('rvClose');if(b)b.focus();
 }
 function setHash(h){if(decodeURIComponent(location.hash.slice(1))!==h){skipHash=true;try{location.hash=h}catch(_){skipHash=false}}}
@@ -612,7 +613,9 @@ function importText(text){
 }
 /* 書いたあと：消されにくい保存を頼む（ブラウザが認めた場合だけ効く） */
 function afterSave(){
-  if(!flag('bjjmap.first')){setFlag('bjjmap.first',today());ga('first_save')}
+  if(!flag('bjjmap.first')){setFlag('bjjmap.first',today());ga('first_save',{first:today()})}
+  /* 書いたあとにホーム画面へ追加すると、そちらは空で始まる。「書き始める前に」の案内は役目を終えたので隠す */
+  $('a2hs').hidden=true;
   try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})}catch(_){}
 }
 /* iPhone・iPad の Safari で、まだ何も書いていない人に一度だけ「ホーム画面に追加」を案内する。
@@ -640,11 +643,25 @@ function fromAdd(){
   const el=document.querySelector('#lrn [data-dk="L:t"]');
   if(el){el.scrollIntoView({block:'center',behavior:'auto'});el.focus({preventScroll:true})}
 }
+/* 初めて書いた日（bjjmap.first）から今日までの日数。まだ書いていなければ null */
+function sinceFirst(){
+  const f=flag('bjjmap.first');if(!f||!/^\d{4}-\d{2}-\d{2}$/.test(f))return null;
+  const [y,m,d]=f.split('-').map(Number);
+  return Math.round((new Date(today()+'T00:00:00')-new Date(y,m-1,d))/86400000);
+}
+const daysParam=()=>{const n=sinceFirst();return n===null?{}:{days:n,first:flag('bjjmap.first')}};
 /* 初めて書いた日から 7〜13 日目に開いたら、一度だけ「1週間後に戻ってきた」を送る */
 function returnCheck(){
-  const f=flag('bjjmap.first');if(!f||flag('bjjmap.w1'))return;
-  const [y,m,d]=f.split('-').map(Number),days=Math.round((new Date(today()+'T00:00:00')-new Date(y,m-1,d))/86400000);
-  if(days>=7&&days<=13){setFlag('bjjmap.w1','1');ga('return_week1',{days})}
+  const days=sinceFirst();if(days===null||flag('bjjmap.w1'))return;
+  if(days>=7&&days<=13){setFlag('bjjmap.w1','1');ga('return_week1',daysParam())}
+}
+/* 思い出す練習で答えをつけたとき、ブラウザごとに一度だけ送る。
+   Why: 主に見る数字を「開いた」でなく「思い出す練習をした」にするため（Fable 12/21）。
+   書いた当日は初回の復習が当日に来るので数えない（入れるとほぼ全員が「できた」になる） */
+function recallCheck(){
+  const days=sinceFirst();if(days===null)return;
+  if(days>=1&&days<=3&&!flag('bjjmap.r13')){setFlag('bjjmap.r13','1');ga('recall_d1_3',daysParam())}
+  if(days>=7&&days<=13&&!flag('bjjmap.rw1')){setFlag('bjjmap.rw1','1');ga('recall_week1',daysParam())}
 }
 
 const found=$('found'),q=$('q');
