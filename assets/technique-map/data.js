@@ -1,0 +1,317 @@
+/* 柔術の技マップのデータ。文字は「日本語|英語|ポルトガル語」の順に | で区切る。
+   技の行：[ポジション, 技をかける側, 種類, 名前, 結果, 相手の返し, 道着]
+   結果：'m.t' はマウントの上、'fin' は一本、'stand' は立ち。
+   返しの行：[種類, 名前, 結果]。返しをするのは、技をかけた人の相手。 */
+window.BJJ = (() => {
+  const SG = { b: '下（ガードの人）|Bottom (guard player)|Por baixo (guardeiro)', t: '上（パスする人）|Top (passer)|Por cima (passador)' };
+  const SGs = { b: '下|bottom|por baixo', t: '上|top|por cima' };
+  const SP = { t: '上（押さえる人）|Top (pinning)|Por cima (controlando)', b: '下（逃げる人）|Bottom (escaping)|Por baixo (escapando)' };
+  const SB = { t: '背中を取った人|Back taker|Quem pegou as costas', b: '背中を取られた人|Back defender|Quem defende as costas' };
+  const SBs = { t: '取った側|taker|atacante', b: '取られた側|defender|defensor' };
+  const ST = { t: '攻める人|Attacker|Atacante', b: '亀になった人|Turtled player|Quem está na tartaruga' };
+  const STs = { t: '攻め|attacker|atacante', b: '亀|turtle|tartaruga' };
+  const SA = { t: '足を取っている人|Leg attacker|Quem ataca a perna', b: '足を取られた人|Leg defender|Quem defende a perna' };
+  const SAs = { t: '攻め|attacker|atacante', b: '守り|defender|defensor' };
+  const guard = (n, sh, gi) => ({ n, sh, g: 'gd', L: 'b', R: 't', s: SG, ss: SGs, gi });
+  const pin = (n, sh) => ({ n, sh, g: 'pn', L: 't', R: 'b', s: SP, ss: SGs });
+
+  const P = {
+    stand: { n: '立ち|Standing|Em pé', sh: '立ち|Standing|Em pé', g: 'st', L: 'a', R: 'g',
+      s: { a: '立ったまま攻める|Attack on the feet|Atacar em pé', g: 'ガードを作る|Go to guard|Puxar para a guarda' }, ss: { a: '', g: '' } },
+    cg: guard('クローズドガード|Closed guard|Guarda fechada', 'クローズド|Closed|Fechada'),
+    og: guard('オープンガード|Open guard|Guarda aberta', 'オープン|Open|Aberta'),
+    hg: guard('ハーフガード|Half guard|Meia-guarda', 'ハーフ|Half|Meia'),
+    bf: guard('バタフライガード|Butterfly guard|Guarda borboleta', 'バタフライ|Butterfly|Borboleta'),
+    dlr: guard('デラヒーバガード|De La Riva guard|Guarda De La Riva', 'デラヒーバ|DLR|DLR'),
+    sp: guard('スパイダーガード|Spider guard|Guarda aranha', 'スパイダー|Spider|Aranha', 'gi'),
+    kg: guard('Kガード|K guard|Guarda K', 'Kガード|K guard|Guarda K'),
+    slx: guard('シングルレッグX|Single leg X|Single leg X', 'SLX|SLX|SLX'),
+    sc: pin('サイドコントロール|Side control|Cem quilos', 'サイド|Side|Cem quilos'),
+    kob: pin('ニーオンベリー|Knee on belly|Joelho na barriga', 'ニーオン|Knee on belly|Joelho'),
+    m: pin('マウント|Mount|Montada', 'マウント|Mount|Montada'),
+    ns: pin('ノースサウス|North-south|Norte-sul', 'ノースサウス|North-south|Norte-sul'),
+    bk: { n: 'バックコントロール|Back control|Pegada nas costas', sh: 'バック|Back|Costas', g: 'bt', L: 't', R: 'b', s: SB, ss: SBs },
+    tu: { n: 'タートル（亀）|Turtle|Tartaruga', sh: '亀|Turtle|Tartaruga', g: 'bt', L: 't', R: 'b', s: ST, ss: STs },
+    ag: { n: 'アシガラミ（足の絡み）|Ashi garami|Ashi garami', sh: 'アシガラミ|Ashi|Ashi', g: 'lg', L: 't', R: 'b', s: SA, ss: SAs }
+  };
+
+  const GROUPS = [
+    ['st', '立ち|Standing|Em pé', ['stand']],
+    ['gd', 'ガード|Guards|Guardas', ['cg', 'og', 'hg', 'bf', 'dlr', 'sp', 'kg', 'slx']],
+    ['pn', '押さえ込み|Pins|Imobilizações', ['sc', 'kob', 'm', 'ns']],
+    ['bt', '背中・亀|Back and turtle|Costas e tartaruga', ['bk', 'tu']],
+    ['lg', '足の絡み|Leg entanglements|Pernas', ['ag']]
+  ];
+
+  /* 色は [明るい画面, 暗い画面] */
+  const K = {
+    takedown: { n: 'テイクダウン|Takedown|Queda', c: ['#a16207', '#f2b84b'] },
+    sweep: { n: 'スイープ|Sweep|Raspagem', c: ['#0f766e', '#4fd1c5'] },
+    pass: { n: 'パス|Pass|Passagem', c: ['#6d28d9', '#b69cff'] },
+    sub: { n: '極め|Submission|Finalização', c: ['#c81e3a', '#ff7a8a'] },
+    back: { n: 'バックテイク|Back take|Pegada nas costas', c: ['#c2410c', '#ff9d6b'] },
+    escape: { n: 'エスケープ|Escape|Fuga', c: ['#4d7c0f', '#a6d672'] },
+    move: { n: '移る|Transition|Transição', c: ['#4b5563', '#b3bcc8'] },
+    defense: { n: '守り|Defense|Defesa', c: ['#334155', '#cbd2db'] }
+  };
+
+  const T = [
+    /* 立ち */
+    ['stand', 'a', 'takedown', '両足タックル|Double leg takedown|Baiana (double leg)', 'sc.t', [['escape', 'スプロールで潰す|Sprawl|Sprawl', 'tu.t'], ['sub', '頭が出たらギロチン|Guillotine counter|Guilhotina no contra-ataque', 'fin']]],
+    ['stand', 'a', 'takedown', '大外刈り|Osoto gari|Osoto gari', 'sc.t', [['defense', '腰を落として足を引く|Drop the hips and step back|Baixar o quadril e recuar', 'stand']]],
+    ['stand', 'a', 'back', 'アームドラッグから背中へ|Arm drag to the back|Arm drag para as costas', 'bk.t', [['defense', '腕を抜いて正面に戻る|Free the arm and square up|Tirar o braço e ficar de frente', 'stand']]],
+    ['stand', 'g', 'move', '引き込み（クローズドガード）|Pull closed guard|Puxar para a guarda fechada', 'cg.b', [['move', '立ったままパスに入る|Stay standing and start passing|Ficar em pé e começar a passar', 'og.t']]],
+    ['stand', 'g', 'move', '座ってバタフライへ|Sit to butterfly guard|Sentar na guarda borboleta', 'bf.b', []],
+    ['stand', 'g', 'move', '引き込んでデラヒーバへ|Pull De La Riva|Puxar De La Riva', 'dlr.b', []],
+    ['stand', 'g', 'move', '引き込んでスパイダーへ|Pull spider guard|Puxar guarda aranha', 'sp.b', [], 'gi'],
+    ['stand', 'g', 'move', '座ってKガードへ|Sit to K guard|Sentar na guarda K', 'kg.b', []],
+    /* クローズドガード */
+    ['cg', 'b', 'sweep', 'シザースイープ|Scissor sweep|Raspagem de tesoura', 'm.t', [['defense', '膝を広げて重心を落とす|Widen the knees and sink|Abrir os joelhos e pesar', 'cg.t']]],
+    ['cg', 'b', 'sweep', 'ヒップバンプスイープ|Hip bump sweep|Raspagem de quadril', 'm.t', [['defense', '腰を落として手を引く|Sit back and pull the arm out|Sentar e tirar o braço', 'cg.t']]],
+    ['cg', 'b', 'sweep', 'フラワースイープ|Flower sweep|Raspagem pêndulo', 'm.t', [['defense', '足を広げて踏ん張る|Widen your base|Abrir a base', 'cg.t']]],
+    ['cg', 'b', 'sub', '腕十字|Armbar|Chave de braço', 'fin', [['pass', '腕を抜いてスタックパス|Free the arm and stack pass|Tirar o braço e passar empilhando', 'sc.t']]],
+    ['cg', 'b', 'sub', '三角絞め|Triangle choke|Triângulo', 'fin', [['defense', '姿勢を立てて腕を抜く|Posture up and pull the arm out|Postura e tirar o braço', 'cg.t'], ['pass', 'スタックで潰してパス|Stack pass|Passagem empilhando', 'sc.t']]],
+    ['cg', 'b', 'sub', 'キムラ|Kimura|Kimura', 'fin', [['defense', '両手を組んで腕を守る|Clasp your hands|Juntar as mãos', 'cg.t']]],
+    ['cg', 'b', 'sub', '十字絞め|Cross collar choke|Estrangulamento cruzado', 'fin', [['defense', '姿勢を立てて襟の手を切る|Posture up and strip the grip|Postura e quebrar a pegada', 'cg.t']], 'gi'],
+    ['cg', 'b', 'sub', 'オモプラッタ|Omoplata|Omoplata', 'fin', [['escape', '前転して抜ける|Roll forward out of it|Rolar para frente', 'og.t']]],
+    ['cg', 'b', 'sub', 'ギロチン|Guillotine|Guilhotina', 'fin', [['defense', '首を抜いて体を寄せる|Posture out and press in|Tirar a cabeça e pressionar', 'cg.t']]],
+    ['cg', 't', 'move', '立ってガードを割る|Stand and open the guard|Abrir a guarda em pé', 'og.t', [['move', 'オープンガードに切り替える|Switch to open guard|Mudar para a guarda aberta', 'og.b']]],
+    ['cg', 't', 'move', '膝立ちでガードを割る|Open the guard on the knees|Abrir a guarda de joelhos', 'og.t', [['sub', '開く瞬間に三角絞め|Triangle as the guard opens|Triângulo na abertura', 'fin']]],
+    ['cg', 't', 'sub', '袖車絞め（エゼキエル）|Ezekiel choke|Ezequiel', 'fin', [['defense', '手首を押して首を守る|Push the wrist away|Empurrar o pulso', 'cg.b']]],
+    /* オープンガード */
+    ['og', 'b', 'move', 'デラヒーバに入る|Enter De La Riva|Entrar na De La Riva', 'dlr.b', []],
+    ['og', 'b', 'move', 'バタフライに入る|Enter butterfly guard|Entrar na borboleta', 'bf.b', []],
+    ['og', 'b', 'move', 'Kガードに入る|Enter K guard|Entrar na guarda K', 'kg.b', []],
+    ['og', 'b', 'move', 'シングルレッグXに入る|Enter single leg X|Entrar na single leg X', 'slx.b', []],
+    ['og', 'b', 'move', 'スパイダーに入る|Enter spider guard|Entrar na aranha', 'sp.b', [], 'gi'],
+    ['og', 'b', 'sub', '三角絞め|Triangle choke|Triângulo', 'fin', [['defense', '姿勢を立てて腕を抜く|Posture up and pull the arm out|Postura e tirar o braço', 'og.t']]],
+    ['og', 'b', 'escape', '立ち上がる（テクニカルスタンドアップ）|Technical stand-up|Levantada técnica', 'stand', [['takedown', '立つ瞬間に足を取る|Shoot as they stand|Entrar na perna ao levantar', 'sc.t']]],
+    ['og', 't', 'pass', 'トレアンドパス|Toreando pass|Passagem toreando', 'sc.t', [['escape', '膝を入れてガードに戻す|Knee shield back to guard|Repor a guarda com o joelho', 'og.b'], ['escape', '横を向いて亀になる|Turn to turtle|Virar tartaruga', 'tu.b']]],
+    ['og', 't', 'pass', 'ニースライスパス|Knee slice pass|Passagem de joelho', 'sc.t', [['back', '脇を差して背中へ|Underhook to the back|Underhook para as costas', 'bk.t']]],
+    ['og', 't', 'pass', 'レッグドラッグ|Leg drag|Leg drag', 'sc.t', [['escape', '足を戻して膝を入れる|Recover the leg and knee shield|Recuperar a perna e o joelho', 'og.b']]],
+    ['og', 't', 'move', '片足を越えてハーフへ|Clear one leg into half guard|Passar uma perna para a meia-guarda', 'hg.t', [['escape', '脇を差して起き上がる|Underhook and come up|Underhook e subir', 'hg.b']]],
+    ['og', 't', 'move', '足を取りに行く|Enter the legs|Entrar nas pernas', 'ag.t', [['escape', '足を抜いて立つ|Free the leg and stand|Tirar a perna e levantar', 'stand']]],
+    /* ハーフガード */
+    ['hg', 'b', 'sweep', 'オールドスクールスイープ|Old school sweep|Raspagem old school', 'hg.t', [['defense', '腰を落として足を広げる|Sit back and base out|Sentar e abrir a base', 'hg.t']]],
+    ['hg', 'b', 'back', '脇を差して背中へ（ドッグファイト）|Underhook to the back (dogfight)|Underhook para as costas', 'bk.t', [['defense', '上から脇を抱えて潰す（ウィザー）|Whizzer|Whizzer', 'hg.t']]],
+    ['hg', 'b', 'escape', '膝を入れてガードに戻す|Knee shield back to guard|Repor a guarda com o joelho', 'og.b', [['pass', '膝を潰してパス|Smash the knee and pass|Amassar o joelho e passar', 'sc.t']]],
+    ['hg', 'b', 'sub', 'キムラ|Kimura|Kimura', 'fin', [['defense', '両手を組んで腕を守る|Clasp your hands|Juntar as mãos', 'hg.t']]],
+    ['hg', 't', 'pass', 'ニースライスパス|Knee slice pass|Passagem de joelho', 'sc.t', [['escape', '膝を入れて止める|Block with the knee shield|Bloquear com o joelho', 'hg.b']]],
+    ['hg', 't', 'pass', '足を抜いてマウントへ|Free the leg to mount|Tirar a perna para a montada', 'm.t', [['escape', 'エビで足を絡め直す|Shrimp and re-guard|Fuga de quadril e repor', 'hg.b']]],
+    ['hg', 't', 'pass', 'クロスフェイスで潰してパス|Crossface smash pass|Passagem amassando com crossface', 'sc.t', [['escape', '脇を差し返す|Fight for the underhook|Brigar pelo underhook', 'hg.b']]],
+    ['hg', 't', 'sub', '肩固め（アームトライアングル）|Arm triangle|Katagatame', 'fin', [['escape', '腕を抜いて向き直る|Free the arm and turn in|Tirar o braço e virar', 'hg.b']]],
+    ['hg', 't', 'sub', 'キムラ|Kimura|Kimura', 'fin', [['defense', '両手を組んで腕を守る|Clasp your hands|Juntar as mãos', 'hg.b']]],
+    /* バタフライガード */
+    ['bf', 'b', 'sweep', 'バタフライスイープ|Butterfly sweep|Raspagem de borboleta', 'm.t', [['defense', '腰を落として足を広げる|Sit back and base out|Sentar e abrir a base', 'bf.t']]],
+    ['bf', 'b', 'move', '足を絡めてアシガラミへ|Into ashi garami|Entrar no ashi garami', 'ag.t', [['escape', '足を抜く|Free the leg|Tirar a perna', 'og.t']]],
+    ['bf', 'b', 'back', 'アームドラッグから背中へ|Arm drag to the back|Arm drag para as costas', 'bk.t', [['defense', '腕を抜いて正面に戻る|Free the arm and square up|Tirar o braço e ficar de frente', 'bf.t']]],
+    ['bf', 'b', 'sub', 'ギロチン|Guillotine|Guilhotina', 'fin', [['defense', '首を抜いて体を寄せる|Posture out and press in|Tirar a cabeça e pressionar', 'bf.t']]],
+    ['bf', 't', 'pass', 'フックを外して横へ回る|Clear the hooks and go around|Tirar os ganchos e contornar', 'sc.t', [['escape', 'フックを入れ直す|Re-insert the hooks|Recolocar os ganchos', 'bf.b']]],
+    ['bf', 't', 'pass', '押しつぶしてハーフへ|Flatten them into half guard|Achatar para a meia-guarda', 'hg.t', [['escape', '膝を入れて止める|Block with the knee shield|Bloquear com o joelho', 'hg.b']]],
+    /* デラヒーバガード */
+    ['dlr', 'b', 'back', 'ベリンボロ|Berimbolo|Berimbolo', 'bk.t', [['defense', '座って回転について行く|Sit and follow the spin|Sentar e acompanhar o giro', 'dlr.t']]],
+    ['dlr', 'b', 'sweep', 'デラヒーバスイープ|De La Riva sweep|Raspagem De La Riva', 'og.t', [['defense', 'フックを外して重心を落とす|Kick the hook off and base|Tirar o gancho e dar base', 'dlr.t']]],
+    ['dlr', 'b', 'move', 'シングルレッグXへ|Into single leg X|Para a single leg X', 'slx.b', []],
+    ['dlr', 't', 'pass', 'フックを外してトレアンド|Kill the hook and toreando|Tirar o gancho e tourear', 'sc.t', [['escape', 'フックをかけ直す|Re-hook|Recolocar o gancho', 'dlr.b']]],
+    ['dlr', 't', 'pass', '膝を割って入る（ニーカット）|Knee cut through the hook|Passagem de joelho por dentro', 'sc.t', [['escape', '膝を入れて止める|Block with the knee shield|Bloquear com o joelho', 'hg.b']]],
+    /* スパイダーガード（道着） */
+    ['sp', 'b', 'sweep', 'スパイダーからのスイープ|Spider guard sweep|Raspagem da aranha', 'og.t', [['defense', '袖のグリップを切る|Strip the sleeve grips|Quebrar a pegada da manga', 'sp.t']], 'gi'],
+    ['sp', 'b', 'sub', '三角絞め|Triangle choke|Triângulo', 'fin', [['defense', '姿勢を立てて腕を抜く|Posture up and pull the arm out|Postura e tirar o braço', 'sp.t']], 'gi'],
+    ['sp', 'b', 'sub', 'オモプラッタ|Omoplata|Omoplata', 'fin', [['escape', '前転して抜ける|Roll forward out of it|Rolar para frente', 'og.t']], 'gi'],
+    ['sp', 't', 'pass', 'グリップを切ってパス|Break the grips and pass|Quebrar as pegadas e passar', 'sc.t', [['escape', 'グリップを取り直す|Re-grip|Refazer a pegada', 'sp.b']], 'gi'],
+    /* Kガード */
+    ['kg', 'b', 'move', '内側に回ってアシガラミへ|Invert into ashi garami|Inverter para o ashi garami', 'ag.t', [['escape', '足を抜いて離れる|Free the leg and back off|Tirar a perna e se afastar', 'og.t']]],
+    ['kg', 'b', 'back', 'マトリックスから背中へ|Matrix to the back|Matrix para as costas', 'bk.t', [['defense', '腰を引いて回らせない|Hips back and block the spin|Quadril para trás e bloquear o giro', 'kg.t']]],
+    ['kg', 'b', 'move', 'シングルレッグXへ|Into single leg X|Para a single leg X', 'slx.b', []],
+    ['kg', 't', 'pass', '足を抜いて腰を切る|Free the leg and pass|Tirar a perna e passar', 'sc.t', [['move', '足を絡め直す|Re-entangle the legs|Prender as pernas de novo', 'kg.b']]],
+    /* シングルレッグX */
+    ['slx', 'b', 'sweep', 'シングルレッグXスイープ|Single leg X sweep|Raspagem da single leg X', 'og.t', [['defense', '足を引いて重心を落とす|Step back and base|Recuar e dar base', 'slx.t']]],
+    ['slx', 'b', 'sub', 'ストレートフットロック|Straight ankle lock|Chave de pé reta (botinha)', 'fin', [['escape', '足首を引いて抜く|Clear the foot|Tirar o pé', 'og.t']]],
+    ['slx', 'b', 'move', 'アシガラミへ|Into ashi garami|Para o ashi garami', 'ag.t', []],
+    ['slx', 't', 'pass', '足を抜いてパス|Free the leg and pass|Tirar a perna e passar', 'sc.t', [['move', '足を絡め直す|Re-entangle the legs|Prender as pernas de novo', 'slx.b']]],
+    /* サイドコントロール */
+    ['sc', 't', 'move', 'マウントへ|Step to mount|Montar', 'm.t', [['escape', '膝を入れて止める|Block with the knee|Bloquear com o joelho', 'sc.b']]],
+    ['sc', 't', 'move', 'ニーオンベリーへ|Knee on belly|Joelho na barriga', 'kob.t', [['escape', '膝を押して離れる|Push the knee and make space|Empurrar o joelho e criar espaço', 'og.b']]],
+    ['sc', 't', 'move', 'ノースサウスへ回る|Walk to north-south|Ir para o norte-sul', 'ns.t', []],
+    ['sc', 't', 'sub', 'キムラ|Kimura|Kimura', 'fin', [['defense', '両手を組んで腕を守る|Clasp your hands|Juntar as mãos', 'sc.b']]],
+    ['sc', 't', 'sub', '肩固め（アームトライアングル）|Arm triangle|Katagatame', 'fin', [['escape', '腕を抜いて向き直る|Free the arm and turn in|Tirar o braço e virar', 'sc.b']]],
+    ['sc', 't', 'sub', '腕十字|Armbar|Chave de braço', 'fin', [['escape', '肘を引いて向き直る|Pull the elbow and turn in|Puxar o cotovelo e virar', 'og.b']]],
+    ['sc', 'b', 'escape', 'エビでガードに戻す|Shrimp back to guard|Fuga de quadril para a guarda', 'og.b', [['pass', '腰を押さえて止める|Block the hip|Bloquear o quadril', 'sc.t']]],
+    ['sc', 'b', 'escape', 'エビでハーフに戻す|Shrimp to half guard|Fuga de quadril para a meia-guarda', 'hg.b', [['pass', '足を抜いて押さえ直す|Free the leg and re-pin|Tirar a perna e estabilizar', 'sc.t']]],
+    ['sc', 'b', 'move', '亀になる|Turn to turtle|Virar tartaruga', 'tu.b', [['back', '背中を取る|Take the back|Pegar as costas', 'bk.t']]],
+    /* ニーオンベリー */
+    ['kob', 't', 'move', 'マウントへ|Step to mount|Montar', 'm.t', []],
+    ['kob', 't', 'sub', '腕十字|Armbar|Chave de braço', 'fin', [['escape', '肘を引いて向き直る|Pull the elbow and turn in|Puxar o cotovelo e virar', 'og.b']]],
+    ['kob', 'b', 'escape', '膝を押してエビで逃げる|Push the knee and shrimp|Empurrar o joelho e fugir', 'og.b', [['move', 'サイドに戻って押さえる|Drop back to side control|Voltar ao cem quilos', 'sc.t']]],
+    /* マウント */
+    ['m', 't', 'sub', '腕十字|Armbar|Chave de braço', 'fin', [['defense', '両手を組んで腕を守る|Clasp your hands|Juntar as mãos', 'm.b']]],
+    ['m', 't', 'sub', '肩固め（アームトライアングル）|Arm triangle|Katagatame', 'fin', [['escape', '腕を抜いて向き直る|Free the arm and turn in|Tirar o braço e virar', 'm.b']]],
+    ['m', 't', 'sub', '十字絞め|Cross collar choke|Estrangulamento cruzado', 'fin', [['escape', 'ブリッジで返す|Bridge and roll|Upa', 'cg.t']], 'gi'],
+    ['m', 't', 'sub', 'マウントからの三角絞め|Mounted triangle|Triângulo montado', 'fin', [['escape', '腕と頭を抜く|Free the arm and head|Tirar o braço e a cabeça', 'm.b']]],
+    ['m', 't', 'back', '背中を向けたら背中へ|Take the back when they turn|Pegar as costas quando virar', 'bk.t', []],
+    ['m', 'b', 'escape', 'ブリッジで返す（ウパ）|Bridge and roll (upa)|Upa', 'cg.t', [['defense', '手と足を広げて支える|Post and base|Dar base com as mãos', 'm.t']]],
+    ['m', 'b', 'escape', '肘と膝で逃げる（エビ）|Elbow-knee escape|Fuga cotovelo-joelho', 'hg.b', [['pass', '足を抜いて戻る|Free the leg and remount|Tirar a perna e remontar', 'm.t']]],
+    /* ノースサウス */
+    ['ns', 't', 'sub', 'キムラ|Kimura|Kimura', 'fin', [['defense', '両手を組んで腕を守る|Clasp your hands|Juntar as mãos', 'ns.b']]],
+    ['ns', 't', 'sub', 'ノースサウスチョーク|North-south choke|Estrangulamento norte-sul', 'fin', [['escape', '首に隙間を作って回る|Make space and turn|Criar espaço e girar', 'og.b']]],
+    ['ns', 't', 'move', 'サイドに戻る|Back to side control|Voltar ao cem quilos', 'sc.t', []],
+    ['ns', 'b', 'escape', '回り込んでガードに戻す|Turn in to guard|Virar e repor a guarda', 'og.b', [['move', 'サイドに戻って押さえる|Drop back to side control|Voltar ao cem quilos', 'sc.t']]],
+    /* バックコントロール */
+    ['bk', 't', 'sub', '裸絞め（リアネイキッドチョーク）|Rear naked choke|Mata-leão', 'fin', [['defense', '両手で手首をはがす|Two-on-one hand fight|Controlar o pulso com as duas mãos', 'bk.b']]],
+    ['bk', 't', 'sub', '送り襟絞め|Sliding collar choke|Estrangulamento pela gola', 'fin', [['defense', '襟の手をはがす|Strip the collar grip|Tirar a pegada da gola', 'bk.b']], 'gi'],
+    ['bk', 't', 'sub', '背中からの腕十字|Armbar from the back|Chave de braço das costas', 'fin', [['escape', '肘を引いて体を返す|Pull the elbow and turn in|Puxar o cotovelo e virar', 'og.t']]],
+    ['bk', 't', 'move', 'マウントへ移る|Switch to mount|Passar para a montada', 'm.t', []],
+    ['bk', 'b', 'escape', '肩をマットにつけて向き直る|Shoulder to the mat and turn in|Ombro no chão e virar', 'cg.t', [['move', '足をかけ直す|Re-hook|Recolocar os ganchos', 'bk.t']]],
+    /* タートル */
+    ['tu', 't', 'back', 'シートベルトから足を入れる|Seatbelt and hooks in|Pegada cinto e ganchos', 'bk.t', [['escape', '前転してガードに戻す（グランビー）|Granby roll|Rolamento granby', 'og.b']]],
+    ['tu', 't', 'move', '崩してサイドへ|Break down to side control|Quebrar para o cem quilos', 'sc.t', [['escape', '立ち上がる|Stand up|Levantar', 'stand']]],
+    ['tu', 't', 'sub', '前から首を抱えてギロチン|Front headlock guillotine|Guilhotina da frente', 'fin', [['escape', '首を抜いて立つ|Free the head and stand|Tirar a cabeça e levantar', 'stand']]],
+    ['tu', 't', 'sub', 'クロックチョーク|Clock choke|Estrangulamento relógio', 'fin', [['defense', '襟を守って向き直る|Protect the collar and turn in|Proteger a gola e virar', 'og.b']], 'gi'],
+    ['tu', 'b', 'escape', '前転してガードに戻す（グランビー）|Granby roll to guard|Rolamento granby', 'og.b', [['move', '回る方向について行く|Follow the roll|Acompanhar o rolamento', 'sc.t']]],
+    ['tu', 'b', 'escape', '立ち上がる|Stand up|Levantar', 'stand', [['back', '立つ瞬間に背中を取る|Take the back as they stand|Pegar as costas ao levantar', 'bk.t']]],
+    ['tu', 'b', 'takedown', '片足を取って立つ|Single leg from turtle|Single leg da tartaruga', 'og.t', [['defense', '足を引いて重心を落とす|Step back and base|Recuar e dar base', 'tu.t']]],
+    /* アシガラミ */
+    ['ag', 't', 'sub', 'ストレートフットロック|Straight ankle lock|Chave de pé reta (botinha)', 'fin', [['escape', '足首を引いて抜く|Clear the foot|Tirar o pé', 'og.t']]],
+    ['ag', 't', 'sub', 'ヒールフック|Heel hook|Chave de calcanhar', 'fin', [['escape', 'かかとを隠して回る|Hide the heel and turn|Esconder o calcanhar e girar', 'og.t']], 'nogi'],
+    ['ag', 't', 'sweep', '足の絡みからのスイープ|Sweep from ashi garami|Raspagem do ashi garami', 'og.t', [['defense', '重心を落として足を抜く|Base and free the leg|Dar base e tirar a perna', 'og.t']]],
+    ['ag', 'b', 'escape', '足を抜いて立つ|Free the leg and stand|Tirar a perna e levantar', 'stand', [['move', '立つ前に足を絡め直す|Re-entangle before they stand|Prender as pernas antes de levantar', 'ag.t']]],
+    ['ag', 'b', 'pass', '足を抜いてパスへ|Free the leg and pass|Tirar a perna e passar', 'og.t', [['move', '足を絡め直す|Re-entangle the legs|Prender as pernas de novo', 'ag.t']]]
+  ];
+
+  const UI = {
+    ja: {
+      title: '柔術の技マップ',
+      lead: '1つのポジションを、上の人と下の人の両方から見られます。技を押すと相手の返しが開き、→ を押すとその先のポジションへ移ります。',
+      search: '技やポジションを探す', giAll: '道着あり・ノーギ両方', gi: '道着あり', nogi: 'ノーギ',
+      view3d: '全体を3Dで見る', back: '前のポジション', counters: '相手の返し', noCounters: '返しはまだ入れていません',
+      incoming: 'ここへ来る技', fin: '一本', you: 'あなたはこちら', from: 'から', counterN: '返し {n}',
+      note: '試作です。主な技だけを入れ、技のあとの形は代表的なものにしています。実際の流れは、相手や道場、試合のルールで変わります。ヒールフックなどは、大会のルールや帯によって禁止です。',
+      tagGi: '道着', tagNogi: 'ノーギ', close: '閉じる',
+      hint3d: 'ドラッグで回し、2本指で寄れます。名前を押すと、そのポジションを開きます。',
+      loading3d: '立体の図を読み込んでいます', fail3d: '立体の図を表示できませんでした。',
+      none: '見つかりませんでした', positions: 'ポジション', legend: '色の見方', lang: '言語',
+      onlyMine: '自分の地図だけ', myRecord: '自分の記録', markOk: '使える', markWork: '練習中', markStuck: '止まった',
+      noteOk: 'うまくいった', noteStuck: '止まった', notePh: '止まった場面や、うまくいった場面を書く',
+      saveOk: 'うまくいったとして残す', saveStuck: '止まったとして残す', needText: '書いてから残してください',
+      addTech: '＋ 自分の技を足す', addCounter: '＋ 返しを足す', fName: '名前', fKind: '種類', fResult: '行き先',
+      add: '足す', cancel: 'やめる', del: '消す', delSure: '本当に消す', delTech: 'この技を消す', mineTag: '自分', notesN: 'メモ {n}',
+      emptyMine: 'まだ印やメモがありません。技を押して印を付けるか、自分の技を足してください。',
+      storeDb: '記録はあなたのアカウントに保存され、どの端末でも同じものが見られます。ほかの人には見えません。',
+      storeLocal: '記録はこの端末のこのブラウザにだけ保存されます。', storeWait: '記録を読み込んでいます',
+      storeStale: 'つながりを待っています。表示が古いかもしれません', storeNone: 'ここでは記録を保存できません（見るだけの表示です）',
+      saveFail: '保存できませんでした。少し待ってからもう一度押してください', quota: '保存できる数の上限です。古いメモを消してください',
+      exportBtn: '記録を書き出す', copy: 'コピー', copied: 'コピーしました', copyFail: 'コピーできませんでした。枠の中を選んでコピーしてください', compare: '見比べる',
+      viewAll: '全体図', viewPos: 'ポジション', views: '表示',
+      leadAll: '柔術の流れ図です。左は自分が下、右は自分が上のとき。上から下へ試合が進みます。箱や矢印を押すと中身が出ます。',
+      noteAll: '主な流れだけを矢印にしています。ほかの行き先は、箱を押すと一覧に出ます。',
+      youB: 'あなたが下', youT: 'あなたが上', sideB: '下', sideT: '上',
+      blk: { S: { n: '立ち', d: 'ここから始まる' }, B: { n: 'ガード', d: '足で止めて、返す・極める' }, T1: { n: 'ガードの中', d: '相手の足を越えて押さえ込みへ' }, T2: { n: '押さえ込み', d: 'マウント・バックも。ここから極める' }, D: { n: '押さえ込まれ', d: '逃げてガードに戻す' }, F: { n: '一本', d: 'ゴール' } },
+      flow: { pull: '引き込む', td: 'テイクダウン', sw: 'スイープ', swb: 'スイープ・バック', pass: 'パス', esc: 'エスケープ', subT: '極める', subB: '極める' },
+      posIn: 'この中のポジション', goesTo: 'ここから行ける所', toGoal: '一本につながる流れ', techN: '技 {n}', techList: '技',
+      tuAtk: '亀を攻める', openPos: 'このポジションを開く', noOut: 'ここからの技はまだ入っていません',
+      pickHint: '箱を押すと、その中のポジションと行ける所が出ます。矢印の名前を押すと、その技の一覧が出ます。',
+      see3d: '立体で見る', toAll: '全体図に戻る',
+      rvToday: '今日の復習', rvStart: '思い出す練習を始める', rvNone: '今日の復習はありません', rvNext: '次は {d}（{n}件）',
+      rvEmpty: '授業で習った技を書くと、ここで思い出す練習ができます。', learnBtn: '＋ 今日習った技を書く', learnTitle: '授業で習った技',
+      viewHome: 'ホーム', leadHome: '習った技を書いて、日をあけて思い出します。', hEmpty: 'まだありません', hDone: '今日の分は終わりました', hNone: 'ありません', hUnit: '件', writeTitle: '習った技を書く', writeBtn: '＋ 書く', fTech: '技の名前', namePh: '例：三角絞め', fPtsLines: 'ポイント（1行に1つ、3つまで）', ptsPh: '例：相手の片腕を中に入れる\n腰を切って角度をつける\n膝を絞って締める', ptsMax: 'ポイントは3つまでにしてください（1行に1つ）', ptsLong: '1つのポイントは80字までにしてください', needName: '技の名前を書いてください', toMap: '技の一覧と流れ図を見る →', rvRecallPts: '思い出すこと：手順とポイント',
+      fDate: '習った日', fFrom: 'どこから', fPts: 'ポイント（3つまで、短く）', fCue: 'いつ使う（相手がこうしたら）', write: '書く',
+      learned: '書きました。今日の復習に入れました',
+      rvTitle: '思い出す練習', rvPrompt: '答えを見る前に、目を閉じて手順を頭の中で1回やってみてください。',
+      rvRecall: '思い出すこと：手順とポイント、相手の返し、その先', rvShow: '答えを見る',
+      rvAgain: '出てこない', rvAgainSub: 'あとでもう一度', vidFind: '動画で見る', vidYT: 'YouTube で探す', vidIG: 'インスタで探す', rvHard: 'あいまい', rvGood: '思い出せた', rvDone: '今日の復習はおわりです。', rvDoneNext: '次は {d} に {n}件。',
+      rvWhy: '自分で書く・見ないで思い出す・日にちをあけて繰り返す、の3つを組み合わせています。どれも記憶に残りやすいと研究で確かめられているやり方です。',
+      inRv: '復習に入れる', outRv: '復習から外す', rvDue: '次の復習 {d}', pts: 'ポイント', cue: 'いつ使う', yourNotes: '自分のメモ',
+      dTomorrow: '明日', dDays: '{n}日後', dWeek: '1週間後', d2Week: '2週間後', dMonth: '1か月後', d2Month: '2か月後', progress: '{i} / {n}'
+    },
+    en: {
+      title: 'BJJ technique map',
+      lead: 'See each position from both sides at once. Tap a technique to open the counters, and tap → to move to the next position.',
+      search: 'Search techniques or positions', giAll: 'Gi and no-gi', gi: 'Gi', nogi: 'No-gi',
+      view3d: 'View all in 3D', back: 'Previous position', counters: 'Counters', noCounters: 'No counters added yet',
+      incoming: 'Ways to get here', fin: 'Tap', you: 'You are here', from: 'from', counterN: 'Counters: {n}',
+      note: 'Prototype. Only common techniques are included, and each arrow shows a typical outcome. Real exchanges vary by partner, academy and ruleset. Heel hooks and similar attacks are banned in some rulesets and belt levels.',
+      tagGi: 'Gi', tagNogi: 'No-gi', close: 'Close',
+      hint3d: 'Drag to rotate and pinch to zoom. Tap a name to open that position.',
+      loading3d: 'Loading the 3D view', fail3d: 'Could not show the 3D view.',
+      none: 'No matches', positions: 'Positions', legend: 'Colors', lang: 'Language',
+      onlyMine: 'Only my map', myRecord: 'My notes', markOk: 'Can do', markWork: 'Drilling', markStuck: 'Stuck',
+      noteOk: 'Worked', noteStuck: 'Got stuck', notePh: 'Write where you got stuck or what worked',
+      saveOk: 'Save as worked', saveStuck: 'Save as stuck', needText: 'Write something first',
+      addTech: '+ Add my technique', addCounter: '+ Add a counter', fName: 'Name', fKind: 'Type', fResult: 'Leads to',
+      add: 'Add', cancel: 'Cancel', del: 'Delete', delSure: 'Really delete', delTech: 'Delete this technique', mineTag: 'Mine', notesN: 'Notes: {n}',
+      emptyMine: 'No marks or notes yet. Tap a technique to mark it, or add your own.',
+      storeDb: 'Your notes are saved to your account and show on every device. Nobody else can see them.',
+      storeLocal: 'Your notes are saved only in this browser on this device.', storeWait: 'Loading your notes',
+      storeStale: 'Waiting for the connection. This may be out of date', storeNone: 'Notes cannot be saved here (view only)',
+      saveFail: 'Could not save. Wait a moment and try again', quota: 'Storage is full. Delete some old notes',
+      exportBtn: 'Export my notes', copy: 'Copy', copied: 'Copied', copyFail: 'Could not copy. Select the text in the box and copy it', compare: 'Compare',
+      viewAll: 'Whole map', viewPos: 'Positions', views: 'View',
+      leadAll: 'The flow of jiu-jitsu. Left is you on bottom, right is you on top, and the match runs top to bottom. Tap a box or an arrow to look inside.',
+      noteAll: 'Only the main flows are drawn as arrows. Tap a box to see every other way out.',
+      youB: 'You: bottom', youT: 'You: top', sideB: 'bottom', sideT: 'top',
+      blk: { S: { n: 'Standing', d: 'Where it starts' }, B: { n: 'Guard', d: 'Legs up: sweep or submit' }, T1: { n: 'In their guard', d: 'Get past the legs to a pin' }, T2: { n: 'Pins', d: 'Mount and back too. Finish here' }, D: { n: 'Pinned', d: 'Escape back to guard' }, F: { n: 'Tap', d: 'The goal' } },
+      flow: { pull: 'Pull guard', td: 'Takedown', sw: 'Sweep', swb: 'Sweep or back', pass: 'Pass', esc: 'Escape', subT: 'Submit', subB: 'Submit' },
+      posIn: 'Positions in here', goesTo: 'Where you can go', toGoal: 'Ways to the tap', techN: '{n} techniques', techList: 'Techniques',
+      tuAtk: 'Turtle (attacking)', openPos: 'Open this position', noOut: 'No techniques from here yet',
+      pickHint: 'Tap a box to see its positions and where you can go. Tap an arrow name to list its techniques.',
+      see3d: 'See it in 3D', toAll: 'Back to the whole map',
+      rvToday: 'Due today', rvStart: 'Start recall practice', rvNone: 'Nothing due today', rvNext: 'Next: {d} ({n})',
+      rvEmpty: 'Write down what you learned in class, then practice recalling it here.', learnBtn: '+ Write today\'s technique', learnTitle: 'Learned in class',
+      viewHome: 'Home', leadHome: 'Write down what you learned in class, then recall it from memory a few days later.', hEmpty: 'Nothing yet', hDone: 'All done for today', hNone: 'Nothing due', hUnit: 'to review', writeTitle: 'Write what you learned', writeBtn: '+ Write', fTech: 'Technique', namePh: 'e.g. Triangle choke', fPtsLines: 'Key points (one per line, up to 3)', ptsPh: 'e.g. Trap one arm inside\nCut your hips for the angle\nSqueeze your knees', ptsMax: 'Keep it to 3 points (one per line)', ptsLong: 'Keep each point under 80 characters', needName: 'Enter the technique name', toMap: 'Browse techniques and the flow chart →', rvRecallPts: 'Recall: the steps and key points',
+      fDate: 'Date learned', fFrom: 'Starts from', fPts: 'Key points (up to 3, short)', fCue: 'When to use it (if they do this)', write: 'Save',
+      learned: 'Saved and added to today\'s review',
+      rvTitle: 'Recall practice', rvPrompt: 'Before you look, close your eyes and run through the steps once in your head.',
+      rvRecall: 'Recall: the steps and key points, the counters, what comes next', rvShow: 'Show the answer',
+      rvAgain: 'Forgot', rvAgainSub: 'Again in a moment', vidFind: 'Watch', vidYT: 'Search YouTube', vidIG: 'Search Instagram', rvHard: 'Fuzzy', rvGood: 'Got it', rvDone: 'Done for today.', rvDoneNext: 'Next: {n} on {d}.',
+      rvWhy: 'This combines writing it yourself, recalling without looking, and spacing reviews over days. Research shows each of these helps memory.',
+      inRv: 'Add to review', outRv: 'Remove from review', rvDue: 'Next review {d}', pts: 'Key points', cue: 'When to use', yourNotes: 'My notes',
+      dTomorrow: 'Tomorrow', dDays: 'In {n} days', dWeek: 'In 1 week', d2Week: 'In 2 weeks', dMonth: 'In 1 month', d2Month: 'In 2 months', progress: '{i} / {n}'
+    },
+    pt: {
+      title: 'Mapa de técnicas de BJJ',
+      lead: 'Veja cada posição dos dois lados ao mesmo tempo. Toque numa técnica para ver as respostas do oponente e toque em → para ir à próxima posição.',
+      search: 'Buscar técnicas ou posições', giAll: 'Com e sem kimono', gi: 'Com kimono', nogi: 'Sem kimono',
+      view3d: 'Ver tudo em 3D', back: 'Posição anterior', counters: 'Respostas do oponente', noCounters: 'Ainda sem respostas',
+      incoming: 'Como chegar aqui', fin: 'Finalização', you: 'Você está aqui', from: 'de', counterN: 'Respostas: {n}',
+      note: 'Protótipo. Só técnicas comuns, e cada seta mostra um desfecho típico. Na prática, depende do parceiro, da academia e das regras. Chaves de calcanhar e ataques parecidos são proibidos em algumas regras e faixas.',
+      tagGi: 'Kimono', tagNogi: 'Sem kimono', close: 'Fechar',
+      hint3d: 'Arraste para girar e use dois dedos para aproximar. Toque num nome para abrir a posição.',
+      loading3d: 'Carregando a visão 3D', fail3d: 'Não foi possível mostrar a visão 3D.',
+      none: 'Nada encontrado', positions: 'Posições', legend: 'Cores', lang: 'Idioma',
+      onlyMine: 'Só o meu mapa', myRecord: 'Minhas anotações', markOk: 'Consigo', markWork: 'Treinando', markStuck: 'Travei',
+      noteOk: 'Funcionou', noteStuck: 'Travei', notePh: 'Escreva onde travou ou o que funcionou',
+      saveOk: 'Salvar como funcionou', saveStuck: 'Salvar como travei', needText: 'Escreva algo primeiro',
+      addTech: '+ Adicionar minha técnica', addCounter: '+ Adicionar resposta', fName: 'Nome', fKind: 'Tipo', fResult: 'Leva a',
+      add: 'Adicionar', cancel: 'Cancelar', del: 'Apagar', delSure: 'Apagar mesmo', delTech: 'Apagar esta técnica', mineTag: 'Minha', notesN: 'Notas: {n}',
+      emptyMine: 'Ainda sem marcas ou notas. Toque numa técnica para marcar, ou adicione a sua.',
+      storeDb: 'Suas anotações ficam na sua conta e aparecem em todos os aparelhos. Ninguém mais pode vê-las.',
+      storeLocal: 'Suas anotações ficam só neste navegador deste aparelho.', storeWait: 'Carregando suas anotações',
+      storeStale: 'Aguardando a conexão. Pode estar desatualizado', storeNone: 'Não é possível salvar aqui (só leitura)',
+      saveFail: 'Não foi possível salvar. Espere um pouco e tente de novo', quota: 'Armazenamento cheio. Apague notas antigas',
+      exportBtn: 'Exportar anotações', copy: 'Copiar', copied: 'Copiado', copyFail: 'Não foi possível copiar. Selecione o texto na caixa e copie', compare: 'Comparar',
+      viewAll: 'Mapa inteiro', viewPos: 'Posições', views: 'Visualização',
+      leadAll: 'O fluxo do jiu-jítsu. À esquerda você por baixo, à direita por cima, e a luta segue de cima para baixo. Toque numa caixa ou seta para ver mais.',
+      noteAll: 'Só os fluxos principais viram setas. Toque numa caixa para ver as outras saídas.',
+      youB: 'Você: baixo', youT: 'Você: cima', sideB: 'por baixo', sideT: 'por cima',
+      blk: { S: { n: 'Em pé', d: 'Onde tudo começa' }, B: { n: 'Guarda', d: 'Raspe ou finalize' }, T1: { n: 'Na guarda dele', d: 'Passe as pernas e imobilize' }, T2: { n: 'Imobilização', d: 'Montada e costas também. Finalize' }, D: { n: 'Imobilizado', d: 'Fuja para a guarda' }, F: { n: 'Finalização', d: 'O objetivo' } },
+      flow: { pull: 'Puxar guarda', td: 'Queda', sw: 'Raspagem', swb: 'Raspar ou costas', pass: 'Passagem', esc: 'Fuga', subT: 'Finalizar', subB: 'Finalizar' },
+      posIn: 'Posições aqui dentro', goesTo: 'Aonde dá para ir', toGoal: 'Caminhos até a finalização', techN: '{n} técnicas', techList: 'Técnicas',
+      tuAtk: 'Tartaruga (atacando)', openPos: 'Abrir esta posição', noOut: 'Ainda sem técnicas daqui',
+      pickHint: 'Toque numa caixa para ver as posições e as saídas. Toque no nome de uma seta para ver as técnicas.',
+      see3d: 'Ver em 3D', toAll: 'Voltar ao mapa inteiro',
+      rvToday: 'Revisão de hoje', rvStart: 'Começar a relembrar', rvNone: 'Nada para revisar hoje', rvNext: 'Próxima: {d} ({n})',
+      rvEmpty: 'Anote o que aprendeu na aula e treine relembrar aqui.', learnBtn: '+ Anotar a técnica de hoje', learnTitle: 'Aprendido na aula',
+      viewHome: 'Início', leadHome: 'Anote o que aprendeu na aula e relembre de memória alguns dias depois.', hEmpty: 'Nada ainda', hDone: 'Tudo feito por hoje', hNone: 'Nada para hoje', hUnit: 'para revisar', writeTitle: 'Anotar o que aprendeu', writeBtn: '+ Anotar', fTech: 'Técnica', namePh: 'ex.: Triângulo', fPtsLines: 'Detalhes (um por linha, até 3)', ptsPh: 'ex.: Prenda um braço por dentro\nGire o quadril para criar o ângulo\nFeche os joelhos', ptsMax: 'Use no máximo 3 detalhes (um por linha)', ptsLong: 'Cada detalhe pode ter até 80 caracteres', needName: 'Escreva o nome da técnica', toMap: 'Ver técnicas e o fluxograma →', rvRecallPts: 'Relembre: passos e detalhes',
+      fDate: 'Data', fFrom: 'Começa em', fPts: 'Detalhes (até 3, curtos)', fCue: 'Quando usar (se ele fizer isso)', write: 'Salvar',
+      learned: 'Salvo e incluído na revisão de hoje',
+      rvTitle: 'Treino de relembrar', rvPrompt: 'Antes de ver, feche os olhos e faça os passos uma vez na cabeça.',
+      rvRecall: 'Relembre: passos e detalhes, respostas do oponente, o que vem depois', rvShow: 'Ver a resposta',
+      rvAgain: 'Esqueci', rvAgainSub: 'De novo já', vidFind: 'Assistir', vidYT: 'Buscar no YouTube', vidIG: 'Buscar no Instagram', rvHard: 'Mais ou menos', rvGood: 'Lembrei', rvDone: 'Revisão de hoje concluída.', rvDoneNext: 'Próxima: {n} em {d}.',
+      rvWhy: 'Combina anotar você mesmo, relembrar sem olhar e espaçar as revisões em dias. A pesquisa mostra que cada um ajuda a memória.',
+      inRv: 'Incluir na revisão', outRv: 'Tirar da revisão', rvDue: 'Próxima revisão {d}', pts: 'Detalhes', cue: 'Quando usar', yourNotes: 'Minhas notas',
+      dTomorrow: 'Amanhã', dDays: 'Em {n} dias', dWeek: 'Em 1 semana', d2Week: 'Em 2 semanas', dMonth: 'Em 1 mês', d2Month: 'Em 2 meses', progress: '{i} / {n}'
+    }
+  };
+
+  return { P, GROUPS, K, T, UI };
+})();

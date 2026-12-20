@@ -58,7 +58,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 # 一覧・固定・対話ページは独自レイアウトなので対象外
 SKIP_STEMS = {
     "index", "techniques-az", "athletes", "athletes-az", "compare", "newsletter",
-    "404", "about", "privacy", "news", "skill-tree", "sparring-simulator",
+    "404", "about", "privacy", "news", "skill-tree", "sparring-simulator", "technique-map",
 }
 
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta",

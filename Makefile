@@ -15,6 +15,7 @@ verify:
 	@python3 scripts/content_v2/build_v2.py --check
 	@python3 scripts/content_v2/build_hubs.py --check
 	@python3 scripts/content_v2/build_tools.py --check
+	@python3 scripts/content_v2/build_map.py --check
 	@python3 scripts/build_vercel_json.py --check
 	@python3 scripts/content_v2/sync_alternates.py --check
 	@python3 scripts/content_v2/translations.py --check

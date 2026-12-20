@@ -557,3 +557,9 @@ a{color:var(--accent)}
 #main .v2-sim-unlock-title{font-weight:600;color:var(--text);font-size:17px;margin-bottom:6px}
 #main .v2-sim-unlock-body{font-size:15px;color:var(--muted);margin-bottom:16px}
 #main .v2-sim-unlock-btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 24px;border-radius:980px;font-weight:600}
+
+/* 技のページから技マップの「復習に入れる」へ（build_v2.py の review_block） */
+.container .v2-review{margin:48px 0 0;padding:24px;border-radius:18px;background:var(--card)}
+.container .v2-review p{margin:0 0 14px;color:var(--body);font-size:16px}
+.container .v2-review-btn{display:inline-block;padding:10px 20px;border-radius:980px;border:1px solid var(--accent);color:var(--accent);font-size:15px;font-weight:500;text-decoration:none}
+.container .v2-review-btn:hover{background:var(--accent);color:#fff}

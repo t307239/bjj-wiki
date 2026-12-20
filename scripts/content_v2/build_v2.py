@@ -75,6 +75,24 @@ NEXT_HEADINGS = {
     "escape": {"en": "If it doesn't work", "ja": "うまくいかないときの次の一手", "pt": "Se não funcionar", "es": "Si no funciona"},
 }
 LIST_ROLES = {"steps": "ol", "mistakes": "ul", "points": "ul"}
+# 技のページから技マップの「復習に入れる」へ（技マップのある言語だけ）。
+# Why: 読んで終わりにせず、数日後に思い出す練習へつなげる。登録なしで使えるので案内は1文とボタンだけにする
+REVIEW_KINDS = {"submission", "sweep", "pass", "takedown", "escape"}
+REVIEW_TEXT = {
+    "en": ("Want to remember this one? Add it to your reviews and recall it from memory a few days from now. "
+           "Free, no sign-up.", "Add to my reviews"),
+    "ja": ("覚えておきたい技は、復習に入れて数日後に思い出す練習ができます。無料・登録なしで使えます。", "この技を復習に入れる"),
+    "pt": ("Quer lembrar desta técnica? Coloque nas suas revisões e relembre de memória daqui a alguns dias. "
+           "Grátis e sem cadastro.", "Colocar nas revisões"),
+}
+
+
+def review_block(lang: str, slug: str) -> str:
+    text, btn = REVIEW_TEXT[lang]
+    return (f'\n<div class="v2-review"><p>{esc(text)}</p>'
+            f'<a class="v2-review-btn" href="technique-map.html?add={slug}&amp;ref=wiki_{slug}" '
+            f'onclick="window.gtag&&gtag(\'event\',\'review_add_click\',{{technique:\'{slug}\',lang:\'{lang}\'}})">'
+            f'{esc(btn)}</a></div>')
 LINK_RE = re.compile(r"\[([^\]]+)\]\(([a-z0-9-]+)\)")
 
 
@@ -223,6 +241,8 @@ def build_main(old_main: str, d: dict, lang: str, slug: str, gone: set[str], glo
             parts.append(f'\n<{tag} class="v2-list">{lis}\n</{tag}>')
         for p in s.get("paras", []):
             parts.append(f"\n<p>{inline(p, lang, gone, errs)}</p>")
+        if role == "mistakes" and kind in REVIEW_KINDS and lang in REVIEW_TEXT:
+            parts.append(review_block(lang, slug))
     faq = d.get("faq", [])
     if faq:
         qs = "".join(f'\n<div class="faq"><div class="faq-q">{esc(q["q"])}</div><p>{inline(q["a"], lang, gone, errs)}</p></div>'
