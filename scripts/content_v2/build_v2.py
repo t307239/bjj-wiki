@@ -75,6 +75,45 @@ NEXT_HEADINGS = {
     "escape": {"en": "If it doesn't work", "ja": "うまくいかないときの次の一手", "pt": "Se não funcionar", "es": "Si no funciona"},
 }
 LIST_ROLES = {"steps": "ol", "mistakes": "ul", "points": "ul"}
+# 技のページから技マップの「復習に入れる」へ（技マップのある言語だけ）。
+# Why: 読んで終わりにせず、数日後に思い出す練習へつなげる。登録なしで使えるので案内は1文とボタンだけにする
+REVIEW_KINDS = {"submission", "sweep", "pass", "takedown", "escape"}
+REVIEW_TEXT = {
+    "en": ("Want to remember this one? Add it to your reviews and recall it from memory a few days from now. "
+           "Free, no sign-up.", "Add to my reviews"),
+    "ja": ("覚えておきたい技は、復習に入れて数日後に思い出す練習ができます。無料・登録なしで使えます。", "この技を復習に入れる"),
+    "pt": ("Quer lembrar desta técnica? Coloque nas suas revisões e relembre de memória daqui a alguns dias. "
+           "Grátis e sem cadastro.", "Colocar nas revisões"),
+}
+
+
+# 技のページ（技マップのある言語）の案内は「復習に入れる」と、いちばん下の BJJ App の案内だけにする。
+# Why: 測りたい行動を1つにするため、追従ボタンとシミュレーターの案内は外す（Fable 12/21）。
+# 英語の技のページはシミュレーターの案内だけだったので、ほかのページと同じ下の案内を置く。
+BOTTOM_CTA = {
+    "en": ('<!-- z243-bottom-cta -->\n<div class="z243-bottom-cta wb-cta"><div>See your training as a heatmap</div>'
+           '<div>Map weak positions. Track technique mastery. Free forever.</div>'
+           '<a href="https://bjj-app.net/login?ref=wiki&page=bottom" '
+           'onclick="window.gtag&&gtag(\'event\',\'wiki_cta_click\',{position:\'bottom\',lang:\'en\'})">'
+           'Open BJJ App — Free →</a></div>'),
+}
+BOTTOM_RE = re.compile(r"(?:<!-- z243-bottom-cta -->\s*)?<div class=\"z243-bottom-cta[^\"]*\">[\s\S]*?</a>\s*</div>")
+# 追従ボタン（patch_funnel_cta.py の float_cta_html）。技のページでは </main> のあとから外す
+FLOAT_RE = re.compile(r"<!-- z243-float-cta -->[\s\S]*?\}\)\(\);</script>\n?")
+# 追従ボタンを外したことを示す目印。check_locale_parity・patch_funnel_cta が読む
+FLOAT_OPTOUT = "<!-- z243-float-optout -->"
+
+
+def review_page(kind: str, lang: str) -> bool:
+    return kind in REVIEW_KINDS and lang in REVIEW_TEXT
+
+
+def review_block(lang: str, slug: str) -> str:
+    text, btn = REVIEW_TEXT[lang]
+    return (f'\n<div class="v2-review"><p>{esc(text)}</p>'
+            f'<a class="v2-review-btn" href="technique-map.html?add={slug}&amp;ref=wiki_{slug}" '
+            f'onclick="window.gtag&&gtag(\'event\',\'review_add_click\',{{technique:\'{slug}\',lang:\'{lang}\'}})">'
+            f'{esc(btn)}</a></div>')
 LINK_RE = re.compile(r"\[([^\]]+)\]\(([a-z0-9-]+)\)")
 
 
@@ -223,6 +262,8 @@ def build_main(old_main: str, d: dict, lang: str, slug: str, gone: set[str], glo
             parts.append(f'\n<{tag} class="v2-list">{lis}\n</{tag}>')
         for p in s.get("paras", []):
             parts.append(f"\n<p>{inline(p, lang, gone, errs)}</p>")
+        if role == "mistakes" and kind in REVIEW_KINDS and lang in REVIEW_TEXT:
+            parts.append(review_block(lang, slug))
     faq = d.get("faq", [])
     if faq:
         qs = "".join(f'\n<div class="faq"><div class="faq-q">{esc(q["q"])}</div><p>{inline(q["a"], lang, gone, errs)}</p></div>'
@@ -232,6 +273,11 @@ def build_main(old_main: str, d: dict, lang: str, slug: str, gone: set[str], glo
     if rel:
         links = "".join(f'\n<a href="{r}.html">{esc(related_label(r, lang, gloss))}</a>' for r in rel)
         parts.append(f'\n<div class="wb-related">\n<h2>{h["related"]}</h2>\n<div>{links}\n</div>\n</div>')
+    if review_page(kind, lang):
+        bottom = BOTTOM_RE.search(old_main)
+        parts.append("\n" + (bottom.group(0).strip() if bottom else BOTTOM_CTA[lang]))
+        parts.append("\n" + FLOAT_OPTOUT)
+        return '<main id="main">\n' + "".join(parts) + "\n</main>"
     # シミュレーターの案内と、その目印は今のまま残す
     # 残すのはシミュレーターの案内だけ（ほかの案内は simplify_pages.py が外す）
     cta = next((m for m in re.finditer(r"(?:<!--[^>]*-->\s*)?<div class=\"wb-cta\">[\s\S]*?</a>\s*</div>", old_main)
@@ -342,7 +388,10 @@ def build_page(fp: Path, d: dict, gone: set[str], gloss: dict) -> tuple[str, lis
         return html, errs + ["page has no <head> or <main id=main>"]
     new_head = build_head(html[hi:he], d, lang, slug, video)
     new_main = build_main(html[mi:me], d, lang, slug, gone, gloss, video, errs)
-    return html[:hi] + new_head + html[he:mi] + new_main + html[me:], errs
+    tail = html[me:]
+    if review_page(d["kind"], lang):
+        tail = FLOAT_RE.sub("", tail)
+    return html[:hi] + new_head + html[he:mi] + new_main + tail, errs
 
 
 def sources(only: list[str]) -> list[tuple[Path, Path]]:

@@ -40,11 +40,11 @@ KIND_HEADINGS = {
            "idea": "Entrenamiento y conceptos", "more": "Más"},
 }
 MORE_LINKS = {
-    "en": [("techniques-az", "All pages A to Z"), ("athletes", "Athletes"),
+    "en": [("techniques-az", "All pages A to Z"), ("technique-map", "Technique map"), ("athletes", "Athletes"),
            ("skill-tree", "Skill tree"), ("sparring-simulator", "Sparring simulator")],
-    "ja": [("techniques-az", "すべてのページ（A〜Z）"), ("athletes", "選手"),
+    "ja": [("techniques-az", "すべてのページ（A〜Z）"), ("technique-map", "技マップ"), ("athletes", "選手"),
            ("skill-tree", "スキルツリー"), ("sparring-simulator", "スパーリングシミュレーター")],
-    "pt": [("techniques-az", "Todas as páginas de A a Z"), ("athletes", "Atletas"),
+    "pt": [("techniques-az", "Todas as páginas de A a Z"), ("technique-map", "Mapa de técnicas"), ("athletes", "Atletas"),
            ("skill-tree", "Árvore de habilidades"), ("sparring-simulator", "Simulador de sparring")],
     "es": [("techniques-az", "Todas las páginas de la A a la Z"), ("athletes", "Atletas"),
            ("skill-tree", "Árbol de habilidades"), ("sparring-simulator", "Simulador de sparring")],

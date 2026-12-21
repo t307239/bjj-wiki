@@ -96,6 +96,7 @@
 <li>相手の頭や首の上に体重を乗せて着地すること。着地は相手の体の横を狙い、最初はパートナーとゆっくり練習します。</li>
 <li>着地してから止まること。すぐに押さえないと、相手がこちらを向いてガードを戻します。</li>
 </ul>
+<div class="v2-review"><p>覚えておきたい技は、復習に入れて数日後に思い出す練習ができます。無料・登録なしで使えます。</p><a class="v2-review-btn" href="technique-map.html?add=bjj-cartwheel-pass-technique&amp;ref=wiki_bjj-cartwheel-pass-technique" onclick="window.gtag&&gtag('event','review_add_click',{technique:'bjj-cartwheel-pass-technique',lang:'ja'})">この技を復習に入れる</a></div>
 <h2>ガードを戻されたときの次の一手</h2>
 <p>相手がついてきて足を腰に戻してきたら、着地した場所から<a href="torreando-pass.html">トレアンドパス</a>か<a href="leg-drag-pass.html">レッグドラッグ</a>に切り替えます。その場面で危ないと感じたら、立ったまま低い位置からのパスを選びます。カートホイールはパスの選択肢の一つで、主力ではありません。</p>
 <div class="wb-faq">
@@ -114,6 +115,7 @@
 </div>
 <!-- z243-bottom-cta -->
 <div class="z243-bottom-cta wb-cta"><div>練習をヒートマップで可視化</div><div>弱点ポジションを見える化。技術習熟度をトラック。永久無料。</div><a href="https://bjj-app.net/login?ref=wiki&page=bottom" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'bottom',lang:'ja'})">BJJ App を開く — 無料 →</a></div>
+<!-- z243-float-optout -->
 </main>
 <footer>
     <p>BJJ Wiki — 無料の柔術技術百科事典</p>
@@ -199,23 +201,5 @@ window.addEventListener('scroll',function(){if(window.scrollY>window.innerHeight
     }
   })();
   </script>
-<!-- z243-float-cta --><div id="z243-float" style="position:fixed;bottom:20px;right:20px;max-width:280px;background:#0d2010;border:1px solid #2e7d32;border-radius:14px;padding:16px 18px;box-shadow:0 4px 20px rgba(0,200,83,.15);z-index:999;display:none;animation:slideUp .3s ease">
-<button type="button" onclick="document.getElementById('z243-float').style.display='none';try{localStorage.setItem('z243_float_dismissed',Date.now())}catch(e){}" style="position:absolute;top:8px;right:12px;background:none;border:none;color:#546e7a;font-size:1rem;cursor:pointer;line-height:1" aria-label="Close">✕</button>
-<div style="font-weight:700;color:#a5d6a7;margin-bottom:6px;font-size:.9rem">📱 ロールを記録</div>
-<p style="font-size:.8rem;color:#c8e6c9;margin:0 0 12px">ヒートマップ・スキルマップ・連続記録。無料。</p>
-<a href="https://bjj-app.net/login?ref=wiki&page=float" style="display:block;background:#10B981;color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.85rem;text-align:center" onclick="window.gtag&&gtag('event','wiki_cta_click',{position:'float',lang:'ja'})">無料で開く →</a>
-</div>
-<style>@keyframes slideUp{from{transform:translateY(20px);opacity:0}to{transform:translateY(0);opacity:1}}</style>
-<script>(function(){
-try{
-  var d=localStorage.getItem('z243_float_dismissed');
-  if(d && (Date.now()-parseInt(d,10))<7*86400000) return;
-}catch(e){}
-var el=document.getElementById('z243-float');
-if(!el) return;
-var shown=false;
-function check(){if(shown) return; var sp=(window.scrollY/(document.documentElement.scrollHeight-window.innerHeight))*100; if(sp>=30){el.style.display='block';shown=true;window.removeEventListener('scroll',check);}}
-window.addEventListener('scroll',check,{passive:true});
-})();</script>
 </body>
 </html>

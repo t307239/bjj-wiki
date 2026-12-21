@@ -205,7 +205,9 @@ def patch_file(fp: Path, lang: str, dry_run: bool) -> tuple[bool, list[str]]:
             actions.append("bottom")
 
     # 2. Floating CTA — insert before </body>
-    if "z243-float-cta" not in c and not sim_optout:
+    # 技のページは追従ボタンを外している（content_v2/build_v2.py が </main> の直前に z243-float-optout を置く）
+    float_optout = "<!-- z243-float-optout -->" in c
+    if "z243-float-cta" not in c and not sim_optout and not float_optout:
         m = BODY_END_RE.search(c)
         if m:
             insert_at = m.start()
