@@ -138,6 +138,14 @@ def build_sitemap():
                         f"<changefreq>monthly</changefreq>"
                         f"<priority>0.8</priority></url>")
 
+    # 技の解説とは別の、動画を見返す連載。
+    for lang in LANGS:
+        for path in sorted(glob.glob(os.path.join(SITE_DIR, lang, "second-look", "*.html"))):
+            if not is_noindex(path):
+                urls.append(f"  <url><loc>{SITE_URL}/{lang}/second-look/{os.path.basename(path)}</loc>"
+                            f"<lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq>"
+                            f"<priority>0.7</priority></url>")
+
     # XML出力
     sitemap_path = os.path.join(SITE_DIR, "sitemap.xml")
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n'

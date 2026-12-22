@@ -262,6 +262,12 @@ def build_main(old_main: str, d: dict, lang: str, slug: str, gone: set[str], glo
             parts.append(f'\n<{tag} class="v2-list">{lis}\n</{tag}>')
         for p in s.get("paras", []):
             parts.append(f"\n<p>{inline(p, lang, gone, errs)}</p>")
+        # 掘り下げ記事が同じ言語にあるときだけ、その見出しを案内する。
+        if role == "mistakes":
+            issue = f"second-look/{slug}"
+            title = page_h1(issue, lang)
+            if title:
+                parts.append(f'\n<p><a href="{issue}.html">Second Look · {esc(title)}</a></p>')
         if role == "mistakes" and kind in REVIEW_KINDS and lang in REVIEW_TEXT:
             parts.append(review_block(lang, slug))
     faq = d.get("faq", [])

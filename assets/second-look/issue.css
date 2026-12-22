@@ -1,0 +1,92 @@
+/* Standalone reading layout for Second Look. */
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  color: #171719;
+  background: #fff;
+  --blue: #0066c5;
+  --secondary: #56565c;
+  --edge: clamp(1.4rem, 7vw, 3.25rem);
+}
+* { box-sizing: border-box; }
+body, h1, h2, p { margin: 0; }
+body { font-size: 1.0625rem; line-height: 1.5; letter-spacing: -.015em; }
+a { color: var(--blue); text-decoration: none; text-underline-offset: .19em; }
+a:hover, a:focus-visible { text-decoration: underline; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.skip { position: absolute; top: -8rem; left: var(--edge); padding: 1rem; background: white; }
+.skip:focus { top: 0; }
+header, footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(100% - 2 * var(--edge), 62rem);
+  margin-inline: auto;
+  padding-block: 1rem;
+}
+header { font-size: .9rem; }
+header a, footer a { color: inherit; display: inline-flex; align-items: center; min-height: 44px; }
+header nav { display: flex; gap: clamp(.9rem, 3vw, 2rem); }
+.wordmark { font-size: 1.28rem; font-weight: 700; letter-spacing: -.055em; }
+.eyebrow { color: var(--secondary); font-size: .93rem; font-weight: 500; }
+h1, h2, p { text-wrap: balance; }
+h1, h2 { letter-spacing: -.058em; line-height: 1.04; }
+h1 {
+  font-size: clamp(2.35rem, 11.3vw, 4.65rem);
+  max-width: 7.3em;
+  margin: .35em auto 0;
+}
+h2 { font-size: clamp(2rem, 6.2vw, 3.35rem); }
+.hero { text-align: center; padding-block: clamp(1.6rem, 4vh, 4rem) clamp(4.5rem, 10vh, 7.5rem); }
+.belt {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  margin: 1.5rem auto 1rem;
+}
+.copy { width: min(100% - 2 * var(--edge), 38rem); margin-inline: auto; }
+.story { font-size: clamp(1.04rem, 1.8vw, 1.3rem); color: var(--secondary); max-width: 27em; margin: auto; }
+.cue { margin-top: 2.15rem; font-size: clamp(1.15rem, 2vw, 1.45rem); letter-spacing: -.035em; font-weight: 600; }
+.watch { display: inline-flex; align-items: center; gap: .55rem; min-height: 46px; margin-top: .35rem; font-weight: 500; }
+.watch::before { content: ""; border-block: .34em solid transparent; border-left: .54em solid currentColor; }
+.credit { font-size: .82rem; color: var(--secondary); margin-top: .45rem; }
+.grip { background: #121214; color: #fafafa; --secondary: #c2c2c7; --blue: #7fc0ff; }
+.grip, .notes { padding-block: clamp(4.5rem, 11vw, 8rem); }
+.grip p, .notes p { max-width: 30em; color: var(--secondary); margin-block: 1.5rem .8rem; font-size: clamp(1.04rem, 1.7vw, 1.24rem); }
+.grip .watch { margin-top: .7rem; }
+.notes h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); letter-spacing: -.04em; }
+.review { display: inline-block; padding: .78rem 1.3rem; border-radius: 2em; background: #171719; color: white; font-size: 1rem; margin-top: .85rem; }
+.review:hover { background: #343437; }
+.notes .hint { font-size: .86rem; margin: .85rem 0 0; }
+details { margin-top: 3.5rem; border-top: 1px solid #d6d6d9; font-size: .96rem; }
+summary { padding-block: 1.05rem; cursor: pointer; font-weight: 600; }
+details ul { margin: 0; padding-inline-start: 1.2rem; }
+details li { padding-block: .45rem; color: var(--secondary); overflow-wrap: anywhere; }
+footer { border-top: 1px solid #e5e5e7; color: var(--secondary); font-size: .87rem; gap: 1rem; }
+:lang(ja) { line-break: strict; }
+html:lang(ja) body { letter-spacing: 0; line-height: 1.8; }
+html:lang(ja) h1 { font-size: clamp(1.7rem, 9vw, 3.9rem); letter-spacing: -.05em; line-height: 1.22; max-width: calc(100% - 2 * var(--edge)); }
+html:lang(ja) h2 { line-height: 1.35; }
+html:lang(ja) p { word-break: auto-phrase; }
+@media (min-width: 51rem) {
+  .hero { padding-top: clamp(1rem, 3.6vh, 3rem); }
+  .belt {
+    width: min(100%, 48rem, 84vh);
+    aspect-ratio: 2.2 / 1;
+    margin-block: 1.5rem;
+  }
+  h1 { font-size: clamp(3.3rem, 7.3vh, 4.65rem); }
+  .cue { margin-top: 1.65rem; }
+}
+@media (min-width: 51rem) and (max-height: 50rem) {
+  .hero { padding-top: .4rem; }
+  .belt { margin-block: .75rem; width: 72vh; }
+  .story { font-size: 1.13rem; }
+  .cue { margin-top: 1.25rem; }
+}
+@media (max-width: 23rem) {
+  header { font-size: .81rem; }
+  .wordmark { font-size: 1.06rem; }
+  h1 { font-size: 10.8vw; }
+}
