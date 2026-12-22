@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="referrer" content="strict-origin">
   <title>When did that gap open up? Berimbolo | Second Look 01 · BJJ Wiki</title>
   <meta name="description" content="I can spin through a berimbolo but lose contact with the hips. Two moments in Levi Jones-Leary’s match breakdown changed where I look.">
   <link rel="canonical" href="https://wiki.bjj-app.net/en/second-look/berimbolo.html">
@@ -20,6 +20,12 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/second-look/issue.css">
+  <style>
+    #usage { color: var(--secondary); font-size: .86rem; text-align: center; padding-inline: var(--edge); }
+    #usage button { font: inherit; color: var(--blue); background: none; border: 0; min-height: 44px; padding-inline: .65rem; cursor: pointer; }
+    #usage button:hover { text-decoration: underline; }
+    #usage span { white-space: nowrap; }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to article</a>
@@ -30,6 +36,11 @@
       <a href="/ja/second-look/berimbolo.html" hreflang="ja" lang="ja">日本語</a>
     </nav>
   </header>
+  <aside id="usage" hidden aria-label="Optional analytics">
+    Allow Google Analytics cookies to count visits and link clicks on this article?
+    <a href="/privacy.html">Privacy</a>
+    <span><button type="button" id="allow">Allow</button><button type="button" id="decline">No thanks</button></span>
+  </aside>
   <main id="main">
     <article>
       <div class="hero">
@@ -39,7 +50,7 @@
         <div class="copy">
           <p class="story">When they grab my collar, I can still roll over my forehead. Without a belt grip, I end up a mile away from their hips.</p>
           <p class="cue">How close is Levi before he turns?</p>
-          <a class="watch" href="https://www.youtube.com/watch?v=Q23SOmbpkJ4&amp;t=581s" target="_blank" rel="noopener noreferrer">Watch the entry at 9:41</a>
+          <a class="watch" data-event="sl01_entry_click" href="https://www.youtube.com/watch?v=Q23SOmbpkJ4&amp;t=581s" target="_blank" rel="noopener noreferrer">Watch the entry at 9:41</a>
           <p class="credit">Levi Jones-Leary on FloGrappling</p>
         </div>
       </div>
@@ -48,14 +59,14 @@
           <h2>Which hip did Levi hold?</h2>
           <p>Levi talks about bringing his stomach to his opponent’s hips as he starts to turn. I only noticed the gap once I’d finished the turn.</p>
           <p>Earlier in the same video, Levi spots a different problem. He had a grip on Lucas Lepri’s near hip. Now he reaches for the far one to keep his opponent from turning back in.</p>
-          <a class="watch" href="https://www.youtube.com/watch?v=Q23SOmbpkJ4&amp;t=61s" target="_blank" rel="noopener noreferrer">Watch the grip at 1:01</a>
+          <a class="watch" data-event="sl01_grip_click" href="https://www.youtube.com/watch?v=Q23SOmbpkJ4&amp;t=61s" target="_blank" rel="noopener noreferrer">Watch the grip at 1:01</a>
         </div>
       </section>
       <section class="notes copy">
         <h2>On my next roll</h2>
         <p>Does the belt keep me close from the start, or do I use it to catch up after I turn?</p>
         <p>I found two grapplers on Reddit who said the face bolo helped them stay close. Neither mentioned a belt grip.</p>
-        <a class="review" href="../technique-map.html?add=berimbolo&amp;ref=second_look_01">Open my review notes</a>
+        <a class="review" data-event="sl01_review_click" href="../technique-map.html?add=berimbolo">Open my review notes</a>
         <p class="hint">No account needed. Notes you save stay in this browser.</p>
         <details>
           <summary>Sources and timestamps</summary>
@@ -72,5 +83,46 @@
     <a href="../berimbolo.html">‹ Berimbolo on BJJ Wiki</a>
     <a href="#main">Back to top ↑</a>
   </footer>
+  <script>
+    (() => {
+      const params = new URLSearchParams(location.search);
+      if (location.origin !== 'https://wiki.bjj-app.net' || params.has('qa') ||
+          navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+
+      // This page works without analytics. Never replay pre-consent clicks.
+      const notice = document.getElementById('usage');
+      notice.hidden = false;
+      document.getElementById('decline').onclick = () => { notice.hidden = true; };
+      document.getElementById('allow').onclick = () => {
+        if (notice.hidden) return;
+        notice.hidden = true;
+        const id = 'G-7LM8L3TRZM';
+        const page = new URL(location.pathname, location.origin);
+        const campaign = new URLSearchParams('utm_source=x&utm_medium=social&utm_campaign=second_look_01');
+        if ([...campaign].every(([key, value]) => params.get(key) === value)) page.search = campaign;
+        const ref = /^https?:\/\//.test(document.referrer) ? new URL(document.referrer) : null;
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { window.dataLayer.push(arguments); }
+        gtag('consent', 'default', {
+          analytics_storage: 'granted', ad_storage: 'denied',
+          ad_user_data: 'denied', ad_personalization: 'denied'
+        });
+        gtag('js', new Date());
+        gtag('config', id, {
+          page_location: page.href,
+          page_referrer: ref ? ref.origin + (ref.origin === location.origin ? ref.pathname : '/') : '',
+          allow_google_signals: false, allow_ad_personalization_signals: false
+        });
+        for (const link of document.querySelectorAll('a[data-event]')) {
+          if (link.dataset.event === 'sl01_review_click') link.href += '&ref=second_look_01';
+          link.addEventListener('click', () => gtag('event', link.dataset.event));
+        }
+        const tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+        document.head.appendChild(tag);
+      };
+    })();
+  </script>
 </body>
 </html>
