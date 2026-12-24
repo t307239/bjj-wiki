@@ -98,8 +98,12 @@
         notice.hidden = true;
         const id = 'G-7LM8L3TRZM';
         const page = new URL(location.pathname, location.origin);
-        const campaign = new URLSearchParams('utm_source=x&utm_medium=social&utm_campaign=second_look_01');
-        if ([...campaign].every(([key, value]) => params.get(key) === value)) page.search = campaign;
+        const source = params.get('utm_source');
+        const channels = ['x', 'instagram', 'bluesky', 'mastodon', 'threads'];
+        if (channels.includes(source) && params.get('utm_medium') === 'social' &&
+            params.get('utm_campaign') === 'second_look_01') {
+          page.search = new URLSearchParams({utm_source: source, utm_medium: 'social', utm_campaign: 'second_look_01'});
+        }
         const ref = /^https?:\/\//.test(document.referrer) ? new URL(document.referrer) : null;
         window.dataLayer = window.dataLayer || [];
         function gtag() { window.dataLayer.push(arguments); }
