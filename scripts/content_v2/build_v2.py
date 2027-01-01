@@ -284,6 +284,23 @@ def build_main(old_main: str, d: dict, lang: str, slug: str, gone: set[str], glo
         parts.append("\n" + (bottom.group(0).strip() if bottom else BOTTOM_CTA[lang]))
         parts.append("\n" + FLOAT_OPTOUT)
         return '<main id="main">\n' + "".join(parts) + "\n</main>"
+    # 日本語の局面2ページだけに限定した導線試験。既存の登録案内・追従ボタンは維持。
+    # 英語の既存実験や他言語・他ページの生成には触れない。
+    if lang == "ja" and slug in {"closed-guard", "half-guard"} and kind == "position":
+        ref = f"wiki_dy_ja_{slug.replace('-', '_')}"
+        parts.append(
+            '\n<!-- Dynamic Contextual CTA Banner (simulator) -->\n'
+            '<div class="wb-cta">\n'
+            '    <div><p>スパーリングシミュレーター（英語）</p></div>\n'
+            f'    <a href="https://bjj-app.net/simulator?ref={ref}" '
+            "onclick=\"window.gtag&&gtag('event','wiki_cta_click',{position:'dynamic_sim',lang:'ja'})\">"
+            '登録なしで2局面を無料体験 →</a>\n'
+            '  </div>'
+        )
+        bottom = BOTTOM_RE.search(old_main)
+        if bottom:
+            parts.append("\n" + bottom.group(0).strip())
+        return '<main id="main">\n' + "".join(parts) + "\n</main>"
     # シミュレーターの案内と、その目印は今のまま残す
     # 残すのはシミュレーターの案内だけ（ほかの案内は simplify_pages.py が外す）
     cta = next((m for m in re.finditer(r"(?:<!--[^>]*-->\s*)?<div class=\"wb-cta\">[\s\S]*?</a>\s*</div>", old_main)
