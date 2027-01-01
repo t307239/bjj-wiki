@@ -1,0 +1,67 @@
+{
+  "_why": "X と Instagram に出す『1局面クイズ』の元データ。文面は bjj-app の lib/simulator/scenarios.ts（12/17 時点）から写した。答えは画像に出さず、シミュレーターで解いてもらう。",
+  "bio_link": "https://bjj-app.net/simulator?ref=ig_bio",
+  "x_link_base": "https://bjj-app.net/simulator?ref=x_",
+  "posts": [
+    {
+      "id": "closed_guard_attack",
+      "tier": "free",
+      "position": "Closed guard (bottom)",
+      "situation": "They posture up and break your grip. 3 minutes left. Tied 0-0.",
+      "options": [
+        "Triangle choke. Your hips are high and their arm is out",
+        "Hip bump sweep to get on top",
+        "Bench press their hips to break posture"
+      ],
+      "teaser": "Two of these work. One gets your guard passed."
+    },
+    {
+      "id": "half_guard_bottom",
+      "tier": "free",
+      "position": "Half guard (bottom)",
+      "situation": "They have the crossface and you're getting flattened. You're down 2 points.",
+      "options": [
+        "Fight for the underhook, Old School sweep",
+        "Deep half, kimura-trap the far arm",
+        "Lockdown to stall and neutralize"
+      ],
+      "teaser": "One of these loses you the match on points."
+    },
+    {
+      "id": "back_control",
+      "tier": "pro",
+      "position": "Back control (top)",
+      "situation": "Both hooks in, seatbelt locked. 90 seconds left. They two-on-one your choking arm.",
+      "options": [
+        "Figure-4 to break the grip, rear naked choke",
+        "Bow and arrow choke",
+        "Roll them to turtle, switch to north-south"
+      ],
+      "teaser": "One of these gives up the best position in BJJ."
+    },
+    {
+      "id": "mount_escape",
+      "tier": "pro",
+      "position": "Mount (bottom)",
+      "situation": "They're in high mount, controlling your arms. Two minutes left. Down 4.",
+      "options": [
+        "Upa: bridge and roll when they reach for the collar",
+        "Elbow-knee escape back to guard",
+        "Reach up and try an armbar from bottom"
+      ],
+      "teaser": "One of these leaves your arms exposed."
+    },
+    {
+      "id": "standing_takedown",
+      "tier": "pro",
+      "position": "Standing",
+      "situation": "Collar-and-elbow tie. The match starts in 3 seconds. First takedown sets the tone.",
+      "options": [
+        "Level change, double leg",
+        "Hand fight, then ankle pick",
+        "Pull guard right away"
+      ],
+      "teaser": "Only two of these are the right call here."
+    }
+  ]
+}
